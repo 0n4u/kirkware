@@ -1,5 +1,3 @@
- + rep ai decomp
-
 # Kirkware reconstruction — handout
 
 Two trees, one goal: a complete, verifiable reconstruction of the Kirkware
