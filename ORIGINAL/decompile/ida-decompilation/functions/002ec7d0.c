@@ -1,0 +1,43 @@
+// RVA 0x2EC7D0  EA 0x1E5DCEEC7D0  size 271
+// name sub_1E5DCEEC7D0
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+__int64 sub_1E5DCEEC7D0()
+{
+  __int64 v0; // rax
+  __int64 result; // rax
+  void *v2; // rcx
+  int v3; // [rsp+30h] [rbp-48h]
+  _BYTE v4[16]; // [rsp+40h] [rbp-38h] BYREF
+  __int128 v5; // [rsp+50h] [rbp-28h] BYREF
+  __m128i si128; // [rsp+60h] [rbp-18h]
+  __int64 v7; // [rsp+88h] [rbp+10h] BYREF
+  __int64 v8; // [rsp+90h] [rbp+18h] BYREF
+
+  v5 = 0;
+  *(_QWORD *)&v5 = sub_1E5DCC108E0(0x20u);
+  si128 = _mm_load_si128((const __m128i *)&xmmword_1E5DD2839A0);
+  strcpy((char *)v5, "misc_aspect_ratio");
+  LODWORD(v7) = 0x40000000;
+  LODWORD(v8) = 1056964608;
+  v0 = sub_1E5DCC0FC90((__int64)&qword_1E5DD76CAF0, (__int64)v4, &v5);
+  v3 = 16;
+  result = sub_1E5DCE11570("aspect ratio", 8, (_BYTE *)(*(_QWORD *)v0 + 48LL), &v8, &v7, "%.2f%", v3);
+  if ( si128.m128i_i64[1] > 0xFuLL )
+  {
+    v2 = (void *)v5;
+    if ( (unsigned __int64)(si128.m128i_i64[1] + 1) >= 0x1000 )
+    {
+      v2 = *(void **)(v5 - 8);
+      if ( (unsigned __int64)(v5 - (_QWORD)v2 - 8) > 0x1F )
+      {
+        sub_1E5DD0C2024(0, 0, 0, 0, 0);
+        JUMPOUT(0x1E5DCEEC8DELL);
+      }
+    }
+    return sub_1E5DD09C290(v2);
+  }
+  return result;
+}
+

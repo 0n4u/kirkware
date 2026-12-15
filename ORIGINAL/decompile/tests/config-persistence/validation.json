@@ -1,0 +1,28 @@
+{
+  "runs": [
+    {
+      "command": "TMPDIR='%TEMP%/hermes/cache/scratch' TEMP='%TEMP%/hermes/cache/scratch' TMP='%TEMP%/hermes/cache/scratch' \"tools/analysis-venv/Scripts/python.exe\" -B \"decompile/tests/config-persistence/test_contract.py\"",
+      "cwd": "%TEMP%/hermes/cache/scratch",
+      "result": {
+        "output": "BUILD [\"C:\\\\tools\\\\llvm-mingw\\\\bin\\\\clang++.exe\", \"-std=c++20\", \"-O2\", \"-Wall\", \"-Wextra\", \"-Werror\", \"-static\", \"-I\", \"%USERPROFILE%\\\\Desktop\\\\new\\\\decompile\\\\recovered-cpp\\\\config-persistence\", \"%USERPROFILE%\\\\Desktop\\\\new\\\\decompile\\\\tests\\\\config-persistence\\\\contract_probe.cpp\", \"-o\", \"%USERPROFILE%\\\\AppData\\\\Local\\\\hermes\\\\cache\\\\scratch\\\\config-persistence-6p1h4y71\\\\contract_probe.exe\"]\r\ntest_all_ledger_claims_are_rederived (__main__.ContractTests.test_all_ledger_claims_are_rederived) ... EVIDENCE 9 live claims passed; oracle pin unchanged\r\nok\r\ntest_suffix_is_case_sensitive_and_only_checks_the_end (__main__.ContractTests.test_suffix_is_case_sensitive_and_only_checks_the_end) ... SUFFIX 10 cases matched static helper contract (not native full-file execution)\r\nok\r\ntest_xor_matches_pinned_machine_loop (__main__.ContractTests.test_xor_matches_pinned_machine_loop) ... DIFFERENTIAL 274 vectors matched pinned x64 instructions; roundtrip matched\r\nok\r\n\r\n----------------------------------------------------------------------\r\nRan 3 tests in 9.355s\r\n\r\nOK",
+        "exit_code": 0,
+        "error": null
+      }
+    },
+    {
+      "command": "\"tools/analysis-venv/Scripts/python.exe\" -B \"decompile/tests/config-persistence/evidence_queries.py\" --check --report \"decompile/tests/config-persistence/evidence.json\"",
+      "cwd": "%TEMP%/hermes/cache/scratch",
+      "result": {
+        "output": "{\"status\": \"PASS\", \"claims\": 9, \"oracle_unchanged\": true, \"report\": \"%USERPROFILE%\\\\Desktop\\\\new\\\\decompile\\\\tests\\\\config-persistence\\\\evidence.json\"}",
+        "exit_code": 0,
+        "error": null
+      }
+    }
+  ],
+  "scope": "bounded XOR and suffix contract; not full config parity",
+  "initial_issues_resolved": [
+    "First exploration test timed out; pefile fast_load enabled.",
+    "Raw-instruction differential caught mistyped key; fixed from pinned bytes to 51287373.",
+    "Inherited TMPDIR pointed to Windows Temp; temporary test directory cleaned and final runs explicitly use Hermes scratch."
+  ]
+}

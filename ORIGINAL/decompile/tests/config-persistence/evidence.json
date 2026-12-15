@@ -1,0 +1,470 @@
+{
+  "status": "PASS",
+  "scope": "bounded persistence contract, NOT full config parity",
+  "claims": {
+    "CP01": {
+      "sha256": "0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e",
+      "image_base": "0x1e5dcc00000",
+      "machine": "0x8664"
+    },
+    "CP02": [
+      {
+        "call_rva": "0xb7fed",
+        "callee_rva": "0x8faf0",
+        "bytes": "e8fe7afdff"
+      },
+      {
+        "call_rva": "0xb7c49",
+        "callee_rva": "0x90f90",
+        "bytes": "e84293fdff"
+      },
+      {
+        "call_rva": "0x2c39bf",
+        "callee_rva": "0x8faf0",
+        "bytes": "e82cc1dcff"
+      },
+      {
+        "call_rva": "0x2c2115",
+        "callee_rva": "0x90f90",
+        "bytes": "e876eedcff"
+      },
+      {
+        "call_rva": "0xb7e83",
+        "callee_rva": "0x93520",
+        "bytes": "e898b6fdff"
+      },
+      {
+        "call_rva": "0xb7a86",
+        "callee_rva": "0x93520",
+        "bytes": "e895bafdff"
+      },
+      {
+        "call_rva": "0xb7e0e",
+        "callee_rva": "0x934c0",
+        "bytes": "e8adb6fdff"
+      },
+      {
+        "call_rva": "0xb7a11",
+        "callee_rva": "0x934c0",
+        "bytes": "e8aabafdff"
+      },
+      {
+        "call_rva": "0x914b3",
+        "callee_rva": "0x92420",
+        "bytes": "e8680f0000"
+      },
+      {
+        "call_rva": "0x914c0",
+        "callee_rva": "0x92650",
+        "bytes": "e88b110000"
+      }
+    ],
+    "CP03": {
+      "container": "Win32 ANSI profile/INI behind cyclic XOR",
+      "writer": [
+        {
+          "call_rva": "0x8fe2d",
+          "section": {
+            "rva": "0x65faec",
+            "file_offset": "0x65faec",
+            "ascii": "b"
+          },
+          "iat_rva": "0x58f598"
+        },
+        {
+          "call_rva": "0x9004d",
+          "section": {
+            "rva": "0x663b38",
+            "file_offset": "0x663b38",
+            "ascii": "i"
+          },
+          "iat_rva": "0x58f598"
+        },
+        {
+          "call_rva": "0x9028d",
+          "section": {
+            "rva": "0x661cd8",
+            "file_offset": "0x661cd8",
+            "ascii": "f"
+          },
+          "iat_rva": "0x58f598"
+        },
+        {
+          "call_rva": "0x90471",
+          "section": {
+            "rva": "0x663b64",
+            "file_offset": "0x663b64",
+            "ascii": "c"
+          },
+          "iat_rva": "0x58f598"
+        },
+        {
+          "call_rva": "0x90623",
+          "section": {
+            "rva": "0x66353c",
+            "file_offset": "0x66353c",
+            "ascii": "s"
+          },
+          "iat_rva": "0x58f598"
+        },
+        {
+          "call_rva": "0x90679",
+          "section": {
+            "rva": "0x663b68",
+            "file_offset": "0x663b68",
+            "ascii": "excluded_entities"
+          },
+          "iat_rva": "0x58f598"
+        },
+        {
+          "call_rva": "0x90d7c",
+          "section": {
+            "rva": "0x663b84",
+            "file_offset": "0x663b84",
+            "ascii": "m"
+          },
+          "iat_rva": "0x58f598"
+        }
+      ],
+      "reader": [
+        {
+          "call_rva": "0x913d4",
+          "section": {
+            "rva": "0x65faec",
+            "file_offset": "0x65faec",
+            "ascii": "b"
+          },
+          "iat_rva": "0x58f5b0"
+        },
+        {
+          "call_rva": "0x913f2",
+          "section": {
+            "rva": "0x663b38",
+            "file_offset": "0x663b38",
+            "ascii": "i"
+          },
+          "iat_rva": "0x58f5b0"
+        },
+        {
+          "call_rva": "0x91415",
+          "section": {
+            "rva": "0x661cd8",
+            "file_offset": "0x661cd8",
+            "ascii": "f"
+          },
+          "iat_rva": "0x58f5b0"
+        },
+        {
+          "call_rva": "0x91440",
+          "section": {
+            "rva": "0x663b64",
+            "file_offset": "0x663b64",
+            "ascii": "c"
+          },
+          "iat_rva": "0x58f5b0"
+        },
+        {
+          "call_rva": "0x9146e",
+          "section": {
+            "rva": "0x663b84",
+            "file_offset": "0x663b84",
+            "ascii": "m"
+          },
+          "iat_rva": "0x58f5b0"
+        },
+        {
+          "call_rva": "0x9149c",
+          "section": {
+            "rva": "0x66353c",
+            "file_offset": "0x66353c",
+            "ascii": "s"
+          },
+          "iat_rva": "0x58f5b0"
+        },
+        {
+          "call_rva": "0x91f00",
+          "section": {
+            "rva": "0x663b68",
+            "file_offset": "0x663b68",
+            "ascii": "excluded_entities"
+          },
+          "iat_rva": "0x58f5b0"
+        }
+      ]
+    },
+    "CP04": {
+      "key_immediates": [
+        {
+          "rva": "0x8fbcd",
+          "raw": "48b83531323837333733",
+          "key_ascii": "51287373"
+        },
+        {
+          "rva": "0x90e25",
+          "raw": "48b83531323837333733",
+          "key_ascii": "51287373"
+        },
+        {
+          "rva": "0x910a6",
+          "raw": "48b83531323837333733",
+          "key_ascii": "51287373"
+        },
+        {
+          "rva": "0x91fef",
+          "raw": "48b83531323837333733",
+          "key_ascii": "51287373"
+        }
+      ],
+      "before_after_transform_calls": [
+        {
+          "call_rva": "0x8fc3d",
+          "callee_rva": "0x8ecc0",
+          "bytes": "e87ef0ffff"
+        },
+        {
+          "call_rva": "0x90e90",
+          "callee_rva": "0x8ecc0",
+          "bytes": "e82bdeffff"
+        },
+        {
+          "call_rva": "0x91107",
+          "callee_rva": "0x8ecc0",
+          "bytes": "e8b4dbffff"
+        },
+        {
+          "call_rva": "0x9204a",
+          "callee_rva": "0x8ecc0",
+          "bytes": "e871ccffff"
+        }
+      ]
+    },
+    "CP05": {
+      "range_half_open": [
+        "0x8eee2",
+        "0x8ef37"
+      ],
+      "bytes": "488bc348837b180f7603488b034d85ff74434c8bc74d8bd7660f1f4400000fb60841300848ffc0488bd34c8b4b184983f90f7603488b1348035310483bc2750c488bc34983f90f7603488b0349ffc04983ea0175c9",
+      "instructions": [
+        {
+          "rva": "0x8eee2",
+          "asm": "mov rax, rbx"
+        },
+        {
+          "rva": "0x8eee5",
+          "asm": "cmp qword ptr [rbx + 0x18], 0xf"
+        },
+        {
+          "rva": "0x8eeea",
+          "asm": "jbe 0x1e5dcc8eeef"
+        },
+        {
+          "rva": "0x8eeec",
+          "asm": "mov rax, qword ptr [rbx]"
+        },
+        {
+          "rva": "0x8eeef",
+          "asm": "test r15, r15"
+        },
+        {
+          "rva": "0x8eef2",
+          "asm": "je 0x1e5dcc8ef37"
+        },
+        {
+          "rva": "0x8eef4",
+          "asm": "mov r8, rdi"
+        },
+        {
+          "rva": "0x8eef7",
+          "asm": "mov r10, r15"
+        },
+        {
+          "rva": "0x8eefa",
+          "asm": "nop word ptr [rax + rax]"
+        },
+        {
+          "rva": "0x8ef00",
+          "asm": "movzx ecx, byte ptr [rax]"
+        },
+        {
+          "rva": "0x8ef03",
+          "asm": "xor byte ptr [r8], cl"
+        },
+        {
+          "rva": "0x8ef06",
+          "asm": "inc rax"
+        },
+        {
+          "rva": "0x8ef09",
+          "asm": "mov rdx, rbx"
+        },
+        {
+          "rva": "0x8ef0c",
+          "asm": "mov r9, qword ptr [rbx + 0x18]"
+        },
+        {
+          "rva": "0x8ef10",
+          "asm": "cmp r9, 0xf"
+        },
+        {
+          "rva": "0x8ef14",
+          "asm": "jbe 0x1e5dcc8ef19"
+        },
+        {
+          "rva": "0x8ef16",
+          "asm": "mov rdx, qword ptr [rbx]"
+        },
+        {
+          "rva": "0x8ef19",
+          "asm": "add rdx, qword ptr [rbx + 0x10]"
+        },
+        {
+          "rva": "0x8ef1d",
+          "asm": "cmp rax, rdx"
+        },
+        {
+          "rva": "0x8ef20",
+          "asm": "jne 0x1e5dcc8ef2e"
+        },
+        {
+          "rva": "0x8ef22",
+          "asm": "mov rax, rbx"
+        },
+        {
+          "rva": "0x8ef25",
+          "asm": "cmp r9, 0xf"
+        },
+        {
+          "rva": "0x8ef29",
+          "asm": "jbe 0x1e5dcc8ef2e"
+        },
+        {
+          "rva": "0x8ef2b",
+          "asm": "mov rax, qword ptr [rbx]"
+        },
+        {
+          "rva": "0x8ef2e",
+          "asm": "inc r8"
+        },
+        {
+          "rva": "0x8ef31",
+          "asm": "sub r10, 1"
+        },
+        {
+          "rva": "0x8ef35",
+          "asm": "jne 0x1e5dcc8ef00"
+        }
+      ],
+      "write_length_forwarding": [
+        {
+          "rva": "0x8f06f",
+          "asm": "mov r8, r15"
+        },
+        {
+          "rva": "0x8f072",
+          "asm": "mov rdx, rdi"
+        },
+        {
+          "rva": "0x8f075",
+          "asm": "lea rcx, [rbp + 0x60]"
+        },
+        {
+          "rva": "0x8f079",
+          "asm": "call 0x1e5dcc867e0"
+        }
+      ],
+      "write_call": {
+        "call_rva": "0x8f079",
+        "callee_rva": "0x867e0",
+        "bytes": "e86277ffff"
+      }
+    },
+    "CP06": {
+      "suffix": {
+        "rva": "0x663a08",
+        "file_offset": "0x663a08",
+        "ascii": ".ss"
+      },
+      "compare_call": {
+        "call_rva": "0x9356b",
+        "callee_rva": "0xcf750",
+        "bytes": "e8e0c10300"
+      },
+      "append_call": {
+        "call_rva": "0x935ab",
+        "callee_rva": "0x2a020",
+        "bytes": "e8706af9ff"
+      },
+      "comparison": "case-sensitive memcmp of last three bytes"
+    },
+    "CP07": {
+      "base_directory": "C:/secretservice/configs",
+      "rejection_and_filter_literals": [
+        {
+          "rva": "0x663ba4",
+          "file_offset": "0x663ba4",
+          "ascii": "/\\:"
+        },
+        {
+          "rva": "0x663b94",
+          "file_offset": "0x663b94",
+          "ascii": ".."
+        },
+        {
+          "rva": "0x66308c",
+          "file_offset": "0x66308c",
+          "ascii": "_"
+        }
+      ],
+      "scope": "wrapper validation and underscore-prefix filtering observed; not implemented"
+    },
+    "CP08": {
+      "format_literals": [
+        {
+          "rva": "0x643b2c",
+          "file_offset": "0x643b2c",
+          "ascii": "%f"
+        },
+        {
+          "rva": "0x663a9c",
+          "file_offset": "0x663a9c",
+          "ascii": ","
+        },
+        {
+          "rva": "0x663b60",
+          "file_offset": "0x663b60",
+          "ascii": ":"
+        },
+        {
+          "rva": "0x663b5c",
+          "file_offset": "0x663b5c",
+          "ascii": "|"
+        }
+      ],
+      "status": "partial formatting evidence only; locale, overflow, malformed-input and store ABI not recovered"
+    },
+    "CP09": {
+      "excluded_json_automation_writer": "0x19c6c0",
+      "excluded_json_automation_reader": "0x19d190"
+    }
+  },
+  "source_export_sha256": {
+    "ghidra-decompilation/functions/000B7D90_FUN_1e5dccb7d90.c": "731c6bdb5a3cd9fe4b6427e8757b35476a1a665b6610b120f412d261c369a6e6",
+    "ghidra-decompilation/functions/000B7990_FUN_1e5dccb7990.c": "b06f9b9f4b1dc0bbf856c1a35f5b05d0b2bf514447f42b19080de2c76524f42a",
+    "ghidra-decompilation/functions/002C3990_FUN_1e5dcec3990.c": "56c1af454e952e4f8725052081b09bb77c1c976c3ad5cd8d8eca1db75b800440",
+    "ghidra-decompilation/functions/002C1490_FUN_1e5dcec1490.c": "7ca274b7d7d95fb3e8b8248ea358dd95f8afaa28da19afc01aea88b0b8adf173",
+    "ghidra-decompilation/functions/0008FAF0_FUN_1e5dcc8faf0.c": "c00440a5905e251b53cb071f6bce2c1a4bab294e4b3bc15cf5b76faa492e6758",
+    "ghidra-decompilation/functions/00090F90_FUN_1e5dcc90f90.c": "91ba160a9171dc7d5a578476e3e0c3450ee1c717fd5e9ce5d418d132202e6cbf",
+    "ghidra-decompilation/functions/0008ECC0_FUN_1e5dcc8ecc0.c": "cfff7ce438d00a66e335e5e13224a9ed0a1d0f5801ef699c37e75336a6e3f87b",
+    "ghidra-decompilation/functions/00093520_FUN_1e5dcc93520.c": "ca6a873d330dbead106a8d27cf4901eca896dab81cc31a9da9db92041761caa6",
+    "ghidra-decompilation/functions/000CF750_FUN_1e5dcccf750.c": "63ecfd511d1b2fc22337ba6a3cb3b65b6c1d747d7809573f73cdcdf9fbbfa62c",
+    "ghidra-decompilation/functions/0008E6F0_FUN_1e5dcc8e6f0.c": "15706b197ad6f40c0bb742e412f24ed31b3772d5f2762b23d1c137b1f9734903",
+    "ghidra-decompilation/functions/000934C0_FUN_1e5dcc934c0.c": "1a45b7543d21f505b91e23e333b3bf29327f2d3717aea64ee3e40f6b332bc954",
+    "ghidra-decompilation/functions/0008F1E0_FUN_1e5dcc8f1e0.c": "3ad87c97a0c7f7c0ae2ccfdffbd8e9644d05d9ed3c49be07879884b8ad6f0c52",
+    "ghidra-decompilation/functions/00092420_FUN_1e5dcc92420.c": "b126f4e6cc63a07a529fc2ac2776b7f113d57b2f14398460125e9d6e410001b5",
+    "ghidra-decompilation/functions/00092650_FUN_1e5dcc92650.c": "98fc80ff753eeda04502f9814de80bbb59d0067d6c9cf677536e0bb22d753806",
+    "ghidra-decompilation/functions/0019C6C0_FUN_1e5dcd9c6c0.c": "c896aaba6e95b30dd85fd41dbbef82ba3ceeaae01643e8662f261ecde60dfccc",
+    "ghidra-decompilation/functions/0019D190_FUN_1e5dcd9d190.c": "07c1e639ed1f9a200b397fb80f86761c3e810feaf2336dc491eb60f8af00e8a0"
+  },
+  "oracle_path": "%USERPROFILE%\\Desktop\\new\\Kirkware_Executable_Audit\\bootstrap-b1-oracle.dll",
+  "oracle_unchanged": true
+}

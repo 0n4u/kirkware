@@ -1,0 +1,40 @@
+{
+  "family": "0x19DE0 payload ESP player colour resolver",
+  "rva": "0x19DE0",
+  "size": 1728,
+  "body_sha256": "b1134f9a0ed177690c94247f6bf997e5f9aab7ddb2f3c3ee921da8a18146931a",
+  "image_sha256": "22679533585d62dc8bad322938823d6e89a7b4a92def46aa0ebb9f00f48e56ac",
+  "vectors": 913,
+  "functions": 1,
+  "fragments": 0,
+  "green": "PASS",
+  "mutants_killed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "mutants_survived": [],
+  "tool_versions": {
+    "clang": "clang version 23.1.0 (https://github.com/llvm/llvm-project.git ea7d852a70e8bdfaf601d6626a760f9771b2c4b4)",
+    "capstone": "5.0.7",
+    "unicorn": "2.1.4"
+  },
+  "callers": "Not replayed. The oracle supplies the destination, the fallback colour and the four flag bytes directly, so no caller is needed to exercise the body. The ESP menu and the settings initialiser are the recorded reachable callers, and neither is replayed here",
+  "callees": "Co-executed as original bytes: the hashed config-map accessor at 0x200C0 (668 bytes, body_sha256 8d534d594b2e218f478902f62af298b3dadeb1ade91f68fa6015dd819880fed2, whose FNV-1a key walk the oracle re-derives independently and asserts on every lookup) and the aligned operator new at 0x108E0 (105 bytes, body_sha256 1349b04ff88532b216154d9af49a404cc9b3f6a74588ea0de1cb1fdc2ba1156e). Hooked and asserted, never executed: the config-map find at 0x10F60, operator new 0x49BEE4 (bump allocator), operator delete 0x49C290, and the rangecheck shuffle at 0x4C2024, which the oracle raises on if it is ever reached. The map find is a boundary because the tree at 0x7CE860 is populated at runtime by the menu initialiser and its nodes carry live heap pointers; its content is an input of this function, not part of it",
+  "globals": "The config map at 0x7CE860, from `lea rcx, [rip + 0x7ae72a]` at 0x2012f (0x20136 + 0x7ae72a), which the oracle asserts on every lookup. Two key literals in .rdata: `esp_player_friend_color` at 0x643C48 (23 bytes) and `esp_player_priority_color` at 0x643DE8 (25 bytes), with their {size, capacity} pairs {23, 31} at 0x683A00 and {25, 31} at 0x683A20. All four are asserted against the image before any vector runs. The body reads nothing else: the colours live in the nodes the map returns, at +0x30..+0x3f",
+  "writes": "Exactly 16 bytes, to the destination in RCX, on every path: either the fallback copied whole (`movaps xmm0, [rdx]` / `movups [rcx], xmm0`) or the four components of the resolved entry written ascending. The oracle compares the whole 16 bytes and a 0x40-byte guard band either side, so a write one byte outside the destination fails. On a resolved arm the body also builds and frees four 0x20-byte key buffers; none of that reaches the caller",
+  "ghidra_disagreement": "The pseudocode renders the flag matrix as two nested ifs over `param_3`..`param_6` and loses which pair is which. The bytes are explicit: R9b and [rsp+0x30] are tested first and select the priority entry, R8b and [rsp+0x28] select the friend entry, and the fourth component is read with `mov eax` while the other three use `movss` -- a distinction with no observable effect here, since both move 32 raw bits. The pseudocode also presents the four lookups as four independent key builds; they are four copies of the same literal, which the oracle pins by asserting all four named the same key",
+  "boundary": "No floating-point arithmetic is performed by this body at all. The components are moved with `movss` and `mov`, both of which transfer raw 32-bit patterns, so a component may hold a NaN, an infinity or a denormal without any conversion: patterns 0x7FC00000, 0xFF800000, 0x00000001 and 0x80000000 are frozen in the palette to prove it. The 913 rows cross every combination of five flag bytes (5^4 = 625), the sixteen canonical on/off combinations against all twelve palette entries, sixty-four both-pairs rows where precedence is the only thing that decides, and thirty-two copy-through rows. The destination is primed with 0x5A rather than with the fallback, which is what makes a skipped component and a half-length copy visible at all",
+  "unmodelled": "The map tree at 0x7CE860 and its node layout are the harness boundary: the model consumes the two resolved entries instead of hashing a 23- or 25-byte key, finding it and freeing it. What 0x10F60 does with an absent key is that function's contract, not this body's, and no vector exercises it"
+}

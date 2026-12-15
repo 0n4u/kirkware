@@ -1,0 +1,37 @@
+{
+  "oracle_sha256": "0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e",
+  "code_sha256": "d7f82f63a5050bc6f3f9f01b1a9bc8ab44f60daba53a2d25878a20a8613e3a79",
+  "oracle_evaluations": 512,
+  "tool_versions": {
+    "capstone": "5.0.7",
+    "unicorn": "2.1.4",
+    "pefile": "2024.8.26"
+  },
+  "scratch": "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64url-digit-454ff0-o0k7tg9e",
+  "compiler_version": {
+    "command": [
+      "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+      "--version"
+    ],
+    "exit_code": 0,
+    "stdout": "clang version 23.1.0 (https://github.com/llvm/llvm-project.git ea7d852a70e8bdfaf601d6626a760f9771b2c4b4)\nTarget: x86_64-w64-windows-gnu\nThread model: posix\nInstalledDir: C:/Tools/llvm-mingw/bin\nConfiguration file: C:/Tools/llvm-mingw/bin/x86_64-w64-windows-gnu.cfg\n",
+    "stderr": ""
+  },
+  "red_link": {
+    "command": [
+      "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+      "-std=c++20",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-static",
+      "-O2",
+      "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\utility-recovery\\b64url_digit_454ff0_test.cpp",
+      "-o",
+      "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64url-digit-454ff0-o0k7tg9e\\b64url_digit_454ff0_test.exe"
+    ],
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "ld.lld: error: undefined symbol: recovered::utility::base64url_digit_454ff0(unsigned int)\n>>> referenced by %USERPROFILE%/AppData/Local/Temp/b64url_digit_454ff0_test-461ea7.o:(main)\n>>> referenced by %USERPROFILE%/AppData/Local/Temp/b64url_digit_454ff0_test-461ea7.o:(main)\n>>> referenced by %USERPROFILE%/AppData/Local/Temp/b64url_digit_454ff0_test-461ea7.o:(main)\n>>> referenced 14 more times\nclang-23: error: linker command failed with exit code 1 (use -v to see invocation)\n"
+  }
+}

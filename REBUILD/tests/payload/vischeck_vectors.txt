@@ -1,0 +1,25 @@
+# Original-byte rows for RVA 0x8F20 (tools/vischeck_oracle.py --capture).
+# name|cfg|target|t1_entity|t1_fraction_bits|t2_entity|t2_fraction_bits|excluded|overrides|visible|traces
+config_off_blocked|0|target|prop|3F000000|-|-|0|-|1|0
+config_off_clear|0|target|-|3F800000|-|-|0|-|1|0
+config_off_with_override|0|target|prop|3E4CCCCD|-|-|0|1:0|1|0
+hit_target|1|target|target|3F7AE148|-|-|0|-|1|1
+reach_0999|1|target|prop|3F7FBE77|-|-|0|-|1|1
+reach_just_below|1|target|prop|3F7FB7E9|-|-|0|-|0|1
+nothing_hit_1|1|target|-|3F800000|-|-|0|-|1|1
+nothing_hit_mid|1|target|-|3F000000|-|-|0|-|0|1
+null_target_prop_hit|1|-|prop|3ECCCCCD|-|-|0|-|0|1
+null_target_nothing_hit|1|-|-|3F000000|-|-|0|-|1|1
+excluded_retrace_target|1|target|prop|3ECCCCCD|target|3F000000|1|-|1|2
+excluded_retrace_other|1|target|prop|3ECCCCCD|wall|3F800000|1|-|0|2
+excluded_retrace_null|1|target|prop|3ECCCCCD|-|3F800000|1|-|0|2
+prop_not_excluded|1|target|prop|3ECCCCCD|-|-|0|-|0|1
+excluded_hit_target|1|target|target|3F000000|target|3F000000|1|-|1|2
+excluded_true_hit_reach|1|target|target|3F7FBE77|target|3F000000|1|-|1|2
+override_true_forced|1|target|prop|3E4CCCCD|-|-|0|1:1|1|0
+override_false_clear|1|target|target|3F7D70A4|-|-|0|0:0,1:0|0|0
+override_nonbool_ignored|1|target|target|3F7D70A4|-|-|0|0:0|1|1
+override_last_wins|1|target|target|3F7D70A4|-|-|0|1:1,1:0|0|0
+override_true_last_nonbool|1|target|prop|3DCCCCCD|-|-|0|1:1,0:0|1|0
+prop_high_fraction|1|target|prop|3F7FF972|-|-|0|-|1|1
+excluded_null_target_retrace|1|-|prop|3ECCCCCD|target|3F000000|1|-|1|2

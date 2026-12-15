@@ -1,0 +1,120 @@
+# Phase 2g — live engine-prediction trio (misc_engine_pred / misc_engine_pred_fix)
+
+Date: 2026-12-11 21:39 local
+Game: Garry's Mod, PID 20980, map gm_construct, rebuilt payload injected from
+build/payload-menu/libkirkware_payload.dll (sha-free build, GATE environment).
+
+Purpose: prove the recovered trio 0x349A30 (fix), 0x3496C0 (one predicted
+tick) and 0x3498E0 (restore) runs against the live VClientPrediction001 and
+GameMovement001 objects in the exact original order, writes the exact original
+seed, and returns every saved cell to its entry value, without a crash or hitch.
+
+## Resolved bindings (live, this session)
+
+client.dll base 0x7FFF8F920000 size 0xB6B000
+engine.dll base 0x7FFF92D00000 size 0xE34000
+
+| object | address | RVA |
+|---|---|---|
+| VClientPrediction001 object | 0x7FFF90216520 | client+0x8F6520 |
+| prediction vtable | 0x7FFF8F73CB88 | client+0x64CB88 |
+| GameMovement001 object | 0x7FFF90369B90 | client+0xA49B90 |
+| move helper object | 0x7FFF901A88A0 | client+0x8888A0 |
+| prediction seed cell | 0x7FFF9019D080 | client+0x87D080 |
+| CClientState base | 0x7FFF933767F8 | engine+0x6767F8 |
+| CGlobalVarsBase | 0x7FFF931D6E60 | engine+0x11D6E60 |
+
+Vtable slots measured from the live object:
+
+| slot | address | RVA |
+|---|---|---|
+| prediction +0x18 Update | 0x7FFF8F3AA380 | client+0x2BA380 |
+| prediction +0x90 SetupMove | 0x7FFF8F156D00 | client+0x66D00 |
+| prediction +0x98 FinishMove | 0x7FFF8F156F40 | client+0x66F40 |
+| movement +0x10 StartTrack | 0x7FFF8F1DAE10 | client+0xEAE10 |
+| movement +0x08 ProcessMovement | 0x7FFF8F344320 | client+0x254320 |
+| movement +0x18 Reset | 0x7FFF8F1474F0 | client+0x574F0 |
+| move helper +0x08 SetHost | 0x7FFF8F315F40 | client+0x215F40 |
+
+Move-helper pointer cell identity: cell value equals the object address and both
+the object and cell live in writable client.dll data (payload `sections_ok=1`).
+The seed cell is writable client.dll data and read `0xFFFFFFFF` outside the tick.
+
+## Scheduler order
+
+From 0x2FC560: fix helper (0x349A30) runs when `misc_engine_pred` and
+`misc_engine_pred_fix` are set, then the predicted tick (0x3496C0) follows the
+angle storage calls, and restore (0x3498E0) runs after aim/spoof writes.
+Payload CreateMove now mirrors that: RunLivePredictionBegin (gate
+`misc_engine_pred`, then `misc_engine_pred_fix` -> fix, then Begin) runs before
+the combat pipeline; RunLivePredictionEnd runs last.
+
+The engine calls CreateMove twice per tick and the second call carries a zeroed
+dummy command (command_number 0). 0x2FC560 path B returns before the trio for
+that command, so the payload does the same. Measured: attempts advance exactly
+1 per command number, e.g. 166 -> 233 attempts while cmd 895 -> 962 (delta 67 /
+67), and 2068 attempts at cmd 2797. No dummy tick entered the trio.
+
+## Round-trip measurements
+
+Every sample comes from `kw pred status`; saved values are read before the
+prediction writes, restored values read back after 0x3498E0's writes.
+
+| time | cmd | saved tb | restored tb | saved flags | restored flags | saved vel x | restored vel x |
+|---|---|---|---|---|---|---|---|
+| 21:39:14.944 | 895 | 0x000003C7 | 0x000003C7 | 0x00000101 | 0x00000101 | -200.00 | -200.00 |
+| 21:39:15.950 | 962 | 0x0000040A | 0x0000040A | 0x00000101 | 0x00000101 | -200.00 | -200.00 |
+| 21:39:28.442 | 1795 | 0x0000074B | 0x0000074B | 0x00000101 | 0x00000101 | -200.00 | -200.00 |
+| 21:39:29.199 | 1846 | 0x0000077E | 0x0000077E | 0x00000101 | 0x00000101 | -200.00 | -200.00 |
+| 21:39:29.943 | 1895 | 0x000007AF | 0x000007AF | 0x00000101 | 0x00000101 | -200.00 | -200.00 |
+| 21:39:30.692 | 1945 | 0x000007E1 | 0x000007E1 | 0x00000101 | 0x00000101 | -200.00 | -200.00 |
+| 21:39:33.453 | 2129 | 0x00000899 | 0x00000899 | 0x00000107 | 0x00000107 | 0.00 | 0.00 |
+| 21:39:34.212 | 2180 | 0x000008CC | 0x000008CC | 0x00000107 | 0x00000107 | 0.00 | 0.00 |
+| 21:39:43.463 | 2797 | 0x00000B35 | 0x00000B35 | 0x00000101 | 0x00000101 | 0.00 | 0.00 |
+
+The -200.00 x samples were captured with `+forward` held through the bridge;
+the 0x107-flag samples with `+duck`. Both horizontal velocity and the ducking
+flag delta survive the restore exactly.
+
+Totals at 21:39:43.463 (cmd 2797):
+
+```
+attempts=2068 begun=2068 completed=2068 fix=2068 skipped=0
+roundtrip matches=2068 failures=0 seed_restores=2068 word_restores=2068
+restore_seed=0xFFFFFFFF
+```
+
+`fix == completed` proves the 0x349A30 helper ran once per predicted tick, and
+`matches == completed` proves tickbase, velocity and flags were restored on
+every one of 2068 ticks. `word_restores == completed` covers the saved 0x0100
+prediction object word (+0x0C/+0x0D) written to 1 and restored byte-for-byte.
+
+## Seed rows vs MD5(command_number)
+
+Each row is the live value read from the seed cell immediately after the
+payload's write, compared with Python's MD5 of the 4-byte little-endian
+command number, digest bytes 6..9, bit 31 cleared:
+
+```
+cmd=895  seed=0x45E4109F md5=0x45E4109F match
+cmd=962  seed=0x417FE397 md5=0x417FE397 match
+cmd=1795 seed=0x44EFF36C md5=0x44EFF36C match
+cmd=1846 seed=0x0527672E md5=0x0527672E match
+cmd=1895 seed=0x2E6140C8 md5=0x2E6140C8 match
+cmd=1945 seed=0x36AFD1DF md5=0x36AFD1DF match
+cmd=2129 seed=0x02FF9433 md5=0x02FF9433 match
+cmd=2180 seed=0x5E45D383 md5=0x5E45D383 match
+cmd=2797 seed=0x6F7FF6BD md5=0x6F7FF6BD match
+```
+
+Automated check: `tools/verify_prediction_seed.py` replays all 11 frozen rows
+from the original 0x932C0 body and kills three mutants (KEEP_BIT31,
+DIGEST_HEAD, COMMAND_BIG_ENDIAN).
+
+## Result
+
+misc_engine_pred and misc_engine_pred_fix are implemented and live-verified.
+Engine globals curtime/frametime, the prediction seed cell, entity
+m_cmd slot (+0x2C40), m_nTickBase, m_vecVelocity and m_fFlags all return to
+their entry values each tick; no crash, hitch, or accumulated drift observed
+across 2068 predicted ticks.

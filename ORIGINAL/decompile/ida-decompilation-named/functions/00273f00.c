@@ -1,0 +1,15 @@
+// RVA 0x273F00  EA 0x1E5DCE73F00  size 105
+// name sub_1E5DCE73F00
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+unsigned __int64 __fastcall sub_1E5DCE73F00(char *a1, char *a2)
+{
+  unsigned __int64 i; // r8
+  __int64 v3; // r9
+
+  for ( i = 0; a1 != a2; i ^= (i >> 2) + v3 )
+    v3 = (i << 6) + (unsigned int)(*a1++ - 1640531527);
+  return (i % 0x7FFFFFFF) | 0x40000000;
+}
+

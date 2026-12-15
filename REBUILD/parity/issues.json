@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "issues": [
+    {
+      "id": "issue_eight_tab_renderer",
+      "contract_or_case_id": "renderer/legacy-eight-tab",
+      "original_evidence": "research/decompile/recovered-cpp/menu/menu_render.cpp:655-717",
+      "observed_defect": "Hardcoded 700x550 window, eight capitalized tabs, stock widgets; does not match typed nine-tab original catalog.",
+      "owner": "payload-gui",
+      "next_task": "Replace production catalog with typed contract rows and per-widget geometry.",
+      "blocking_gates": ["G2", "G3", "G6"]
+    },
+    {
+      "id": "issue_wrong_fov_range",
+      "contract_or_case_id": "002a8340_0213",
+      "original_evidence": "payload-evidence mappings and decompiled 002a8340.c",
+      "observed_defect": "Legacy preview uses legit_fov 0-180; typed evidence recovers 1-90.",
+      "owner": "config-binding",
+      "next_task": "Bind recovered range and default; add unit vector.",
+      "blocking_gates": ["G2", "G4"]
+    },
+    {
+      "id": "issue_missing_custom_selectables",
+      "contract_or_case_id": "widget rendering",
+      "original_evidence": "payload-evidence decompiled renderer and style mappings",
+      "observed_defect": "Stock ImGui rows used for custom selectables, keybinds, and color controls.",
+      "owner": "payload-gui",
+      "next_task": "Recover widget primitives and geometry from original evidence.",
+      "blocking_gates": ["G2", "G3"]
+    },
+    {
+      "id": "issue_missing_auxiliary_surfaces",
+      "contract_or_case_id": "application_surfaces",
+      "original_evidence": "parity/contract.json mappings.application_surfaces",
+      "observed_defect": "Only main menu is represented; watermark, keybind list, console, automation, and other surfaces lack cases.",
+      "owner": "surface-recovery",
+      "next_task": "Add one surface frame/state machine at a time with cases.",
+      "blocking_gates": ["G2", "G5"]
+    },
+    {
+      "id": "issue_unknown_font_bytes",
+      "contract_or_case_id": "font/atlas",
+      "original_evidence": "research/gui-recovery/payload-evidence/assets/manifest.json",
+      "observed_defect": "Historical Tahoma bytes are unknown; installed Tahoma is only a qualified-current substitute.",
+      "owner": "font-atlas",
+      "next_task": "Capture oracle glyph metrics and classify pixel exactness as blocked until bytes are known.",
+      "blocking_gates": ["G3"]
+    },
+    {
+      "id": "issue_branch_visibility_unproven",
+      "contract_or_case_id": "placement",
+      "original_evidence": "parity/contract.json placement and lexical_scope_c",
+      "observed_defect": "Lexical scopes are static evidence, not proven runtime predicates.",
+      "owner": "predicate-recovery",
+      "next_task": "Generate condition coverage and runtime traces for branch visibility.",
+      "blocking_gates": ["G2", "G4"]
+    },
+    {
+      "id": "issue_payload_imgui_enum_mismatch",
+      "contract_or_case_id": "style/enum",
+      "original_evidence": "style_enum_evidence.csv and source/third_party/imgui-1.90-wip-18995/imgui.h",
+      "observed_defect": "Loader fork has 54 color roles; payload evidence has 57 including Scheme, TextUnsafe, ChildBg2, EditorBg.",
+      "owner": "imgui-fork",
+      "next_task": "Map or port payload-specific fork differences with evidence; no ordinal offset hacks.",
+      "blocking_gates": ["G1", "G3"]
+    },
+    {
+      "id": "issue_prefreetype_source_dependency",
+      "contract_or_case_id": "build/freetype",
+      "original_evidence": "source/third_party/freetype-2.13.0 and source/third_party/freetype-src",
+      "observed_defect": "Prebuilt FreeType archive was an implementation-bearing input; now replaced by verified 2.13.3 source and smoke build.",
+      "owner": "build",
+      "next_task": "Wire source-built archive into payload/host targets and remove prebuilt input.",
+      "blocking_gates": ["G6", "G8"]
+    },
+    {
+      "id": "issue_unqualified_references",
+      "contract_or_case_id": "reference-index",
+      "original_evidence": "research/gui-recovery/reference-preflight/captures",
+      "observed_defect": "Some captures labeled menu-opened do not contain the cheat GUI; appearance-only references are not runtime-qualified.",
+      "owner": "reference-qualification",
+      "next_task": "Quarantine invalid references and require presence landmarks plus state metadata.",
+      "blocking_gates": ["G3", "G5"]
+    },
+    {
+      "id": "issue_stale_preorganization_paths",
+      "contract_or_case_id": "paths",
+      "original_evidence": "research recovery suites",
+      "observed_defect": "Historical paths referenced patched-build and stale absolute locations.",
+      "owner": "tooling",
+      "next_task": "Keep path checks in gates and update only narrowly justified references.",
+      "blocking_gates": ["G8"]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "time": "2026-10-29T02:54:43.628670-05:00",
+  "pid": 20636,
+  "values": {
+    "payload_ready": 1,
+    "render_hook_flag": 1,
+    "manager": "0x7af0dfe0",
+    "saved960": "0x7ffa3e810300",
+    "saved970": "0x7ffa3e810340",
+    "wndproc": "0xffff0b25",
+    "flag5ac": 1,
+    "flag870": 1
+  },
+  "game_alive": true
+}

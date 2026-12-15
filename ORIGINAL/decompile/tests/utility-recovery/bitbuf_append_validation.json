@@ -1,0 +1,27 @@
+{
+  "family": "payload bit-field appender",
+  "rva": "0x15570",
+  "vectors": 900,
+  "functions": 1,
+  "fragments": 0,
+  "green": "PASS",
+  "mutants_killed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "mutants_survived": [],
+  "boundary": "counts 0 and >32 pin the mask alias; observed callers use 1..32"
+}

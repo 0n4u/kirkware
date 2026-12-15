@@ -1,0 +1,64 @@
+{
+  "source_exe": "%USERPROFILE%\\Desktop\\new\\build\\kirkware-mouse-retarget-EXPERIMENTAL.exe",
+  "source_exe_sha256": "1526d69bcae398ff410bc78c134193764f866002c70f30371efb57917bb1f6df",
+  "image_base": "0x140000000",
+  "entry_point_rva": "0x1000",
+  "resources": [
+    {
+      "type": 10,
+      "id": 401,
+      "lang": 1033,
+      "offset": 2782016,
+      "size": 18227200,
+      "sha256": "22679533585d62dc8bad322938823d6e89a7b4a92def46aa0ebb9f00f48e56ac"
+    },
+    {
+      "type": 10,
+      "id": 402,
+      "lang": 1033,
+      "offset": 21009216,
+      "size": 18227712,
+      "sha256": "0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e"
+    },
+    {
+      "type": 10,
+      "id": 403,
+      "lang": 1033,
+      "offset": 39236928,
+      "size": 18227712,
+      "sha256": "5281d7d5f6d6d70f2f912281dd9e05169683898a2735452e87c07b0e82fdf143"
+    },
+    {
+      "type": 10,
+      "id": 404,
+      "lang": 1033,
+      "offset": 57464640,
+      "size": 3793632,
+      "sha256": "91a018e36198ab386d087e491f22699d630a77e02665e3262e7349080f542e0f"
+    },
+    {
+      "type": 10,
+      "id": 405,
+      "lang": 1033,
+      "offset": 61258272,
+      "size": 3793632,
+      "sha256": "be398e8d90596aa32a6e816ca17d79cc5b1eec891b8cf98bb14cfdd8bbd37666"
+    },
+    {
+      "type": 10,
+      "id": 406,
+      "lang": 1033,
+      "offset": 65051904,
+      "size": 1024,
+      "sha256": "5961c808737fb64beb30cbe80838deb4c2806f4ab9cde4dd98ceafee921134b7"
+    },
+    {
+      "type": 10,
+      "id": 502,
+      "lang": 1033,
+      "offset": 65052928,
+      "size": 21246,
+      "sha256": "fe08f972935a461f5a1d8b103b185b0d685deda71572aaf084fad94ccd7610b1"
+    }
+  ]
+}

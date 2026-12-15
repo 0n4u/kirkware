@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "references": [
+    {
+      "path": "ORIGINAL/docs/reliability-20261030/trial-093257/injected-menu.png",
+      "sha256": "9df8fa3c512e1b54047d38d46cab4ff3c92445cab18dea2e0b85be58a3cb3ddb",
+      "dimensions": [
+        1278,
+        718
+      ],
+      "format": "PNG",
+      "semantic_surface_id": "menu main window",
+      "visible_presence_evidence": "manual inspection: cheat GUI visible; full-frame 1278x718",
+      "accepted_menu_bbox": null,
+      "landmarks": [],
+      "state_config": null,
+      "capture_provenance": "preserved research capture",
+      "environment_font_identity": "unqualified",
+      "confidence": "appearance_only",
+      "reviewer_decision": "appearance_reference_visible",
+      "external_reference_id": "image-4-appearance"
+    },
+    {
+      "path": "ORIGINAL/gui-recovery/reference-preflight/captures/original/07-tab-legit-20261028-200539.png",
+      "sha256": "2ecfab255239775e3b0ad9e3239dd4fafe36157a5dda841792c0730023b7e572",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "PNG",
+      "semantic_surface_id": "none",
+      "visible_presence_evidence": "manual inspection: GMod menu only; no cheat GUI visible",
+      "accepted_menu_bbox": null,
+      "landmarks": [],
+      "state_config": null,
+      "capture_provenance": "preserved research capture",
+      "environment_font_identity": "unqualified",
+      "confidence": "appearance_only",
+      "reviewer_decision": "rejected_no_cheat_gui",
+      "external_reference_id": "07-tab-legit-no-gui"
+    },
+    {
+      "path": "ORIGINAL/gui-recovery/reference-preflight/captures/original/menu-opened-20261028-200328.png",
+      "sha256": "b8601477a58bd288b935f1866cf5e5befbac953db1c563e05bddec82bb5bea73",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "PNG",
+      "semantic_surface_id": "none",
+      "visible_presence_evidence": "manual inspection: GMod menu only; no cheat GUI visible",
+      "accepted_menu_bbox": null,
+      "landmarks": [],
+      "state_config": null,
+      "capture_provenance": "preserved research capture",
+      "environment_font_identity": "unqualified",
+      "confidence": "appearance_only",
+      "reviewer_decision": "rejected_no_cheat_gui",
+      "external_reference_id": "menu-opened-no-gui"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+Phase 2l - visibility predicate 0x8F20 (legit_visible_check / rage_visible_check)
+==================================================================================
+
+Date: 2026-12-12 03:30-03:50 local
+Game: Garry's Mod gm_construct, payload build build/payload-menu/libkirkware_payload.dll
+(built 03:42, module handle 0x88A80000), PID 17820, steam launch `-insecure
+-noaddons -noworkshop +sv_lan 1`, console bridge %TEMP%\kw-console.txt.
+Probe: tools/vischeck_probe.py (fresh map per run). Raw log: %TEMP%\kw-debug.log.
+
+Offline checkpoint (GATE phase2l, tools/verify_vischeck.py)
+-----------------------------------------------------------
+Oracle: original-byte replay of the whole body at RVA 0x8F20 (unicorn, every
+call substituted at its call site: config getter 0xFC90/0x10600, classname
+getter 0x1E5DCF2DE20, excluded-set FNV-1a over 0x1E5DD76CB88/98/B0, trace
+global qword_1E5DD3EA898 vtable+32). 23 frozen rows in
+tests/payload/vischeck_vectors.txt, replayed by tests/payload/vischeck_test.cpp.
+9 mutants killed by tools/verify_vischeck.py:
+  TARGET_ALWAYS, REACH_ALWAYS, NO_OVERRIDE, FIRST_OVERRIDE, NO_EXCLUDED,
+  EXCLUDED_ACCEPT, SECOND_FRACTION, CONFIG_ALWAYS, SECOND_SKIP_LOCAL.
+PASS phase 2l vischeck checkpoint (23 rows, 9 mutants)
+
+Measured semantics (decompile 00008f20.c + oracle rows)
+-------------------------------------------------------
+- Config gate first: visible_check() == 0 -> visible, 0 traces (rows
+  config_off_open / config_off_blocked).
+- First trace: MASK_SHOT (0x46004003), filter skips only arg1 (local). Hit
+  accepted when hit == target OR fraction >= 0.999f (target-hit rows and
+  reach_0999 vs reach_just_below pin the boundary: 0.998 blocks).
+- Per-player override_vischeck scan: every override in list order writes the
+  last boolean; the predicate returns it before tracing (rows
+  override_true_forced, override_false_clear, override_last_wins,
+  override_non_bool ignored).
+- Null first hit / null target: visible only when the ray reaches (>= 0.999)
+  or, for the null-target second arm, any hit (null_target_* rows).
+- Excluded arm: blocker classname in ExcludedEnts -> retrace skipping
+  skip1 and the blocker; accept second.entity && (!target || second == target)
+  (decompile line 281 `v35 = v75 && (!a2 || v75 == a2)`). Rows
+  excluded_retrace_target, excluded_retrace_prop, excluded_true_hit_reach,
+  excluded_null_target_retrace.
+- Engine trace failure -> false (executed=0 keeps the caller's answer
+  unknown; the snapshot only publishes when all three traces ran).
+
+Live proof (tools/vischeck_probe.py, one run, fresh gm_construct)
+-----------------------------------------------------------------
+Scene: nextbot Alpha parked 320 units ahead, frozen (SetMoveType 0). Then
+Blocker spawned and positioned on the local eye -> Alpha head segment at 140
+units (origin = eye + dir*140 - 40 z), frozen. Probe lines (stdout):
+
+  bot A index=2 visible(head,chest,pelvis)=(1, 1, 1) fracs=(0.985, 0.983, 1.0)
+  blocked: A row=(0, 0, 0) fracs=(0.422, 0.418, 0.418) blocker=3
+  blocker 3 predicate class = C_GMOD_Player
+  excluded C_GMOD_Player: A row=((1, 1, 0), (0.422, 0.419, 0.418))
+  exclude cleared: A row=((0, 0, 0), (0.422, 0.419, 0.419))
+  blocker kicked: A row=((1, 1, 1), (0.985, 0.983, 1.0))
+  PASS vischeck live: open / blocked / excluded-retrace / restore / free
+
+Raw snapshot lines behind those rows (%TEMP%\kw-debug.log):
+  03:46:09.974 [trace] p2 head_visible=0 chest_visible=0 pelvis_visible=0
+               head_frac=0.422 chest_frac=0.419 pelvis_frac=0.419
+  03:46:11.151 [trace] p3 head_visible=1 chest_visible=1 pelvis_visible=1
+               head_frac=0.975 chest_frac=1.000 pelvis_frac=1.000
+  ...
+  03:46:21.980 [trace] p2 head_visible=1 chest_visible=1 pelvis_visible=1
+               head_frac=0.989 chest_frac=1.000 pelvis_frac=1.000
+  03:46:39.976 [trace] p2 head_visible=1 chest_visible=1 pelvis_visible=1
+               head_frac=0.990 chest_frac=1.000 pelvis_frac=1.000
+
+Why this is the retrace arm, not reach: with the blocker excluded, Alpha's
+head row is visible while the first trace still stops at fraction 0.422 (row
+printed by the probe immediately after `kw exclude`). Reach needs >= 0.999 and
+target-hit needs first.entity == target; both are impossible at 0.422 against
+the blocker's pointer. The only remaining path is the excluded retrace
+accepting the second trace's Alpha hit.
+
+Measured corrections found while wiring the live predicate
+-----------------------------------------------------------
+- trace_t entity is a pointer at +0x58 in this build (not a CBaseHandle at
+  +0x38). The predicate compares the trace's entity pointer against the
+  entity-list target pointer directly; live hit/target pointer equality was
+  measured for the target-hit row (kw vis: hit=target=<C_GMOD_Player>).
+- The first trace must use the everything filter (ShouldHitEntity accepting
+  non-skipped entities). The earlier world-only trace reported fraction 1.0
+  through players (kw vis frac=1.000000 hit=null), which silently turned every
+  blocked row into "reach". Fixed in player_snapshot.hpp; verified by the
+  0.422 blocked fraction above.
+- ExcludedEnts membership uses the predicate's own trimmed classname
+  (NetworkableInfo::ClassName stops at '@'); the decorated RTTI name
+  (C_GMOD_Player@@) does not match. `kw class <index>` prints the predicate
+  key; `kw exclude <name>` mutates the live set.
+- GMod nextbots ignore Player:Remove() (server entity survives and keeps
+  blocking traces); Player:Kick() despawns them. Probe uses Kick.
+
+Wiring
+------
+Core::Initialize binds snapshot_reader_.SetExcludedEntities(
+&menu::GetConfigPersistence().Manager().ExcludedEntities()) once, before the
+first Capture, so the predicate reads the native section-backed set (null
+pointer would mean empty set = native default). The F2 snapshot pass answers
+head/chest/pelvis with VisibilityPredicate8F20 and publishes the mask only
+when all three traces executed; combat_tick.hpp VisibilityAllowsHitbox reads
+per-hitbox answers (head/chest/pelvis exact, other hitboxes use the overall
+OR). Cache: 150 ms per entity, fractions kept for hitchance ranking.

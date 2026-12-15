@@ -1,0 +1,99 @@
+// RVA 0x109E10  EA 0x1E5DCD09E10  size 494
+// name sub_1E5DCD09E10
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+char *__fastcall sub_1E5DCD09E10(__int64 *a1, __int64 a2, __int64 a3)
+{
+  __int64 v4; // rbx
+  __int64 v5; // rsi
+  unsigned __int64 v8; // rsi
+  unsigned __int64 v9; // rcx
+  unsigned __int64 v10; // rdx
+  unsigned __int64 v11; // r14
+  size_t v12; // r14
+  _QWORD *v13; // rax
+  unsigned __int64 v14; // rbx
+  _QWORD *v15; // r15
+  char *v16; // r13
+  _QWORD *v17; // r8
+  __int64 v18; // rdx
+  __int64 v19; // rcx
+  __int64 v20; // rbx
+  __int64 i; // rbp
+  _QWORD *v22; // rcx
+
+  v4 = a2 - *a1;
+  v5 = (a1[1] - *a1) >> 6;
+  if ( v5 == 0x3FFFFFFFFFFFFFFLL )
+    unknown_libname_69();
+  v8 = v5 + 1;
+  v9 = (a1[2] - *a1) >> 6;
+  v10 = v9 >> 1;
+  if ( v9 <= 0x3FFFFFFFFFFFFFFLL - (v9 >> 1) )
+  {
+    v11 = v8;
+    if ( v10 + v9 >= v8 )
+      v11 = v10 + v9;
+    if ( v11 > 0x3FFFFFFFFFFFFFFLL )
+      __scrt_throw_std_bad_alloc();
+  }
+  else
+  {
+    v11 = 0x3FFFFFFFFFFFFFFLL;
+  }
+  v12 = v11 << 6;
+  v13 = sub_1E5DCC108E0(v12);
+  v14 = v4 & 0xFFFFFFFFFFFFFFC0uLL;
+  *(_OWORD *)((char *)v13 + v14) = 0;
+  v15 = v13;
+  v16 = (char *)v13 + v14;
+  v17 = v13;
+  *((_QWORD *)v16 + 2) = 0;
+  *((_QWORD *)v16 + 3) = 0;
+  *(_OWORD *)v16 = *(_OWORD *)a3;
+  *((_OWORD *)v16 + 1) = *(_OWORD *)(a3 + 16);
+  *(_QWORD *)(a3 + 24) = 15;
+  *(_BYTE *)a3 = 0;
+  *(_QWORD *)(a3 + 16) = 0;
+  *((_OWORD *)v16 + 2) = 0;
+  *((_QWORD *)v16 + 6) = 0;
+  *((_QWORD *)v16 + 7) = 0;
+  *((_OWORD *)v16 + 2) = *(_OWORD *)(a3 + 32);
+  *((_OWORD *)v16 + 3) = *(_OWORD *)(a3 + 48);
+  *(_BYTE *)(a3 + 32) = 0;
+  *(_QWORD *)(a3 + 48) = 0;
+  *(_QWORD *)(a3 + 56) = 15;
+  v18 = a1[1];
+  v19 = *a1;
+  if ( a2 != v18 )
+  {
+    sub_1E5DCD0E680(v19, a2, v13);
+    v18 = a1[1];
+    v17 = v16 + 64;
+    v19 = a2;
+  }
+  sub_1E5DCD0E680(v19, v18, v17);
+  v20 = *a1;
+  if ( *a1 )
+  {
+    for ( i = a1[1]; v20 != i; v20 += 64 )
+    {
+      sub_1E5DCC10CE0(v20 + 32);
+      sub_1E5DCC10CE0(v20);
+    }
+    v22 = (_QWORD *)*a1;
+    if ( ((a1[2] - *a1) & 0xFFFFFFFFFFFFFFC0uLL) >= 0x1000 )
+    {
+      if ( (unsigned __int64)v22 - *(v22 - 1) - 8 > 0x1F )
+        invoke_watson(nullptr, nullptr, nullptr, 0, 0);
+      v22 = (_QWORD *)*(v22 - 1);
+    }
+    j_j_j__free_base(v22);
+  }
+  *a1 = (__int64)v15;
+  a1[1] = (__int64)&v15[8 * v8];
+  a1[2] = (__int64)v15 + v12;
+  return v16;
+}
+

@@ -1,0 +1,23 @@
+{
+  "pid": 20636,
+  "command": [
+    "C:\\Program Files (x86)\\Steam\\steamapps\\common\\GarrysMod\\bin\\win64\\gmod.exe",
+    "-steam",
+    "-game",
+    "garrysmod",
+    "-insecure",
+    "-windowed",
+    "-w",
+    "1280",
+    "-h",
+    "720",
+    "-console",
+    "-condebug",
+    "-noaddons",
+    "-noworkshop",
+    "+sv_lan",
+    "1",
+    "+maxplayers",
+    "1"
+  ]
+}

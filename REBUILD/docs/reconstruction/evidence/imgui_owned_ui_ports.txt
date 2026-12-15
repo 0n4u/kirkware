@@ -1,0 +1,48 @@
+﻿# ImGui / owned-UI port evidence (2026-12-13)
+
+Classification source: docs/reconstruction/evidence/imgui_vendor_classification.txt
+(tools/verify_imgui_vendor.py, frozen image base 0x1E5DCC00000).
+
+Final parity state for category `imgui`: 33 ported / 28 aliased / 0 missing.
+
+## Library rows (23) -> ALIASES in scripts/build_original_parity.py
+Every row pinned to exactly one vendored function in
+source/third_party/imgui-1.90-wip-18995 (version literal verified at 0x66E69D =
+"Dear ImGui 1.90 WIP (18995)"). Evidence per row (file:line + debug log literal
+containment + call shape) is in imgui_vendor_classification.txt.
+
+## Cheat-owned UI bodies (8) -> ported bodies in source/payload
+- 0x296970 TextAnimated: animated text link (InvisibleButton on the visible part
+  before "##", TextDisabled->Text lerp via "##text_animation", returns click).
+  source/payload/menu/recovered_menu.cpp.
+- 0x2A5990 CopyLink: 0.52->1.0 alpha hover link; on click copies the text and
+  raises the "copied to clipboard!" toast (0x2826E0).
+- 0x28D8E0 TracebackSection: label + "##trace_sec" section that hands the text
+  to 0x28AF10; body draws the "traceback" header and a "##trace_arr" child.
+  A failed Lua chunk stores its error in g_last_lua_error and the script editor
+  renders this section (measured call chain 0x2D5010/0x2D8470 -> 0x28D8E0 ->
+  0x28AF10).
+- 0x28AF10 Traceback body: header + "##trace_arr" row list (see above).
+- 0x28BD90 SignalsRegistryTable: "##sig_registry" table, header "signal" /
+  "connection" / "state", measured 48 / 192 px dpi columns, per-cell copy
+  context items with the original toast texts ("copied signal name",
+  "copied connection id", "copied lua state name"). Rendered by LuaSignalsPanel
+  instead of the old wrapped text rows.
+- 0x2195F0 PayloadColorPicker4: stock 1.90 picker body plus the hex "##Input"
+  row (65x24 dpi, hexadecimal, #RRGGBBAA) and animated copy/paste links over a
+  4-float clipboard; ColorEdit's "picker" popup now calls it.
+- 0x25AF40 console autocomplete: "##ac_list" popup with "##ac_row" suggestions
+  over the script command table (prefix of the last token); rendered by the
+  in-menu console in recovered_menu.cpp.
+- 0x284800 data-driven widget-row renderer: 304-byte widget records with
+  label/config-key strings, type dword at +0x60 and option vector at +0xE8,
+  called by 26 group builders (0x2A8340 "legit"/"global", 0x2A9090, ...).
+  Our equivalent body is recovered_menu.cpp Widget()/Group() over
+  recovered_menu_data.h (same kinds, labels, config keys). Aliased with that
+  justification.
+
+## MSVC scaffolding rows (4)
+0x281D70 / 0x281DC0 / 0x281DD0 / 0x281E00 are std::_Func_impl_no_alloc vtables
+(destroy, RTTI descriptor, target dispatch, clone) of the ImGuiConsole::display
+lambda; aliased as compiler scaffolding. The owning body 0x27F740 is ported
+(in-menu console window in recovered_menu.cpp).

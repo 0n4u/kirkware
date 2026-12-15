@@ -1,0 +1,27 @@
+{
+  "pair": [
+    "0x35f90 dword at +0x00",
+    "0x35f70 qword at +0x20"
+  ],
+  "stride": "0x30",
+  "searches": {
+    "dword0": 9330,
+    "qword20": 9330
+  },
+  "green": "PASS",
+  "mutants_killed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "mutants_survived": [],
+  "pinned": [
+    "empty range writes the end pointer",
+    "the last element is examined",
+    "no match writes the end pointer, not begin"
+  ],
+  "note": "bounded leaf replay; two search helpers, not a feature"
+}

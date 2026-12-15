@@ -1,0 +1,13 @@
+# Original-byte execution of 0x932C0 (MD5_PseudoRandom) on the host CPU;
+# AVX path exercised natively. command raw_seed masked middle_md5.
+seed row command=0x00000000 raw=0x2D863277 masked=0x2D863277 middle=0x2D863277
+seed row command=0x00000001 raw=0xF70B7539 masked=0x770B7539 middle=0x770B7539
+seed row command=0x00000002 raw=0xCE9E4160 masked=0x4E9E4160 middle=0x4E9E4160
+seed row command=0x00000010 raw=0xF5FDA531 masked=0x75FDA531 middle=0x75FDA531
+seed row command=0x000000FF raw=0x7080AEBE masked=0x7080AEBE middle=0x7080AEBE
+seed row command=0x00000100 raw=0xC791F984 masked=0x4791F984 middle=0x4791F984
+seed row command=0x00001234 raw=0x2AA98A01 masked=0x2AA98A01 middle=0x2AA98A01
+seed row command=0x7FFFFFFF raw=0xEDF71C10 masked=0x6DF71C10 middle=0x6DF71C10
+seed row command=0x80000000 raw=0x03856FE2 masked=0x03856FE2 middle=0x03856FE2
+seed row command=0xDEADBEEF raw=0xD722943D masked=0x5722943D middle=0x5722943D
+seed row command=0xFFFFFFFF raw=0x250F055B masked=0x250F055B middle=0x250F055B

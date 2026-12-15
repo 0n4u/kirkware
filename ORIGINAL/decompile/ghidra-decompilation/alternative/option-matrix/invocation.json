@@ -1,0 +1,27 @@
+{
+  "cmd": [
+    "C:\\tools\\ghidra_12.1.3_PUBLIC\\ghidra_12.1.3_PUBLIC\\support\\analyzeHeadless.bat",
+    "%USERPROFILE%\\Desktop\\new\\decompile\\ghidra-decompilation\\alternative\\option-matrix\\project",
+    "FreshKirkware",
+    "-process",
+    "bootstrap-b1-oracle.dll",
+    "-noanalysis",
+    "-readOnly",
+    "-scriptPath",
+    "%USERPROFILE%\\Desktop\\new\\decompile\\ghidra-decompilation\\alternative",
+    "-postScript",
+    "AlternativeDecompile.java",
+    "%USERPROFILE%\\Desktop\\new\\decompile\\ghidra-decompilation\\alternative\\option-matrix\\results",
+    "-log",
+    "%USERPROFILE%\\Desktop\\new\\decompile\\ghidra-decompilation\\alternative\\option-matrix\\headless.log",
+    "-scriptlog",
+    "%USERPROFILE%\\Desktop\\new\\decompile\\ghidra-decompilation\\alternative\\option-matrix\\script.log"
+  ],
+  "env_overrides": {
+    "GHIDRA_HEADLESS_MAXMEM": "4G",
+    "GHIDRA_HEADLESS_JAVA_OPTIONS": "\"-Duser.home=decompile/ghidra-decompilation/alternative/option-matrix/user-home\" \"-Djava.io.tmpdir=decompile/ghidra-decompilation/alternative/option-matrix/tmp\" \"-Dapplication.settingsdir=decompile/ghidra-decompilation/alternative/option-matrix/settings\" \"-Dapplication.cachedir=decompile/ghidra-decompilation/alternative/option-matrix/cache\"",
+    "TEMP": "%USERPROFILE%\\Desktop\\new\\decompile\\ghidra-decompilation\\alternative\\option-matrix\\tmp",
+    "TMP": "%USERPROFILE%\\Desktop\\new\\decompile\\ghidra-decompilation\\alternative\\option-matrix\\tmp"
+  },
+  "script_sha256": "026a9e926bce557738bc83cbfc34b085da48011632b4cd7e4fd6dcdd11807106"
+}

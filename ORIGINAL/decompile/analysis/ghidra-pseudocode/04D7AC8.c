@@ -1,0 +1,41 @@
+/* Ghidra decompilation of payload RVA 0x4D7AC8.
+   Recorded boundary 5 bytes; Ghidra body 5 bytes.
+   Raw-binary import at base 0: address == RVA.
+   Pseudocode, not evidence. Nothing here is
+   established until the oracle replay and the
+   mutants agree. */
+
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+longlong FUN_004d7ac8(uint param_1,undefined8 param_2,undefined4 param_3,longlong param_4)
+
+{
+  byte *pbVar1;
+  int iVar2;
+  undefined4 uVar3;
+  longlong lVar4;
+  longlong alStack_18 [2];
+  
+  lVar4 = FUN_004d40d8(param_1);
+  if (lVar4 == -1) {
+    *(undefined1 *)(param_4 + 0x30) = 1;
+    *(undefined4 *)(param_4 + 0x2c) = 9;
+  }
+  else {
+    alStack_18[0] = 0;
+    iVar2 = (*_DAT_0058f450)(lVar4,param_2,alStack_18,param_3);
+    if (iVar2 == 0) {
+      uVar3 = (*_DAT_0058f2f0)();
+      FUN_004c5c28(uVar3,param_4);
+    }
+    else if (alStack_18[0] != -1) {
+      pbVar1 = (byte *)(*(longlong *)(&DAT_007e5cd0 + ((longlong)(int)param_1 >> 6) * 8) + 0x38 +
+                       (ulonglong)(param_1 & 0x3f) * 0x48);
+      *pbVar1 = *pbVar1 & 0xfd;
+      return alStack_18[0];
+    }
+  }
+  return -1;
+}
+

@@ -1,0 +1,23 @@
+# Original-byte replay of 0x8C90 (FOV-circle candidate gate);
+# every call substituted at the call site.
+# row / keep / radius
+
+gate inside_box keep=1 radius=439BE273
+gate huge_box_offscreen keep=1 radius=439BE273
+gate radius_second keep=1 radius=4333FFFF
+gate radius_identity_45_90 keep=1 radius=44070000
+gate corner_exact keep=1 radius=44070000
+gate corner_outside keep=0 radius=44070000
+gate corner_inside keep=1 radius=44070000
+gate axis_exact_keep keep=1 radius=44070000
+gate axis_exceeded_x keep=0 radius=439BE273
+gate axis_exceeded_y keep=0 radius=439BE273
+gate radius_zero keep=1 radius=00000000
+gate radius_negative keep=1 radius=C39BE273
+gate radius_nan_inner keep=1 radius=FFC00000
+gate radius_nan_corner keep=0 radius=FFC00000
+gate radius_tiny_inside keep=1 radius=3DA87660
+gate radius_tiny_outside keep=0 radius=3DA87660
+gate swap_wide_box keep=0 radius=44070000
+gate gap_vs_center keep=1 radius=44070000
+gate box_missing keep=0 radius=439BE273

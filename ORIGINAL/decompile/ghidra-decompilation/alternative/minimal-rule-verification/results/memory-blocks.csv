@@ -1,0 +1,11 @@
+name,start,size,initialized,write,execute,sha256,file
+"Headers",1e5dcc00000,4096,true,false,false,8280eee916ddc758451b204a6efc7254bffda6a8111bdafca77509e250c1cd16,"memory_Headers_1e5dcc00000.bin"
+".text",1e5dcc01000,5824000,true,false,true,d006422da4faabfd57068108cf6ea00e6b80693033a7d0995452d2dc0848861b,"memory_.text_1e5dcc01000.bin"
+".rdata",1e5dd18f000,1467392,true,false,false,43f39b1486ab8ce9a81621a0995ac9a108cad62b7399f0d6b23de8a5b45f8df6,"memory_.rdata_1e5dd18f000.bin"
+".data",1e5dd2f6000,4765016,true,true,false,d7ddaac69d3f0da9048e420bbcc8b9b65c88b55ffde5d7be206bf9daef0fd365,"memory_.data_1e5dd2f6000.bin"
+".pdata",1e5dd782000,219136,true,false,false,84778d2a1145550994d02be7dbe898e701ef5e96395365afa528ee56e23076b9,"memory_.pdata_1e5dd782000.bin"
+".fptable",1e5dd7b8000,512,true,false,false,f15606e75918152ad845a2e7c4834d4e8962930f4104fa679d8fea59aa836168,"memory_.fptable_1e5dd7b8000.bin"
+".rsrc",1e5dd7b9000,512,true,false,false,379cc67cb4c777f0c9a19d36f434e296bf2c4d1951894d911a46b656f3f98234,"memory_.rsrc_1e5dd7b9000.bin"
+".reloc",1e5dd7ba000,20480,true,false,false,144868c47d45500989bf55c3557bc0e7bda4b08bacd8456dfdac5b946ccfc754,"memory_.reloc_1e5dd7ba000.bin"
+".vmp",1e5dd7bf000,5909504,true,true,true,348ea7be9797a7a92a33b72ba1af51aa63947ed7e06be1a321d421dd8b791e63,"memory_.vmp_1e5dd7bf000.bin"
+".boot",1e5ddd62000,512,true,false,true,912a22360fc2547fb8b933a475d77bead9395e2ac21c0fe04ab9b34fbfd445b2,"memory_.boot_1e5ddd62000.bin"

@@ -1,0 +1,11 @@
+[1/5] Processing file REBUILD/source/core/inject_library.cpp.
+[2/5] Processing file REBUILD/source/core/manual_map_kirkware_active.cpp.
+[3/5] Processing file REBUILD/source/core/install_kirkware_game_hooks.cpp.
+[4/5] Processing file REBUILD/source/core/kirkware_config_sanitizer.cpp.
+[5/5] Processing file REBUILD/source/core/call_kirkware_carrier_thread.cpp.
+REBUILD/source/core/call_kirkware_carrier_thread.cpp:80:5: warning: Call to function 'strcpy' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcpy'. CWE-119 [clang-analyzer-security.insecureAPI.strcpy]
+   80 |     std::strcpy(tail + 1, "kirkware-carrier-trace.log");
+      |     ^~~~~~~~~~~
+REBUILD/source/core/call_kirkware_carrier_thread.cpp:80:5: note: Call to function 'strcpy' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcpy'. CWE-119
+   80 |     std::strcpy(tail + 1, "kirkware-carrier-trace.log");
+      |     ^~~~~~~~~~~

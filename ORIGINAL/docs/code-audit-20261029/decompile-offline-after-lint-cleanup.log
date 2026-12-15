@@ -1,0 +1,62 @@
+........................................................ [ 77%]
+................                                                         [100%]
+72 passed, 16 subtests passed in 38.43s
+ranking verified
+explicit scalar defaults verified
+scalar defaults header verified
+explicit color defaults verified
+color defaults C++ header verified
+long color defaults verified: 9 writes
+explicit string defaults verified: 3 writes
+explicit multiselect defaults verified: 4 keys
+text/option defaults header verified
+config_accessors_test PASS
+semantic_store_test PASS
+scalar_defaults_test PASS
+color_defaults_test PASS
+text_option_defaults_test PASS
+PASS 1356 checks; all 256 bytes under both promotions; unsigned domain: 64 valid, 192 invalid; signed high bytes: 63
+b64_digit_454f50_test PASS
+PASS 1356 checks; all 256 bytes under both promotions; unsigned domain: 64 valid, 192 invalid; signed high bytes: 63
+b64url_digit_454ff0_test PASS
+91210 frozen emulated-fragment vectors PASS
+bhop_mode0_2f9181_test PASS
+PASS 24336 independent original-byte cadence vectors
+auto_pistol_cadence_test PASS
+fake_duck_test PASS
+fake_duck_boundary_test PASS
+legit_smoothing_test PASS
+anti_aim_test PASS
+backtrack_test PASS
+rage_spread_test PASS
+no_recoil_test PASS
+legitbot_test PASS
+legitbot_test PASS
+movement_test PASS
+movement_test PASS
+norecoil_disabled
+norecoil_enabled
+norecoil_half_strength
+norecoil_zero_strength
+ragebot_test PASS
+ragebot_test PASS
+createmove_orchestration_test PASS
+createmove_orchestration_test PASS
+gameplay_header_compile_test PASS
+esp_projection_binding_test PASS
+sdk_header_compile_test PASS
+sdk_pattern_test PASS
+menu_system_test PASS
+menu_original_presentation_test PASS
+config_manager_test PASS
+menu_config_persistence_test PASS
+base64_decoder_455090_test PASS
+decoder extended known vectors PASS
+base64_decoder_455090_extended_test PASS
+decoder comprehensive vectors PASS
+base64_decoder_455090_comprehensive_test PASS
+base64_decoder_455090_oracle_regression_test PASS
+PASS 750 bounded fake-duck original-byte state vectors; visited 74 active instruction addresses; original SHA256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e; no full gameplay parity
+{"phase": "green", "original_vectors": 2110, "code_sha256": "1c72b4b30c971314d9b10c607704992f37b5bdb805b91963ae9d0b77e86163eb", "mutations_killed": 8, "status": "PASS"}
+PASS real-ImGui header compile/run; missing-string mutation rejected; renderer syntax exit=0 (informational)
+All bounded offline recovery gates PASS; no gameplay parity implied

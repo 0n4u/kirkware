@@ -1,0 +1,18 @@
+// RVA 0x3CB0  EA 0x1E5DCC03CB0  size 54
+// name sub_1E5DCC03CB0
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+int sub_1E5DCC03CB0()
+{
+  _QWORD *v0; // rax
+
+  v0 = operator new(0x28u);
+  *v0 = v0;
+  v0[1] = v0;
+  v0[2] = v0;
+  *((_WORD *)v0 + 12) = 257;
+  qword_1E5DD769A00 = v0;
+  return atexit(sub_1E5DD18B9C0);
+}
+

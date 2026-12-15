@@ -1,0 +1,12 @@
+{
+  "sha256": "ad702868a639998fcde8bfc75808e1ccdb0396325ad19b7466646df21f5b8813",
+  "build_id": "07A703E88072CC0D0C0C2C0FAD2DEBD9DAF99C5D54BD8E0034EF0019DF42178C",
+  "source_count": 96,
+  "declared": 96,
+  "mismatches": [],
+  "exe_matches": true,
+  "unchanged_gui_files": [
+    "main.cpp",
+    "kirkware_ui.h"
+  ]
+}

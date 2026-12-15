@@ -1,0 +1,152 @@
+row_type,id,owner_rva,callsite_rva,category,status,evidence,blocker
+application_surface,##Backbuffer,0x1e4210,0x1e42ef,drawing backbuffer; also contains in-game presentation data,recovered,contract application_surfaces,runtime behavior not yet qualified
+application_surface,##watermark,0x296e50,0x297e59,watermark,recovered,contract application_surfaces,runtime behavior not yet qualified
+application_surface,keybind list,0x29a230,0x29c630,keybind display,recovered,contract application_surfaces,runtime behavior not yet qualified
+application_surface,exploits,0x29d870,0x29df2a,exploit/status display,recovered,contract application_surfaces,runtime behavior not yet qualified
+application_surface,spectator list,0x29f5d0,0x29fc22,spectator display,recovered,contract application_surfaces,runtime behavior not yet qualified
+application_surface,secretservice,0x30d600,0x30e57f,main menu; visible header rebranded separately,recovered,contract application_surfaces,runtime behavior not yet qualified
+application_surface,executor window,0x30d600,0x30f946,detachable executor,recovered,contract application_surfaces,runtime behavior not yet qualified
+application_surface,automation editor,0x30d600,0x310335,detachable automation editor,recovered,contract application_surfaces,runtime behavior not yet qualified
+application_surface,secretservice_console,0x30d600,0x318093,console,recovered,contract application_surfaces,runtime behavior not yet qualified
+begin_classification,0xb4ca1,0xb40b0,0xb4ca1,Lua-generated ##script_ui_window_ surface,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x1cc5bb,0x1cc541,0x1cc5bb,ImGui popup/tooltip/navigation/combo/child implementation,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x1cdad1,0x1cd990,0x1cdad1,ImGui popup/tooltip/navigation/combo/child implementation,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x1d7cfc,0x1d7b70,0x1d7cfc,ImGui popup/tooltip/navigation/combo/child implementation,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x1d84ad,0x1d8440,0x1d84ad,ImGui popup/tooltip/navigation/combo/child implementation,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x1d8610,0x1d8540,0x1d8610,ImGui popup/tooltip/navigation/combo/child implementation,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x1d87ad,0x1d8710,0x1d87ad,ImGui popup/tooltip/navigation/combo/child implementation,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x1dcc67,0x1dcaef,0x1dcc67,ImGui popup/tooltip/navigation/combo/child implementation,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x1dcfb4,0x1dce70,0x1dcfb4,ImGui popup/tooltip/navigation/combo/child implementation,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x1e42ef,0x1e4210,0x1e42ef,fixed application surface,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x20bc15,0x20b170,0x20bc15,ImGui popup/tooltip/navigation/combo/child implementation,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x20dab9,0x20d0f0,0x20dab9,ImGui popup/tooltip/navigation/combo/child implementation,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x21919c,0x2186b7,0x21919c,ImGui popup/tooltip/navigation/combo/child implementation,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x21cb2e,0x21ca82,0x21cb2e,ImGui popup/tooltip/navigation/combo/child implementation,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x21cd17,0x21cb4e,0x21cd17,ImGui popup/tooltip/navigation/combo/child implementation,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x21d121,0x21d07d,0x21d121,ImGui popup/tooltip/navigation/combo/child implementation,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x29607c,0x2958c0,0x29607c,ImGui popup/tooltip/navigation/combo/child implementation,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x297e59,0x296e50,0x297e59,fixed application surface,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x29c630,0x29a230,0x29c630,fixed application surface,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x29df2a,0x29d870,0x29df2a,fixed application surface,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x29fc22,0x29f5d0,0x29fc22,fixed application surface,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x2b6216,0x2b5b90,0x2b6216,ImGui popup/tooltip/navigation/combo/child implementation,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x2c305d,0x2c1490,0x2c305d,ImGui popup/tooltip/navigation/combo/child implementation,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x2c3479,0x2c1490,0x2c3479,ImGui popup/tooltip/navigation/combo/child implementation,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x2c6344,0x2c5f20,0x2c6344,ImGui popup/tooltip/navigation/combo/child implementation,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x2c976e,0x2c7c20,0x2c976e,ImGui popup/tooltip/navigation/combo/child implementation,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x2c9cc4,0x2c7c20,0x2c9cc4,ImGui popup/tooltip/navigation/combo/child implementation,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x2cf035,0x2ce980,0x2cf035,ImGui popup/tooltip/navigation/combo/child implementation,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x2d06c9,0x2cfee0,0x2d06c9,ImGui popup/tooltip/navigation/combo/child implementation,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x2d2de5,0x2d2730,0x2d2de5,ImGui popup/tooltip/navigation/combo/child implementation,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x30e57f,0x30d600,0x30e57f,fixed application surface,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x30f946,0x30d600,0x30f946,fixed application surface,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x310335,0x30d600,0x310335,fixed application surface,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+begin_classification,0x318093,0x30d600,0x318093,fixed application surface,recovered,contract all_begin_classification,ownership/runtime predicate not yet proven
+registered_group,group_002a8340,0x2a8340,0x2eeb90,legit,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002a9090,0x2a9090,0x2eeb60,legit,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002a9670,0x2a9670,0x2eeb30,legit,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002a9db0,0x2a9db0,0x2eeb00,legit,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002aa3e0,0x2aa3e0,0x2eeaa0,legit,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002aae40,0x2aae40,0x2eea70,legit,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002ab810,0x2ab810,0x2ee6f0,rage,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002ad460,0x2ad460,0x2ee570,rage,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002ae1f0,0x2ae1f0,0x2ee540,rage,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002ae910,0x2ae910,0x2ee510,rage,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002af2e0,0x2af2e0,0x2ee1d0,players,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002b32c0,0x2b32c0,0x2ee1a0,players,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002b3c90,0x2b3c90,0x2ee0e0,players,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002b5b90,0x2b5b90,0x2ee0b0,players,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002b72f0,0x2b72f0,0x2ee080,players,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002b7ec0,0x2b7ec0,0x2ee050,entities,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002b8c20,0x2b8c20,0x2eded0,entities,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002b9b70,0x2b9b70,0x2eda80,exploits,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002bac60,0x2bac60,0x2ed8b0,exploits,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002bb7d0,0x2bb7d0,0x2ed820,exploits,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002bc2a0,0x2bc2a0,0x2ed650,exploits,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002bd580,0x2bd580,0x2ed4b0,exploits,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002bdfa0,0x2bdfa0,0x2ed220,misc,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002beae0,0x2beae0,0x2ed190,misc,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002c04c0,0x2c04c0,0x2ecaf0,misc,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002c1490,0x2c1490,0x2ecac0,misc,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002c3b50,0x2c3b50,0x2ec7a0,misc,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002c58e0,0x2c58e0,0x2ec770,misc,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002c5f20,0x2c5f20,0x2ec740,lua,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002c63f0,0x2c63f0,0x2ec6b0,lua,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002c7c20,0x2c7c20,0x2ec680,lua,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002ca300,0x2ca300,0x2ec650,lua,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002cb170,0x2cb170,0x2ec620,logger,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002cb530,0x2cb530,0x2ec5f0,logger,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002ccd60,0x2ccd60,0x2ec5c0,logger,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002ce980,0x2ce980,0x2ec590,logger,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002cfee0,0x2cfee0,0x2ec560,logger,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002d1630,0x2d1630,0x2ec530,logger,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002d2730,0x2d2730,0x2ec500,logger,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002d3c90,0x2d3c90,0x2ec4d0,logger,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002d5010,0x2d5010,0x2ec4a0,logger,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002d6540,0x2d6540,0x2ec470,logger,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002d8470,0x2d8470,0x2ec440,logger,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002d9a10,0x2d9a10,0x2ec410,logger,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002db1d0,0x2db1d0,0x2ec3e0,logger,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002dc3f0,0x2dc3f0,0x2ec3b0,logger,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002ddb80,0x2ddb80,0x2ec380,logger,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002def30,0x2def30,0x2ec350,playerlist,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002e1780,0x2e1780,0x2ec320,playerlist,recovered,contract groups,widget rendering and predicates not yet implemented
+registered_group,group_002e2a90,0x2e2a90,0x2ec2f0,,recovered,contract groups,widget rendering and predicates not yet implemented
+gear_popup_context,popup_002a8ce0,0x2a8ce0,,global ##legit / enable gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002a8ee0,0x2a8ee0,,global ##legit / FOV circle gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002aac10,0x2aac10,,triggerbot / enable ##triggerbot gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002ac480,0x2ac480,,global ##rage / enable gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002ac780,0x2ac780,,global ##rage / auto fire gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002ee8e0,0x2ee8e0,,global ##rage / movement fix gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002acab0,0x2acab0,,global ##rage / no spread gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002acee0,0x2acee0,,global ##rage / no recoil gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002ad2c0,0x2ad2c0,,global ##rage / FOV circle gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002ee5a0,0x2ee5a0,,antiaim / fake angle gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002b0cb0,0x2b0cb0,,esp / enable gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002b12f0,0x2b12f0,,esp / dormant gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002b1720,0x2b1720,,esp / box gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002b1900,0x2b1900,,esp / name gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002b1b00,0x2b1b00,,esp / health gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002b2150,0x2b2150,,esp / armor gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002ee2c0,0x2ee2c0,,esp / weapon gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002b2780,0x2b2780,,esp / team name gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002b2970,0x2b2970,,esp / skeleton gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002b2d30,0x2b2d30,,esp / backtrack skeleton gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002b2f30,0x2b2f30,,esp / offscreen arrows gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002b42b0,0x2b42b0,,other / hit sound gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002b4820,0x2b4820,,other / bullet tracers gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002b4e60,0x2b4e60,,other / custom crosshair gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002b9930,0x2b9930,,esp / enable gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002edf00,0x2edf00,,esp / box gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002edd80,0x2edd80,,movement / slow motion gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002edc30,0x2edc30,,movement / fake duck gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002edae0,0x2edae0,,movement / sequence freezing gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002ba960,0x2ba960,,movement / fakelag gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002bb3a0,0x2bb3a0,,network / remote net heuristics gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002bb590,0x2bb590,,network / reduce latency gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002ed8e0,0x2ed8e0,,network / fake latency gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002bbd20,0x2bbd20,,laggers / crashers / net freeze gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002bc050,0x2bc050,,laggers / crashers / server crasher gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002ed6e0,0x2ed6e0,,tickbase / rapidfire gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002bcdc0,0x2bcdc0,,tickbase / tickbase shift gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002ed510,0x2ed510,,lag compensation / break lagcomp gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002bdd60,0x2bdd60,,lag compensation / backtrack gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002ed380,0x2ed380,,menu / watermark gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002ed250,0x2ed250,,menu / exploits list gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002bf280,0x2bf280,,movement / bunnyhop gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002bfa70,0x2bfa70,,movement / auto strafe gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002ed060,0x2ed060,,other / safe mode gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002ecf30,0x2ecf30,,other / anonymous mode gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002ece00,0x2ece00,,other / block luacmd calls gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002c1060,0x2c1060,,other / mouse spoofing gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002ecc90,0x2ecc90,,other / engine prediction gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002c1260,0x2c1260,,other / screengrab notify gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002ecb20,0x2ecb20,,other / auto pistol gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002c4600,0x2c4600,,camera / FOV changer gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002ec960,0x2ec960,,camera / zoom gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002c4810,0x2c4810,,camera / thirdperson gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002c4a30,0x2c4a30,,camera / freecam gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002ec7d0,0x2ec7d0,,camera / aspect ratio gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002c6be0,0x2c6be0,,controls / static source gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002c6ea0,0x2c6ea0,,controls / dump scripts gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented
+gear_popup_context,popup_002ee7b0,0x2ee7b0,,global ##rage / no spread gear / seed manipulation gear,recovered,contract popup_contexts,popup rendering and callbacks not yet implemented

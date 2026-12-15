@@ -1,0 +1,31 @@
+{
+  "family": "payload camera angle-to-ray leaf",
+  "rva": "0xCB90",
+  "size": 170,
+  "body_sha256": "22a19829626f4b4364da7f9c978b66c5c54cddbb8cda52d56f69190f5b3669ab",
+  "vectors": 850,
+  "functions": 1,
+  "fragments": 0,
+  "green": "PASS",
+  "mutants_killed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "mutants_survived": [],
+  "fmodf": "0x567440 executed, never hooked",
+  "boundary": "finite delta_y only; non-finite first arguments dispatch to fmodf slow helpers 0x4E0570/0x4E06D0. No finite fmodf row differs from clang's fmodf. Exact +/-360 and +/-180 wraps, signed zeros, zero/NaN/inf/subnormal/huge divisors included; zero divisor skips, NaN divisor divides"
+}

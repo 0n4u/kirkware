@@ -1,0 +1,811 @@
+page_lambda,section,order,callee_rva,kind,label,config_key,detail
+1,0x2a8340,0,0x20a810,checkbox,enable,legit_enable,
+1,0x2a8340,1,0x1d6870,spacing,,,
+1,0x2a8340,2,0x20b170,keybind,##legit key,legit_enable_key,default=1
+1,0x2a8340,3,0x20a810,checkbox,compensate recoil,legit_recoil,
+1,0x2a8340,4,0x20a810,checkbox,round values,legit_round_values,
+1,0x2a8340,5,0x1d6870,spacing,,,
+1,0x2a8340,6,0x2a1a00,text,"rounds mouse values to natural human-like precision, preventing detectable floating-point patterns.",,
+1,0x2a8340,7,0x20a810,checkbox,visible check,legit_visible_check,
+1,0x2a8340,8,0x1d6870,spacing,,,
+1,0x2a8340,9,0x2a1a00,text,"disables the visibility check when targeting, allowing the aimbot to aim through walls; note that this",,
+1,0x2a8340,10,0x20a810,checkbox,aiming at check,legit_aimingat_check,
+1,0x2a8340,11,0x1d6870,spacing,,,
+1,0x2a8340,12,0x2a1a00,text,prevents aimbot from activating if currently looking directly at the target.,,
+1,0x2a8340,13,0x20a810,checkbox,FOV circle,legit_fov_circle,
+1,0x2a8340,14,0x20a810,checkbox,hitscan,legit_hitscan,
+1,0x2a8ce0,0,0x20a810,checkbox,bound optimization,legit_bound_optimization,
+1,0x2a8ce0,1,0x1d6870,spacing,,,
+1,0x2a8ce0,2,0x2a1a00,text,reduces expensive traceray checks by checking if the FOV is within the bounding boxes of players.,,
+1,0x2a8ce0,3,0x211570,slider_int,targets per tick,legit_bound_optimization,"format=""%d players"""
+1,0x2a8ee0,0,0x2954d0,color,inner color,fov_circle_color_legit,
+1,0x2a8ee0,1,0x2954d0,color,border color,fov_circle_color_legit_border,
+2,0x2a9090,0,0x211570,slider_int,FOV,none,"format=""%.f%"""
+2,0x2a9090,1,0x211570,slider_int,max distance ##legit,legit_max_distance,
+2,0x2a9090,2,0x20f870,combo,hitbox,legit_hitboxes,items=4
+2,0x2a9090,3,0x20f870,combo,target selection,legit_hitboxes,items=4
+3,0x2a9670,0,0x211570,slider_int,delta,legit_smoothing_delta,"format=""%.2f"""
+3,0x2a9670,1,0x1d6870,spacing,,,
+3,0x2a9670,2,0x2a1a00,text,How fast overall and precise you want to it move.,,
+3,0x2a9670,3,0x211570,slider_int,range,legit_smoothing_distance,"format=""%.2f"""
+3,0x2a9670,4,0x1d6870,spacing,,,
+3,0x2a9670,5,0x2a1a00,text,"Affects 'normalization', the higher the value, the more normalization will be used on distance.",,
+3,0x2a9670,6,0x211570,slider_int,multiply,legit_smoothing_multiply,"format=""%.2f"""
+3,0x2a9670,7,0x1d6870,spacing,,,
+3,0x2a9670,8,0x2a1a00,text,"Affects 'delta', the higher the value, the less precise but faster it will move.",,
+3,0x2a9670,9,0x211570,slider_int,overshoot,legit_smoothing_overshoot,"format=""%.2f"""
+3,0x2a9670,10,0x1d6870,spacing,,,
+3,0x2a9670,11,0x2a1a00,text,"Prevents aimbot from overshooting, higher means less tolerance to overshooting.",,
+3,0x2a9670,12,0x211570,slider_int,normalization,legit_smoothing_normalization,"format=""%.2f"""
+3,0x2a9670,13,0x1d6870,spacing,,,
+3,0x2a9670,14,0x2a1a00,text,Smooths aimbot slower based on how close your angle is to the target.,,
+3,0x2a9670,15,0x211570,slider_int,randomization,legit_smoothing_randomization,"format=""%.2f"""
+3,0x2a9670,16,0x1d6870,spacing,,,
+3,0x2a9670,17,0x2a1a00,text,Adds extra randomization to the smoothing.,,
+4,0x2a9db0,0,0x211570,slider_int,reaction delay min,legit_reaction_delay_min,"format=""%.3f s"""
+4,0x2a9db0,1,0x1d6870,spacing,,,
+4,0x2a9db0,2,0x2a1a00,text,minimum wait after acquiring a target before aim assist starts.,,
+4,0x2a9db0,3,0x211570,slider_int,reaction delay max,legit_reaction_delay_max,"format=""%.3f s"""
+4,0x2a9db0,4,0x211570,slider_int,aim noise,legit_aim_noise,"format=""%.1f px"""
+4,0x2a9db0,5,0x211570,slider_int,max angle step,legit_max_angle_step,"format=""%.0f°"""
+4,0x2a9db0,6,0x211570,slider_int,skip chance,legit_aim_skip_chance,"format=""%.2f"""
+4,0x2a9db0,7,0x1d6870,spacing,,,
+4,0x2a9db0,8,0x2a1a00,text,chance to skip aim assist on any given tick for less robotic motion.,,
+5,0x2aa3e0,0,0x20a810,checkbox,enable ##triggerbot,legit_triggerbot,
+5,0x2aa3e0,1,0x1d6870,spacing,,,
+5,0x2aa3e0,2,0x20b170,keybind,##triggerbot key,legit_triggerbot_key,default=1
+5,0x2aa3e0,3,0x211570,slider_int,delay min,legit_triggerbot_delay,"format=""%.3f s"""
+5,0x2aa3e0,4,0x211570,slider_int,delay max,legit_triggerbot_delay_max,"format=""%.3f s"""
+5,0x2aa3e0,5,0x211570,slider_int,hitchance,legit_triggerbot_hitchance,"format=""%.0f%%"""
+5,0x2aac10,0,0x20a810,checkbox,ammo check,legit_triggerbot_ammo,
+5,0x2aac10,1,0x1d6870,spacing,,,
+5,0x2aac10,2,0x2a1a00,text,"only fire if the weapon reports ammo, disable for custom sweps/no-clip guns.",,
+5,0x2aac10,3,0x20a810,checkbox,can shoot check,legit_triggerbot_canshoot,
+5,0x2aac10,4,0x1d6870,spacing,,,
+5,0x2aac10,5,0x2a1a00,text,"only press attack when the weapon can fire, like rage autofire. disable to use rapid attack toggling.",,
+6,0x2aae40,0,0x2150e0,input_text,search,none,
+6,0x2aae40,1,0x208800,header,no teams found.,,
+7,0x20a810,0,0x20a810,checkbox,,,
+7,0x20a810,1,0x1ff070,slider_float,,,"bounds=3.4028235e38,-1.0"
+7,0x20a810,2,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+7,0x20a810,3,0x1d6870,spacing,,,
+7,0x20a810,4,0x2a1a00,text,,,
+7,0x20a810,5,0x1ff070,slider_float,,,"bounds=3.4028235e38,-1.0"
+7,0x211570,0,0x211570,slider_int,,,
+7,0x211570,1,0x1ff070,slider_float,,,"bounds=3.4028235e38,-1.0"
+7,0x211570,2,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+7,0x211570,3,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+7,0x2ab810,0,0x20a810,checkbox,enable,none,
+7,0x2ab810,1,0x1d6870,spacing,,,
+7,0x2ab810,2,0x20b170,keybind,##rage key,rage_enable_ke,default=1
+7,0x2ab810,3,0x20a810,checkbox,auto fire,rage_autofire,
+7,0x2ab810,4,0x20a810,checkbox,simulation,rage_simulation,
+7,0x2ab810,5,0x1d6870,spacing,,,
+7,0x2ab810,6,0x2a1a00,text,"increases shot accuracy on low ping, but may cause more misses on high ping due to latency; note that ",,
+7,0x2ab810,7,0x20a810,checkbox,visible check,rage_visible_check,
+7,0x2ab810,8,0x20a810,checkbox,movement fix,rage_fix_movement,
+7,0x2ab810,9,0x20a810,checkbox,no spread,rage_nospread,
+7,0x2ab810,10,0x20a810,checkbox,no recoil,rage_norecoil,
+7,0x2ab810,11,0x20a810,checkbox,aim at backtrack,rage_aim_backtrack,
+7,0x2ab810,12,0x1d6870,spacing,,,
+7,0x2ab810,13,0x2a1a00,text,the cheat will target backtrack records.,,
+7,0x2ab810,14,0x20a810,checkbox,FOV circle,rage_fov_circle,
+7,0x2ab810,15,0x20a810,checkbox,target lock,rage_target_lock,
+7,0x2ab810,16,0x1d6870,spacing,,,
+7,0x2ab810,17,0x2a1a00,text,"the existing target will remain locked, and the cheat won't search for new targets unless the current ",,
+7,0x2ab810,18,0x20a810,checkbox,hitscan,rage_hitscan,
+7,0x2ac480,0,0x20a810,checkbox,only when weapon can fire,rage_can_fire,
+7,0x2ac480,1,0x1d6870,spacing,,,
+7,0x2ac480,2,0x2a1a00,text,the cheat will only aim at the target if your weapon has ammo and is able to fire.,,
+7,0x2ac480,3,0x20a810,checkbox,bound optimization,rage_bound_optimization,
+7,0x2ac480,4,0x1d6870,spacing,,,
+7,0x2ac480,5,0x2a1a00,text,reduces expensive traceray checks by checking if the FOV is within the bounding boxes of players.,,
+7,0x2ac480,6,0x211570,slider_int,targets per tick,rage_bound_optimization,"format=""%d players"""
+7,0x2ac780,0,0x20a810,checkbox,ammo check,rage_autofire_ammo,
+7,0x2ac780,1,0x1d6870,spacing,,,
+7,0x2ac780,2,0x2a1a00,text,"only autofire if the weapon reports ammo, disable for custom sweps/no-clip guns.",,
+7,0x2ac780,3,0x20a810,checkbox,rapid attack,rage_autofire_rapid,
+7,0x2ac780,4,0x1d6870,spacing,,,
+7,0x2ac780,5,0x2a1a00,text,"the cheat will turn on and off in_attack rapidly, mostly used for custom weapon packs.",,
+7,0x2ac780,6,0x211570,slider_int,rapid attack delay,rage_autofire_rapid_delay,"format=""%.1f ms"""
+7,0x2acab0,0,0x20a810,checkbox,standalone nospread,rage_nospread_standalone,
+7,0x2acab0,1,0x211570,slider_int,strength ##spread,rage_nospread_strength,"format=""%.2f"""
+7,0x2acab0,2,0x20a810,checkbox,seed manipulation,rage_seed_manipulation,
+7,0x2acab0,3,0x20f870,combo,type,rage_nospread_type,items=9
+7,0x2acee0,0,0x20a810,checkbox,standalone norecoil,rage_norecoil_standalone,
+7,0x2acee0,1,0x211570,slider_int,strength ##recoil,rage_norecoil_strength,"format=""%.2f"""
+7,0x2acee0,2,0x20a810,checkbox,absolute norecoil,rage_norecoil_absolute,
+7,0x2acee0,3,0x20a810,checkbox,visual norecoil,rage_norecoil_visual,
+7,0x2ad2c0,0,0x2954d0,color,inner color,fov_circle_color_rag,
+7,0x2ad2c0,1,0x2954d0,color,border color,fov_circle_color_rage_border,
+8,0x1d6870,0,0x1d6870,spacing,,,
+8,0x20a810,0,0x20a810,checkbox,,,
+8,0x20a810,1,0x1ff070,slider_float,,,"bounds=3.4028235e38,-1.0"
+8,0x20a810,2,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+8,0x20a810,3,0x1d6870,spacing,,,
+8,0x20a810,4,0x2a1a00,text,,,
+8,0x20a810,5,0x1ff070,slider_float,,,"bounds=3.4028235e38,-1.0"
+8,0x2a1a00,0,0x2a1a00,text,,,
+8,0x2a1a00,1,0x1ff070,slider_float,,,"bounds=3.4028235e38,-1.0"
+8,0x2a1a00,2,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+8,0x2a1a00,3,0x1ff070,slider_float,?,,"bounds=3.4028235e38,0.0"
+8,0x2a1a00,4,0x1ff2d0,slider_float,?,,"bounds=0.0,0"
+8,0x2ad460,0,0x20a810,checkbox,enable ##antiaim,rage_antiaim_enable,
+8,0x2ad460,1,0x1d6870,spacing,,,
+8,0x2ad460,2,0x20b170,keybind,##antiaim key,rage_antiaim_enable_key,default=1
+8,0x2ad460,3,0x20f870,combo,direction,rage_antiaim_direction,items=3
+8,0x2ad460,4,0x211570,slider_int,custom,rage_antiaim_direction_custom,"format=""%d"""
+8,0x2ad460,5,0x20f870,combo,,rage_antiaim_yaw_type,items=4
+8,0x2ad460,6,0x211570,slider_int,random speed,rage_antiaim_random_speed,"format=""%d %"""
+8,0x2ad460,7,0x211570,slider_int,spin speed,rage_antiaim_spin_speed,"format=""%d %"""
+8,0x2ad460,8,0x211570,slider_int,jitter range,rage_antiaim_jitter_range,"format=""%d"""
+8,0x2ad460,9,0x20f870,combo,pitch,rage_antiaim_pitch_type,items=4
+8,0x2ad460,10,0x20a810,checkbox,fake angle,rage_antiaim_fake_enable,
+9,0x2ae1f0,0,0x20f870,combo,visualization,rage_visualization,items=3
+9,0x2ae1f0,1,0x20f870,combo,hitbox,rage_hitboxes,items=4
+9,0x2ae1f0,2,0x20f870,combo,target selection,rage_hitboxes,items=4
+9,0x2ae1f0,3,0x211570,slider_int,FOV,,"format=""%.f%"""
+9,0x2ae1f0,4,0x211570,slider_int,max distance ##rage,rage_max_distance,
+10,0x2ae910,0,0x2150e0,input_text,search,none,
+10,0x2ae910,1,0x208800,header,no teams found.,,
+11,0x20a810,0,0x20a810,checkbox,,,
+11,0x20a810,1,0x1ff070,slider_float,,,"bounds=3.4028235e38,-1.0"
+11,0x20a810,2,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+11,0x20a810,3,0x1d6870,spacing,,,
+11,0x20a810,4,0x2a1a00,text,,,
+11,0x20a810,5,0x1ff070,slider_float,,,"bounds=3.4028235e38,-1.0"
+11,0x2af2e0,0,0x20a810,checkbox,enable,esp_player_enable,
+11,0x2af2e0,1,0x20a810,checkbox,dormant,esp_player_dormant,
+11,0x2af2e0,2,0x20a810,checkbox,box,esp_player_b,
+11,0x2af2e0,3,0x1d6870,spacing,,,
+11,0x2af2e0,4,0x20a810,checkbox,name,esp_player_nam,
+11,0x2af2e0,5,0x1d6870,spacing,,,
+11,0x2af2e0,6,0x20a810,checkbox,user group,esp_player_usergroup,
+11,0x2af2e0,7,0x1d6870,spacing,,,
+11,0x2af2e0,8,0x20a810,checkbox,health,esp_player_hpbar,
+11,0x2af2e0,9,0x1d6870,spacing,,,
+11,0x2af2e0,10,0x20a810,checkbox,armor,esp_player_arbar,
+11,0x2af2e0,11,0x1d6870,spacing,,,
+11,0x2af2e0,12,0x20a810,checkbox,weapon,esp_player_weapon,
+11,0x2af2e0,13,0x1d6870,spacing,,,
+11,0x2af2e0,14,0x20a810,checkbox,team name,esp_player_tea,
+11,0x2af2e0,15,0x1d6870,spacing,,,
+11,0x2af2e0,16,0x20a810,checkbox,distance,esp_player_distance,
+11,0x2af2e0,17,0x1d6870,spacing,,,
+11,0x2af2e0,18,0x20a810,checkbox,velocity,esp_player_velocity,
+11,0x2af2e0,19,0x1d6870,spacing,,,
+11,0x2af2e0,20,0x20a810,checkbox,simulation,esp_player_simulation,
+11,0x2af2e0,21,0x1d6870,spacing,,,
+11,0x2af2e0,22,0x20a810,checkbox,noclip,esp_player_flag_noclip,
+11,0x2af2e0,23,0x1d6870,spacing,,,
+11,0x2af2e0,24,0x20a810,checkbox,cloaked,esp_player_flag_cloake,
+11,0x2af2e0,25,0x1d6870,spacing,,,
+11,0x2af2e0,26,0x20a810,checkbox,tung tung sahur,esp_player_flag_cloake,
+11,0x2af2e0,27,0x1d6870,spacing,,,
+11,0x2af2e0,28,0x20a810,checkbox,skeleton,,
+11,0x2af2e0,29,0x1d6870,spacing,,,
+11,0x2af2e0,30,0x20a810,checkbox,target line,,
+11,0x2af2e0,31,0x1d6870,spacing,,,
+11,0x2af2e0,32,0x20a810,checkbox,backtrack skeleton,,
+11,0x2af2e0,33,0x1d6870,spacing,,,
+11,0x2af2e0,34,0x20a810,checkbox,offscreen arrows,,
+11,0x2b0cb0,0,0x20a810,checkbox,use hardcoded bbox size,esp_player_hardcoded_bbox,
+11,0x2b0cb0,1,0x1d6870,spacing,,,
+11,0x2b0cb0,2,0x2a1a00,text,"some servers may set unusual sizes for entity bounding boxes, causing visual issues with ESP. enabling",,
+11,0x2b0cb0,3,0x20f870,combo,font,esp_player_hardcoded_bbox,items=2
+11,0x2b0cb0,4,0x2150e0,input_text,##font path,esp_font_path,
+11,0x2b0cb0,5,0x209160,button,apply font,,
+11,0x2b0cb0,6,0x20f870,combo,font size,esp_font_size,items=5
+11,0x2b12f0,0,0x20a810,checkbox,ignore friends,esp_player_dormant_show_friends,
+11,0x2b12f0,1,0x20a810,checkbox,ignore priority,esp_player_dormant_show_priority,
+11,0x2b12f0,2,0x20a810,checkbox,ignore secretservice user,esp_player_dormant_show_secret,
+11,0x2b12f0,3,0x211570,slider_int,render distance ##dormant,esp_player_dormant_render_distance,
+11,0x2b1720,0,0x20a810,checkbox,team based box color,esp_player_teambased,
+11,0x2b1720,1,0x20f870,combo,style,esp_box_styl,items=2
+11,0x2b1900,0,0x20a810,checkbox,display steam name,esp_player_name_steam,
+11,0x2b1900,1,0x20a810,checkbox,display secretservice name,esp_player_name_secret,
+11,0x2b1b00,0,0x20f870,combo,style ##hp,esp_player_hpbar_style,items=2
+11,0x2b1b00,1,0x20f870,combo,display ##hp,esp_player_hpbar_display_mode,items=3
+11,0x2b1b00,2,0x20a810,checkbox,override health color,esp_override_health,
+11,0x2b1b00,3,0x2954d0,color,secondary color,esp_player_hpbar_gradient,
+11,0x2b1b00,4,0x2954d0,color,health text color,esp_show_health_color,
+11,0x2b2150,0,0x20f870,combo,style ##ar,esp_player_arbar_style,items=2
+11,0x2b2150,1,0x20f870,combo,display ##ar,esp_player_arbar_display_mode,items=3
+11,0x2b2150,2,0x20a810,checkbox,override armor color,esp_override_armor,
+11,0x2b2150,3,0x2954d0,color,secondary color,esp_player_arbar_gradient,
+11,0x2b2150,4,0x2954d0,color,armor text color,esp_show_armor_color,
+11,0x2b2780,0,0x20a810,checkbox,override team name color,esp_override_team,
+11,0x2b2780,1,0x20a810,checkbox,use fallback,esp_override_team_fallback,
+11,0x2b2970,0,0x20a810,checkbox,team based skeleton color,esp_player_skeleton_teambased,
+11,0x2b2970,1,0x20a810,checkbox,visible color,esp_player_skeleton_visible_color,
+11,0x2b2970,2,0x2954d0,color,visible color,esp_player_skeleton_visible_color,
+11,0x2b2d30,0,0x20a810,checkbox,team based skeleton color ##bt,esp_player_backtrack_teambased,
+11,0x2b2d30,1,0x20a810,checkbox,draw all records,esp_player_backtrack_all,
+11,0x2b2f30,0,0x211570,slider_int,arrow distance,esp_player_oof_distance,"format=""%d"""
+11,0x2b2f30,1,0x211570,slider_int,arrow size,esp_player_oof_size,"format=""%d"""
+11,0x2b2f30,2,0x2954d0,color,fill color,esp_player_oof_color,
+11,0x2b2f30,3,0x2954d0,color,outline color,esp_player_oof_color_outline,
+12,0x2b32c0,0,0x2150e0,input_text,search,none,
+12,0x2b32c0,1,0x208800,header,no teams found.,,
+13,0x2b3c90,0,0x211570,slider_int,render distance,esp_player_render_distance,
+13,0x2b3c90,1,0x20a810,checkbox,hit notify,esp_player_hit_notify,
+13,0x2b3c90,2,0x20a810,checkbox,hit sound,esp_player_hitsound,
+13,0x2b3c90,3,0x20a810,checkbox,bullet tracers,esp_other_tracer,
+13,0x2b3c90,4,0x20a810,checkbox,custom crosshair,esp_other_crosshair,
+13,0x2b42b0,0,0x20f870,combo,type,esp_player_hitsound_type,items=2
+13,0x2b42b0,1,0x2150e0,input_text,path,esp_player_hitsound_name,
+13,0x2b42b0,2,0x211570,slider_int,hitsound volume,esp_player_hitsound_volume,"format=""%.f%%"""
+13,0x2b4820,0,0x211570,slider_int,tracer time,esp_other_tracer_time,
+13,0x2b4820,1,0x2954d0,color,line color,esp_other_tracer_line_color,
+13,0x2b4820,2,0x2954d0,color,box color,esp_other_tracer_box_color,
+13,0x2b4e60,0,0x2954d0,color,fill color,esp_other_crosshair_color,
+13,0x2b4e60,1,0x2954d0,color,outline color,esp_other_crosshair_outline_color,
+13,0x2b4e60,2,0x20f870,combo,style,esp_other_crosshair_style,items=3
+13,0x2b4e60,3,0x20a810,checkbox,rainbow,esp_other_crosshair_rainbow,
+13,0x2b4e60,4,0x211570,slider_int,size,esp_other_crosshair_size_i,"format=""%d"""
+13,0x2b4e60,5,0x211570,slider_int,speed,esp_other_crosshair_speed_i,"format=""%.2f"""
+13,0x2b4e60,6,0x211570,slider_int,thickness,esp_other_crosshair_thickness_s,"format=""%d"""
+13,0x2b4e60,7,0x211570,slider_int,size,esp_other_crosshair_size_s,"format=""%d"""
+13,0x2b4e60,8,0x211570,slider_int,speed,esp_other_crosshair_speed,"format=""%.2f"""
+13,0x2b4e60,9,0x20a810,checkbox,outline,esp_other_crosshair_outline_color,
+13,0x2b4e60,10,0x211570,slider_int,thickness,esp_other_crosshair_thicknes,"format=""%d"""
+13,0x2b4e60,11,0x211570,slider_int,size,esp_other_crosshair_size,"format=""%d"""
+13,0x2b4e60,12,0x211570,slider_int,rotation,esp_other_crosshair_rotation,"format=""%d"""
+14,0x2b5b90,0,0x20f870,combo,type,chams_selection,items=2
+14,0x2b5b90,1,0x20a810,checkbox,enable ##chams,chams_enable,
+14,0x2b5b90,2,0x20f870,combo,material,chams_materi,items=4
+14,0x2b5b90,3,0x20f870,combo,overlay,chams_overla,items=5
+14,0x2b5b90,4,0x208800,header,material color,,
+14,0x2b5b90,5,0x1d6870,spacing,,,
+14,0x2b5b90,6,0x1ca450,is_hovered,,,
+14,0x2b5b90,7,0x20f870,combo,color options,chams_material_color_options,items=3
+14,0x2b5b90,8,0x20a810,checkbox,override if friend,chams_material_color_override_friend,
+14,0x2b5b90,9,0x20a810,checkbox,override if priority,chams_material_color_override_priority,
+14,0x2b5b90,10,0x208800,header,overlay color,,
+14,0x2b5b90,11,0x1d6870,spacing,,,
+14,0x2b5b90,12,0x1ca450,is_hovered,,,
+14,0x2b5b90,13,0x20f870,combo,color options,chams_overlay_color_options,items=3
+14,0x2b5b90,14,0x20a810,checkbox,override if friend,chams_overlay_color_override_friend,
+14,0x2b5b90,15,0x20a810,checkbox,override if priority,chams_overlay_color_override_priority,
+14,0x2b5b90,16,0x20a810,checkbox,enable ##chams,chams_backtrack_enable,
+14,0x2b5b90,17,0x20f870,combo,material,chams_backtrack_material,items=3
+14,0x2b5b90,18,0x20f870,combo,overlay,chams_backtrack_overla,items=5
+14,0x2b5b90,19,0x208800,header,material color,,
+14,0x2b5b90,20,0x1d6870,spacing,,,
+14,0x2b5b90,21,0x1ca450,is_hovered,,,
+14,0x2b5b90,22,0x20f870,combo,color options,chams_backtrack_material_color_options,items=3
+14,0x2b5b90,23,0x20a810,checkbox,override if friend,chams_backtrack_material_color_override_friend,
+14,0x2b5b90,24,0x20a810,checkbox,override if priority,chams_backtrack_material_color_override_priority,
+14,0x2b5b90,25,0x208800,header,overlay color,,
+14,0x2b5b90,26,0x1d6870,spacing,,,
+14,0x2b5b90,27,0x1ca450,is_hovered,,,
+14,0x2b5b90,28,0x20f870,combo,color options,chams_backtrack_overlay_color_options,items=3
+14,0x2b5b90,29,0x20a810,checkbox,override if friend,chams_backtrack_overlay_color_override_friend,
+14,0x2b5b90,30,0x20a810,checkbox,override if priority,chams_backtrack_overlay_color_override_priority,
+15,0x2b72f0,0,0x20a810,checkbox,enable ##hands,chams_hands_enable,
+15,0x2b72f0,1,0x20f870,combo,material ##hands,chams_hands_material_color,items=3
+15,0x2b72f0,2,0x20f870,combo,overlay ##hands,chams_hands_overlay_color,items=5
+15,0x2b72f0,3,0x208800,header,material color,,
+15,0x2b72f0,4,0x1d6870,spacing,,,
+15,0x2b72f0,5,0x208800,header,overlay color,,
+15,0x2b72f0,6,0x1d6870,spacing,,,
+15,0x2b72f0,7,0x20a810,checkbox,enable ##weapon,chams_weapon_enable,
+15,0x2b72f0,8,0x20f870,combo,material ##weapon,chams_weapon_material_color,items=3
+15,0x2b72f0,9,0x20f870,combo,overlay ##weapon,chams_weapon_overlay_color,items=5
+15,0x2b72f0,10,0x208800,header,material color,,
+15,0x2b72f0,11,0x1d6870,spacing,,,
+15,0x2b72f0,12,0x208800,header,overlay color,,
+15,0x2b72f0,13,0x1d6870,spacing,,,
+16,0x2b7ec0,0,0x208800,header,excluded entities,,
+16,0x2b7ec0,1,0x2150e0,input_text,##entityInput,none,buffer=256
+16,0x2b7ec0,2,0x209160,button,,,
+16,0x2b7ec0,3,0x2150e0,input_text,search,,
+17,0x20f870,0,0x20f870,combo,,,
+17,0x2b8c20,0,0x20a810,checkbox,enable,entities_enable,
+17,0x2b8c20,1,0x20a810,checkbox,dormant,entities_dormant,
+17,0x2b8c20,2,0x20a810,checkbox,box,entities_dormant,
+17,0x2b8c20,3,0x1d6870,spacing,,,
+17,0x2b8c20,4,0x20a810,checkbox,name,entities_nam,
+17,0x2b8c20,5,0x1d6870,spacing,,,
+17,0x2b8c20,6,0x20a810,checkbox,index,entities_index_color,
+17,0x2b8c20,7,0x1d6870,spacing,,,
+17,0x2b8c20,8,0x20a810,checkbox,distance,entities_distance,
+17,0x2b8c20,9,0x1d6870,spacing,,,
+17,0x2b8c20,10,0x211570,slider_int,render distance,entities_render_distance,
+17,0x2b8c20,11,0x208800,header,click manager,,
+17,0x2b8c20,12,0x1d6870,spacing,,,
+17,0x2b8c20,13,0x2a1a00,text,players: cycle priority -> friend -> natural. entities: add/remove from selection.,,
+17,0x2b8c20,14,0x1d6870,spacing,,,
+17,0x2b8c20,15,0x20b170,keybind,##click manager,entities_click_manager_key,default=0
+17,0x2b9930,0,0x20a810,checkbox,use hardcoded bbox size ##ent,entities_hardcoded_bbox,
+17,0x2b9930,1,0x1d6870,spacing,,,
+17,0x2b9930,2,0x2a1a00,text,"some servers may set unusual sizes for entity bounding boxes, causing visual issues with ESP. enabling",,
+17,0x2b9930,3,0x20a810,checkbox,filter by owner,entities_filter_owner,
+17,0x2b9930,4,0x1d6870,spacing,,,
+17,0x2b9930,5,0x2a1a00,text,only show entities that have no owner (world entities).,,
+18,0x211570,0,0x211570,slider_int,,,
+18,0x211570,1,0x1ff070,slider_float,,,"bounds=3.4028235e38,-1.0"
+18,0x211570,2,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+18,0x211570,3,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+18,0x2b9b70,0,0x20a810,checkbox,slow motion,exploits_slowmotion,
+18,0x2b9b70,1,0x1d6870,spacing,,,
+18,0x2b9b70,2,0x20b170,keybind,##slowmotion key,exploits_slowmotion_ke,default=1
+18,0x2b9b70,3,0x20a810,checkbox,fake duck,exploits_fakeduck,
+18,0x2b9b70,4,0x1d6870,spacing,,,
+18,0x2b9b70,5,0x20b170,keybind,##fakeduck key,exploits_fakeduck_key,default=1
+18,0x2b9b70,6,0x20a810,checkbox,sequence freezing,exploits_seq_freeze,
+18,0x2b9b70,7,0x1d6870,spacing,,,
+18,0x2b9b70,8,0x20b170,keybind,##sequence key,exploits_seq_freeze_key,default=1
+18,0x2b9b70,9,0x20a810,checkbox,fakelag,exploits_seq_freeze_key,
+18,0x2b9b70,10,0x1d6870,spacing,,,
+18,0x2b9b70,11,0x20b170,keybind,##fakelag key,misc_fakelag_key,default=1
+18,0x2b9b70,12,0x20a810,checkbox,cusercmd override,exploits_cusercmd_override,
+18,0x2b9b70,13,0x1d6870,spacing,,,
+18,0x2b9b70,14,0x2a1a00,text,"this overrides SetViewAngles, making it so that weapon or artificial recoil cannot apply.",,
+18,0x2b9b70,15,0x20a810,checkbox,cusercmd restoration,exploits_cusercmd_restoration,
+18,0x2b9b70,16,0x1d6870,spacing,,,
+18,0x2b9b70,17,0x2a1a00,text,"prevents game mechanics from overriding movements, like 'act dance' gestures.",,
+18,0x2ba960,0,0x211570,slider_int,fakelag ticks,misc_fakelag_ticks,"format=""%d ticks"""
+18,0x2ba960,1,0x211570,slider_int,fakelag variance,misc_fakelag_variance,"format=""%d %%"""
+18,0x2ba960,2,0x20a810,checkbox,fakelag on-shot,misc_fakelag_onshot,
+19,0x211570,0,0x211570,slider_int,,,
+19,0x211570,1,0x1ff070,slider_float,,,"bounds=3.4028235e38,-1.0"
+19,0x211570,2,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+19,0x211570,3,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+19,0x2bac60,0,0x20a810,checkbox,remote net heuristics,misc_net_cheat_heuristics,
+19,0x2bac60,1,0x20a810,checkbox,reduce latency,misc_reduce_latency,
+19,0x2bac60,2,0x20a810,checkbox,fake latency,exploits_fake_latency,
+19,0x2bac60,3,0x1d6870,spacing,,,
+19,0x2bac60,4,0x20b170,keybind,##fakelatency key,exploits_fake_latency_key,default=1
+19,0x2bac60,5,0x20a810,checkbox,net delimiter,exploits_net_delimiter,
+19,0x2bac60,6,0x1d6870,spacing,,,
+19,0x2bac60,7,0x2a1a00,text,removes client-side net limits and reduces rubberbanding when sending large network messages.,,
+19,0x2bb3a0,0,0x20a810,checkbox,log hits to console,misc_net_cheat_log,
+19,0x2bb3a0,1,0x20a810,checkbox,notify ##netcheat,misc_net_cheat_notify,
+19,0x2bb590,0,0x211570,slider_int,desired latency,misc_reduce_latency_amt,
+20,0x2bb7d0,0,0x20a810,checkbox,net freeze,exploits_freeze_player,
+20,0x2bb7d0,1,0x1d6870,spacing,,,
+20,0x2bb7d0,2,0x20b170,keybind,##netfreeze key,exploits_freeze_players_ke,default=1
+20,0x2bb7d0,3,0x20a810,checkbox,server crasher,exploits_server_crasher,
+20,0x2bbd20,0,0x211570,slider_int,send delay,exploits_freeze_players_delay,"format=""%d ms"""
+20,0x2bbd20,1,0x211570,slider_int,send amount,exploits_freeze_players_amount,"format=""%d packets"""
+20,0x2bbd20,2,0x20a810,checkbox,small buffer,exploits_freeze_players_small_buffer,
+20,0x2bc050,0,0x20f870,combo,method,exploits_server_crasher_method,items=2
+20,0x2bc050,1,0x211570,slider_int,crasher ticks,exploits_server_crasher_ticks,"format=""%d ticks"""
+21,0x211570,0,0x211570,slider_int,,,
+21,0x211570,1,0x1ff070,slider_float,,,"bounds=3.4028235e38,-1.0"
+21,0x211570,2,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+21,0x211570,3,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+21,0x2bc2a0,0,0x20a810,checkbox,rapidfire,exploits_rapidfire,
+21,0x2bc2a0,1,0x1d6870,spacing,,,
+21,0x2bc2a0,2,0x20b170,keybind,##rapidfire key,exploits_rapidfire_key,default=1
+21,0x2bc2a0,3,0x20a810,checkbox,tickbase shift,exploits_tickbase_shift,
+21,0x2bc2a0,4,0x211570,slider_int,shift amount,exploits_tickbase_shift_ticks,"format=""%d ticks"""
+21,0x2bc2a0,5,0x208800,header,charge,,
+21,0x2bc2a0,6,0x1d6870,spacing,,,
+21,0x2bc2a0,7,0x20b170,keybind,##Charge key,exploits_tickbase_shift_ke,default=1
+21,0x2bc2a0,8,0x208800,header,uncharge,,
+21,0x2bc2a0,9,0x1d6870,spacing,,,
+21,0x2bc2a0,10,0x1d6870,spacing,,,
+21,0x2bc2a0,11,0x20b170,keybind,##Uncharge key,exploits_tickbase_shift_key2,default=1
+21,0x2bcdc0,0,0x20a810,checkbox,allow fake commands,exploits_tickbase_shift_fakecommands,
+21,0x2bcdc0,1,0x20a810,checkbox,uncharge on attack,exploits_tickbase_uncharge_attack,
+21,0x2bcfc0,0,0x20a810,checkbox,set uncharge rate,exploits_tickbase_set_uncharge_rate,
+21,0x2bcfc0,1,0x211570,slider_int,uncharge rate,exploits_tickbase_uncharge_rate,"format=""%d ticks"""
+22,0x211570,0,0x211570,slider_int,,,
+22,0x211570,1,0x1ff070,slider_float,,,"bounds=3.4028235e38,-1.0"
+22,0x211570,2,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+22,0x211570,3,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+22,0x2bd580,0,0x20a810,checkbox,desynculator,exploits_desynculator,
+22,0x2bd580,1,0x1d6870,spacing,,,
+22,0x2bd580,2,0x20b170,keybind,##desynculator key,exploits_desynculator_key,default=1
+22,0x2bd580,3,0x20a810,checkbox,break lagcomp,exploit_break_lc,
+22,0x2bd580,4,0x1d6870,spacing,,,
+22,0x2bd580,5,0x20b170,keybind,##breaklc key,exploits_breaklc_key,default=1
+22,0x2bd580,6,0x20a810,checkbox,allows you to hit records back-in-time.,exploits_breaklc_key,
+22,0x2bdd60,0,0x20a810,checkbox,backtrack on-shot,backtrack_onshot,
+22,0x2bdd60,1,0x211570,slider_int,backtrack time,backtrack_ticks,
+23,0x2bdfa0,0,0x20f870,combo,dpi scale,menu_dpi_scaling,items=11
+23,0x2bdfa0,1,0x20f870,combo,effects,menu_effects,items=4
+23,0x2bdfa0,2,0x208800,header,menu key,,
+23,0x2bdfa0,3,0x1d6870,spacing,,,
+23,0x2bdfa0,4,0x20b170,keybind,##menu_key,menu_key_style,default=0
+23,0x2bdfa0,5,0x208800,header,console key,,
+23,0x2bdfa0,6,0x1d6870,spacing,,,
+23,0x2bdfa0,7,0x20b170,keybind,##console_key,console_key_style,default=0
+23,0x2bdfa0,8,0x20a810,checkbox,open gameui,console_key_style,
+23,0x2bdfa0,9,0x1d6870,spacing,,,
+23,0x2bdfa0,10,0x2a1a00,text,avoids vgui.CursorVisible detection by opening gameui when menu is open.,,
+23,0x2bdfa0,11,0x20a810,checkbox,watermark,menu_watermark,
+23,0x2bdfa0,12,0x20a810,checkbox,hotkeys list,menu_hotkeys,
+23,0x2bdfa0,13,0x20a810,checkbox,spectators list,menu_spectators,
+23,0x2bdfa0,14,0x20a810,checkbox,exploits list,menu_exploits,
+24,0x2beae0,0,0x20a810,checkbox,bunnyhop,none,
+24,0x2beae0,1,0x1d6870,spacing,,,
+24,0x2beae0,2,0x20b170,keybind,##bunnyhop key,misc_bunnyhop_key,default=1
+24,0x2beae0,3,0x20a810,checkbox,auto strafe,misc_auto_strafe,
+24,0x2beae0,4,0x1d6870,spacing,,,
+24,0x2beae0,5,0x20b170,keybind,##auto_strafe key,misc_auto_strafe_key,default=1
+24,0x2beae0,6,0x20a810,checkbox,fast stop,misc_faststop,
+24,0x2beae0,7,0x1d6870,spacing,,,
+24,0x2beae0,8,0x2a1a00,text,stop instantly upon releasing movement keys.,,
+24,0x2bf280,0,0x211570,slider_int,bunnyhop chance,misc_bunnyhop_chance,"format=""%d %%"""
+24,0x2bf280,1,0x20a810,checkbox,hop skip pattern,misc_bunnyhop_skip,
+24,0x2bf280,2,0x211570,slider_int,skip every N jumps,misc_bunnyhop_skip_ticks,"format=""%d"""
+24,0x2bf280,3,0x20a810,checkbox,air hold jump,misc_bunnyhop_airheld,
+24,0x2bf280,4,0x211570,slider_int,air hold ticks,misc_bunnyhop_airheld_ticks,"format=""%d"""
+24,0x2bf280,5,0x20f870,combo,bunnyhop mode,misc_bunnyhop_mode,items=2
+24,0x2bfa70,0,0x20f870,combo,air strafe style,misc_air_strafe_style,items=4
+24,0x2bfa70,1,0x20a810,checkbox,avoid collision,misc_auto_strafe_avoid_collision,
+24,0x2bfa70,2,0x211570,slider_int,strafe smooth,misc_auto_strafe_smooth,"format=""%d %%"""
+24,0x2bfa70,3,0x20b170,keybind,forward,misc_auto_strafe_forward_key,default=0
+24,0x2bfa70,4,0x1d6870,spacing,,,
+24,0x2bfa70,5,0x2a1a00,text,strafe forward,,
+24,0x2bfa70,6,0x20b170,keybind,back,misc_auto_strafe_back_key,default=0
+24,0x2bfa70,7,0x1d6870,spacing,,,
+24,0x2bfa70,8,0x2a1a00,text,strafe backward,,
+24,0x2bfa70,9,0x20b170,keybind,left,misc_auto_strafe_left_key,default=0
+24,0x2bfa70,10,0x1d6870,spacing,,,
+24,0x2bfa70,11,0x2a1a00,text,strafe left,,
+24,0x2bfa70,12,0x20b170,keybind,right,misc_auto_strafe_right_key,default=0
+24,0x2bfa70,13,0x1d6870,spacing,,,
+24,0x2bfa70,14,0x2a1a00,text,strafe right,,
+25,0x1d6870,0,0x1d6870,spacing,,,
+25,0x20a810,0,0x20a810,checkbox,,,
+25,0x20a810,1,0x1ff070,slider_float,,,"bounds=3.4028235e38,-1.0"
+25,0x20a810,2,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+25,0x20a810,3,0x1d6870,spacing,,,
+25,0x20a810,4,0x2a1a00,text,,,
+25,0x20a810,5,0x1ff070,slider_float,,,"bounds=3.4028235e38,-1.0"
+25,0x211570,0,0x211570,slider_int,,,
+25,0x211570,1,0x1ff070,slider_float,,,"bounds=3.4028235e38,-1.0"
+25,0x211570,2,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+25,0x211570,3,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+25,0x2a1a00,0,0x2a1a00,text,,,
+25,0x2a1a00,1,0x1ff070,slider_float,,,"bounds=3.4028235e38,-1.0"
+25,0x2a1a00,2,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+25,0x2a1a00,3,0x1ff070,slider_float,?,,"bounds=3.4028235e38,0.0"
+25,0x2a1a00,4,0x1ff2d0,slider_float,?,,"bounds=0.0,0"
+25,0x2c04c0,0,0x20a810,checkbox,safe mode,misc_safe_mode,
+25,0x2c04c0,1,0x20a810,checkbox,anonymous mode,misc_anonymous_mode,
+25,0x2c04c0,2,0x20a810,checkbox,block luacmd calls,misc_block_luacmd,
+25,0x2c04c0,3,0x20a810,checkbox,block UGC / MountGMA,misc_block_steamworks_ugc,
+25,0x2c04c0,4,0x1d6870,spacing,,,
+25,0x2c04c0,5,0x2a1a00,text,blocks steamworks.DownloadUGC and game.MountGMA (workshop downloads and mounting .gma addons).,,
+25,0x2c04c0,6,0x20a810,checkbox,mouse spoofing,misc_mouse_spoofing,
+25,0x2c04c0,7,0x20a810,checkbox,event listeners,misc_event_listeners,
+25,0x2c04c0,8,0x1d6870,spacing,,,
+25,0x2c04c0,9,0x2a1a00,text,"event listeners handle certain cheat features, but can be detected by strong anticheats. disabling thi",,
+25,0x2c04c0,10,0x20a810,checkbox,engine prediction,misc_engine_pred,
+25,0x2c04c0,11,0x20a810,checkbox,screengrab notify,misc_screengrab_notify,
+25,0x2c04c0,12,0x20a810,checkbox,use spammer,misc_use_spam,
+25,0x2c04c0,13,0x1d6870,spacing,,,
+25,0x2c04c0,14,0x2a1a00,text,spam +use while holding E. ideal for trolling.,,
+25,0x2c04c0,15,0x20a810,checkbox,auto pistol,misc_auto_pistol,
+25,0x2c04c0,16,0x209160,button,unlock achievements,,
+25,0x2c1060,0,0x20a810,checkbox,spoof server,misc_mouse_spoofing_server,
+25,0x2c1060,1,0x20a810,checkbox,spoof client,misc_mouse_spoofing_client,
+25,0x2c1260,0,0x20a810,checkbox,log to console,misc_screengrab_log,
+25,0x2c1260,1,0x20a810,checkbox,show capture preview,misc_screengrab_preview,
+25,0x2c1260,2,0x1d6870,spacing,,,
+25,0x2c1260,3,0x2a1a00,text,displays a preview of the image grabbed by render.Capture. enabling this will cause a slight FP,,
+26,0x2c1490,0,0x209160,button,load,,
+26,0x2c1490,1,0x1ff070,slider_float,load config,,"bounds=3.4028235e38,0.0"
+26,0x2c1490,2,0x1ff2d0,slider_float,load config,,"bounds=0.0,0"
+26,0x2c1490,3,0x208800,header,are you sure?,,
+26,0x2c1490,4,0x209160,button,"yes, load",,
+26,0x2c1490,5,0x209160,button,cancel,,
+26,0x2c1490,6,0x209160,button,save,,
+26,0x2c1490,7,0x1ff070,slider_float,save config,,"bounds=3.4028235e38,0.0"
+26,0x2c1490,8,0x1ff2d0,slider_float,save config,,"bounds=0.0,0"
+26,0x2c1490,9,0x208800,header,are you sure?,,
+26,0x2c1490,10,0x209160,button,"yes, save",,
+26,0x2c1490,11,0x209160,button,cancel,,
+26,0x2c1490,12,0x209160,button,cloud,,
+26,0x2c1490,13,0x209160,button,share,,
+26,0x2c1490,14,0x209160,button,download,,
+26,0x2c1490,15,0x208800,header,config id,,
+26,0x2c1490,16,0x1d6870,spacing,,,
+26,0x2c1490,17,0x2a1a00,text,an unique identifier assigned to configs that gets generated when 'share' gets pressed,,
+26,0x2c1490,18,0x2150e0,input_text,##config_id,,buffer=520
+26,0x2c1490,19,0x209160,button,submit,,
+26,0x2c1490,20,0x2150e0,input_text,##config_input,,buffer=256
+26,0x2c1490,21,0x209160,button,create ##2,,
+26,0x2c1490,22,0x209160,button,create,,
+26,0x2c1490,23,0x209160,button,open config folder,,
+27,0x211570,0,0x211570,slider_int,,,
+27,0x211570,1,0x1ff070,slider_float,,,"bounds=3.4028235e38,-1.0"
+27,0x211570,2,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+27,0x211570,3,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+27,0x2c3b50,0,0x20a810,checkbox,FOV changer,misc_fov_changer,
+27,0x2c3b50,1,0x20a810,checkbox,zoom,misc_fov_changer,
+27,0x2c3b50,2,0x1d6870,spacing,,,
+27,0x2c3b50,3,0x20b170,keybind,##zoom key,misc_zoom_key,default=1
+27,0x2c3b50,4,0x20a810,checkbox,thirdperson,misc_thirdperson,
+27,0x2c3b50,5,0x1d6870,spacing,,,
+27,0x2c3b50,6,0x20b170,keybind,##thirdperson key,misc_thirdperson_key,default=1
+27,0x2c3b50,7,0x20a810,checkbox,freecam,misc_freecam,
+27,0x2c3b50,8,0x1d6870,spacing,,,
+27,0x2c3b50,9,0x20b170,keybind,##freecam key,misc_freecam_key,default=1
+27,0x2c3b50,10,0x20a810,checkbox,aspect ratio,misc_aspect_ratio_enable,
+27,0x2c4600,0,0x211570,slider_int,camera,misc_fov_changer_deg,"format=""+%.f%"""
+27,0x2c4600,1,0x211570,slider_int,viewmodel,misc_fov_viewmodel_deg,"format=""+%.f%"""
+27,0x2c4810,0,0x211570,slider_int,distance,misc_thirdperson_dis,"format=""%.f%"""
+27,0x2c4810,1,0x211570,slider_int,height,misc_thirdperson_height,"format=""%.f%"""
+27,0x2c4a30,0,0x211570,slider_int,speed,misc_freecam_speed,"format=""%.f%%"""
+27,0x2c4a30,1,0x208800,header,movement keys,,
+27,0x2c4a30,2,0x20b170,keybind,forward,misc_freecam_forward_key,default=0
+27,0x2c4a30,3,0x1d6870,spacing,,,
+27,0x2c4a30,4,0x2a1a00,text,move camera forward,,
+27,0x2c4a30,5,0x20b170,keybind,back,misc_freecam_back_key,default=0
+27,0x2c4a30,6,0x1d6870,spacing,,,
+27,0x2c4a30,7,0x2a1a00,text,move camera backward,,
+27,0x2c4a30,8,0x20b170,keybind,left,misc_freecam_left_key,default=0
+27,0x2c4a30,9,0x1d6870,spacing,,,
+27,0x2c4a30,10,0x2a1a00,text,move camera left,,
+27,0x2c4a30,11,0x20b170,keybind,right,misc_freecam_right_key,default=0
+27,0x2c4a30,12,0x1d6870,spacing,,,
+27,0x2c4a30,13,0x2a1a00,text,move camera right,,
+27,0x2c4a30,14,0x20b170,keybind,up,misc_freecam_up_key,default=0
+27,0x2c4a30,15,0x1d6870,spacing,,,
+27,0x2c4a30,16,0x2a1a00,text,move camera up,,
+27,0x2c4a30,17,0x20b170,keybind,down,misc_freecam_down_key,default=0
+27,0x2c4a30,18,0x1d6870,spacing,,,
+27,0x2c4a30,19,0x2a1a00,text,move camera down,,
+27,0x2c4a30,20,0x20b170,keybind,speed boost,misc_freecam_speed_key,default=0
+27,0x2c4a30,21,0x1d6870,spacing,,,
+27,0x2c4a30,22,0x2a1a00,text,hold to move faster,,
+27,0x2c4a30,23,0x20b170,keybind,spectate / toggle,misc_freecam_spectate_key,default=0
+27,0x2c4a30,24,0x1d6870,spacing,,,
+27,0x2c4a30,25,0x2a1a00,text,"click on a player to spectate, or toggle first/third person when spectating",,
+27,0x2c4a30,26,0x20b170,keybind,stop spectate,misc_freecam_stop_spectate_key,default=0
+27,0x2c4a30,27,0x1d6870,spacing,,,
+27,0x2c4a30,28,0x2a1a00,text,stop spectating the current player,,
+28,0x2c58e0,0,0x20a810,checkbox,enable ##automation,misc_pathfinder_enable,
+28,0x2c58e0,1,0x209160,button,open automation editor,,
+28,0x2c58e0,2,0x20a810,checkbox,visualize,misc_pathfinder_visualize,
+28,0x2c58e0,3,0x20a810,checkbox,draw nodes,misc_pathfinder_traces,
+28,0x2c58e0,4,0x20a810,checkbox,quantize movement,misc_pathfinder_quantize_movement,
+28,0x2c58e0,5,0x1d6870,spacing,,,
+28,0x2c58e0,6,0x2a1a00,text,quantize forward/side move to 2500/5000/7500/10000 (e.g. for anticheats that restrict movement values).,,
+28,0x2c58e0,7,0x211570,slider_int,optimization,misc_pathfinder_optimization,"format=""%d"""
+28,0x2c58e0,8,0x1ca450,is_hovered,,,
+28,0x2c58e0,9,0x1d7d20,tooltip,"run pathfinding every N frames (higher = less CPU, slower updates).",,
+30,0x2c63f0,0,0x209160,button,execute in client state,,
+30,0x2c63f0,1,0x209160,button,execute in menu state,,
+30,0x2c63f0,2,0x209160,button,clear elements,,
+30,0x2c63f0,3,0x20a810,checkbox,static source,executor_static_source,
+30,0x2c63f0,4,0x20a810,checkbox,dump scripts,exploits_script_dump,
+30,0x2c63f0,5,0x20a810,checkbox,block lua errors,misc_block_lua_errors,
+30,0x2c63f0,6,0x1d6870,spacing,,,
+30,0x2c63f0,7,0x2a1a00,text,prevents lua errors from being transmitted to the server.,,
+30,0x2c6be0,0,0x2150e0,input_text,##source_name,executor_source_name,buffer=256
+30,0x2c6ea0,0,0x20a810,checkbox,jit protection,exploits_script_dump_protection,
+30,0x2c6ea0,1,0x20a810,checkbox,immediate mode,exploits_script_dump_immediate,
+30,0x2c6ea0,2,0x1d6870,spacing,,,
+30,0x2c6ea0,3,0x2a1a00,text,the dumper will immediately begin writing files as soon as possible.,,
+30,0x2c6ea0,4,0x211570,slider_int,duplicates,exploits_script_dump_duplicates,"format=""%d"""
+30,0x2c6ea0,5,0x1ca450,is_hovered,,,
+30,0x2c6ea0,6,0x1d7d20,tooltip,"max duplicate filenames per script (e.g. name_1.lua, name_2.lua, ...).",,
+30,0x2c6ea0,7,0x1d3240,begin_disabled,,,
+30,0x2c6ea0,8,0x209160,button,,,
+30,0x2c6ea0,9,0x1d32f0,end_disabled,,,
+30,0x2c6ea0,10,0x209160,button,open dumps,,
+31,0x2c7c20,0,0x209160,button,save,,
+31,0x2c7c20,1,0x1ff070,slider_float,save lua,,"bounds=3.4028235e38,0.0"
+31,0x2c7c20,2,0x1ff2d0,slider_float,save lua,,"bounds=0.0,0"
+31,0x2c7c20,3,0x208800,header,are you sure?,,
+31,0x2c7c20,4,0x209160,button,"yes, save",,
+31,0x2c7c20,5,0x209160,button,cancel,,
+31,0x2c7c20,6,0x209160,button,load,,
+31,0x2c7c20,7,0x1ff070,slider_float,load lua,,"bounds=3.4028235e38,0.0"
+31,0x2c7c20,8,0x1ff2d0,slider_float,load lua,,"bounds=0.0,0"
+31,0x2c7c20,9,0x208800,header,are you sure?,,
+31,0x2c7c20,10,0x209160,button,"yes, load",,
+31,0x2c7c20,11,0x209160,button,cancel,,
+31,0x2c7c20,12,0x209160,button,cloud,,
+31,0x2c7c20,13,0x209160,button,share,,
+31,0x2c7c20,14,0x209160,button,download,,
+31,0x2c7c20,15,0x208800,header,lua id,,
+31,0x2c7c20,16,0x1d6870,spacing,,,
+31,0x2c7c20,17,0x2a1a00,text,an unique identifier assigned to luas that gets generated when 'share' gets pressed,,
+31,0x2c7c20,18,0x2150e0,input_text,##lua_id,,buffer=520
+31,0x2c7c20,19,0x209160,button,submit,,
+31,0x2c7c20,20,0x2150e0,input_text,.lua,,buffer=256
+31,0x2c7c20,21,0x209160,button,create,,
+31,0x2c7c20,22,0x209160,button,create,,
+31,0x2c7c20,23,0x209160,button,open lua folder,,
+32,0x2ca300,0,0x2150e0,input_text,##sigfilter,,buffer=160
+34,0x2cb530,0,0x20a810,checkbox,log to console,netlogger_block_log,
+34,0x2cb530,1,0x2150e0,input_text,##incoming_subnet_input,netlogger_block_log,buffer=256
+34,0x2cb530,2,0x209160,button,,,
+34,0x2cb530,3,0x2150e0,input_text,##net_in_filter,,
+34,0x2cb530,4,0x1ca450,is_hovered,,,
+34,0x2cb530,5,0x1d7d20,tooltip,right-click this panel for block rules.,,
+34,0x2cb530,6,0x1ca450,is_hovered,,,
+34,0x2cb530,7,0x1ff070,slider_float,,,"bounds=3.4028235e38,-1.0"
+34,0x2cb530,8,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+34,0x2cb530,9,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+35,0x2ccd60,0,0x20a810,checkbox,log to console,netlogger_block_log,
+35,0x2ccd60,1,0x2150e0,input_text,##subnetInput,netlogger_block_log,buffer=256
+35,0x2ccd60,2,0x209160,button,,,
+35,0x2ccd60,3,0x209160,button,,,
+35,0x2ccd60,4,0x2150e0,input_text,##net_out_filter,,
+35,0x2ccd60,5,0x1ca450,is_hovered,,,
+35,0x2ccd60,6,0x1d7d20,tooltip,right-click this panel for block rules.,,
+35,0x2ccd60,7,0x1ca450,is_hovered,,,
+35,0x2ccd60,8,0x1ff070,slider_float,,,"bounds=3.4028235e38,-1.0"
+35,0x2ccd60,9,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+35,0x2ccd60,10,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+36,0x2ce980,0,0x2150e0,input_text,##file_log_filter,,
+36,0x2ce980,1,0x1ca450,is_hovered,,,
+36,0x2ce980,2,0x1d7d20,tooltip,filter by path or name. right-click list for lua call filter.,,
+36,0x2ce980,3,0x20f870,combo,filter,,
+36,0x2ce980,4,0x1ca450,is_hovered,,,
+36,0x2ce980,5,0x1ff070,slider_float,,,"bounds=3.4028235e38,-1.0"
+36,0x2ce980,6,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+36,0x2ce980,7,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+37,0x2cfee0,0,0x2150e0,input_text,##http_log_filter,,
+37,0x2cfee0,1,0x1ca450,is_hovered,,,
+37,0x2cfee0,2,0x1d7d20,tooltip,filter by url. right-click list for lua / method filters.,,
+37,0x2cfee0,3,0x20f870,combo,filter,,
+37,0x2cfee0,4,0x20f870,combo,method filter,,
+37,0x2cfee0,5,0x1ca450,is_hovered,,,
+37,0x2cfee0,6,0x1ff070,slider_float,,,"bounds=3.4028235e38,-1.0"
+37,0x2cfee0,7,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+37,0x2cfee0,8,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+38,0x2d1630,0,0x2150e0,input_text,##sql_log_filter,,
+38,0x2d1630,1,0x1ca450,is_hovered,,,
+38,0x2d1630,2,0x1d7d20,tooltip,filter by query text. each row is a one-line preview; hover for full sql.,,
+38,0x2d1630,3,0x1ca450,is_hovered,,,
+38,0x2d1630,4,0x1ca450,is_hovered,,,
+38,0x2d1630,5,0x1ff070,slider_float,,,"bounds=3.4028235e38,-1.0"
+38,0x2d1630,6,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+38,0x2d1630,7,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+39,0x2d2730,0,0x2150e0,input_text,##cvar_log_filter,,
+39,0x2d2730,1,0x1ca450,is_hovered,,,
+39,0x2d2730,2,0x1d7d20,tooltip,filter by cvar or command. right-click list for lua call filter.,,
+39,0x2d2730,3,0x20f870,combo,filter,,
+39,0x2d2730,4,0x1ca450,is_hovered,,,
+39,0x2d2730,5,0x1ff070,slider_float,,,"bounds=3.4028235e38,-1.0"
+39,0x2d2730,6,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+39,0x2d2730,7,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+40,0x2d3c90,0,0x2150e0,input_text,##verbose_log_filter,,
+40,0x2d3c90,1,0x1ca450,is_hovered,,,
+40,0x2d3c90,2,0x1d7d20,tooltip,filter by source path or name.,,
+40,0x2d3c90,3,0x209160,button,,,
+40,0x2d3c90,4,0x1d6870,spacing,,,
+40,0x2d3c90,5,0x209160,button,clear all,,
+40,0x2d3c90,6,0x1ca450,is_hovered,,,
+40,0x2d3c90,7,0x1ff070,slider_float,,,"bounds=3.4028235e38,-1.0"
+40,0x2d3c90,8,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+40,0x2d3c90,9,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+41,0x2d5010,0,0x209160,button,copy,,
+41,0x2d5010,1,0x1d6870,spacing,,,
+41,0x2d5010,2,0x209160,button,,,
+41,0x2d5010,3,0x1ca450,is_hovered,,,
+41,0x2d5010,4,0x1d7d20,tooltip,notify when this incoming message is received.,,
+41,0x2d5010,5,0x1d6870,spacing,,,
+41,0x2d5010,6,0x209160,button,,,
+41,0x2d5010,7,0x209160,button,,,
+41,0x2d5010,8,0x1d6870,spacing,,,
+41,0x2d5010,9,0x209160,button,export incoming,,
+41,0x2d5010,10,0x1ca450,is_hovered,,,
+41,0x2d5010,11,0x1d7d20,tooltip,exports all logged incoming net messages to text files in the logger/incoming folder.,,
+41,0x2d5010,12,0x209160,button,,,
+41,0x2d5010,13,0x1d6870,spacing,,,
+41,0x2d5010,14,0x209160,button,export incoming,,
+41,0x2d5010,15,0x1ca450,is_hovered,,,
+41,0x2d5010,16,0x1d7d20,tooltip,exports all logged incoming net messages to text files in the logger/incoming folder.,,
+42,0x2d6540,0,0x2150e0,input_text,##forge_out,,
+42,0x2d6540,1,0x1ff070,slider_float,traceback,,"bounds=3.4028235e38,-1.0"
+42,0x2d6540,2,0x1ff2d0,slider_float,traceback,,"bounds=0.0,0"
+42,0x2d6540,3,0x209160,button,replay,,
+42,0x2d6540,4,0x1ca450,is_hovered,,,
+42,0x2d6540,5,0x1d7d20,tooltip,sends the selected net message.,,
+42,0x2d6540,6,0x1d6870,spacing,,,
+42,0x2d6540,7,0x209160,button,,,
+42,0x2d6540,8,0x1ca450,is_hovered,,,
+42,0x2d6540,9,0x1d7d20,tooltip,edit the net message before sending.,,
+42,0x2d6540,10,0x1d6870,spacing,,,
+42,0x2d6540,11,0x209160,button,copy,,
+42,0x2d6540,12,0x209160,button,send forged,,
+42,0x2d6540,13,0x1ca450,is_hovered,,,
+42,0x2d6540,14,0x1d7d20,tooltip,sends the forged net message.,,
+42,0x2d6540,15,0x1d6870,spacing,,,
+42,0x2d6540,16,0x209160,button,,,
+42,0x2d6540,17,0x1ca450,is_hovered,,,
+42,0x2d6540,18,0x1d7d20,tooltip,notify when this outgoing message is sent.,,
+42,0x2d6540,19,0x1d6870,spacing,,,
+42,0x2d6540,20,0x209160,button,,,
+42,0x2d6540,21,0x209160,button,,,
+42,0x2d6540,22,0x1d6870,spacing,,,
+42,0x2d6540,23,0x209160,button,export outgoing,,
+42,0x2d6540,24,0x1ca450,is_hovered,,,
+42,0x2d6540,25,0x1d7d20,tooltip,exports all logged outgoing net messages to text files in the logger/outgoing folder.,,
+42,0x2d6540,26,0x209160,button,,,
+42,0x2d6540,27,0x1d6870,spacing,,,
+42,0x2d6540,28,0x209160,button,export outgoing,,
+42,0x2d6540,29,0x1ca450,is_hovered,,,
+42,0x2d6540,30,0x1d7d20,tooltip,exports all logged outgoing net messages to text files in the logger/outgoing folder.,,
+43,0x2d8470,0,0x209160,button,copy,,
+43,0x2d8470,1,0x209160,button,,,
+43,0x2d8470,2,0x1d6870,spacing,,,
+43,0x2d8470,3,0x209160,button,export file,,
+43,0x2d8470,4,0x1ca450,is_hovered,,,
+43,0x2d8470,5,0x1d7d20,tooltip,exports all logged file data to text files in the logger/file folder.,,
+44,0x2d9a10,0,0x209160,button,copy,,
+44,0x2d9a10,1,0x209160,button,,,
+44,0x2d9a10,2,0x1d6870,spacing,,,
+44,0x2d9a10,3,0x209160,button,export http,,
+44,0x2d9a10,4,0x1ca450,is_hovered,,,
+44,0x2d9a10,5,0x1d7d20,tooltip,exports all logged http data to text files in the logger/http folder.,,
+45,0x2db1d0,0,0x209160,button,copy,,
+45,0x2db1d0,1,0x209160,button,,,
+45,0x2db1d0,2,0x1d6870,spacing,,,
+45,0x2db1d0,3,0x209160,button,export sql,,
+45,0x2db1d0,4,0x1ca450,is_hovered,,,
+45,0x2db1d0,5,0x1d7d20,tooltip,exports all logged sql data to a text file in the logger/sql folder.,,
+46,0x2dc3f0,0,0x209160,button,copy,,
+46,0x2dc3f0,1,0x209160,button,,,
+46,0x2dc3f0,2,0x1d6870,spacing,,,
+46,0x2dc3f0,3,0x209160,button,export cvar,,
+46,0x2dc3f0,4,0x1ca450,is_hovered,,,
+46,0x2dc3f0,5,0x1d7d20,tooltip,exports all logged cvars data to text files in the logger/cvar folder.,,
+47,0x2ddb80,0,0x1d3240,begin_disabled,,,
+47,0x2ddb80,1,0x209160,button,,,
+47,0x2ddb80,2,0x1d6870,spacing,,,
+47,0x2ddb80,3,0x209160,button,clear logs,,
+47,0x2ddb80,4,0x2150e0,input_text,##verbose_adv_filter,,buffer=128
+47,0x2ddb80,5,0x1ca450,is_hovered,,,
+47,0x2ddb80,6,0x1d7d20,tooltip,filter lines in this log.,,
+47,0x2ddb80,7,0x209160,button,copy,,
+47,0x2ddb80,8,0x1d6870,spacing,,,
+47,0x2ddb80,9,0x209160,button,export,,
+47,0x2ddb80,10,0x1ca450,is_hovered,,,
+47,0x2ddb80,11,0x1d7d20,tooltip,exports all verbose sources to text files in the logger/verbose folder.,,
+47,0x2ddb80,12,0x209160,button,export all,,
+47,0x2ddb80,13,0x1ca450,is_hovered,,,
+48,0x2def30,0,0x20a810,checkbox,display steam name,playerlist_show_steam_name,
+48,0x2def30,1,0x20a810,checkbox,highlight staff,playerlist_highlight_staff,
+48,0x2def30,2,0x1d6870,spacing,,,
+48,0x2def30,3,0x208800,header,secretservice user,,
+48,0x2def30,4,0x1d6870,spacing,,,
+48,0x2def30,5,0x2150e0,input_text,##playerlist_filter,playerlist_secretservice_color,
+48,0x2def30,6,0x1ff2d0,slider_float,user id,,"bounds=0.0,0"
+48,0x2def30,7,0x1ff2d0,slider_float,name,,"bounds=0.0,0"
+48,0x2def30,8,0x1ff070,slider_float,net,,"bounds=3.4028235e38,0.0"
+48,0x2def30,9,0x1ff070,slider_float,hp,,"bounds=3.4028235e38,0.0"
+48,0x2def30,10,0x1ff2d0,slider_float,net,,"bounds=0.0,0"
+48,0x2def30,11,0x1ff2d0,slider_float,hp,,"bounds=0.0,0"
+48,0x2def30,12,0x1ca450,is_hovered,,,
+48,0x2def30,13,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+48,0x2def30,14,0x1ff070,slider_float,,,"bounds=3.4028235e38,0.0"
+48,0x2def30,15,0x1ff070,slider_float,,,"bounds=3.4028235e38,0.0"
+48,0x2def30,16,0x1ff2d0,slider_float,,,"bounds=0.0,1"
+48,0x2def30,17,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+48,0x2def30,18,0x1ff2d0,slider_float,,,"bounds=0.0,0"
+49,0x2e1780,0,0x208800,header,steam name: %s,,
+49,0x2e1780,1,0x1d6870,spacing,,,
+49,0x2e1780,2,0x208800,header,RP name: %s,,
+49,0x2e1780,3,0x1d6870,spacing,,,
+49,0x2e1780,4,0x208800,header,user group: %s,,
+49,0x2e1780,5,0x1d6870,spacing,,,
+49,0x2e1780,6,0x208800,header,team: %s,,
+49,0x2e1780,7,0x1d6870,spacing,,,
+49,0x2e1780,8,0x208800,header,active this session: %s,,
+49,0x2e1780,9,0x1d6870,spacing,,,
+49,0x2e1780,10,0x208800,header,index: %i,,
+49,0x2e1780,11,0x1d6870,spacing,,,
+49,0x2e1780,12,0x208800,header,steamid64: %s,,
+49,0x2e1780,13,0x1d6870,spacing,,,
+49,0x2e1780,14,0x208800,header,cheat username: %s,,
+49,0x2e1780,15,0x1d6870,spacing,,,
+49,0x2e1780,16,0x2954d0,color,priority color,esp_player_priority_color,
+49,0x2e1780,17,0x2954d0,color,friend color,esp_player_friend_color,
+49,0x2e1780,18,0x209160,button,steal name,,
+49,0x2e1780,19,0x209160,button,open profile,,
+49,0x2e1780,20,0x209160,button,spectate,,
+49,0x2e1780,21,0x209160,button,,,
+50,0x2e2a90,0,0x2954d0,color,,none,
+50,0x2e2a90,1,0x209160,button,reset,,

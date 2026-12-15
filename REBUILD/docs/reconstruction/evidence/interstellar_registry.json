@@ -1,0 +1,824 @@
+{
+  "root_rva": "0x2516B0",
+  "modules": [
+    {
+      "order": 940,
+      "key": "unnamed_v6",
+      "container": "?",
+      "members": [
+        "connec",
+        "call",
+        "fire"
+      ]
+    },
+    {
+      "order": 979,
+      "key": "fs",
+      "container": "v774",
+      "members": [
+        "read",
+        "isfile",
+        "makefolder",
+        "delfolder",
+        "delfile",
+        "append",
+        "sanitize",
+        "extname",
+        "filename",
+        "dirname",
+        "join",
+        "forward",
+        "backward",
+        "write",
+        "isfolder",
+        "listfiles"
+      ],
+      "note": "members completed from the loader-registered builder 0x84660 (cf. kLuaModuleRegistrarSpecs fs); 0x2516B0 carries a 13-slot copy"
+    },
+    {
+      "order": 986,
+      "key": "aob",
+      "container": "v760",
+      "members": [
+        "ida",
+        "hex"
+      ]
+    },
+    {
+      "order": 1004,
+      "key": "read",
+      "container": "v761",
+      "members": [
+        "bool",
+        "char",
+        "uchar",
+        "short",
+        "ushort",
+        "int",
+        "uint",
+        "long",
+        "ulong",
+        "float",
+        "double",
+        "sequence",
+        "address"
+      ]
+    },
+    {
+      "order": 1022,
+      "key": "write",
+      "container": "v762",
+      "members": [
+        "bool",
+        "char",
+        "uchar",
+        "short",
+        "ushort",
+        "int",
+        "uint",
+        "long",
+        "ulong",
+        "float",
+        "double",
+        "sequence",
+        "address"
+      ]
+    },
+    {
+      "order": 1043,
+      "key": "memory",
+      "container": "v775",
+      "members": [
+        "address",
+        "modules",
+        "module",
+        "base",
+        "fetch",
+        "vtable",
+        "index",
+        "interface",
+        "aob",
+        "offset",
+        "relative",
+        "read",
+        "write"
+      ]
+    },
+    {
+      "order": 1053,
+      "key": "encode",
+      "container": "v754",
+      "members": [
+        "z",
+        "zstd",
+        "bz2",
+        "lzma",
+        "glzma"
+      ]
+    },
+    {
+      "order": 1063,
+      "key": "decode",
+      "container": "v755",
+      "members": [
+        "z",
+        "zstd",
+        "bz2",
+        "lzma",
+        "glzma"
+      ]
+    },
+    {
+      "order": 1073,
+      "key": "lxz",
+      "container": "v776",
+      "members": [
+        "encode",
+        "decode"
+      ]
+    },
+    {
+      "order": 1085,
+      "key": "method",
+      "container": "v581",
+      "members": [
+        "get",
+        "head",
+        "post",
+        "put",
+        "delete",
+        "option",
+        "patch"
+      ]
+    },
+    {
+      "order": 1106,
+      "key": "iot",
+      "container": "v777",
+      "members": [
+        "http",
+        "stream",
+        "socket",
+        "serve",
+        "method",
+        "opcode",
+        "get",
+        "head",
+        "post",
+        "put",
+        "delete",
+        "option",
+        "patch"
+      ]
+    },
+    {
+      "order": 1113,
+      "key": "stack",
+      "container": "v805",
+      "members": [
+        "clear",
+        "pop"
+      ]
+    },
+    {
+      "order": 1121,
+      "key": "point",
+      "container": "v806",
+      "members": [
+        "vector2",
+        "vector3",
+        "to2d"
+      ]
+    },
+    {
+      "order": 1131,
+      "key": "color",
+      "container": "v807",
+      "members": [
+        "rgb",
+        "rgba",
+        "hex",
+        "hsv",
+        "hsl"
+      ]
+    },
+    {
+      "order": 1138,
+      "key": "circle",
+      "container": "v808",
+      "members": [
+        "filled",
+        "hollow"
+      ]
+    },
+    {
+      "order": 1145,
+      "key": "tri",
+      "container": "v809",
+      "members": [
+        "filled",
+        "hollow"
+      ]
+    },
+    {
+      "order": 1155,
+      "key": "rect",
+      "container": "v810",
+      "members": [
+        "filled",
+        "hollow",
+        "gradient",
+        "rfilled",
+        "rhollow"
+      ]
+    },
+    {
+      "order": 1162,
+      "key": "qrot",
+      "container": "v811",
+      "members": [
+        "filled",
+        "hollow"
+      ]
+    },
+    {
+      "order": 1169,
+      "key": "quad",
+      "container": "v812",
+      "members": [
+        "filled",
+        "hollow"
+      ]
+    },
+    {
+      "order": 1182,
+      "key": "text",
+      "container": "v813",
+      "members": [
+        "left",
+        "center",
+        "right",
+        "bake",
+        "unbake",
+        "isbaked",
+        "font",
+        "get_size"
+      ]
+    },
+    {
+      "order": 1190,
+      "key": "image",
+      "container": "v814",
+      "members": [
+        "bake",
+        "normal",
+        "round"
+      ]
+    },
+    {
+      "order": 1197,
+      "key": "poly",
+      "container": "v815",
+      "members": [
+        "filled",
+        "hollow"
+      ]
+    },
+    {
+      "order": 1223,
+      "key": "paint",
+      "container": "v778",
+      "members": [
+        "stack",
+        "point",
+        "color",
+        "line",
+        "circle",
+        "tri",
+        "rect",
+        "qrot",
+        "quad",
+        "text",
+        "image",
+        "poly",
+        "add",
+        "connect",
+        "connection",
+        "disconnect",
+        "get",
+        "remove"
+      ]
+    },
+    {
+      "order": 1230,
+      "key": "hex",
+      "container": "v791",
+      "members": [
+        "encode",
+        "decode"
+      ]
+    },
+    {
+      "order": 1239,
+      "key": "base64",
+      "container": "v792",
+      "members": [
+        "encode",
+        "decode",
+        "xencode",
+        "xdecode"
+      ]
+    },
+    {
+      "order": 1247,
+      "key": "signature",
+      "container": "v793",
+      "members": [
+        "key",
+        "encode",
+        "decode"
+      ]
+    },
+    {
+      "order": 1254,
+      "key": "hash",
+      "container": "v794",
+      "members": [
+        "enc256",
+        "enc512"
+      ]
+    },
+    {
+      "order": 1265,
+      "key": "hmac",
+      "container": "v795",
+      "members": [
+        "key256",
+        "enc256",
+        "key512",
+        "enc512",
+        "key512256",
+        "enc512256"
+      ]
+    },
+    {
+      "order": 1276,
+      "key": "chachapoly",
+      "container": "v756",
+      "members": [
+        "nonce",
+        "key",
+        "encode",
+        "decode",
+        "encrypt",
+        "decrypt"
+      ]
+    },
+    {
+      "order": 1287,
+      "key": "gcm",
+      "container": "v757",
+      "members": [
+        "nonce",
+        "key",
+        "encode",
+        "decode",
+        "encrypt",
+        "decrypt"
+      ]
+    },
+    {
+      "order": 1298,
+      "key": "aegis",
+      "container": "v758",
+      "members": [
+        "nonce",
+        "key",
+        "encode",
+        "decode",
+        "encrypt",
+        "decrypt"
+      ]
+    },
+    {
+      "order": 1309,
+      "key": "aead",
+      "container": "v796",
+      "members": [
+        "chachapoly",
+        "gcm",
+        "aegis"
+      ]
+    },
+    {
+      "order": 1325,
+      "key": "unnamed_v76",
+      "container": "?",
+      "members": [
+        "version",
+        "random",
+        "hex",
+        "base64",
+        "signature",
+        "hash",
+        "hmac",
+        "aead"
+      ]
+    },
+    {
+      "order": 1348,
+      "key": "net",
+      "container": "v801",
+      "members": [
+        "GetList",
+        "IDToString",
+        "StringToID",
+        "Start",
+        "SendToServer",
+        "WriteBit",
+        "WriteUInt",
+        "WriteInt",
+        "WriteFloat",
+        "WriteDouble",
+        "WriteVector",
+        "WriteAngle",
+        "WriteString",
+        "WriteData"
+      ]
+    },
+    {
+      "order": 1361,
+      "key": "unnamed_v80",
+      "container": "?",
+      "members": [
+        "GetList",
+        "GetBool",
+        "GetInt",
+        "GetFloat",
+        "GetString",
+        "GetVector",
+        "GetAngle",
+        "GetEntity"
+      ]
+    },
+    {
+      "order": 1373,
+      "key": "nvar",
+      "container": "v803",
+      "members": [
+        "GetBool",
+        "GetInt",
+        "GetFloat",
+        "GetString",
+        "GetVector",
+        "GetAngle",
+        "GetEntity"
+      ]
+    },
+    {
+      "order": 1392,
+      "key": "linker",
+      "container": "v780",
+      "members": [
+        "meta",
+        "global",
+        "isolate",
+        "getpool",
+        "hook",
+        "listener",
+        "blocker",
+        "override",
+        "net",
+        "nvar"
+      ]
+    },
+    {
+      "order": 1467,
+      "key": "ui",
+      "container": "v781",
+      "members": [
+        "create_checkbox",
+        "create_button",
+        "create_hotkey",
+        "create_colorpicker",
+        "create_inputbox",
+        "create_slider",
+        "create_dropdown",
+        "create_groupbox",
+        "create_playerlist_text",
+        "create_playerlist_button",
+        "clear_elements",
+        "update",
+        "remove",
+        "update_groupbox",
+        "remove_groupbox",
+        "menu_open",
+        "console_open",
+        "notify",
+        "is_keybind_active",
+        "window_register",
+        "window_bind_draw",
+        "window_remove",
+        "window_exists",
+        "window_set_visible",
+        "window_set_open",
+        "window_get_open",
+        "window_set_options",
+        "window_set_style",
+        "window_clear_style",
+        "window_set_color",
+        "window_clear_colors",
+        "window_clear_all",
+        "text",
+        "text_colored",
+        "button",
+        "checkbox",
+        "toggle",
+        "hotkey",
+        "hotkey_inline",
+        "slider_float",
+        "slider_int",
+        "input_text",
+        "combo",
+        "combo_simple",
+        "tabs",
+        "color_edit4",
+        "color_picker",
+        "color_picker_inline",
+        "tooltip",
+        "help_marker_inline",
+        "separator",
+        "spacing",
+        "same_line",
+        "begin_group",
+        "end_group",
+        "begin_child",
+        "end_child",
+        "push_color",
+        "pop_color",
+        "push_style_var",
+        "pop_style_var",
+        "draw_line",
+        "draw_rect",
+        "draw_rect_filled",
+        "draw_circle",
+        "draw_circle_filled",
+        "draw_text",
+        "get_cursor_pos",
+        "set_cursor_pos",
+        "get_window_size"
+      ]
+    },
+    {
+      "order": 1479,
+      "key": "config",
+      "container": "v782",
+      "members": [
+        "get",
+        "set",
+        "load",
+        "save",
+        "list",
+        "directory",
+        "type"
+      ]
+    },
+    {
+      "order": 1492,
+      "key": "playerlist",
+      "container": "v783",
+      "members": [
+        "add_friend",
+        "remove_friend",
+        "is_friend",
+        "add_priority",
+        "remove_priority",
+        "is_priority",
+        "get_secret_username",
+        "is_secret_user"
+      ]
+    },
+    {
+      "order": 1505,
+      "key": "steam",
+      "container": "v784",
+      "members": [
+        "invite_friend",
+        "set_presence",
+        "award_achievement",
+        "set_name",
+        "get_name",
+        "get_id64",
+        "get_id3",
+        "get_id"
+      ]
+    },
+    {
+      "order": 1522,
+      "key": "net",
+      "container": "v785",
+      "members": [
+        "choked",
+        "bsendpacket",
+        "setcvar",
+        "stringcmd",
+        "disconnect",
+        "block",
+        "unblock",
+        "get_latency",
+        "server_time",
+        "packet",
+        "header_bits",
+        "msg"
+      ]
+    },
+    {
+      "order": 1565,
+      "key": "automation",
+      "container": "v786",
+      "members": [
+        "get_waypoints",
+        "get_nodes",
+        "get_current_step_index",
+        "signal",
+        "jump_to_step",
+        "get_crosshair_trace_end",
+        "get_current_position",
+        "get_current_view_angles",
+        "get_routine",
+        "set_routine",
+        "add_event",
+        "clear_routine",
+        "start_routine",
+        "stop_routine",
+        "is_routine_running",
+        "start_pathfinder",
+        "stop_pathfinder",
+        "is_pathfinder_active",
+        "save_routine",
+        "load_routine",
+        "run_routine",
+        "list_routines",
+        "export_routine",
+        "import_routine",
+        "get_link_to_next",
+        "set_link_to_next",
+        "list_lua_files",
+        "insert_event",
+        "remove_event",
+        "event_type",
+        "buttons",
+        "listener",
+        "STUCK_COLLISION_BLOCKED",
+        "STUCK_NO_PROGRESS"
+      ]
+    },
+    {
+      "order": 1582,
+      "key": "ec",
+      "container": "v787",
+      "members": [
+        "open",
+        "close",
+        "active",
+        "title",
+        "message",
+        "add",
+        "remove",
+        "listener"
+      ]
+    },
+    {
+      "order": 1592,
+      "key": "console",
+      "container": "v788",
+      "members": [
+        "log",
+        "add_command",
+        "execute_command",
+        "get_command_list",
+        "remove_command"
+      ]
+    },
+    {
+      "order": 1616,
+      "key": "misc",
+      "container": "v789",
+      "members": [
+        "get_username",
+        "in_screenshot",
+        "get_freecam_angles",
+        "get_freecam_pos",
+        "get_spectating",
+        "start_spectating",
+        "sendmouse",
+        "sendkey",
+        "get_aimbot_target",
+        "setcvar",
+        "get_address",
+        "is_connected",
+        "command",
+        "set_commandnumber",
+        "add_to_entity_list",
+        "get_entity_list",
+        "desync_time",
+        "get_random_source",
+        "current_charge"
+      ]
+    },
+    {
+      "order": 1630,
+      "key": "hook",
+      "container": "v583",
+      "members": [
+        "sync",
+        "async",
+        "restore",
+        "original",
+        "is",
+        "inside",
+        "active",
+        "enable",
+        "disable"
+      ]
+    },
+    {
+      "order": 1675,
+      "key": "debug",
+      "container": "v790",
+      "members": [
+        "getregistry",
+        "registry",
+        "global",
+        "env",
+        "dump",
+        "newcclosure",
+        "hook",
+        "clone",
+        "replace",
+        "topointer",
+        "frompointer",
+        "getconstant",
+        "getconstants",
+        "setconstant",
+        "toproto",
+        "fromproto",
+        "getprotos",
+        "tosignature",
+        "fromsignature",
+        "tscan",
+        "tresolve",
+        "iscfunction",
+        "islfunction",
+        "setbuiltin",
+        "getbuiltin",
+        "getlocal",
+        "setlocal",
+        "getupvalue",
+        "setupvalue",
+        "getupvalues",
+        "getstack",
+        "setstack",
+        "getcallstack",
+        "validlevel",
+        "typestack",
+        "getgc",
+        "getbase"
+      ]
+    },
+    {
+      "order": 1710,
+      "key": "unnamed_v113",
+      "container": "?",
+      "members": [
+        "reflection",
+        "signal",
+        "listener",
+        "base",
+        "coroutine",
+        "string",
+        "debug",
+        "table",
+        "math",
+        "bit",
+        "os",
+        "fs",
+        "memory",
+        "lxz",
+        "iot",
+        "paint",
+        "sodium",
+        "linker",
+        "ui",
+        "config",
+        "playerlist",
+        "steam",
+        "net",
+        "automation",
+        "ec",
+        "console",
+        "misc"
+      ]
+    }
+  ]
+}

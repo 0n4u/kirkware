@@ -1,0 +1,131 @@
+# Kirkware Payload Decompilation Instructions
+
+## What this package is
+Static Ghidra C-like pseudocode for 17,195 entries in the fixed-base PE
+bootstrap-b1-oracle.dll; NOT the original editable cheat source or a full
+working source rebuild. A targeted retry recovered one further function,
+0x30E9B5, in ghidra-decompilation/retry/. Copied-project alternative Ghidra
+settings then emitted pseudocode for 0x12EC00 and 0x232C60 (see
+alternative/EVIDENCE.md). The original batch ledger remains unaltered
+(17,195 OK / 3 failed), as does the original targeted retry ledger.
+
+## Provenance and addressing
+The oracle has SHA-256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e;
+active-image-b1.bin has SHA-256 22679533585d62dc8bad322938823d6e89a7b4a92def46aa0ebb9f00f48e56ac.
+The PE's .text and .vmp sections match the active image byte-for-byte at
+identical RVAs, so Ghidra code RVAs translate to active-image offsets. The
+oracle's extra .boot entry (0x1162000) is not in active-image-b1.bin.
+Headers, mutable .data, BSS zero-fill, and .reloc differ: do not reuse oracle
+initialized values or infer runtime state from raw dumps. Ghidra image base is
+0x1E5DCC00000; active code offset is the same as its RVA.
+
+## Tools actually used
+- Ghidra 12.1.3 headless at C:/tools/ghidra_12.1.3_PUBLIC/ghidra_12.1.3_PUBLIC
+- Python 3.14; pefile and Capstone for independent byte/disassembly checks
+- r2pipe and lief installed; radare2 executable is NOT available in PATH
+- Existing project: %USERPROFILE%/Desktop/Secret Service FRESH/analysis/ghidra-project/FreshKirkware.gpr
+No game injection is part of this decompilation package. The sibling
+`decompile.7z` predates these corrections and
+retry artifacts; use the live `decompile/` folder as the current package.
+
+## Package Structure
+- ghidra-decompilation/ - Batch (17,195 files), retry/, alternative/
+  - functions/ - 17,195 batch .c files, one per successful entry
+  - functions.csv / summary.txt - original unmodified batch results
+  - retry/ - one newly recovered .c and retry-results.csv; failures retained
+  - alternative/ - two copied-project rule-workaround exports, evidence and
+    reproducible scripts; original project and payload remain untouched
+- priority-assembly/ - 26 priority function disassemblies with labels
+- priority-data/ - Priority RVAs, call graph, function index, recovery report
+  - PRIORITY_INDEX.md - Index of all 28 priority functions
+  - priority-rvas.json - Priority function metadata
+  - priority-callgraph.csv - Call graph (565 edges)
+  - functions-index.csv - Full function index
+  - RECOVERY_REPORT.md - Recovery analysis
+- seed-pseudocode/ - 7 decompiled config functions
+- recovered-cpp/ - 27 feature-grouped raw Ghidra copies, bounded config
+  models/default tables, two isolated Base64 digit leaves under
+  utility-recovery/, a bounded mode-zero bunnyhop decision under
+  gameplay-recovery/, and an oracle-compared bounded decoder model under
+  decoder-recovery/. These are NOT complete feature implementations.
+  - aimbot/ - Aimbot functions (raw Ghidra + priority labels)
+  - esp/ - ESP functions (raw Ghidra + priority labels)
+  - chams/ - Chams functions (raw Ghidra + priority labels)
+  - antiaim/ - Anti-aim functions (raw Ghidra + priority labels)
+  - gameplay/ - Gameplay functions (raw Ghidra + priority labels)
+  - menu/ - Menu functions (raw Ghidra + priority labels)
+  - render/ - Render functions (raw Ghidra + priority labels)
+- recovered-source/ - Partially recovered C++ from previous attempt (incomplete)
+- docs/ - Architecture documentation
+- ghidra-export/ - Ghidra export data
+- ghidra-scripts/ - Ghidra analysis scripts
+- payload/ - The payload binary and related files
+  - active-image-b1.bin - 18,227,200 byte cheat payload
+  - bootstrap-b1.dll - Bootstrap DLL
+  - bootstrap-b2.dll - Bootstrap DLL
+  - reconstructed-bss.bin - Reconstructed BSS data
+  - reconstructed-bss.mask.bin - BSS mask
+  - mbcinfo-template.bin - MBC info template
+  - garrys-mod.png - Icon
+  - kirkware-icon.ico - Icon
+- README.md - Package overview
+
+## Priority Functions (28 labeled)
+See priority-data/PRIORITY_INDEX.md for the full list with RVAs, labels, and Ghidra file names.
+
+## Method for continued source recovery
+1. Record the target function RVA, binary-byte identity, callers, callees,
+   data references, side effects, and actual caller type usage first.
+2. Treat raw pseudocode as a hypothesis; inspect the assembly and error log.
+3. Recover individual contracts, including container ownership and mutation.
+4. Write focused tests and compare a reconstructed behavior with safe oracle
+   observations; compiling alone is not equivalence.
+5. Do not confuse Ghidra function count with reconstructed gameplay features.
+   No complete game payload exists as buildable C++ in this directory.
+
+## Important config correction
+F120 -> FC90 (float-like 32-bit slot), F280 -> 10150 (integer-like 32-bit
+slot), F340 -> 10600 (one-byte boolean-like slot). Each helper does lookup
+OR insertion and can mutate/move the key; all return the ADDRESS node+0x30.
+CA20/10CE0 are string constructor/destructor routines, not config-object
+construction. Separate map roots and exact C++ types need further evidence.
+
+## Former decompiler errors and recovery
+Targeted 300-second attempts remain in retry/retry-results.csv:
+0x12EC00: Free varnode has multiple descendants.
+0x232C60: Forced merge caused intersection.
+0x30E9B5: recovered by targeted retry (see retry/0030E9B5_*.c).
+Copied-project Ghidra 12.1.3 runs recovered the other two as pseudocode by
+disabling only earlyremoval and storevarnode, respectively. See
+alternative/recovered/ and alternative/EVIDENCE.md. These are NOT compilable
+original source; batch/retry ledgers remain unchanged. The retry script is
+ghidra-scripts/RetryFailedDecomp.java.
+
+## Verification command
+
+Run `python decompile/tests/run_offline.py`.
+It runs pytest over the Python evidence and gate fixtures (failing on zero
+collected tests), checks nine generated evidence/header drift gates, then
+compiles and runs twelve source-built C++ tests in Hermes scratch: five semantic
+config models/tables, two Base64 digit leaves, one bounded mode-zero bunnyhop
+decision and four decoder vectors (including frozen oracle-derived cases). The
+digit leaves and bunnyhop test also have frozen oracle fixtures. Run the
+separate full decoder oracle gate with
+`python decompile/tests/decoder-recovery/oracle-independent/verify_oracle.py --require-parity`:
+it currently compares all observed fields on 1,780 returning vectors with zero
+mismatches, while 15 invalid modes stop at fatal-path entry. Neither gate
+establishes target or GUI parity.
+
+## Ghidra Project
+- Project: FreshKirkware (external reference project, not copied source)
+- Program: bootstrap-b1-oracle.dll
+- Image base: 0x1E5DCC00000
+- Batch: 17,198 catalogued; 17,195 .c exported; 3 failed
+- Retry: 1 more separate .c recovered; copied-project alternative: 2 more
+  pseudocode outputs; original batch/retry ledgers retain failures
+
+## Notes
+- active-image-b1.bin covers RVA [0,0x1162000); .boot is outside that range
+- Payload code RVAs have matching bytes; data and on-disk PE metadata differ
+- The three config helpers operate on distinct map specializations; +0x30
+  is an address offset, not a universal one-byte config value

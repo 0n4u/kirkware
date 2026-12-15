@@ -1,0 +1,30 @@
+Building SSORIG
+===============
+
+Requirements
+- 64-bit Windows PowerShell 5.1
+- x86_64 UCRT LLVM-MinGW
+
+The packaged build uses llvm-mingw-20260407 UCRT with Clang 22.1.3.
+
+Extract the complete folder to a short path, then run this from that folder:
+
+  powershell -NoProfile -ExecutionPolicy Bypass -File .\BUILD.ps1 -Toolchain "C:\path\to\llvm-mingw"
+
+The finished executable is written to:
+
+  SecretServiceOriginalOffline.exe
+
+The toolchain path can be the LLVM-MinGW root, bin folder or clang++.exe.
+Regular LLVM and Visual Studio are not compatible with this build. A successful
+build ends with "Build succeeded", a build ID and a SHA-256 hash. If compilation
+fails, the existing executable was not updated.
+
+Run SecretServiceOriginalOffline.exe as administrator and accept the Windows UAC
+prompt. Either open Garry's Mod at its main menu first, or tick "run garry's mod"
+in the loader before pressing Load. Injection failures are also written to
+%TEMP%\SSORIG-injection-errors.log with the target PID and exact failing stage.
+
+Before compiling, the build verifies both preserved bootstrap DLLs by exact size
+and SHA-256. A missing, quarantined or changed input produces an error containing
+its full path and expected identity. The script does not change security settings.

@@ -1,0 +1,71 @@
+// RVA 0x2C4810  EA 0x1E5DCEC4810  size 529
+// name sub_1E5DCEC4810
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+__int64 __fastcall sub_1E5DCEC4810(__int64 a1)
+{
+  __int64 v1; // rax
+  void *v2; // rcx
+  __int64 v3; // rax
+  __int64 result; // rax
+  void *v5; // rcx
+  int v6; // [rsp+30h] [rbp-40h]
+  __int64 v7; // [rsp+30h] [rbp-40h]
+  _BYTE v8[16]; // [rsp+40h] [rbp-30h] BYREF
+  __int128 v9; // [rsp+50h] [rbp-20h] BYREF
+  __m128i si128; // [rsp+60h] [rbp-10h]
+  __int64 v11; // [rsp+80h] [rbp+10h] BYREF
+  __int64 v12; // [rsp+88h] [rbp+18h] BYREF
+
+  v11 = a1;
+  v9 = 0;
+  *(_QWORD *)&v9 = sub_1E5DCC108E0(0x20u);
+  si128 = _mm_load_si128((const __m128i *)&xmmword_1E5DD2839D0);
+  strcpy((char *)v9, "misc_thirdperson_dis");
+  LODWORD(v11) = 1092616192;
+  LODWORD(v12) = 1065353216;
+  v1 = sub_1E5DCC0FC90((__int64)&qword_1E5DD76CAF0, (__int64)v8, &v9);
+  v6 = 16;
+  sub_1E5DCE11570("distance", 8, (_BYTE *)(*(_QWORD *)v1 + 48LL), &v12, &v11, "%.f%", v6);
+  if ( si128.m128i_i64[1] > 0xFuLL )
+  {
+    v2 = (void *)v9;
+    if ( (unsigned __int64)(si128.m128i_i64[1] + 1) >= 0x1000 )
+    {
+      v2 = *(void **)(v9 - 8);
+      if ( (unsigned __int64)(v9 - (_QWORD)v2 - 8) > 0x1F )
+      {
+        sub_1E5DD0C2024(0, 0, 0, 0, 0);
+        JUMPOUT(0x1E5DCEC4A20LL);
+      }
+    }
+    sub_1E5DD09C290(v2);
+  }
+  v9 = 0;
+  si128 = 0;
+  *(_QWORD *)&v9 = sub_1E5DCC108E0(0x20u);
+  si128 = _mm_load_si128((const __m128i *)&xmmword_1E5DD283A00);
+  strcpy((char *)v9, "misc_thirdperson_height");
+  LODWORD(v11) = 1092616192;
+  LODWORD(v12) = 0;
+  v3 = sub_1E5DCC0FC90((__int64)&qword_1E5DD76CAF0, (__int64)v8, &v9);
+  LODWORD(v7) = 16;
+  result = sub_1E5DCE11570("height", 8, (_BYTE *)(*(_QWORD *)v3 + 48LL), &v12, &v11, "%.f%", v7);
+  if ( si128.m128i_i64[1] > 0xFuLL )
+  {
+    v5 = (void *)v9;
+    if ( (unsigned __int64)(si128.m128i_i64[1] + 1) >= 0x1000 )
+    {
+      v5 = *(void **)(v9 - 8);
+      if ( (unsigned __int64)(v9 - (_QWORD)v5 - 8) > 0x1F )
+      {
+        sub_1E5DD0C2024(0, 0, 0, 0, 0);
+        __debugbreak();
+      }
+    }
+    return sub_1E5DD09C290(v5);
+  }
+  return result;
+}
+

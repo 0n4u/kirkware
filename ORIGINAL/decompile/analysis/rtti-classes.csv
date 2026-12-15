@@ -1,0 +1,375 @@
+class,vtable_rva,slots,text_slots
+"std::exception",0x590d98,2,2
+"std::bad_alloc",0x590db0,2,2
+"std::bad_array_new_length",0x590dc8,2,2
+"std::bad_variant_access",0x590de8,2,2
+"std::logic_error",0x590e00,2,2
+"std::invalid_argument",0x590e18,2,2
+"std::runtime_error",0x590e30,2,2
+"std::_System_error",0x590e48,2,2
+"std::system_error",0x590e60,2,2
+"std::bad_weak_ptr",0x590f20,2,2
+"std::ios_base::failure",0x590f38,2,2
+"std::future_error",0x590f50,2,2
+"cpr::StringHolder<class cpr::Url>",0x590fa0,1,1
+"cpr::Url",0x590fb0,1,1
+"cpr::StringHolder<class cpr::Body>",0x590fc0,1,1
+"cpr::Body",0x590fd0,1,1
+"cpr::EncodedAuthentication",0x590fe0,1,1
+"std::_Ref_count<struct cpr::CurlHolder>",0x591080,4,4
+"std::bad_cast",0x591130,2,2
+"std::_Facet_base",0x591148,3,3
+"std::ctype<char>",0x591168,11,11
+"std::ios_base",0x5911c8,1,1
+"std::basic_ios<char,struct std::char_traits<char>>",0x5911d8,1,1
+"std::basic_istream<char,struct std::char_traits<char>>",0x5911e8,1,1
+"std::basic_ostream<char,struct std::char_traits<char>>",0x5911f8,1,1
+"std::basic_iostream<char,struct std::char_traits<char>>",0x591208,1,1
+"std::basic_streambuf<char,struct std::char_traits<char>>",0x591218,15,15
+"std::basic_stringbuf<char,struct std::char_traits<char>,class std::allocator<char>>",0x591298,15,15
+"std::basic_stringstream<char,struct std::char_traits<char>,class std::allocator<char>>",0x591318,1,1
+"std::time_put<char,class std::ostreambuf_iterator<char,struct std::char_traits<char>>>",0x591330,4,4
+"std::basic_istringstream<char,struct std::char_traits<char>,class std::allocator<char>>",0x591580,1,1
+"fmt::v11::format_error",0x591608,2,2
+"fmt::v11::format_facet<class std::locale>",0x591928,4,4
+"std::numpunct<char>",0x5923d8,8,8
+"type_info",0x5d1e48,3,3
+"std::bad_function_call",0x5d1e88,2,2
+"std::length_error",0x5d1eb8,2,2
+"std::out_of_range",0x5d1ed0,2,2
+"std::regex_error",0x5d1ee8,2,2
+"std::locale::_Locimp",0x5d4b08,3,3
+"std::basic_filebuf<char,struct std::char_traits<char>>",0x5f2de8,15,15
+"std::codecvt<char,char,struct _Mbstatet>",0x5f2e68,10,10
+"std::bad_exception",0x5f2ec0,2,2
+"`anonymous namespace'::_ExceptionPtr_normal",0x5f2ee8,4,4
+"std::num_get<char,class std::istreambuf_iterator<char,struct std::char_traits<char>>>",0x5f2f60,14,14
+"std::num_put<char,class std::ostreambuf_iterator<char,struct std::char_traits<char>>>",0x5f2fd8,11,11
+"std::collate<char>",0x5f30a0,6,6
+"std::ctype<unsigned char>",0x5f3300,15,15
+"std::_Func_impl_no_alloc<class _lambda_102bbc888cbe18f8e486c5e91e99acbd_,void,unsigned short,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char>> const &,unsigned __int64,bool>",0x5f3548,6,6
+"std::_Func_impl_no_alloc<class _lambda_722783ea7f216f228e21a8069e25b420_,void,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char>> const &,unsigned __int64,bool,enum ix::WebSocketTransport::MessageKind>",0x5f3580,6,6
+"ix::Socket",0x5f3940,6,6
+"ix::SelectInterrupt",0x5f3d08,7,7
+"std::_Ref_count_obj2<class ix::DNSLookup>",0x5f3d80,4,4
+"std::_Func_impl_no_alloc<class _lambda_41415cce62b242eabed3572697724b2a_,bool,>",0x5f3db0,6,6
+"ix::SocketMbedTLS",0x5f3e30,6,6
+"ix::SelectInterruptEvent",0x5f4000,7,7
+"std::_Ref_count_resource<struct addrinfo *,void (*)(struct addrinfo *)>",0x5f4068,4,4
+"std::basic_ifstream<char,struct std::char_traits<char>>",0x5f4098,1,1
+"boost::exception",0x600578,1,1
+"boost::exception_detail::clone_base",0x600588,3,3
+"boost::detail::sp_counted_base",0x6005a8,6,6
+"boost::exception_detail::bad_alloc_",0x600618,1,1
+"??_7bad_alloc_@exception_detail@boost@@6B@_0",0x600628,2,2
+"boost::exception_detail::bad_exception_",0x600640,1,1
+"??_7bad_exception_@exception_detail@boost@@6B@_0",0x600650,2,2
+"boost::exception_detail::clone_impl<struct boost::exception_detail::bad_alloc_>",0x600668,1,1
+"??_7?$clone_impl@Ubad_alloc_@exception_detail@boost@@@exception_detail@boost@@6B@_0",0x600678,2,2
+"??_7?$clone_impl@Ubad_alloc_@exception_detail@boost@@@exception_detail@boost@@6B@_1",0x600690,3,3
+"boost::exception_detail::clone_impl<struct boost::exception_detail::bad_exception_>",0x6007b8,1,1
+"??_7?$clone_impl@Ubad_exception_@exception_detail@boost@@@exception_detail@boost@@6B@_0",0x6007c8,2,2
+"??_7?$clone_impl@Ubad_exception_@exception_detail@boost@@@exception_detail@boost@@6B@_1",0x6007e0,3,3
+"boost::detail::sp_counted_impl_p<class boost::exception_detail::clone_impl<struct boost::exception_detail::bad_alloc_>>",0x600898,6,6
+"boost::detail::sp_counted_impl_p<class boost::exception_detail::clone_impl<struct boost::exception_detail::bad_exception_>>",0x6008d0,6,6
+"CTraceFilter",0x643970,3,3
+"NetMessageWriteable",0x643b50,12,12
+"INetMessage",0x643bb8,12,12
+"std::format_error",0x644b08,2,2
+"std::_Fmt_iterator_buffer<class std::back_insert_iterator<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char>>>,char,struct std::_Fmt_buffer_traits>",0x644c60,1,1
+"cheat_detector",0x6479d8,7,7
+"BaseFeature",0x647a18,7,7
+"EntityManager",0x65f7d0,7,7
+"std::basic_ostringstream<char,struct std::char_traits<char>,class std::allocator<char>>",0x65f810,1,1
+"ESP",0x65f828,7,7
+"nlohmann::json_abi_v3_11_2::detail::invalid_iterator",0x6612d0,2,2
+"nlohmann::json_abi_v3_11_2::detail::other_error",0x6612e8,2,2
+"nlohmann::json_abi_v3_11_2::detail::type_error",0x661300,2,2
+"nlohmann::json_abi_v3_11_2::detail::parse_error",0x661318,2,2
+"nlohmann::json_abi_v3_11_2::detail::out_of_range",0x661330,2,2
+"nlohmann::json_abi_v3_11_2::detail::exception",0x661348,2,2
+"bxz::detail::bz_stream_wrapper",0x662788,13,13
+"bxz::ostream",0x6627f8,1,1
+"bxz::detail::z_stream_wrapper",0x662808,13,13
+"LZMA::Bootil::Buffer",0x662880,3,3
+"bxz::lzmaException",0x6628a0,2,2
+"LZMA::Bootil::AutoBuffer",0x6628b8,3,3
+"bxz::ostreambuf",0x6628d8,15,15
+"bxz::istream",0x662958,1,1
+"bxz::detail::lzma_stream_wrapper",0x662968,13,13
+"bxz::istreambuf",0x6629e0,15,15
+"bxz::zException",0x662a60,2,2
+"bxz::bzException",0x662a78,2,2
+"std::_Node_assert",0x663598,1,1
+"std::_Node_rep",0x6635a8,1,1
+"std::filesystem::filesystem_error",0x6635b8,2,2
+"std::_Node_endif",0x663758,1,1
+"std::_Node_back",0x663768,1,1
+"std::_Node_class<char,class std::regex_traits<char>>",0x663778,1,1
+"std::basic_ofstream<char,struct std::char_traits<char>>",0x663788,1,1
+"std::_Node_if",0x6637a8,1,1
+"std::_Node_end_group",0x6638d8,1,1
+"std::_Root_node",0x6638e8,1,1
+"std::_Node_capture",0x663900,1,1
+"std::_Node_base",0x663910,1,1
+"std::_Node_str<char>",0x663920,1,1
+"std::_Ref_count_obj2<struct std::filesystem::_Dir_enum_impl>",0x663930,4,4
+"std::_Node_end_rep",0x663958,1,1
+"std::_Func_impl_no_alloc<class `int Interstellar::UI::create_playerlist_button(struct Interstellar::Engine::lua_State *)'::`2'::_lambda_1_,void,>",0x663968,6,6
+"std::_Func_impl_no_alloc<class `int Interstellar::UI::create_button(struct Interstellar::Engine::lua_State *)'::`2'::_lambda_1_,void,>",0x6639a0,6,6
+"std::_Func_impl_no_alloc<class `int Interstellar::Console::add_command(struct Interstellar::Engine::lua_State *)'::`2'::_lambda_1_,void,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char>> const &>",0x6639d8,6,6
+"asio::detail::win_thread::func<struct asio::detail::win_iocp_io_context::timer_thread_function>",0x666b10,2,2
+"std::_Func_impl_no_alloc<class `void Interstellar::IOT::stream_worker(void)'::`4'::_lambda_2_,bool,class std::basic_string_view<char,struct std::char_traits<char>> const &,__int64>",0x666b28,6,6
+"std::_Ref_count_obj2<class restinio::websocket::basic::ws_t>",0x666c78,4,4
+"restinio::http_header_common_t",0x666ca0,1,1
+"std::_Ref_count_obj2<class restinio::impl::sendfile_operation_runner_t<class asio::basic_stream_socket<class asio::ip::tcp,class asio::any_io_executor>>>",0x666cb0,4,4
+"std::_Ref_count_obj2<class restinio::websocket::basic::message_t>",0x666cd8,4,4
+"restinio::http_response_header_t",0x666d00,1,1
+"??_7?$connection_t@U?$traits_t@Vasio_timer_manager_t@restinio@@Vnull_logger_t@2@Uautodetect_request_handler_type@details@2@V?$strand@Vany_io_executor@asio@@@asio@@V?$basic_stream_socket@Vtcp@ip@asio@@Vany_io_executor@3@@7@@restinio@@@impl@restinio@@6B@_0",0x666d10,1,1
+"asio::detail::deadline_timer_service<struct asio::detail::chrono_time_traits<struct std::chrono::steady_clock,struct asio::wait_traits<struct std::chrono::steady_clock>>>",0x666d20,3,3
+"restinio::websocket::basic::impl::ws_connection_t<struct restinio::traits_t<class restinio::asio_timer_manager_t,class restinio::null_logger_t,struct restinio::details::autodetect_request_handler_type,class asio::strand<class asio::any_io_executor>,class asio::basic_stream_socket<class asio::ip::tcp,class asio::any_io_executor>>,class `int Interstellar::IOT::serve_upgrade(struct Interstellar::Engine::lua_State *)'::`7'::_lambda_1_>",0x666fa8,6,6
+"asio::execution_context::service",0x666fe0,3,3
+"std::_Func_impl_no_alloc<class `public: `public: Interstellar::IOT::CSocket::CSocket(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char>> const &)'::`2'::_lambda_1_::operator()(class std::unique_ptr<struct ix::WebSocketMessage,struct std::default_delete<struct ix::WebSocketMessage>> const &)const'::`13'::_lambda_3_,void,>",0x667000,6,6
+"restinio::response_builder_t<struct restinio::restinio_controlled_output_t>",0x667038,1,1
+"std::_Func_impl_no_alloc<class `void Interstellar::IOT::stream_worker(void)'::`4'::_lambda_3_,bool,__int64,__int64,__int64,__int64,__int64>",0x667048,6,6
+"asio::execution::detail::shared_target_executor::impl_base",0x667080,6,6
+"asio::detail::win_iocp_handle_service",0x6670b8,3,3
+"asio::ip::bad_address_cast",0x6670f0,2,2
+"asio::service_already_exists",0x667108,2,2
+"asio::detail::win_thread::func_base",0x667120,2,2
+"restinio::impl::executor_wrapper_t<class asio::strand<class asio::any_io_executor>>",0x667138,1,1
+"restinio::http_request_header_t",0x667148,1,1
+"restinio::impl::sendfile_operation_runner_base_t<class asio::basic_stream_socket<class asio::ip::tcp,class asio::any_io_executor>>",0x667158,2,2
+"std::_Func_impl_no_alloc<class restinio::basic_server_settings_t<class restinio::server_settings_t<struct restinio::traits_t<class restinio::asio_timer_manager_t,class restinio::null_logger_t,struct restinio::details::autodetect_request_handler_type,class asio::strand<class asio::any_io_executor>,class asio::basic_stream_socket<class asio::ip::tcp,class asio::any_io_executor>>>,struct restinio::traits_t<class restinio::asio_timer_manager_t,class restinio::null_logger_t,struct restinio::details::autodetect_request_handler_type,class asio::strand<class asio::any_io_executor>,class asio::basic_stream_socket<class asio::ip::tcp,class asio::any_io_executor>>>::_lambda_2__,void,class asio::basic_socket_acceptor<class asio::ip::tcp,class asio::any_io_executor> &>",0x667170,6,6
+"std::_Func_impl_no_alloc<class `public: `public: Interstellar::IOT::CSocket::CSocket(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char>> const &)'::`2'::_lambda_1_::operator()(class std::unique_ptr<struct ix::WebSocketMessage,struct std::default_delete<struct ix::WebSocketMessage>> const &)const'::`25'::_lambda_6_,void,>",0x6671a8,6,6
+"restinio::impl::connection_t<struct restinio::traits_t<class restinio::asio_timer_manager_t,class restinio::null_logger_t,struct restinio::details::autodetect_request_handler_type,class asio::strand<class asio::any_io_executor>,class asio::basic_stream_socket<class asio::ip::tcp,class asio::any_io_executor>>>",0x6671e0,3,3
+"std::_Func_impl_no_alloc<class `public: `public: Interstellar::IOT::CSocket::CSocket(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char>> const &)'::`2'::_lambda_1_::operator()(class std::unique_ptr<struct ix::WebSocketMessage,struct std::default_delete<struct ix::WebSocketMessage>> const &)const'::`21'::_lambda_5_,void,>",0x667200,6,6
+"restinio::http_server_t<struct restinio::traits_t<class restinio::asio_timer_manager_t,class restinio::null_logger_t,struct restinio::details::autodetect_request_handler_type,class asio::strand<class asio::any_io_executor>,class asio::basic_stream_socket<class asio::ip::tcp,class asio::any_io_executor>>>",0x6672f0,1,1
+"asio::detail::timer_queue_base",0x667338,6,6
+"std::_Associated_state<int>",0x667370,6,6
+"asio::invalid_service_owner",0x6673a8,2,2
+"??_7?$ws_connection_t@U?$traits_t@Vasio_timer_manager_t@restinio@@Vnull_logger_t@2@Uautodetect_request_handler_type@details@2@V?$strand@Vany_io_executor@asio@@@asio@@V?$basic_stream_socket@Vtcp@ip@asio@@Vany_io_executor@3@@7@@restinio@@V_lambda_1_@?6??serve_upgrade@IOT@Interstellar@@YAHPEAUlua_State@Engine@6@@Z@@impl@basic@websocket@restinio@@6B@_0",0x6673c0,5,5
+"Interstellar::IOT::LSocket",0x6673f0,6,6
+"asio::detail::win_iocp_socket_service<class asio::ip::tcp>",0x667428,3,3
+"restinio::exception_t",0x667448,2,2
+"restinio::impl::connection_base_t",0x667460,3,3
+"restinio::http_header_fields_t",0x667480,1,1
+"restinio::impl::empty_buf_t",0x667490,7,7
+"std::_Ref_count_obj2<class restinio::impl::connection_factory_t<struct restinio::traits_t<class restinio::asio_timer_manager_t,class restinio::null_logger_t,struct restinio::details::autodetect_request_handler_type,class asio::strand<class asio::any_io_executor>,class asio::basic_stream_socket<class asio::ip::tcp,class asio::any_io_executor>>>>",0x667510,4,4
+"std::_Ref_count_resource<void *,struct asio::detail::socket_ops::noop_deleter>",0x667538,4,4
+"restinio::impl::datasizeable_buf_t<class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char>>>",0x667560,4,4
+"std::_Func_impl_no_alloc<class `public: bool Interstellar::IOT::Serve::start(void)'::`5'::_lambda_1_,enum restinio::request_handling_status_t,class std::shared_ptr<class restinio::generic_request_t<struct restinio::no_extra_data_factory_t::data_t>>>",0x667588,6,6
+"std::_Func_impl_no_alloc<class `public: `public: Interstellar::IOT::CSocket::CSocket(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char>> const &)'::`2'::_lambda_1_::operator()(class std::unique_ptr<struct ix::WebSocketMessage,struct std::default_delete<struct ix::WebSocketMessage>> const &)const'::`9'::_lambda_2_,void,>",0x6675c0,6,6
+"restinio::base_response_builder_t<class restinio::response_builder_t<struct restinio::restinio_controlled_output_t>>",0x6675f8,3,3
+"std::_Func_impl_no_alloc<class `public: `public: Interstellar::IOT::CSocket::CSocket(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char>> const &)'::`2'::_lambda_1_::operator()(class std::unique_ptr<struct ix::WebSocketMessage,struct std::default_delete<struct ix::WebSocketMessage>> const &)const'::`5'::_lambda_1_,void,>",0x667628,6,6
+"std::_Func_impl_no_alloc<class `public: `public: Interstellar::IOT::CSocket::CSocket(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char>> const &)'::`2'::_lambda_1_::operator()(class std::unique_ptr<struct ix::WebSocketMessage,struct std::default_delete<struct ix::WebSocketMessage>> const &)const'::`17'::_lambda_4_,void,>",0x667660,6,6
+"restinio::impl::sendfile_operation_runner_t<class asio::basic_stream_socket<class asio::ip::tcp,class asio::any_io_executor>>",0x667698,5,5
+"std::_Ref_count_obj2<class asio::io_context>",0x6676d0,4,4
+"asio::detail::win_thread::func<struct asio::detail::win_iocp_io_context::thread_function>",0x6676f8,2,2
+"std::_Ref_count_obj2<class restinio::websocket::basic::impl::ws_connection_t<struct restinio::traits_t<class restinio::asio_timer_manager_t,class restinio::null_logger_t,struct restinio::details::autodetect_request_handler_type,class asio::strand<class asio::any_io_executor>,class asio::basic_stream_socket<class asio::ip::tcp,class asio::any_io_executor>>,class `int Interstellar::IOT::serve_upgrade(struct Interstellar::Engine::lua_State *)'::`7'::_lambda_1_>>",0x667710,4,4
+"asio::detail::timer_queue<struct asio::detail::chrono_time_traits<struct std::chrono::steady_clock,struct asio::wait_traits<struct std::chrono::steady_clock>>>",0x667738,6,6
+"Interstellar::IOT::CSocket",0x667770,6,6
+"std::_Ref_count_obj2<struct restinio::impl::connection_settings_t<struct restinio::traits_t<class restinio::asio_timer_manager_t,class restinio::null_logger_t,struct restinio::details::autodetect_request_handler_type,class asio::strand<class asio::any_io_executor>,class asio::basic_stream_socket<class asio::ip::tcp,class asio::any_io_executor>>>>",0x6677a8,4,4
+"std::_Func_impl_no_alloc<class `void Interstellar::IOT::http_worker(void)'::`4'::_lambda_1_,bool,__int64,__int64,__int64,__int64,__int64>",0x6677d0,6,6
+"std::_Func_impl_no_alloc<class `public: Interstellar::IOT::CSocket::CSocket(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char>> const &)'::`2'::_lambda_1_,void,class std::unique_ptr<struct ix::WebSocketMessage,struct std::default_delete<struct ix::WebSocketMessage>> const &>",0x667848,6,6
+"std::_Ref_count_obj2<class restinio::generic_request_t<struct restinio::no_extra_data_factory_t::data_t>>",0x667880,4,4
+"restinio::websocket::basic::impl::ws_connection_base_t",0x6678a8,10,10
+"asio::execution::bad_executor",0x667900,2,2
+"std::_Func_impl_no_alloc<class asio::executor_binder<class `private: void restinio::impl::connection_t<struct restinio::traits_t<class restinio::asio_timer_manager_t,class restinio::null_logger_t,struct restinio::details::autodetect_request_handler_type,class asio::strand<class asio::any_io_executor>,class asio::basic_stream_socket<class asio::ip::tcp,class asio::any_io_executor>>>::handle_file_write_operation(class restinio::impl::write_group_output_ctx_t::file_write_operation_t &)'::`2'::_lambda_3_,class asio::strand<class asio::any_io_executor>>,void,class std::error_code const &,unsigned __int64>",0x667918,9,9
+"asio::detail::strand_executor_service",0x6679b0,3,3
+"std::_Ref_count_obj2<class restinio::impl::connection_t<struct restinio::traits_t<class restinio::asio_timer_manager_t,class restinio::null_logger_t,struct restinio::details::autodetect_request_handler_type,class asio::strand<class asio::any_io_executor>,class asio::basic_stream_socket<class asio::ip::tcp,class asio::any_io_executor>>>>",0x6679d0,4,4
+"asio::detail::win_iocp_io_context",0x6679f8,3,3
+"std::_Ref_count_obj2<class restinio::impl::acceptor_t<struct restinio::traits_t<class restinio::asio_timer_manager_t,class restinio::null_logger_t,struct restinio::details::autodetect_request_handler_type,class asio::strand<class asio::any_io_executor>,class asio::basic_stream_socket<class asio::ip::tcp,class asio::any_io_executor>>>>",0x667a18,4,4
+"restinio::impl::writable_base_t",0x667a40,3,3
+"std::_Func_impl_no_alloc<class `void Interstellar::IOT::stream_worker(void)'::`4'::_lambda_1_,bool,class std::basic_string_view<char,struct std::char_traits<char>> const &,__int64>",0x667a68,6,6
+"asio::detail::execution_context_service_base<class asio::detail::win_iocp_socket_service<class asio::ip::tcp>>",0x667aa0,3,3
+"asio::execution::detail::shared_target_executor::impl<class asio::strand<class asio::any_io_executor>>",0x667ac0,2,2
+"std::_Ref_count_obj2<struct restinio::no_extra_data_factory_t>",0x667ad8,4,4
+"std::_Ref_count_obj2<class restinio::asio_timer_manager_t>",0x667b00,4,4
+"std::_Ref_count<class asio::detail::strand_executor_service::strand_impl>",0x667b28,4,4
+"asio::multiple_exceptions",0x667b50,2,2
+"nlohmann::json_abi_v3_11_2::detail::output_string_adapter<char,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char>>>",0x66d2c0,3,3
+"std::_Ref_count_obj2<class nlohmann::json_abi_v3_11_2::detail::output_string_adapter<char,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char>>>>",0x66dbd0,4,4
+"std::bad_any_cast",0x66e2c0,2,2
+"View",0x66e2d8,7,7
+"CCallResult<class CloudConfigs,struct RemoteStorageFileShareResult_t>",0x66e4f0,3,3
+"CCallResult<class CloudLua,struct RemoteStorageDownloadUGCResult_t>",0x66e510,3,3
+"CCallResult<class CloudConfigs,struct RemoteStorageDownloadUGCResult_t>",0x66e530,3,3
+"CCallResult<class CloudLua,struct RemoteStorageFileShareResult_t>",0x66e550,3,3
+"ax::NodeEditor::Detail::Link",0x670e68,16,16
+"ax::NodeEditor::Detail::ContextMenuAction",0x670f00,16,16
+"ax::NodeEditor::Detail::Animation",0x670f88,5,5
+"ax::NodeEditor::Detail::Node",0x670fb8,16,16
+"ax::NodeEditor::Detail::EditorAction",0x671040,16,16
+"ax::NodeEditor::Detail::ShortcutAction",0x671128,16,16
+"ax::NodeEditor::Detail::CreateItemAction",0x6711b0,16,16
+"ax::NodeEditor::Detail::SelectAction",0x671238,16,16
+"ax::NodeEditor::Detail::NavigateAnimation",0x6712c0,5,5
+"ax::NodeEditor::Detail::DeleteItemsAction",0x6712f0,16,16
+"ax::NodeEditor::Detail::DragAction",0x671378,16,16
+"ax::NodeEditor::Detail::AnimationController",0x671468,2,2
+"ax::NodeEditor::Detail::Pin",0x671480,16,16
+"ax::NodeEditor::Detail::SizeAction",0x671508,16,16
+"ax::NodeEditor::Detail::NavigateAction",0x671590,16,16
+"ax::NodeEditor::Detail::FlowAnimationController",0x671628,2,2
+"??_7?$wrapexcept@Vregex_error@boost@@@boost@@6B@_1",0x671738,1,1
+"??_7?$wrapexcept@Vruntime_error@std@@@boost@@6B@_0",0x671b50,2,2
+"??_7?$wrapexcept@Vinvalid_argument@std@@@boost@@6B@_0",0x671b68,2,2
+"boost::wrapexcept<class std::logic_error>",0x671c20,3,3
+"boost::wrapexcept<class boost::regex_error>",0x671c40,3,3
+"??_7?$wrapexcept@Vregex_error@boost@@@boost@@6B@_0",0x671c60,2,2
+"std::_Ref_count<struct boost::regex_traits_wrapper<struct boost::regex_traits<char,class boost::w32_regex_traits<char>>>>",0x671c78,4,4
+"boost::regex_error",0x671ef8,2,2
+"boost::wrapexcept<class std::runtime_error>",0x671f18,3,3
+"boost::wrapexcept<class std::invalid_argument>",0x671f58,3,3
+"??_7?$wrapexcept@Vinvalid_argument@std@@@boost@@6B@_1",0x672030,1,1
+"??_7?$wrapexcept@Vlogic_error@std@@@boost@@6B@_1",0x672040,1,1
+"std::_Ref_count<class boost::re_detail_500::w32_regex_traits_implementation<char>>",0x6720f8,4,4
+"std::_Ref_count<class boost::re_detail_500::basic_regex_implementation<char,struct boost::regex_traits<char,class boost::w32_regex_traits<char>>>>",0x673080,4,4
+"std::_Ref_count_resource<struct HINSTANCE__ *,void (*)(void *)>",0x6730a8,4,4
+"??_7?$wrapexcept@Vruntime_error@std@@@boost@@6B@_1",0x6730d0,1,1
+"??_7?$wrapexcept@Vlogic_error@std@@@boost@@6B@_0",0x673140,2,2
+"std::_Func_impl_no_alloc<class `public: UVKLog::LoggerInternal::LoggerInternal(void)'::`2'::_lambda_6_,void,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char>> const &>",0x6775c0,6,6
+"std::_Func_impl_no_alloc<class `public: UVKLog::LoggerInternal::LoggerInternal(void)'::`2'::_lambda_1_,void,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char>> const &>",0x6775f8,6,6
+"std::_Func_impl_no_alloc<class `public: UVKLog::LoggerInternal::LoggerInternal(void)'::`2'::_lambda_2_,void,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char>> const &>",0x677630,6,6
+"std::_Func_impl_no_alloc<class `public: UVKLog::LoggerInternal::LoggerInternal(void)'::`2'::_lambda_8_,void,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char>> const &>",0x677668,6,6
+"std::_Func_impl_no_alloc<void (*)(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char>> const &),void,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char>> const &>",0x6776a0,6,6
+"std::_Func_impl_no_alloc<class `public: UVKLog::LoggerInternal::LoggerInternal(void)'::`2'::_lambda_4_,void,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char>> const &>",0x6776d8,6,6
+"std::_Func_impl_no_alloc<class `public: UVKLog::LoggerInternal::LoggerInternal(void)'::`2'::_lambda_5_,void,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char>> const &>",0x677710,6,6
+"std::_Func_impl_no_alloc<class `public: UVKLog::LoggerInternal::LoggerInternal(void)'::`2'::_lambda_7_,void,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char>> const &>",0x677780,6,6
+"std::_Func_impl_no_alloc<class `public: UVKLog::LoggerInternal::LoggerInternal(void)'::`2'::_lambda_3_,void,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char>> const &>",0x6777b8,6,6
+"std::_Func_impl_no_alloc<class `public: void UVKLog::ImGuiConsole::display(bool *)'::`25'::_lambda_1_,void,>",0x677910,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`5'::_lambda_12_,void,>",0x677958,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`5'::_lambda_14_,void,>",0x677990,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`8'::_lambda_23_::operator()(void)const'::`3'::_lambda_1_,void,>",0x6779c8,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`3'::_lambda_6_,void,>",0x677a00,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`4'::_lambda_7_::operator()(void)const'::`3'::_lambda_4_,void,>",0x677a38,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`7'::_lambda_22_::operator()(void)const'::`3'::_lambda_1_,void,>",0x677a70,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`9'::_lambda_30_::operator()(void)const'::`3'::_lambda_6_,void,>",0x677aa8,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`10'::_lambda_47_,void,>",0x677ae0,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`8'::_lambda_24_::operator()(void)const'::`3'::_lambda_2_,void,>",0x677b18,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`4'::_lambda_8_,void,>",0x677b50,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`4'::_lambda_7_::operator()(void)const'::`3'::_lambda_2_,void,>",0x677b88,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`10'::_lambda_41_,void,>",0x677bc0,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`7'::_lambda_21_::operator()(void)const'::`3'::_lambda_3_,void,>",0x677bf8,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`8'::_lambda_24_,void,>",0x677c30,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`8'::_lambda_25_::operator()(void)const'::`3'::_lambda_2_,void,>",0x677c68,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`8'::_lambda_27_::operator()(void)const'::`3'::_lambda_2_,void,>",0x677ca0,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`8'::_lambda_27_,void,>",0x677cd8,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`5'::_lambda_11_,void,>",0x677d10,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`8'::_lambda_24_::operator()(void)const'::`3'::_lambda_1_,void,>",0x677d48,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`5'::_lambda_11_::operator()(void)const'::`14'::_lambda_8_,void,>",0x677d80,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`7'::_lambda_18_::operator()(void)const'::`3'::_lambda_2_,void,>",0x677db8,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`7'::_lambda_18_,void,>",0x677df0,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`9'::_lambda_30_::operator()(void)const'::`3'::_lambda_5_,void,>",0x677e28,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`10'::_lambda_33_,void,>",0x677e60,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`10'::_lambda_40_,void,>",0x677e98,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`5'::_lambda_13_::operator()(void)const'::`3'::_lambda_1_,void,>",0x677ed0,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`5'::_lambda_11_::operator()(void)const'::`14'::_lambda_1_,void,>",0x677f08,6,6
+"std::_Func_impl_no_alloc<class `public: `public: `void ui::initialize_pages(void)'::`4'::_lambda_7_::operator()(void)const'::`3'::_lambda_4_::operator()(void)const'::`2'::_lambda_1_,void,>",0x677f40,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`8'::_lambda_25_,void,>",0x677f78,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`7'::_lambda_22_::operator()(void)const'::`3'::_lambda_2_,void,>",0x677fb0,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`10'::_lambda_44_,void,>",0x677fe8,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`6'::_lambda_17_::operator()(void)const'::`3'::_lambda_2_,void,>",0x678020,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`5'::_lambda_13_::operator()(void)const'::`3'::_lambda_3_,void,>",0x678058,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`10'::_lambda_42_,void,>",0x678090,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`10'::_lambda_34_,void,>",0x6780c8,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`3'::_lambda_5_,void,>",0x678100,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`4'::_lambda_7_::operator()(void)const'::`3'::_lambda_1_,void,>",0x678138,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`7'::_lambda_18_::operator()(void)const'::`3'::_lambda_4_,void,>",0x678170,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`4'::_lambda_7_,void,>",0x6781a8,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`8'::_lambda_25_::operator()(void)const'::`3'::_lambda_3_,void,>",0x6781e0,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`4'::_lambda_8_::operator()(void)const'::`3'::_lambda_1_,void,>",0x678218,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`7'::_lambda_19_,void,>",0x678250,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`7'::_lambda_19_::operator()(void)const'::`3'::_lambda_2_,void,>",0x678298,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`4'::_lambda_7_::operator()(void)const'::`3'::_lambda_5_,void,>",0x678300,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`3'::_lambda_4_,void,>",0x678338,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`10'::_lambda_39_,void,>",0x678370,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`5'::_lambda_13_,void,>",0x6783a8,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`8'::_lambda_27_::operator()(void)const'::`3'::_lambda_5_,void,>",0x6783e0,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`4'::_lambda_10_,void,>",0x678418,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`8'::_lambda_25_::operator()(void)const'::`3'::_lambda_4_,void,>",0x678450,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`7'::_lambda_18_::operator()(void)const'::`3'::_lambda_3_,void,>",0x678488,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`3'::_lambda_2_,void,>",0x6784c0,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`8'::_lambda_28_,void,>",0x6784f8,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`12'::_lambda_50_,void,>",0x678530,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`9'::_lambda_30_,void,>",0x678568,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`3'::_lambda_1_,void,>",0x6785a0,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`11'::_lambda_48_,void,>",0x6785d8,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`5'::_lambda_11_::operator()(void)const'::`14'::_lambda_3_,void,>",0x678610,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`5'::_lambda_11_::operator()(void)const'::`14'::_lambda_6_,void,>",0x678648,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`10'::_lambda_43_,void,>",0x678680,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`8'::_lambda_25_::operator()(void)const'::`3'::_lambda_1_,void,>",0x6786b8,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`5'::_lambda_11_::operator()(void)const'::`14'::_lambda_7_,void,>",0x6786f0,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`8'::_lambda_23_,void,>",0x678738,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`5'::_lambda_11_::operator()(void)const'::`14'::_lambda_2_,void,>",0x678770,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`7'::_lambda_19_::operator()(void)const'::`3'::_lambda_3_,void,>",0x6787a8,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`6'::_lambda_17_,void,>",0x6787e0,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`7'::_lambda_20_::operator()(void)const'::`3'::_lambda_2_,void,>",0x678818,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`10'::_lambda_36_,void,>",0x678850,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`8'::_lambda_25_::operator()(void)const'::`3'::_lambda_6_,void,>",0x678888,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`4'::_lambda_7_::operator()(void)const'::`3'::_lambda_6_,void,>",0x6788c0,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`10'::_lambda_38_,void,>",0x678920,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`8'::_lambda_25_::operator()(void)const'::`3'::_lambda_5_,void,>",0x678958,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`7'::_lambda_21_::operator()(void)const'::`3'::_lambda_1_,void,>",0x678990,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`5'::_lambda_11_::operator()(void)const'::`14'::_lambda_9_,void,>",0x6789c8,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`7'::_lambda_19_::operator()(void)const'::`3'::_lambda_1_,void,>",0x678a00,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`9'::_lambda_31_,void,>",0x678a38,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`5'::_lambda_11_::operator()(void)const'::`14'::_lambda_5_,void,>",0x678a70,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`8'::_lambda_23_::operator()(void)const'::`3'::_lambda_2_,void,>",0x678aa8,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`9'::_lambda_32_,void,>",0x678ae8,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`10'::_lambda_37_,void,>",0x678b20,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`4'::_lambda_9_,void,>",0x678b58,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`9'::_lambda_29_,void,>",0x678b90,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`8'::_lambda_27_::operator()(void)const'::`3'::_lambda_4_,void,>",0x678bc8,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`8'::_lambda_27_::operator()(void)const'::`3'::_lambda_1_,void,>",0x678c30,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`7'::_lambda_21_::operator()(void)const'::`3'::_lambda_2_,void,>",0x678c68,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`5'::_lambda_11_::operator()(void)const'::`14'::_lambda_10_,void,>",0x678ca0,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`3'::_lambda_3_,void,>",0x678cd8,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`7'::_lambda_18_::operator()(void)const'::`3'::_lambda_1_,void,>",0x678d10,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`5'::_lambda_13_::operator()(void)const'::`3'::_lambda_2_,void,>",0x678d48,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`6'::_lambda_16_,void,>",0x678d80,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`11'::_lambda_49_,void,>",0x678db8,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`3'::_lambda_1_::operator()(void)const'::`3'::_lambda_1_,void,>",0x678df0,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`5'::_lambda_15_,void,>",0x678e28,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`3'::_lambda_1_::operator()(void)const'::`3'::_lambda_2_,void,>",0x678e60,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`5'::_lambda_11_::operator()(void)const'::`14'::_lambda_11_,void,>",0x678e98,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`7'::_lambda_21_,void,>",0x678ed8,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`6'::_lambda_17_::operator()(void)const'::`3'::_lambda_1_,void,>",0x678f10,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`10'::_lambda_35_,void,>",0x678f48,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`8'::_lambda_26_,void,>",0x678f80,6,6
+"std::_Func_impl_no_alloc<class `void ui_lua::add_groupboxes_lua_support(char const *,char const *)'::`39'::_lambda_1_,void,>",0x678fb8,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`7'::_lambda_20_,void,>",0x678ff0,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`7'::_lambda_20_::operator()(void)const'::`3'::_lambda_1_,void,>",0x679028,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`5'::_lambda_11_::operator()(void)const'::`14'::_lambda_4_,void,>",0x679060,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`8'::_lambda_25_::operator()(void)const'::`3'::_lambda_7_,void,>",0x679098,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`10'::_lambda_45_,void,>",0x6790d0,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`10'::_lambda_46_,void,>",0x679108,6,6
+"std::_Func_impl_no_alloc<class `void ui::initialize_pages(void)'::`7'::_lambda_22_,void,>",0x679140,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`4'::_lambda_7_::operator()(void)const'::`3'::_lambda_3_,void,>",0x679178,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`8'::_lambda_27_::operator()(void)const'::`3'::_lambda_3_,void,>",0x6791b0,6,6
+"std::_Func_impl_no_alloc<class `public: `void ui::initialize_pages(void)'::`3'::_lambda_5_::operator()(void)const'::`3'::_lambda_1_,void,>",0x6791e8,6,6
+"ApplyMouseHook",0x67f940,2,2
+"BaseHook",0x67f958,2,2
+"CHLCreateMoveHook",0x67f970,2,2
+"IBaseNetMessage",0x67fb88,1,1
+"CreateMoveHook",0x67fb98,2,2
+"CLC_Move",0x67fbb0,1,1
+"RenderViewHook",0x67fbf0,2,2
+"PresentHook",0x681b18,2,2
+"RunCommandHook",0x681b30,2,2
+"RunStringHook",0x681b48,2,2
+"SetupMoveHook",0x681b60,2,2
+"FinishMoveHook",0x681b78,2,2
+"PredictionCopyHook",0x681b90,2,2
+"PlayerEyeDirectionHook",0x681ba8,2,2
+"ShouldDrawLocalPlayerHook",0x681bc0,2,2
+"ViewRenderHook",0x681bd8,2,2
+"std::_Func_impl_no_alloc<class `public: bool Interfaces::Init(void)'::`3'::_lambda_3_,void,class std::unique_ptr<struct ix::WebSocketMessage,struct std::default_delete<struct ix::WebSocketMessage>> const &>",0x6829d0,6,6
+"std::_Ref_count_obj2<class min_hook_pp::c_min_hook>",0x682a08,4,4
+"DamageEvent",0x682a30,2,2
+"PlayerActiveEvent",0x682a48,2,2
+"IGameEventListener2",0x682a60,2,2
+"WriteUserCmd",0x682e78,2,2
+"std::bad_typeid",0x684118,2,2
+"std::__non_rtti_object",0x684130,2,2

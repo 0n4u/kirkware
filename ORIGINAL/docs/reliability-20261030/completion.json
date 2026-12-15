@@ -1,0 +1,36 @@
+{
+  "commit": "c29f4b26f2763d0f5df7189f9d79df606a834e52",
+  "branch": "reliability-20261030",
+  "working_tree_clean": true,
+  "remotes": "",
+  "exe": "%USERPROFILE%\\Desktop\\new\\build\\kirkware-reliability-20261030.exe",
+  "sha256": "642202339a81bf19931007455d91990184c3d72655a6c62a773c1d0c498de9ef",
+  "build_id": "0EC347750EE390AD0C5F1F11D9EEEFFB57A7D276D0F87AEDDAC276C18D38704B",
+  "source_count": 96,
+  "source_mismatches": [],
+  "baseline_sha256": "a5397d7f524b1701f7478065ebd5c8590be83ea6440e049d76e460dc2d2eabde",
+  "restored_file_counts": {
+    "game_cfg": 4,
+    "root_cfg": 0,
+    "product": 0,
+    "carrier_cache": 3
+  },
+  "restoration_mismatches": [],
+  "remaining_trial_processes": [],
+  "trial": "%USERPROFILE%\\Desktop\\new\\docs\\reliability-20261030\\trial-093257",
+  "tests": 142,
+  "game_exit": {
+    "pid": 10940,
+    "identity_verified": true,
+    "wait": 0,
+    "exit_code": 0,
+    "method": "console quit"
+  },
+  "liveness": {
+    "pid": 10940,
+    "sample_count": 25,
+    "all_running": true,
+    "responsive_samples": 24,
+    "elapsed_seconds": 120.328
+  }
+}

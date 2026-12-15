@@ -1,0 +1,63 @@
+{
+  "checkbox": {
+    "status": "recovered",
+    "value": {
+      "square_size_logical": 13.0,
+      "label_gap_logical": 6.0,
+      "item_size_height_expression": "DPI*13",
+      "total_row_pitch": null
+    },
+    "source_file": "payload-evidence/decompiled/0020a810.c",
+    "source_lines": [
+      88,
+      94
+    ],
+    "source_excerpt": "  fVar15 = DAT_1e5dd2faa50 * 13.0;\n  local_13c = local_144 + fVar15;\n  uStack_150 = CONCAT44(local_13c,local_148 + fVar15);\n  local_140 = fVar16 + fVar15 + DAT_1e5dd2faa50 * 6.0 + local_148;\n  FUN_1e5dcdd66b0(&local_148,iVar4,&local_158,0);\n  local_res8 = (undefined1 *)CONCAT44(local_13c - local_144,local_140 - local_148);\n  FUN_1e5dcdd6540(&local_res8);",
+    "caveat": "ItemSize reservations are not final cursor pitch; style spacing and same-line/group cursor state still apply. Do not substitute stock widget pitch."
+  },
+  "keybind": {
+    "status": "recovered",
+    "value": {
+      "width_logical": 74.0,
+      "draw_height_logical": 16.0,
+      "item_size_height_expression": "DPI*13",
+      "total_row_pitch": null
+    },
+    "source_file": "payload-evidence/decompiled/0020b170.c",
+    "source_lines": [
+      95,
+      105
+    ],
+    "source_excerpt": "  local_11c = DAT_1e5dd2faa50 * 16.0 + *(float *)(lVar17 + 0x104);\n  local_128 = *(float *)(lVar17 + 0x100);\n  fVar28 = DAT_1e5dd2faa50 * 74.0 + local_128;\n  local_124 = *(float *)(lVar17 + 0x104);\n  fVar27 = *(float *)(lVar17 + 0x100);\n  fVar25 = *(float *)(lVar17 + 0x104);\n  local_120 = fVar28;\n  FUN_1e5dcdd66b0(&local_128,iVar7,0,0);\n  local_130 = ((fVar28 - fVar27) + fVar27) - fVar27;\n  local_12c = (DAT_1e5dd2faa50 * 13.0 + fVar25) - fVar25;\n  FUN_1e5dcdd6540(&local_130);",
+    "caveat": "ItemSize reservations are not final cursor pitch; style spacing and same-line/group cursor state still apply. Do not substitute stock widget pitch."
+  },
+  "slider": {
+    "status": "recovered",
+    "value": {
+      "item_size_height_expression": "measured_label_height + DPI*15",
+      "track_top_expression": "cursor_y + measured_label_height + DPI*7",
+      "total_row_pitch": null
+    },
+    "source_file": "payload-evidence/decompiled/00211570.c",
+    "source_lines": [
+      90,
+      105
+    ],
+    "source_excerpt": "  local_158._4_4_ = *(float *)(lVar17 + 0x104);\n  local_158._0_4_ = *(float *)(lVar17 + 0x100);\n  uStack_150._0_4_ = (float)local_158 + fVar20;\n  uStack_150._4_4_ = DAT_1e5dd2faa50 * 15.0 + fVar23 + local_158._4_4_;\n  local_178 = CONCAT44(DAT_1e5dd2faa50 * 7.0 + fVar23 + local_158._4_4_,(float)local_158 + 0.0);\n  uStack_170 = CONCAT44(uStack_150._4_4_,(float)uStack_150);\n  local_res8 = (float)(param_7 & 0x80);\n  uVar18 = uVar19;\n  if (local_res8 == 0.0) {\n    uVar18 = 0x400;\n  }\n  FUN_1e5dcdd66b0(&local_158,iVar8,&local_178,uVar18);\n  fVar20 = local_158._4_4_;\n  local_168 = (float)uStack_150 - (float)local_158;\n  fStack_164 = uStack_150._4_4_ - local_158._4_4_;\n  FUN_1e5dcdd6540(&local_168);",
+    "caveat": "ItemSize reservations are not final cursor pitch; style spacing and same-line/group cursor state still apply. Do not substitute stock widget pitch."
+  },
+  "labeled_color": {
+    "status": "recovered",
+    "value": {
+      "item_size_height_expression": "DPI*13",
+      "total_row_pitch": null
+    },
+    "source_file": "payload-evidence/decompiled/002954d0.c",
+    "source_lines": [
+      44,
+      74
+    ],
+    "source_excerpt": "  local_a8._0_4_ = *(float *)(lVar1 + 0x100);\n  local_a8._4_4_ = *(float *)(lVar1 + 0x104);\n  uStack_a0._4_4_ = DAT_1e5dd2faa50 * 13.0;\n  pcVar11 = param_1;\n  if (param_1 != &DAT_ffffffffffffffff) {\n    while (*pcVar11 != '\\0') {\n      pcVar15 = pcVar11 + 1;\n      if (((*pcVar11 == '#') && (*pcVar15 == '#')) ||\n         (pcVar11 = pcVar15, pcVar15 == &DAT_ffffffffffffffff)) break;\n    }\n  }\n  fVar16 = *(float *)(DAT_1e5dd3ea8c8 + 0x3d80);\n  if (param_1 != pcVar11) {\n    uVar13 = CONCAT44(uVar17,0xbf800000);\n    FUN_1e5dcdff070(*(undefined8 *)(DAT_1e5dd3ea8c8 + 0x3d78),&local_res8,\n                    *(float *)(DAT_1e5dd3ea8c8 + 0x3d80),0x7f7fffff,uVar13,param_1,pcVar11,0);\n    uVar17 = (undefined4)((ulonglong)uVar13 >> 0x20);\n    fVar16 = local_resc;\n  }\n  uStack_a0._0_4_ =\n       (((float)local_a8 + *(float *)(lVar1 + 0x28)) -\n       (*(float *)(lVar12 + 0x38f8) + *(float *)(lVar12 + 0x38f8))) - uStack_a0._4_4_;\n  uStack_a0._4_4_ = uStack_a0._4_4_ + local_a8._4_4_;\n  FUN_1e5dcdd66b0(&local_a8,uVar7,0);\n  fVar5 = uStack_a0._4_4_;\n  fVar4 = (float)uStack_a0;\n  fVar3 = local_a8._4_4_;\n  fVar2 = (float)local_a8;\n  local_res8 = (float)uStack_a0 - (float)local_a8;\n  local_resc = uStack_a0._4_4_ - local_a8._4_4_;\n  FUN_1e5dcdd6540(&local_res8);",
+    "caveat": "ItemSize reservations are not final cursor pitch; style spacing and same-line/group cursor state still apply. Do not substitute stock widget pitch."
+  }
+}

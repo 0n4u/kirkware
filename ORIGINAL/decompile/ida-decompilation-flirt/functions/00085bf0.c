@@ -1,0 +1,34 @@
+// RVA 0x85BF0  EA 0x1E5DCC85BF0  size 212
+// name sub_1E5DCC85BF0
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+fpos_t *__fastcall sub_1E5DCC85BF0(__int64 a1, fpos_t *a2, __int64 a3, int a4)
+{
+  __int64 v5; // rsi
+  fpos_t v8; // rcx
+  fpos_t Position; // [rsp+30h] [rbp+8h] BYREF
+
+  v5 = a3;
+  if ( **(_QWORD **)(a1 + 56) == a1 + 112 && a4 == 1 && !*(_QWORD *)(a1 + 104) )
+    v5 = a3 - 1;
+  if ( !*(_QWORD *)(a1 + 128)
+    || !(unsigned __int8)sub_1E5DCC87E40()
+    || (v5 || a4 != 1) && fseeki64(*(FILE **)(a1 + 128), v5, a4)
+    || fgetpos(*(FILE **)(a1 + 128), &Position) )
+  {
+    *a2 = -1;
+    a2[1] = 0;
+    a2[2] = 0;
+  }
+  else
+  {
+    std::filebuf::_Reset_back(a1);
+    v8 = *(_QWORD *)(a1 + 116);
+    *a2 = Position;
+    a2[2] = v8;
+    a2[1] = 0;
+  }
+  return a2;
+}
+

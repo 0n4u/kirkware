@@ -1,0 +1,27 @@
+{
+  "cmd": [
+    "C:\\tools\\ghidra_12.1.3_PUBLIC\\ghidra_12.1.3_PUBLIC\\support\\analyzeHeadless.bat",
+    "%USERPROFILE%\\Desktop\\new\\decompile\\ghidra-decompilation\\alternative\\minimal-rule-verification\\project",
+    "FreshKirkware",
+    "-process",
+    "bootstrap-b1-oracle.dll",
+    "-noanalysis",
+    "-readOnly",
+    "-scriptPath",
+    "%USERPROFILE%\\Desktop\\new\\decompile\\ghidra-decompilation\\alternative\\minimal-rule-verification\\scripts",
+    "-postScript",
+    "AlternativeDecompile.java",
+    "%USERPROFILE%\\Desktop\\new\\decompile\\ghidra-decompilation\\alternative\\minimal-rule-verification\\results",
+    "-log",
+    "%USERPROFILE%\\Desktop\\new\\decompile\\ghidra-decompilation\\alternative\\minimal-rule-verification\\headless.log",
+    "-scriptlog",
+    "%USERPROFILE%\\Desktop\\new\\decompile\\ghidra-decompilation\\alternative\\minimal-rule-verification\\script.log"
+  ],
+  "env_overrides": {
+    "GHIDRA_HEADLESS_MAXMEM": "4G",
+    "GHIDRA_HEADLESS_JAVA_OPTIONS": "-Duser.home=decompile/ghidra-decompilation/alternative/minimal-rule-verification/user-home -Djava.io.tmpdir=decompile/ghidra-decompilation/alternative/minimal-rule-verification/tmp -Dapplication.settingsdir=decompile/ghidra-decompilation/alternative/minimal-rule-verification/settings -Dapplication.cachedir=decompile/ghidra-decompilation/alternative/minimal-rule-verification/cache -Dalt.mode=verify",
+    "TEMP": "%USERPROFILE%\\Desktop\\new\\decompile\\ghidra-decompilation\\alternative\\minimal-rule-verification\\tmp",
+    "TMP": "%USERPROFILE%\\Desktop\\new\\decompile\\ghidra-decompilation\\alternative\\minimal-rule-verification\\tmp"
+  },
+  "script_sha256": "7f213b0d59007d5fc7f25c3d2d1739cd180bbf77e6a1d9ff7972d4f1b2c0f439"
+}

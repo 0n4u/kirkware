@@ -1,0 +1,43 @@
+# Phase 2h — ESP player rows, live pixel proof
+
+Date: 2026-12-11 21:54-22:00 local
+Game: Garry's Mod, PID 20980, gm_construct, rebuilt payload
+(build/payload-menu/libkirkware_payload.dll).
+
+Method: one nextbot "Zeta" parked 160 units ahead of the local player,
+movetype NONE, playback frozen; HUD and viewmodel off; all player rows off.
+Each row was enabled alone with its colour set to pure magenta
+(255,0,255,255) and the capture scored by counting magenta pixels
+(r>200, b>200, g<80) inside the bot's region (640,220)-(1300,940). The scene
+contains no magenta, so off-runs read exactly 0 and any positive count is the
+row's own draw. Probe: tools/esp_rows_probe.py (results and PNGs under
+%TEMP%/kwdump/esp-rows4 and esp-rows5).
+
+| row | colour key | off | on | effect |
+|---|---|---|---|---|
+| esp_player_box | esp_box_color (+ friend/priority arms) | 0 | 1703 | +1703 |
+| esp_player_name | esp_name_color | 0 | 91 | +91 |
+| esp_player_hpbar | esp_health_color | 0 | 631 | +631 |
+| esp_player_arbar | esp_armor_color | 0 | 29 | +29 |
+| esp_player_weapon | esp_weapon_color | 0 | 249 | +249 |
+| esp_player_distance | esp_player_distance_color | 0 | 96 | +96 |
+| esp_player_skeleton | esp_skeleton_color | 0 | 541 | +541 |
+| esp_player_team | esp_team_color | 0 | 135 | +135 |
+| esp_player_velocity | esp_player_velocity_color | 0 | 87 | +87 |
+| esp_player_simulation | esp_player_simulation_color | 0 | 101 | +101 |
+| esp_player_flag_noclip | esp_player_flag_noclip_color | 0 | 96 | +96 |
+
+Notes:
+- Box shares team 1001 with the local player in GMod Sandbox, so the
+  relationship colour path (0x19DE0) takes the friend arm; the probe sets
+  esp_player_friend_color and esp_player_priority_color magenta as well.
+- NOCLIP was measured with the bot in MOVETYPE_NOCLIP (8); the flag row then
+  draws the "NOCLIP" tag and the tag colour count is 96. The bot was returned
+  to MOVETYPE_NONE after the capture.
+- The weapon row required the bot to carry a weapon; it was given
+  weapon_pistol and the class-name text drew 249 magenta pixels.
+- base capture (all rows off) counted 0 magenta pixels.
+
+Result: ten previously OFFLINE esp_player_* rows are live-verified by direct
+pixel count; esp_player_skeleton was already live-verified and this run
+confirms its draw path (541 px) with the same method.

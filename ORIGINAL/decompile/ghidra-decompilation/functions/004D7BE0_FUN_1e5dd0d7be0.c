@@ -1,0 +1,49 @@
+/*
+ * Program: bootstrap-b1-oracle.dll
+ * Address: 1e5dd0d7be0
+ * RVA: 0x4D7BE0
+ * Ghidra symbol: FUN_1e5dd0d7be0
+ * Signature: undefined FUN_1e5dd0d7be0(void)
+ */
+
+double FUN_1e5dd0d7be0(void)
+
+{
+  double dVar1;
+  double dVar2;
+  ulonglong uVar3;
+  double dVar4;
+  undefined1 in_XMM0 [16];
+  undefined1 auVar5 [16];
+  
+  dVar4 = in_XMM0._0_8_;
+  if (1 < DAT_1e5dd2f8bd8) {
+    auVar5 = roundsd(in_XMM0,in_XMM0,9);
+    return auVar5._0_8_;
+  }
+  dVar1 = ABS(dVar4);
+  uVar3 = (ulonglong)dVar1 >> 0x34;
+  dVar2 = dVar4;
+  if (uVar3 < 0x433) {
+    if (uVar3 < 0x3ff) {
+      if (dVar1 != 0.0) {
+        if (dVar4 != dVar1) {
+          return -1.0;
+        }
+        return 0.0;
+      }
+    }
+    else {
+      dVar2 = (double)(~((1L << (0x33U - (char)uVar3 & 0x3f)) - 1U) & (ulonglong)dVar4);
+      if ((dVar4 != dVar1) && (dVar2 != dVar4)) {
+        dVar2 = dVar2 - 1.0;
+      }
+    }
+  }
+  else if (0x7ff0000000000000 < (ulonglong)dVar1) {
+    dVar4 = (double)FUN_1e5dd0e06b0();
+    return dVar4;
+  }
+  return dVar2;
+}
+

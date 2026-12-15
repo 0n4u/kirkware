@@ -1,0 +1,4 @@
+rva,status,error
+0x12EC00,failed," Low-level Error: Free varnode has multiple descendants"
+0x232C60,failed," Low-level Error: Forced merge caused intersection"
+0x30E9B5,ok,""

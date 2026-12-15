@@ -1,0 +1,30 @@
+{
+  "executable": "%USERPROFILE%\\Desktop\\new\\build\\kirkware-client-guard-fixed.exe",
+  "sha256": "5e0dac86d21914747f714d93bef6d79c958332f1c597a71cb4265e15b6a7b1af",
+  "source_files_verified": 92,
+  "build_id": "571055C66CC28CE2E36AE3EE769E748B90FF30CC3A2381F822BE25E13ECAFE1E",
+  "resource_407_matches": true,
+  "machine": "0x8664",
+  "imports": [
+    "bcrypt.dll",
+    "d3d9.dll",
+    "dwmapi.dll",
+    "GDI32.dll",
+    "ole32.dll",
+    "USER32.dll",
+    "api-ms-win-crt-stdio-l1-1-0.dll",
+    "api-ms-win-crt-runtime-l1-1-0.dll",
+    "api-ms-win-crt-environment-l1-1-0.dll",
+    "api-ms-win-crt-string-l1-1-0.dll",
+    "api-ms-win-crt-convert-l1-1-0.dll",
+    "api-ms-win-crt-locale-l1-1-0.dll",
+    "api-ms-win-crt-time-l1-1-0.dll",
+    "api-ms-win-crt-math-l1-1-0.dll",
+    "api-ms-win-crt-heap-l1-1-0.dll",
+    "api-ms-win-crt-private-l1-1-0.dll",
+    "api-ms-win-crt-utility-l1-1-0.dll",
+    "KERNEL32.dll",
+    "api-ms-win-crt-multibyte-l1-1-0.dll",
+    "api-ms-win-crt-filesystem-l1-1-0.dll"
+  ]
+}

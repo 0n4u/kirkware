@@ -1,0 +1,4 @@
+2026-10-26 15:53:45 INFO  AlternativeDecompile.java> ALT 0x12EC00 default register completed=true c=false ms=425   
+2026-10-26 15:53:45 INFO  AlternativeDecompile.java> ALT 0x12EC00 default firstpass completed=true c=false ms=371   
+2026-10-26 15:53:57 INFO  AlternativeDecompile.java> ALT 0x232C60 default normalize completed=true c=false ms=1002   
+2026-10-26 15:53:58 INFO  AlternativeDecompile.java> ALT 0x232C60 default paramid completed=true c=false ms=1042   

@@ -1,0 +1,29 @@
+COMMAND: python -m unittest discover -s scripts -p test_clone_reader_lifetime.py -v
+test_failed_detach_and_retry_preserve_ownership (test_clone_reader_lifetime.CloneReaderLifetime.test_failed_detach_and_retry_preserve_ownership) ... ok
+test_partial_constructor_retains_unknown_clone_storage (test_clone_reader_lifetime.CloneReaderLifetime.test_partial_constructor_retains_unknown_clone_storage) ... ok
+test_published_clone_retains_paused_reader_storage (test_clone_reader_lifetime.CloneReaderLifetime.test_published_clone_retains_paused_reader_storage) ... ok
+test_reverse_detach_keeps_all_nested_reader_tables (test_clone_reader_lifetime.CloneReaderLifetime.test_reverse_detach_keeps_all_nested_reader_tables) ... ok
+test_static_owner_keeps_clone_record (test_clone_reader_lifetime.CloneReaderLifetime.test_static_owner_keeps_clone_record) ... ok
+test_unused_generic_owner_page_is_released (test_clone_reader_lifetime.CloneReaderLifetime.test_unused_generic_owner_page_is_released) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.792s
+
+OK
+EXIT: 0
+COMMAND: python -m unittest discover -s scripts -p test_hook_rollback_safety.py -v
+test_clone_owner_record_survives_failed_detach (test_hook_rollback_safety.HookRollbackSafety.test_clone_owner_record_survives_failed_detach) ... ok
+test_clone_saved_original_is_not_zeroed_for_inflight_detours (test_hook_rollback_safety.HookRollbackSafety.test_clone_saved_original_is_not_zeroed_for_inflight_detours) ... ok
+test_direct_original_slots_are_kept_for_inflight_detours (test_hook_rollback_safety.HookRollbackSafety.test_direct_original_slots_are_kept_for_inflight_detours) ... ok
+test_interface_slot_journals_before_publication (test_hook_rollback_safety.HookRollbackSafety.test_interface_slot_journals_before_publication) ... ok
+test_replacement_fault_injection_exercises_actual_function (test_hook_rollback_safety.HookRollbackSafety.test_replacement_fault_injection_exercises_actual_function) ... ok
+test_replacement_journals_possible_mutation_before_write (test_hook_rollback_safety.HookRollbackSafety.test_replacement_journals_possible_mutation_before_write) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.317s
+
+OK
+EXIT: 0
+COMMAND: python scripts/audit_carrier_static.py
+AUDIT FAILURES: 0
+EXIT: 0

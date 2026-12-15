@@ -1,0 +1,127 @@
+/*
+ * Program: bootstrap-b1-oracle.dll
+ * Address: 1e5dcd48350
+ * RVA: 0x148350
+ * Ghidra symbol: FUN_1e5dcd48350
+ * Signature: undefined FUN_1e5dcd48350(void)
+ */
+
+void FUN_1e5dcd48350(undefined8 param_1)
+
+{
+  FUN_1e5dcc55e50(param_1);
+  FUN_1e5dcc55e50(param_1);
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd42020);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"clear");
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd42040);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,&DAT_1e5dd261f64);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"stack");
+  FUN_1e5dcc55e50(param_1);
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd404f0);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"vector2");
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd405d0);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"vector3");
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd40730);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,&DAT_1e5dd26a370);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"point");
+  FUN_1e5dcc55e50(param_1);
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd40dc0);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,&DAT_1e5dd26a398);
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd40f80);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,&DAT_1e5dd26a390);
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd411d0);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,&DAT_1e5dd26a0bc);
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd415d0);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,&DAT_1e5dd26a38c);
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd41ae0);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,&DAT_1e5dd26a388);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"color");
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd420d0);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,&DAT_1e5dd26a3b4);
+  FUN_1e5dcc55e50(param_1);
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd423f0);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"filled");
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd426f0);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"hollow");
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"circle");
+  FUN_1e5dcc55e50(param_1);
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd42a50);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"filled");
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd42d60);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"hollow");
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,&DAT_1e5dd26a3dc);
+  FUN_1e5dcc55e50(param_1);
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd430d0);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"filled");
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd433e0);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"hollow");
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd43e60);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"gradient");
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd43760);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"rfilled");
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd43ab0);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"rhollow");
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,&DAT_1e5dd26a3f8);
+  FUN_1e5dcc55e50(param_1);
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd441d0);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"filled");
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd44550);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"hollow");
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,&DAT_1e5dd26a3f0);
+  FUN_1e5dcc55e50(param_1);
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd44940);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"filled");
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd44ca0);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"hollow");
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,&DAT_1e5dd26a3e8);
+  FUN_1e5dcc55e50(param_1);
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd45070);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,&DAT_1e5dd25ff60);
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd452a0);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"center");
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd454d0);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"right");
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd45700);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,&DAT_1e5dd26a418);
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd458d0);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"unbake");
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd45a20);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"isbaked");
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd45aa0);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,&DAT_1e5dd26a400);
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd45dc0);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"get_size");
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,&DAT_1e5dd25ff58);
+  FUN_1e5dcc55e50(param_1);
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd46f00);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,&DAT_1e5dd26a418);
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd472b0);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"normal");
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd47620);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"round");
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"image");
+  FUN_1e5dcc55e50(param_1);
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd47b60);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"filled");
+  FUN_1e5dcc55ed0(param_1,FUN_1e5dcd47f20);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"hollow");
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,&DAT_1e5dd26a420);
+  (*DAT_1e5dd3ea470)(param_1,DAT_1e5dd769878);
+  (*DAT_1e5dd3ea388)(param_1,FUN_1e5dcd3fb60,1);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,&DAT_1e5dd266790);
+  (*DAT_1e5dd3ea470)(param_1,DAT_1e5dd769878);
+  (*DAT_1e5dd3ea388)(param_1,FUN_1e5dcd3fca0,1);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"connect");
+  (*DAT_1e5dd3ea470)(param_1,DAT_1e5dd769878);
+  (*DAT_1e5dd3ea388)(param_1,FUN_1e5dcd3fde0,1);
+  (*DAT_1e5dd3ea168)(param_1,0xffffffff);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffd,&DAT_1e5dd26225c);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"connection");
+  (*DAT_1e5dd3ea470)(param_1,DAT_1e5dd769878);
+  (*DAT_1e5dd3ea388)(param_1,FUN_1e5dcd3ff40,1);
+  (*DAT_1e5dd3ea168)(param_1,0xffffffff);
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffd,"remove");
+  (*DAT_1e5dd3ea158)(param_1,0xfffffffe,"disconnect");
+  return;
+}
+

@@ -1,0 +1,31 @@
+key,type,tab,state,reason
+console_key_style,i,misc,ui-owned,keybind style selector stored by the keybind widget; not a gameplay consumer
+menu_key_style,i,menu,ui-owned,keybind style selector stored by the keybind widget
+misc_freecam_back_key_style,i,misc,ui-owned,keybind style selector stored by the keybind widget
+misc_freecam_down_key_style,i,misc,ui-owned,keybind style selector stored by the keybind widget
+misc_freecam_forward_key_style,i,misc,ui-owned,keybind style selector stored by the keybind widget
+misc_freecam_left_key_style,i,misc,ui-owned,keybind style selector stored by the keybind widget
+misc_freecam_right_key_style,i,misc,ui-owned,keybind style selector stored by the keybind widget
+misc_freecam_spectate_key_style,i,misc,ui-owned,keybind style selector stored by the keybind widget
+misc_freecam_speed_key_style,i,misc,ui-owned,keybind style selector stored by the keybind widget
+misc_freecam_stop_spectate_key_style,i,misc,ui-owned,keybind style selector stored by the keybind widget
+misc_freecam_up_key_style,i,misc,ui-owned,keybind style selector stored by the keybind widget
+Border,c,misc,ui-owned,menu theme slot; the theme editor owns it and persists theme.cfg by slot index
+BorderShadow,c,misc,ui-owned,menu theme slot; the theme editor owns it and persists theme.cfg by slot index
+Button,c,misc,ui-owned,menu theme slot; the theme editor owns it and persists theme.cfg by slot index
+ButtonActive,c,misc,ui-owned,menu theme slot; the theme editor owns it and persists theme.cfg by slot index
+ButtonHovered,c,misc,ui-owned,menu theme slot; the theme editor owns it and persists theme.cfg by slot index
+ChildBg,c,misc,ui-owned,menu theme slot; the theme editor owns it and persists theme.cfg by slot index
+ChildBg2,c,misc,ui-owned,menu theme slot; the theme editor owns it and persists theme.cfg by slot index
+EditorBg,c,misc,ui-owned,menu theme slot; the theme editor owns it and persists theme.cfg by slot index
+FrameBg,c,misc,ui-owned,menu theme slot; the theme editor owns it and persists theme.cfg by slot index
+FrameBgActive,c,misc,ui-owned,menu theme slot; the theme editor owns it and persists theme.cfg by slot index
+FrameBgHovered,c,misc,ui-owned,menu theme slot; the theme editor owns it and persists theme.cfg by slot index
+PopupBg,c,misc,ui-owned,menu theme slot; the theme editor owns it and persists theme.cfg by slot index
+Scheme,c,misc,ui-owned,menu theme slot; the theme editor owns it and persists theme.cfg by slot index
+Text,c,misc,ui-owned,menu theme slot; the theme editor owns it and persists theme.cfg by slot index
+TextDisabled,c,misc,ui-owned,menu theme slot; the theme editor owns it and persists theme.cfg by slot index
+TextUnsafe,c,misc,ui-owned,menu theme slot; the theme editor owns it and persists theme.cfg by slot index
+WindowBg,c,misc,ui-owned,menu theme slot; the theme editor owns it and persists theme.cfg by slot index
+esp_player_priority_color_outline,c,players,blocked,priority outline rendering does not exist yet (F4)
+menu_scheme,c,menu,ui-owned,theme scheme colour; owned by the theme editor's Scheme slot

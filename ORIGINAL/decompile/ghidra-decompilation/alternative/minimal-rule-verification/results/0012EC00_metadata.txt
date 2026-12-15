@@ -1,0 +1,11 @@
+program=bootstrap-b1-oracle.dll
+image_base=1e5dcc00000
+executable_sha256=45f1d09bea088ecf75bb2ab8df0ef56180086f96ba534dcdd51b0e5e0299790b
+language=x86:LE:64:default
+compiler=windows
+function=FUN_1e5dcd2ec00
+body=[[1e5dcd2ec00, 1e5dcd2ed9f]]
+body_addresses=416
+variable=[undefined8 local_res18@Stack[0x18]:8] storage=Stack[0x18]:8 source=DEFAULT
+variable=[undefined8 local_res10@Stack[0x10]:8] storage=Stack[0x10]:8 source=DEFAULT
+variable=[undefined8 local_res8@Stack[0x8]:8] storage=Stack[0x8]:8 source=DEFAULT

@@ -1,0 +1,109 @@
+Phase 2u - auto-strafe fallback full path 0x2F6460 (2026-12-12)
+=================================================================
+
+Images
+------
+- Active payload image: kirkware/source/assets/active-image-b1.bin
+  SHA-256 22679533585d62dc8bad322938823d6e89a7b4a92def46aa0ebb9f00f48e56ac
+- Decompile: research/decompile/ida-decompilation-named/functions/002f6460.c
+  (2,181 bytes)
+- Annotated disassembly: %TEMP%\kwdump\disasm_2f6460.txt
+
+Call site (measured)
+--------------------
+0x2F98E8 sets a byte from (config getter 0x10600 "misc_auto_strafe" != 0) &&
+(key resolver 0x65E0 "misc_auto_strafe_key"). At 0x2F993A the orchestrator
+calls the style entry 0x2F5F10; at 0x2F993F-0x2F9945 it skips the next call
+when that entry returned 1 or the config/key gate is off; otherwise 0x2F994D
+calls 0x2F6460(cmd, pawn). So the fallback body is the orchestrator's
+second-chance producer for the cases where the style entry declines with the
+feature and bind active (style >= 4, move type != 2, command_number 0, ...).
+
+Measured flow
+-------------
+  0x2F649B  pawn->m_MoveType (+0x1FC) byte: 8 NOCLIP / 9 LADDER / 10
+            OBSERVER -> return (0x2F6C65)
+  0x2F64BE  LookupNetvarOffset("m_fFlags"); present and (low byte & 1
+            FL_ONGROUND) -> return (0x2F6C30)
+  0x2F64D5  m_fFlags helper 0x7430 (its own lookup at 0x7440); flags dword,
+            bit 0x400 FL_FLY -> return
+  0x2F64EE  LookupNetvarOffset("m_vecVelocity[0]"); missing -> (0,0,0)
+  0x2F6546  speed3d = sqrt((vy^2 + vx^2) + vz^2); 10.0 > speed -> return
+            (COMISS, ordered only; NaN passes)
+  0x2F65CB / 0x2F66B7 / 0x2F67A3 / 0x2F6890  config ints forward/left/back/
+            right; each goes through IInputSystem vtable+0x168
+            (VirtualKeyToButtonCode, vk 0 inactive, -1 rejects) and
+            vtable+0x78 (IsButtonDown)
+  0x2F6A04  key-angle table identical to 0x2F56E0 (fwd+left 45, fwd+right
+            -45, fwd 0; back+left 135, back+right -135, back 180 with every
+            back combo zeroing cmd->move.x; left 90, right -90; none 0)
+  0x2F6A11  reference-yaw global 0x7CE984 += remainder(angle, 360),
+            unconditional after the gates
+  0x2F6AA6  smooth int; factor = 1 - 0.15*(1 - cfg*0.01)
+  0x2F693B  velocity netvar read #2; speed2d = sqrt((vy^2 + vx^2) + 0.0)
+  0x2F6B49  speed2d ordered <= 0.5: cmd->move.x = 450 only, no ref write
+  0x2F6B71  a = remainder(ref_global - atan2(vy,vx)*RAD2DEG, 360); the tail
+            scans the global directly (no pre-remainder like 0x2F56E0)
+  0x2F6B99  move.x = pointer-select clamp(5850/speed2d, +-450); NaN keeps
+            the ratio (both COMISS+CMOVBE take the unordered branch)
+  0x2F6BFC  move.y = a > 0 ? -450 : +450 (COMISS/JBE, NaN -> +450)
+  0x2F6C23  ref_global = remainder(ref_global - a*smooth, 360)
+
+No avoid-collision call, no null-command/pawn gate, no command_number gate.
+
+Frozen replay
+-------------
+- tools/autostrafe_full_oracle.py runs [0x2F6460, 0x2F6CE4) from the frozen
+  image with LookupNetvarOffset (both call sites plus the m_fFlags helper's
+  internal 0x7440), operator new/delete, the five config int getters,
+  IInputSystem slots 0x168/0x78, sqrt, remainder and atan2 substituted.
+- 36 rows frozen in tests/payload/autostrafe_full_vectors.txt: move types
+  0/2/3/6/8/9/10, on-ground, on-ground+air bits, FL_FLY, FL_FLY|ONGROUND,
+  missing flags, duck+air, missing velocity, speed 9/NaN, every key combo,
+  vk 0, input null, button -1, button-up, ref seed 400, slow path,
+  clamp, vel2 divergence, smooth 50/100.
+- Measured values: walk_air (58.5, 450) ref 0; fwd+left (58.5, -450) ref
+  6.75; back 27; ref_init_400 fwd+left ends at 12.75; smooth_100 fwd+left
+  at speed 50 -> move.x 117, ref 53.1301; smooth_50 -> ref 52.5203;
+  slow_path move.x 450 with move.y untouched; speed NaN move.x NaN,
+  move.y 450, ref NaN.
+- Port: gameplay-next/autostrafe_full.hpp (RunFullStrafe).
+- Test: tests/payload/autostrafe_full_test.cpp replays every row:
+  PASS full auto-strafe: 36 original-byte rows (gates, key angles, smooth
+       factor, clamp, slow path)
+
+Wiring
+------
+- movement.hpp: when the style entry returns 0 and cfg.misc_auto_strafe &&
+  cfg.auto_strafe_key_active, RunAutoStrafe invokes RunFullStrafeFallback,
+  mirroring 0x2F993F-0x2F994D. The fallback shares MovementState::
+  reference_yaw (the module global model) and the four raw smooth key states.
+- movement_test: fallback runs on move type 3 airborne (58.5, 450), rejects
+  noclip 8 and grounded ticks, style entry claims stay untouched.
+
+Live proof (gm_construct, 2026-12-12)
+------------------------------------
+Probe: misc_auto_strafe=1, misc_auto_strafe_key=32 (space) with style 2
+(always), misc_air_strafe_style=4 (the entry declines styles >= 4), then
+`setpos 0 0 2000` to fall. Sample of `[combat] strafe` proof lines while
+flags=0x100 (airborne), mt=2:
+
+  10:46:44 ground=0 style=4 sidemove=450.0 fwd=30.0
+  10:46:45 ground=0 style=4 sidemove=-450.0 fwd=20.0
+  10:46:47 ground=0 style=4 sidemove=450.0 fwd=10.0
+  10:46:49 ground=0 style=4 sidemove=-450.0 fwd=10.0
+  10:46:50 ground=1 style=4 sidemove=0.0 fwd=10000.0 (landed; both bodies
+           reject and the engine's +forward value survives)
+
+fwd = 5850/speed2d exactly (fall velocity 195 -> 30, 292 -> 20, 585 -> 10),
+sidemove = +-450 with sign from the heading/reference remainder. That is the
+ported fallback writing the command live; the grounded tick exits both the
+entry and the fallback.
+
+Verification
+------------
+- Data plane: PASS full auto-strafe 36 rows; full suite RC=0.
+- .\GATE.ps1 after regen: data-plane, phase2..2l, chams-relation, gui-parity
+  all PASS (187 tests).
+- original-parity.csv regenerated: 246 rows -> 108 ported / 34 aliased /
+  104 missing (cheat 51/34/12); 0x2F6460 now ported with real source hits.

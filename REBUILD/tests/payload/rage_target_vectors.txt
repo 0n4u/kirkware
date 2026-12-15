@@ -1,0 +1,706 @@
+# Original-byte replay of 0x1BA690 (rage target scanner).
+# Vtable stubs, entity list, config getters, the rage_ignore bucket
+# map, selector/validator, script bridge and angle helpers are
+# substituted at their measured call sites; cache bytes, lock state,
+# distance truncation, FOV and score ordering run as original code.
+row lock_hitscan
+  target_lock 1
+  hitscan 1
+  sort 0
+  tpt 4
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 10 20 30
+  lock 3 1 1 0 1 1 100 50 25
+result 1 3 0 3.0169611 18.434948 lock
+
+row lock_validator_ok
+  target_lock 1
+  hitscan 0
+  sort 0
+  tpt 4
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  lock 3 1 1 0 1 1 0 100 0
+result 1 3 0 -0 90 lock
+
+row lock_validator_reject
+  target_lock 1
+  hitscan 0
+  sort 0
+  tpt 4
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  lock 3 1 1 0 1 0 0 0 0
+result 0 -1 0 0 0 lock
+
+row lock_selector_reject
+  target_lock 1
+  hitscan 1
+  sort 0
+  tpt 4
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  lock 3 1 1 0 0 1 0 0 0
+result 0 -1 0 0 0 lock
+
+row lock_ign_rule0_byte0
+  target_lock 1
+  hitscan 1
+  sort 0
+  tpt 4
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  lock 3 1 1 1 1 1 0 0 0
+result 0 -1 0 0 0 lock
+
+row lock_ign_rule1_byte1
+  target_lock 1
+  hitscan 1
+  sort 0
+  tpt 4
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  lock 3 1 1 2 1 1 0 0 0
+result 0 -1 0 0 0 lock
+
+row lock_ign_rule2_flags
+  target_lock 1
+  hitscan 1
+  sort 0
+  tpt 4
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  lock 3 1 1 4 1 1 0 0 0
+result 0 -1 0 0 0 lock
+
+row lock_ign_rule3_life
+  target_lock 1
+  hitscan 1
+  sort 0
+  tpt 4
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  lock 3 1 1 8 1 1 0 0 0
+result 0 -1 0 0 0 lock
+
+row lock_ign_rule4_byte2
+  target_lock 1
+  hitscan 1
+  sort 0
+  tpt 4
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  lock 3 1 1 16 1 1 0 0 0
+result 0 -1 0 0 0 lock
+
+row lock_ign_rule5_effect
+  target_lock 1
+  hitscan 1
+  sort 0
+  tpt 4
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  lock 3 1 1 32 1 1 0 0 0
+result 0 -1 0 0 0 lock
+
+row lock_team
+  target_lock 1
+  hitscan 1
+  sort 0
+  tpt 4
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  lock 3 0 1 0 1 1 0 0 0
+result 0 -1 0 0 0 lock
+
+row lock_dead
+  target_lock 1
+  hitscan 1
+  sort 0
+  tpt 4
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  lock 3 1 0 0 1 1 0 0 0
+result 0 -1 0 0 0 lock
+
+row lock_config_off
+  target_lock 0
+  hitscan 1
+  sort 0
+  tpt 4
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  lock 3 1 1 0 1 1 0 0 0
+  cand 2 1 1 1 1 0 1 1 100 100 1 0 0 0 0 0 0 0
+result 1 2 0 -0 0 scan
+
+row scan_empty
+  target_lock 0
+  hitscan 1
+  sort 0
+  tpt 4
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+result 0 -1 4 0 0 scan
+
+row scan_one
+  target_lock 0
+  hitscan 1
+  sort 0
+  tpt 4
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  cand 1 1 1 1 1 0 1 1 100 100 5 100 0 0 0 0 0 0
+result 1 1 0 -0 0 scan
+
+row scan_angle_order
+  target_lock 0
+  hitscan 1
+  sort 0
+  tpt 4
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  cand 1 1 1 1 1 0 1 1 100 100 30 100 0 0 0 0 0 0
+  cand 2 1 1 1 1 0 1 1 100 100 10 0 100 0 0 0 0 0
+  cand 3 1 1 1 1 0 1 1 100 100 20 0 0 100 0 0 0 0
+result 1 2 0 -0 90 scan
+
+row scan_angle_tie_first
+  target_lock 0
+  hitscan 1
+  sort 0
+  tpt 4
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  cand 1 1 1 1 1 0 1 1 100 100 10 100 0 0 0 0 0 0
+  cand 2 1 1 1 1 0 1 1 100 100 10 0 100 0 0 0 0 0
+result 1 1 0 -0 0 scan
+
+row scan_sort_distance
+  target_lock 0
+  hitscan 1
+  sort 1
+  tpt 4
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  cand 1 1 1 1 1 0 1 1 100 500 10 0 0 0 500 0 0 0
+  cand 2 1 1 1 1 0 1 1 100 200 10 0 0 0 200 0 0 0
+  cand 3 1 1 1 1 0 1 1 100 900 10 0 0 0 900 0 0 0
+result 1 2 0 -0 0 scan
+
+row scan_sort_health
+  target_lock 0
+  hitscan 1
+  sort 2
+  tpt 4
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  cand 1 1 1 1 1 0 1 1 80 100 10 0 0 0 0 0 0 0
+  cand 2 1 1 1 1 0 1 1 20 100 10 0 0 0 0 0 0 0
+  cand 3 1 1 1 1 0 1 1 50 100 10 0 0 0 0 0 0 0
+result 1 2 0 -0 0 scan
+
+row scan_sort_random
+  target_lock 0
+  hitscan 1
+  sort 3
+  tpt 4
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 77
+  rules 63
+  local 0 0 0
+  cand 1 1 1 1 1 0 1 1 100 100 10 0 0 0 0 0 0 0
+  cand 2 1 1 1 1 0 1 1 100 100 10 0 0 0 0 0 0 0
+result 1 1 0 -0 0 scan
+
+row scan_priority
+  target_lock 0
+  hitscan 1
+  sort 1
+  tpt 4
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 61
+  local 0 0 0
+  cand 1 1 1 1 1 0 1 1 100 100 10 0 0 0 100 0 0 0
+  cand 2 1 1 1 1 2 1 1 100 500 10 0 0 0 500 0 0 0
+result 1 2 0 -0 0 scan
+
+row scan_fov_reject
+  target_lock 0
+  hitscan 1
+  sort 0
+  tpt 4
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 10
+  rand 0
+  rules 63
+  local 0 0 0
+  cand 1 1 1 1 1 0 1 1 100 100 10.5 0 0 0 0 0 0 0
+  cand 2 1 1 1 1 0 1 1 100 100 9 50 0 0 0 0 0 0
+result 1 2 0 -0 0 scan
+
+row scan_fov_edge
+  target_lock 0
+  hitscan 1
+  sort 0
+  tpt 4
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 30
+  rand 0
+  rules 63
+  local 0 0 0
+  cand 1 1 1 1 1 0 1 1 100 100 30 0 0 0 0 0 0 0
+result 1 1 0 -0 0 scan
+
+row scan_max_distance
+  target_lock 0
+  hitscan 1
+  sort 0
+  tpt 4
+  max_distance 100
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  cand 1 1 1 1 1 0 1 1 100 99.4 10 0 0 0 99.4 0 0 0
+  cand 2 1 1 1 1 0 1 1 100 100 10 0 0 0 100 0 0 0
+result 1 1 0 -0 0 scan
+
+row scan_max_distance_zero
+  target_lock 0
+  hitscan 1
+  sort 0
+  tpt 1
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  cand 1 1 1 1 1 0 1 1 100 9999 10 0 0 0 9999 0 0 0
+result 0 -1 1 0 0 scan
+
+row scan_ign_rule0_byte0
+  target_lock 0
+  hitscan 1
+  sort 0
+  tpt 2
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  cand 1 1 1 1 1 1 1 1 100 100 10 0 0 0 0 0 0 0
+  cand 2 1 1 1 1 0 1 1 100 100 10 0 0 0 0 0 0 0
+result 0 -1 2 0 0 scan
+
+row scan_ign_rule1_byte1
+  target_lock 0
+  hitscan 1
+  sort 0
+  tpt 2
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  cand 1 1 1 1 1 2 1 1 100 100 10 0 0 0 0 0 0 0
+  cand 2 1 1 1 1 0 1 1 100 100 10 0 0 0 0 0 0 0
+result 0 -1 2 0 0 scan
+
+row scan_ign_rule2_flags
+  target_lock 0
+  hitscan 1
+  sort 0
+  tpt 2
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  cand 1 1 1 1 1 4 1 1 100 100 10 0 0 0 0 0 0 0
+  cand 2 1 1 1 1 0 1 1 100 100 10 0 0 0 0 0 0 0
+result 0 -1 2 0 0 scan
+
+row scan_ign_rule3_life
+  target_lock 0
+  hitscan 1
+  sort 0
+  tpt 2
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  cand 1 1 1 1 1 8 1 1 100 100 10 0 0 0 0 0 0 0
+  cand 2 1 1 1 1 0 1 1 100 100 10 0 0 0 0 0 0 0
+result 0 -1 2 0 0 scan
+
+row scan_ign_rule4_byte2
+  target_lock 0
+  hitscan 1
+  sort 0
+  tpt 2
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  cand 1 1 1 1 1 16 1 1 100 100 10 0 0 0 0 0 0 0
+  cand 2 1 1 1 1 0 1 1 100 100 10 0 0 0 0 0 0 0
+result 0 -1 2 0 0 scan
+
+row scan_ign_rule5_effect
+  target_lock 0
+  hitscan 1
+  sort 0
+  tpt 2
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  cand 1 1 1 1 1 32 1 1 100 100 10 0 0 0 0 0 0 0
+  cand 2 1 1 1 1 0 1 1 100 100 10 0 0 0 0 0 0 0
+result 0 -1 2 0 0 scan
+
+row scan_team
+  target_lock 0
+  hitscan 1
+  sort 0
+  tpt 2
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  cand 1 1 0 1 1 0 1 1 100 100 10 0 0 0 0 0 0 0
+  cand 2 1 1 1 1 0 1 1 100 100 10 0 0 0 0 0 0 0
+result 0 -1 2 0 0 scan
+
+row scan_dead_dormant
+  target_lock 0
+  hitscan 1
+  sort 0
+  tpt 3
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  cand 1 1 1 0 1 0 1 1 100 100 10 0 0 0 0 0 0 0
+  cand 2 1 1 1 0 0 1 1 100 100 10 0 0 0 0 0 0 0
+  cand 3 1 1 1 1 0 1 1 100 100 10 0 0 0 0 0 0 0
+result 0 -1 3 0 0 scan
+
+row scan_absent
+  target_lock 0
+  hitscan 1
+  sort 0
+  tpt 2
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  cand 1 0 1 1 1 0 1 1 100 100 10 0 0 0 0 0 0 0
+  cand 2 0 1 1 1 0 1 1 100 100 10 0 0 0 0 0 0 0
+result 0 -1 2 0 0 scan
+
+row scan_script_blocked
+  target_lock 0
+  hitscan 1
+  sort 0
+  tpt 2
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  cand 1 1 1 1 1 0 1 1 100 100 10 0 0 0 0 1 0 0
+  cand 2 1 1 1 1 0 1 1 100 100 10 0 0 0 0 0 0 0
+result 0 -1 2 0 0 scan
+
+row scan_script_reject
+  target_lock 0
+  hitscan 1
+  sort 0
+  tpt 2
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  cand 1 1 1 1 1 0 1 1 100 100 10 0 0 0 0 0 1 1
+  cand 2 1 1 1 1 0 1 1 100 100 10 0 0 0 0 0 0 0
+result 0 -1 2 0 0 scan
+
+row scan_script_pass
+  target_lock 0
+  hitscan 1
+  sort 0
+  tpt 2
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  cand 1 1 1 1 1 0 1 1 100 100 10 0 0 0 0 0 1 0
+result 1 1 0 -0 0 scan
+
+row scan_selector_reject
+  target_lock 0
+  hitscan 1
+  sort 0
+  tpt 2
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  cand 1 1 1 1 1 0 0 1 100 100 10 0 0 0 0 0 0 0
+  cand 2 1 1 1 1 0 1 1 100 100 10 0 0 0 0 0 0 0
+result 0 -1 2 0 0 scan
+
+row scan_validator_reject
+  target_lock 0
+  hitscan 0
+  sort 0
+  tpt 2
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  cand 1 1 1 1 1 0 1 0 100 100 10 0 0 0 0 0 0 0
+  cand 2 1 1 1 1 0 1 1 100 100 10 0 0 0 0 0 0 0
+result 0 -1 2 0 0 scan
+
+row scan_hitscan_skips_validator
+  target_lock 0
+  hitscan 1
+  sort 0
+  tpt 4
+  max_distance 8192
+  start 0
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  cand 1 1 1 1 1 0 1 0 100 100 10 10 10 10 0 0 0 0
+result 1 1 0 -35.264389 45 scan
+
+row scan_window
+  target_lock 0
+  hitscan 1
+  sort 0
+  tpt 2
+  max_distance 8192
+  start 2
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  cand 1 1 1 1 1 0 1 1 100 100 10 0 0 0 0 0 0 0
+  cand 2 1 1 1 1 0 1 1 100 100 10 0 0 0 0 0 0 0
+  cand 3 1 1 1 1 0 1 1 100 100 10 0 0 0 0 0 0 0
+  cand 4 1 1 1 1 0 1 1 100 100 1 0 0 0 0 0 0 0
+result 1 2 2 -0 0 scan
+
+row scan_start_beyond
+  target_lock 0
+  hitscan 1
+  sort 0
+  tpt 4
+  max_distance 8192
+  start 9
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+result 0 -1 0 0 0 scan
+
+row scan_start_negative
+  target_lock 0
+  hitscan 1
+  sort 0
+  tpt 4
+  max_distance 8192
+  start -1
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+result 0 -1 0 0 0 scan
+
+row scan_tpt_zero
+  target_lock 0
+  hitscan 1
+  sort 0
+  tpt 0
+  max_distance 8192
+  start 3
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 0 0 0
+  cand 3 1 1 1 1 0 1 1 100 100 10 0 0 0 0 0 0 0
+result 0 -1 3 0 0 scan
+
+row scan_angles
+  target_lock 0
+  hitscan 1
+  sort 0
+  tpt 1
+  max_distance 8192
+  start 1
+  max_entities 8
+  fov 180
+  rand 0
+  rules 63
+  local 10 20 30
+  cand 1 1 1 1 1 0 1 1 100 37.416573 10 30 40 5 0 0 0 0
+result 1 1 1 41.4729347 45 scan
+

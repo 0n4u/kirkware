@@ -1,0 +1,14 @@
+test_changed_callee_opcode_is_rejected (test_client_command_list_guard.ClientCommandGuard.test_changed_callee_opcode_is_rejected) ... ok
+test_cookie_load_outside_module_is_rejected (test_client_command_list_guard.ClientCommandGuard.test_cookie_load_outside_module_is_rejected) ... ok
+test_corrupt_epilogue_is_rejected (test_client_command_list_guard.ClientCommandGuard.test_corrupt_epilogue_is_rejected) ... ok
+test_corrupt_patch_site_is_rejected (test_client_command_list_guard.ClientCommandGuard.test_corrupt_patch_site_is_rejected) ... ok
+test_installed_client_guard_preflight_resolves_without_writes (test_client_command_list_guard.ClientCommandGuard.test_installed_client_guard_preflight_resolves_without_writes) ... ok
+test_matching_callee_in_data_is_rejected (test_client_command_list_guard.ClientCommandGuard.test_matching_callee_in_data_is_rejected) ... ok
+test_obsolete_callee_is_not_silently_accepted (test_client_command_list_guard.ClientCommandGuard.test_obsolete_callee_is_not_silently_accepted) ... ok
+test_two_valid_wrappers_are_rejected_as_ambiguous (test_client_command_list_guard.ClientCommandGuard.test_two_valid_wrappers_are_rejected_as_ambiguous) ... ok
+test_unequal_wrapper_call_targets_are_rejected (test_client_command_list_guard.ClientCommandGuard.test_unequal_wrapper_call_targets_are_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 4.383s
+
+OK

@@ -1,0 +1,386 @@
+# Original-byte replay of 0x192AB0 (path cursor walker).
+# Nodes are 416-byte records; type at +0, next at +0x110,
+# id at +0x14C (negative = landing node).
+row jump_forward
+cursor 0
+max 8
+flag_adv 1
+flag_act 1
+mask 0x0
+nodes 4
+node 1 -1 2
+node 1 0 0
+node 1 -1 0
+node 1 -1 0
+ret 1
+outcursor 2
+outadv 1
+outact 1
+
+row jump_skips_ids
+cursor 0
+max 8
+flag_adv 1
+flag_act 1
+mask 0x0
+nodes 4
+node 1 0 1
+node 1 5 0
+node 1 -1 0
+node 1 -1 0
+ret 1
+outcursor 2
+outadv 1
+outact 1
+
+row jump_lands_on_count
+cursor 0
+max 8
+flag_adv 1
+flag_act 1
+mask 0x0
+nodes 3
+node 1 0 1
+node 1 7 0
+node 1 9 0
+ret 1
+outcursor 3
+outadv 1
+outact 1
+
+row jump_next_oob
+cursor 0
+max 0
+flag_adv 1
+flag_act 1
+mask 0x0
+nodes 2
+node 1 -1 99
+node 1 -1 0
+ret 1
+outcursor 1
+outadv 1
+outact 1
+
+row type12_no_jump
+cursor 0
+max 0
+flag_adv 1
+flag_act 1
+mask 0x0
+nodes 3
+node 12 -1 2
+node 1 -1 0
+node 1 -1 0
+ret 1
+outcursor 1
+outadv 1
+outact 1
+
+row type26_jump
+cursor 0
+max 8
+flag_adv 1
+flag_act 1
+mask 0x0
+nodes 4
+node 26 -1 3
+node 1 5 0
+node 1 6 0
+node 1 -1 0
+ret 1
+outcursor 3
+outadv 1
+outact 1
+
+row type11_no_jump
+cursor 0
+max 0
+flag_adv 1
+flag_act 1
+mask 0x0
+nodes 3
+node 11 -1 2
+node 1 -1 0
+node 1 -1 0
+ret 1
+outcursor 1
+outadv 1
+outact 1
+
+row type29_jump
+cursor 0
+max 8
+flag_adv 1
+flag_act 1
+mask 0x0
+nodes 3
+node 29 -1 2
+node 1 0 0
+node 1 -1 0
+ret 1
+outcursor 2
+outadv 1
+outact 1
+
+row type28_no_jump
+cursor 0
+max 0
+flag_adv 1
+flag_act 1
+mask 0x0
+nodes 3
+node 28 -1 2
+node 1 -1 0
+node 1 -1 0
+ret 1
+outcursor 1
+outadv 1
+outact 1
+
+row type_negative_jump
+cursor 0
+max 8
+flag_adv 1
+flag_act 1
+mask 0x0
+nodes 3
+node -5 -1 2
+node 1 0 0
+node 1 -1 0
+ret 1
+outcursor 2
+outadv 1
+outact 1
+
+row cursor_negative
+cursor -1
+max 0
+flag_adv 1
+flag_act 1
+mask 0x0
+nodes 3
+node 1 0 0
+node 1 -1 0
+node 1 -1 0
+ret 1
+outcursor 1
+outadv 1
+outact 1
+
+row cursor_at_count
+cursor 3
+max 8
+flag_adv 1
+flag_act 1
+mask 0x0
+nodes 3
+node 1 -1 0
+node 1 -1 0
+node 1 -1 0
+ret 0
+outcursor 3
+outadv 0
+outact 0
+
+row cursor_past_max
+cursor 1
+max 0
+flag_adv 1
+flag_act 1
+mask 0x0
+nodes 3
+node 12 -1 0
+node 12 0 0
+node 12 -1 0
+ret 1
+outcursor 2
+outadv 1
+outact 1
+
+row bit_set
+cursor 1
+max 8
+flag_adv 1
+flag_act 1
+mask 0x2
+nodes 3
+node 12 -1 0
+node 12 0 0
+node 12 -1 0
+ret 1
+outcursor 2
+outadv 0
+outact 1
+
+row bit_set_last_node
+cursor 2
+max 8
+flag_adv 1
+flag_act 1
+mask 0x4
+nodes 3
+node 12 -1 0
+node 12 -1 0
+node 12 0 0
+ret 1
+outcursor 3
+outadv 0
+outact 1
+
+row bit_clear_flag_set
+cursor 1
+max 8
+flag_adv 1
+flag_act 1
+mask 0x0
+nodes 3
+node 12 -1 0
+node 12 0 0
+node 12 -1 0
+ret 1
+outcursor 2
+outadv 0
+outact 1
+
+row bit_clear_flag_clear
+cursor 1
+max 8
+flag_adv 0
+flag_act 1
+mask 0x0
+nodes 3
+node 12 -1 0
+node 12 0 0
+node 12 -1 0
+ret 0
+outcursor 1
+outadv 0
+outact 0
+
+row bit_clear_last_node
+cursor 2
+max 8
+flag_adv 1
+flag_act 1
+mask 0x0
+nodes 3
+node 12 -1 0
+node 12 -1 0
+node 12 0 0
+ret 0
+outcursor 2
+outadv 0
+outact 0
+
+row id_zero_skips
+cursor 0
+max 8
+flag_adv 1
+flag_act 1
+mask 0x0
+nodes 3
+node 12 -1 0
+node 12 0 0
+node 12 -1 0
+ret 1
+outcursor 2
+outadv 0
+outact 1
+
+row max_equals_cursor
+cursor 2
+max 2
+flag_adv 1
+flag_act 1
+mask 0x0
+nodes 4
+node 12 0 0
+node 12 0 0
+node 12 0 0
+node 12 -1 0
+ret 1
+outcursor 3
+outadv 1
+outact 1
+
+row count_zero
+cursor 0
+max 0
+flag_adv 1
+flag_act 1
+mask 0x0
+nodes 0
+ret 1
+outcursor 1
+outadv 1
+outact 1
+
+row mask_word_one
+cursor 33
+max 64
+flag_adv 1
+flag_act 1
+mask 0x0 0x2
+nodes 40
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+node 12 -1 0
+ret 1
+outcursor 34
+outadv 0
+outact 1
+
+row jump_priority_over_max
+cursor 2
+max 0
+flag_adv 0
+flag_act 1
+mask 0x0
+nodes 4
+node 1 0 0
+node 1 0 0
+node 1 0 9
+node 1 -1 0
+ret 1
+outcursor 3
+outadv 0
+outact 1
+

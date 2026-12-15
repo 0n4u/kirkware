@@ -1,0 +1,996 @@
+{
+  "scope": "only short-key RGBA defaults with four explicit writes in RVA 0x340590",
+  "limitations": "long-key paths and partial colors omitted; Ghidra statement order is a hypothesis",
+  "records": [
+    {
+      "key": "menu_scheme",
+      "rgba_bits": [
+        "0x3f2d9168",
+        "0x3f1a9fbe",
+        "0x3f208312",
+        "0x3f800000"
+      ],
+      "rgba": [
+        0.6779999732971191,
+        0.6039999723434448,
+        0.6269999742507935,
+        1.0
+      ],
+      "source_lines": [
+        41,
+        45,
+        49,
+        53
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "esp_box_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_lines": [
+        57,
+        61,
+        65,
+        69
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "esp_name_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_lines": [
+        73,
+        77,
+        81,
+        85
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "entities_box_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_lines": [
+        89,
+        93,
+        97,
+        101
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "esp_player_backtrack_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x00000000",
+        "0x00000000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_lines": [
+        301,
+        305,
+        309,
+        313
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "esp_skeleton_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_lines": [
+        317,
+        321,
+        325,
+        329
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "esp_usergroup_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_lines": [
+        333,
+        337,
+        341,
+        345
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "esp_weapon_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_lines": [
+        349,
+        353,
+        357,
+        361
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "esp_team_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_lines": [
+        365,
+        369,
+        373,
+        377
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "esp_health_color",
+      "rgba_bits": [
+        "0x00000000",
+        "0x3f800000",
+        "0x00000000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "source_lines": [
+        381,
+        385,
+        389,
+        393
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "esp_armor_color",
+      "rgba_bits": [
+        "0x00000000",
+        "0x3f000000",
+        "0x3f800000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        0.0,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "source_lines": [
+        397,
+        401,
+        405,
+        409
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "esp_target_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x00000000",
+        "0x00000000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_lines": [
+        413,
+        417,
+        421,
+        425
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "esp_player_friend_color",
+      "rgba_bits": [
+        "0x00000000",
+        "0x3f800000",
+        "0x00000000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "source_lines": [
+        429,
+        433,
+        437,
+        441
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "esp_player_tung_sahur_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_lines": [
+        641,
+        645,
+        649,
+        653
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "playerlist_highlight_staff_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x00000000",
+        "0x00000000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_lines": [
+        873,
+        877,
+        881,
+        885
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "esp_player_oof_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_lines": [
+        897,
+        901,
+        905,
+        909
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "esp_player_oof_color_outline",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_lines": [
+        913,
+        917,
+        921,
+        925
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "esp_other_crosshair_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_lines": [
+        961,
+        965,
+        969,
+        973
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "esp_other_crosshair_outline_color",
+      "rgba_bits": [
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_lines": [
+        977,
+        981,
+        985,
+        989
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "chams_material_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_lines": [
+        1077,
+        1081,
+        1085,
+        1089
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "chams_overlay_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_lines": [
+        1093,
+        1097,
+        1101,
+        1105
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "chams_backtrack_material_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_lines": [
+        1121,
+        1125,
+        1129,
+        1133
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "chams_backtrack_overlay_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_lines": [
+        1137,
+        1141,
+        1145,
+        1149
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "esp_other_tracer_line_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x00000000",
+        "0x00000000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_lines": [
+        1241,
+        1245,
+        1249,
+        1253
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "esp_other_tracer_box_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x00000000",
+        "0x00000000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_lines": [
+        1257,
+        1261,
+        1265,
+        1269
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "esp_show_health_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_lines": [
+        1365,
+        1369,
+        1373,
+        1377
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "esp_show_armor_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_lines": [
+        1381,
+        1385,
+        1389,
+        1393
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "playerlist_secretservice_color",
+      "rgba_bits": [
+        "0x00000000",
+        "0x3f000000",
+        "0x3f800000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        0.0,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "source_lines": [
+        1409,
+        1413,
+        1417,
+        1421
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "fov_circle_color_legit",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f147ae1"
+      ],
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        0.5799999833106995
+      ],
+      "source_lines": [
+        1469,
+        1473,
+        1477,
+        1481
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "fov_circle_color_rage",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f147ae1"
+      ],
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        0.5799999833106995
+      ],
+      "source_lines": [
+        1485,
+        1489,
+        1493,
+        1497
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "esp_player_distance_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_lines": [
+        1501,
+        1505,
+        1509,
+        1513
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "esp_player_velocity_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_lines": [
+        1517,
+        1521,
+        1525,
+        1529
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "esp_player_simulation_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_lines": [
+        1533,
+        1537,
+        1541,
+        1545
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "esp_player_flag_noclip_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_lines": [
+        1549,
+        1553,
+        1557,
+        1561
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "esp_player_flag_cloaked_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x3f000000",
+        "0x3f800000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "source_lines": [
+        1565,
+        1569,
+        1573,
+        1577
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "esp_player_skeleton_visible_color",
+      "rgba_bits": [
+        "0x00000000",
+        "0x3f800000",
+        "0x00000000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "source_lines": [
+        1677,
+        1681,
+        1685,
+        1689
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "fov_circle_color_legit_border",
+      "rgba_bits": [
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_lines": [
+        1737,
+        1741,
+        1745,
+        1749
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "fov_circle_color_rage_border",
+      "rgba_bits": [
+        "0x00000000",
+        "0x00000000",
+        "0x00000000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_lines": [
+        1753,
+        1757,
+        1761,
+        1765
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "esp_player_priority_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x00000000",
+        "0x00000000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_lines": [
+        1785,
+        1789,
+        1793,
+        1797
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "esp_player_hpbar_gradient",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x00000000",
+        "0x00000000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_lines": [
+        1801,
+        1805,
+        1809,
+        1813
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "esp_player_arbar_gradient",
+      "rgba_bits": [
+        "0x00000000",
+        "0x00000000",
+        "0x3f800000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "source_lines": [
+        1821,
+        1825,
+        1829,
+        1833
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "chams_weapon_material_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_lines": [
+        1907,
+        1911,
+        1915,
+        1919
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "chams_weapon_overlay_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_lines": [
+        1923,
+        1927,
+        1931,
+        1935
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "chams_hands_material_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_lines": [
+        1943,
+        1947,
+        1951,
+        1955
+      ],
+      "source_rva": "0x340590"
+    },
+    {
+      "key": "chams_hands_overlay_color",
+      "rgba_bits": [
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000",
+        "0x3f800000"
+      ],
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_lines": [
+        1959,
+        1963,
+        1967,
+        1971
+      ],
+      "source_rva": "0x340590"
+    }
+  ]
+}

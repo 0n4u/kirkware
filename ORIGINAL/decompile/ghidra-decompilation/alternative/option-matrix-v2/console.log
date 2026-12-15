@@ -1,0 +1,87 @@
+INFO  Using log config file: jar:file:/C:/Tools/ghidra_12.1.3_PUBLIC/ghidra_12.1.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: decompile\ghidra-decompilation\alternative\option-matrix-v2\headless.log (LoggingInitialization)  
+INFO  Loading user preferences: decompile\ghidra-decompilation\alternative\option-matrix-v2\settings\user-ghidra\ghidra_12.1.3_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1294 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Starting cache cleanup: decompile\ghidra-decompilation\alternative\option-matrix-v2\cache\user-ghidra\fscache2 (FileCacheMaintenanceDaemon)  
+INFO  Finished cache cleanup, estimated storage used: 0 (FileCacheMaintenanceDaemon)  
+INFO  Headless startup complete (4511 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    decompile\ghidra-decompilation\alternative
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: decompile\ghidra-decompilation\alternative\option-matrix-v2\project\FreshKirkware (HeadlessAnalyzer)  
+INFO  Opening project: decompile\ghidra-decompilation\alternative\option-matrix-v2\project\FreshKirkware (HeadlessProject)  
+INFO  REPORT: Processing read-only project file: /bootstrap-b1-oracle.dll (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: AlternativeDecompile.java 'decompile\ghidra-decompilation\alternative\option-matrix-v2\results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: decompile\ghidra-decompilation\alternative\AlternativeDecompile.java (HeadlessAnalyzer)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 baseline decompile completed=false c=false ms=566 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 no_doubleprec decompile completed=false c=false ms=335 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 no_splits decompile completed=false c=false ms=318 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 no_unreachable decompile completed=false c=false ms=316 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 no_readonly decompile completed=false c=false ms=357 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 no_predicate decompile completed=false c=false ms=306 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 no_aliasblock decompile completed=false c=false ms=309 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 conservative decompile completed=false c=false ms=449 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 default normalize completed=false c=false ms=323 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 default paramid completed=false c=false ms=313 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 default register completed=true c=false ms=425  (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 default firstpass completed=true c=false ms=371  (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x232C60 baseline decompile completed=false c=false ms=1771 
+Low-level Error: Forced merge caused intersection (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x232C60 no_doubleprec decompile completed=false c=false ms=1299 
+Low-level Error: Forced merge caused intersection (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x232C60 no_splits decompile completed=false c=false ms=1027 
+Low-level Error: Forced merge caused intersection (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x232C60 no_unreachable decompile completed=false c=false ms=1175 
+Low-level Error: Forced merge caused intersection (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x232C60 no_readonly decompile completed=false c=false ms=1230 
+Low-level Error: Forced merge caused intersection (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x232C60 no_predicate decompile completed=false c=false ms=1055 
+Low-level Error: Forced merge caused intersection (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x232C60 no_aliasblock decompile completed=false c=false ms=946 
+Low-level Error: Forced merge caused intersection (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x232C60 conservative decompile completed=false c=false ms=1224 
+Low-level Error: Forced merge caused intersection (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x232C60 default normalize completed=true c=false ms=1002  (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x232C60 default paramid completed=true c=false ms=1042  (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x232C60 default register completed=false c=false ms=744 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x232C60 default firstpass completed=false c=false ms=507 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  

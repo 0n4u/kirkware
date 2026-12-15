@@ -1,0 +1,399 @@
+# Original-byte replay of 0x1A6E50 (pathfinder tick body, 914 bytes).
+# External calls substituted at measured sites: g1 vfunc96 (+0x60),
+# g0 vfunc24 (+0x18), ClearGlobalState 0x1A4D20, config getter
+# 0x10600, new/delete 0x108E0/0x9C290, g1 vfunc208 (+0xD0),
+# BuildPath 0x1944E0, WalkPath 0x1A56E0, ResetPathState 0x197490
+# (dead register argument), ResetGlobalState 0x1A6DD0, tail 0x1928A0.
+# calls is the exact measured order; reset_path has no meaningful
+# argument in the port (the reference passes a freed name block).
+row early_missing_a
+  have_a 0
+  have_b 1
+  refresh 1
+  b967b 1
+  b970c 0
+  b69ad0 1
+  cfg_enable 0
+  cfg_walk_path 0
+  cfg_enable2 0
+  vfunc96 4660
+  object 1342185472
+  vfunc208 1
+  tail 0
+  calls tail
+result return 0 refresh 0 clear 0 build 0 walk 0 reset_path 0 reset_global 0 reset_arg none
+
+row early_missing_b
+  have_a 1
+  have_b 0
+  refresh 1
+  b967b 1
+  b970c 0
+  b69ad0 1
+  cfg_enable 0
+  cfg_walk_path 0
+  cfg_enable2 0
+  vfunc96 4660
+  object 1342185472
+  vfunc208 1
+  tail 0
+  calls tail
+result return 0 refresh 0 clear 0 build 0 walk 0 reset_path 0 reset_global 0 reset_arg none
+
+row early_missing_both
+  have_a 0
+  have_b 0
+  refresh 0
+  b967b 1
+  b970c 0
+  b69ad0 1
+  cfg_enable 0
+  cfg_walk_path 0
+  cfg_enable2 0
+  vfunc96 4660
+  object 1342185472
+  vfunc208 1
+  tail 0
+  calls tail
+result return 0 refresh 0 clear 0 build 0 walk 0 reset_path 0 reset_global 0 reset_arg none
+
+row early_tail_value
+  have_a 0
+  have_b 1
+  refresh 0
+  b967b 1
+  b970c 0
+  b69ad0 1
+  cfg_enable 0
+  cfg_walk_path 0
+  cfg_enable2 0
+  vfunc96 4660
+  object 1342185472
+  vfunc208 1
+  tail 4886718345
+  calls tail
+result return 4886718345 refresh 0 clear 0 build 0 walk 0 reset_path 0 reset_global 0 reset_arg none
+
+row refresh_else_reset
+  have_a 1
+  have_b 1
+  refresh 1
+  b967b 1
+  b970c 0
+  b69ad0 1
+  cfg_enable 0
+  cfg_walk_path 0
+  cfg_enable2 0
+  vfunc96 4660
+  object 1342185472
+  vfunc208 1
+  tail 0
+  calls vfunc96,vfunc24,clear,new,cfg:enable,delete,vfunc208,new,cfg:enable,delete,reset_path,reset_global,tail
+result return 0 refresh 1 clear 1 build 0 walk 0 reset_path 1 reset_global 1 reset_arg string
+
+row refresh_null_object
+  have_a 1
+  have_b 1
+  refresh 1
+  b967b 1
+  b970c 0
+  b69ad0 1
+  cfg_enable 0
+  cfg_walk_path 0
+  cfg_enable2 0
+  vfunc96 4660
+  object 0
+  vfunc208 1
+  tail 0
+  calls vfunc96,vfunc24,clear,new,cfg:enable,delete,vfunc208,new,cfg:enable,delete,reset_path,reset_global,tail
+result return 0 refresh 1 clear 1 build 0 walk 0 reset_path 1 reset_global 1 reset_arg string
+
+row refresh_no_flag
+  have_a 1
+  have_b 1
+  refresh 0
+  b967b 1
+  b970c 0
+  b69ad0 1
+  cfg_enable 0
+  cfg_walk_path 0
+  cfg_enable2 0
+  vfunc96 4660
+  object 1342185472
+  vfunc208 1
+  tail 0
+  calls vfunc96,vfunc24,new,cfg:enable,delete,vfunc208,new,cfg:enable,delete,reset_path,reset_global,tail
+result return 0 refresh 0 clear 0 build 0 walk 0 reset_path 1 reset_global 1 reset_arg string
+
+row refresh_main_walk
+  have_a 1
+  have_b 1
+  refresh 1
+  b967b 1
+  b970c 0
+  b69ad0 0
+  cfg_enable 1
+  cfg_walk_path 1
+  cfg_enable2 0
+  vfunc96 0
+  object 1342185472
+  vfunc208 1
+  tail 0
+  calls vfunc96,vfunc24,clear,new,cfg:enable,delete,vfunc208,build,new,cfg:walk_path,delete,walk,tail
+result return 0 refresh 1 clear 1 build 1 walk 1 reset_path 0 reset_global 0 reset_arg none
+
+row else_cfg_zero_b967b_off
+  have_a 1
+  have_b 1
+  refresh 0
+  b967b 0
+  b970c 0
+  b69ad0 1
+  cfg_enable 0
+  cfg_walk_path 0
+  cfg_enable2 0
+  vfunc96 4660
+  object 1342185472
+  vfunc208 1
+  tail 0
+  calls vfunc96,vfunc24,new,cfg:enable,delete,vfunc208,new,cfg:enable,delete,reset_global,tail
+result return 0 refresh 0 clear 0 build 0 walk 0 reset_path 0 reset_global 1 reset_arg none
+
+row else_cfg_zero_b967b_on_b970c_on
+  have_a 1
+  have_b 1
+  refresh 0
+  b967b 1
+  b970c 1
+  b69ad0 1
+  cfg_enable 0
+  cfg_walk_path 0
+  cfg_enable2 0
+  vfunc96 4660
+  object 1342185472
+  vfunc208 1
+  tail 0
+  calls vfunc96,vfunc24,new,cfg:enable,delete,vfunc208,new,cfg:enable,delete,reset_path,tail
+result return 0 refresh 0 clear 0 build 0 walk 0 reset_path 1 reset_global 0 reset_arg string
+
+row else_cfg_flip
+  have_a 1
+  have_b 1
+  refresh 0
+  b967b 1
+  b970c 1
+  b69ad0 1
+  cfg_enable 0
+  cfg_walk_path 0
+  cfg_enable2 1
+  vfunc96 4660
+  object 1342185472
+  vfunc208 1
+  tail 0
+  calls vfunc96,vfunc24,new,cfg:enable,delete,vfunc208,new,cfg:enable,delete,tail
+result return 0 refresh 0 clear 0 build 0 walk 0 reset_path 0 reset_global 0 reset_arg none
+
+row else_enable_false_both_off
+  have_a 1
+  have_b 1
+  refresh 0
+  b967b 0
+  b970c 0
+  b69ad0 1
+  cfg_enable 1
+  cfg_walk_path 0
+  cfg_enable2 0
+  vfunc96 4660
+  object 1342185472
+  vfunc208 1
+  tail 0
+  calls vfunc96,vfunc24,new,cfg:enable,delete,vfunc208,new,cfg:enable,delete,reset_global,tail
+result return 0 refresh 0 clear 0 build 0 walk 0 reset_path 0 reset_global 1 reset_arg none
+
+row vfunc208_false
+  have_a 1
+  have_b 1
+  refresh 0
+  b967b 1
+  b970c 0
+  b69ad0 1
+  cfg_enable 1
+  cfg_walk_path 0
+  cfg_enable2 0
+  vfunc96 4660
+  object 1342185472
+  vfunc208 0
+  tail 0
+  calls vfunc96,vfunc24,new,cfg:enable,delete,vfunc208,new,cfg:enable,delete,reset_path,reset_global,tail
+result return 0 refresh 0 clear 0 build 0 walk 0 reset_path 1 reset_global 1 reset_arg string
+
+row object_null
+  have_a 1
+  have_b 1
+  refresh 0
+  b967b 1
+  b970c 0
+  b69ad0 1
+  cfg_enable 1
+  cfg_walk_path 0
+  cfg_enable2 0
+  vfunc96 4660
+  object 0
+  vfunc208 1
+  tail 0
+  calls vfunc96,vfunc24,new,cfg:enable,delete,vfunc208,new,cfg:enable,delete,reset_path,reset_global,tail
+result return 0 refresh 0 clear 0 build 0 walk 0 reset_path 1 reset_global 1 reset_arg string
+
+row enable_true_b967b
+  have_a 1
+  have_b 1
+  refresh 0
+  b967b 1
+  b970c 0
+  b69ad0 0
+  cfg_enable 1
+  cfg_walk_path 0
+  cfg_enable2 0
+  vfunc96 4660
+  object 1342185472
+  vfunc208 1
+  tail 0
+  calls vfunc96,vfunc24,new,cfg:enable,delete,vfunc208,build,new,cfg:walk_path,delete,tail
+result return 0 refresh 0 clear 0 build 1 walk 0 reset_path 0 reset_global 0 reset_arg none
+
+row enable_true_b970c
+  have_a 1
+  have_b 1
+  refresh 0
+  b967b 0
+  b970c 1
+  b69ad0 1
+  cfg_enable 1
+  cfg_walk_path 0
+  cfg_enable2 0
+  vfunc96 4660
+  object 1342185472
+  vfunc208 1
+  tail 0
+  calls vfunc96,vfunc24,new,cfg:enable,delete,vfunc208,build,new,cfg:walk_path,delete,walk,tail
+result return 0 refresh 0 clear 0 build 1 walk 1 reset_path 0 reset_global 0 reset_arg none
+
+row main_walk_cfg
+  have_a 1
+  have_b 1
+  refresh 0
+  b967b 1
+  b970c 0
+  b69ad0 0
+  cfg_enable 1
+  cfg_walk_path 1
+  cfg_enable2 0
+  vfunc96 4660
+  object 1342185472
+  vfunc208 1
+  tail 0
+  calls vfunc96,vfunc24,new,cfg:enable,delete,vfunc208,build,new,cfg:walk_path,delete,walk,tail
+result return 0 refresh 0 clear 0 build 1 walk 1 reset_path 0 reset_global 0 reset_arg none
+
+row main_walk_b967b
+  have_a 1
+  have_b 1
+  refresh 0
+  b967b 1
+  b970c 0
+  b69ad0 1
+  cfg_enable 1
+  cfg_walk_path 0
+  cfg_enable2 0
+  vfunc96 4660
+  object 1342185472
+  vfunc208 1
+  tail 0
+  calls vfunc96,vfunc24,new,cfg:enable,delete,vfunc208,build,new,cfg:walk_path,delete,walk,tail
+result return 0 refresh 0 clear 0 build 1 walk 1 reset_path 0 reset_global 0 reset_arg none
+
+row main_walk_b970c
+  have_a 1
+  have_b 1
+  refresh 0
+  b967b 0
+  b970c 1
+  b69ad0 1
+  cfg_enable 1
+  cfg_walk_path 0
+  cfg_enable2 0
+  vfunc96 4660
+  object 1342185472
+  vfunc208 1
+  tail 0
+  calls vfunc96,vfunc24,new,cfg:enable,delete,vfunc208,build,new,cfg:walk_path,delete,walk,tail
+result return 0 refresh 0 clear 0 build 1 walk 1 reset_path 0 reset_global 0 reset_arg none
+
+row main_no_walk_not_ready_b967b
+  have_a 1
+  have_b 1
+  refresh 0
+  b967b 1
+  b970c 0
+  b69ad0 0
+  cfg_enable 1
+  cfg_walk_path 0
+  cfg_enable2 0
+  vfunc96 4660
+  object 1342185472
+  vfunc208 1
+  tail 0
+  calls vfunc96,vfunc24,new,cfg:enable,delete,vfunc208,build,new,cfg:walk_path,delete,tail
+result return 0 refresh 0 clear 0 build 1 walk 0 reset_path 0 reset_global 0 reset_arg none
+
+row main_no_walk_not_ready_b970c
+  have_a 1
+  have_b 1
+  refresh 0
+  b967b 0
+  b970c 1
+  b69ad0 0
+  cfg_enable 1
+  cfg_walk_path 0
+  cfg_enable2 0
+  vfunc96 4660
+  object 1342185472
+  vfunc208 1
+  tail 0
+  calls vfunc96,vfunc24,new,cfg:enable,delete,vfunc208,build,new,cfg:walk_path,delete,tail
+result return 0 refresh 0 clear 0 build 1 walk 0 reset_path 0 reset_global 0 reset_arg none
+
+row main_both_flags
+  have_a 1
+  have_b 1
+  refresh 0
+  b967b 1
+  b970c 1
+  b69ad0 1
+  cfg_enable 1
+  cfg_walk_path 0
+  cfg_enable2 0
+  vfunc96 4660
+  object 1342185472
+  vfunc208 1
+  tail 0
+  calls vfunc96,vfunc24,new,cfg:enable,delete,vfunc208,build,new,cfg:walk_path,delete,walk,tail
+result return 0 refresh 0 clear 0 build 1 walk 1 reset_path 0 reset_global 0 reset_arg none
+
+row deep_v3_and_tail
+  have_a 1
+  have_b 1
+  refresh 0
+  b967b 0
+  b970c 0
+  b69ad0 1
+  cfg_enable 0
+  cfg_walk_path 0
+  cfg_enable2 0
+  vfunc96 3735928559
+  object 1342185472
+  vfunc208 1
+  tail 16045690984503098046
+  calls vfunc96,vfunc24,new,cfg:enable,delete,vfunc208,new,cfg:enable,delete,reset_global,tail
+result return 16045690984503098046 refresh 0 clear 0 build 0 walk 0 reset_path 0 reset_global 1 reset_arg none
+

@@ -1,0 +1,66 @@
+test_failed_detach_and_retry_preserve_ownership (test_clone_reader_lifetime.CloneReaderLifetime.test_failed_detach_and_retry_preserve_ownership) ... FAIL
+test_partial_constructor_retains_unknown_clone_storage (test_clone_reader_lifetime.CloneReaderLifetime.test_partial_constructor_retains_unknown_clone_storage) ... FAIL
+test_published_clone_retains_paused_reader_storage (test_clone_reader_lifetime.CloneReaderLifetime.test_published_clone_retains_paused_reader_storage) ... FAIL
+test_reverse_detach_keeps_all_nested_reader_tables (test_clone_reader_lifetime.CloneReaderLifetime.test_reverse_detach_keeps_all_nested_reader_tables) ... FAIL
+test_static_owner_keeps_clone_record (test_clone_reader_lifetime.CloneReaderLifetime.test_static_owner_keeps_clone_record) ... FAIL
+test_unused_generic_owner_page_is_released (test_clone_reader_lifetime.CloneReaderLifetime.test_unused_generic_owner_page_is_released) ... ok
+
+======================================================================
+FAIL: test_failed_detach_and_retry_preserve_ownership (test_clone_reader_lifetime.CloneReaderLifetime.test_failed_detach_and_retry_preserve_ownership)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "REBUILD\scripts\test_clone_reader_lifetime.py", line 173, in test_failed_detach_and_retry_preserve_ownership
+    self.run_case("failed_detach")
+  File "REBUILD\scripts\test_clone_reader_lifetime.py", line 158, in run_case
+    self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+AssertionError: 1 != 0 : stale reader table was freed by rollback
+
+
+======================================================================
+FAIL: test_partial_constructor_retains_unknown_clone_storage (test_clone_reader_lifetime.CloneReaderLifetime.test_partial_constructor_retains_unknown_clone_storage)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "REBUILD\scripts\test_clone_reader_lifetime.py", line 164, in test_partial_constructor_retains_unknown_clone_storage
+    self.run_case("partial")
+  File "REBUILD\scripts\test_clone_reader_lifetime.py", line 158, in run_case
+    self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+AssertionError: 1 != 0 : owner metadata was cleared or released
+
+
+======================================================================
+FAIL: test_published_clone_retains_paused_reader_storage (test_clone_reader_lifetime.CloneReaderLifetime.test_published_clone_retains_paused_reader_storage)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "REBUILD\scripts\test_clone_reader_lifetime.py", line 161, in test_published_clone_retains_paused_reader_storage
+    self.run_case("published")
+  File "REBUILD\scripts\test_clone_reader_lifetime.py", line 158, in run_case
+    self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+AssertionError: 1 != 0 : stale reader table was freed by rollback
+
+
+======================================================================
+FAIL: test_reverse_detach_keeps_all_nested_reader_tables (test_clone_reader_lifetime.CloneReaderLifetime.test_reverse_detach_keeps_all_nested_reader_tables)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "REBUILD\scripts\test_clone_reader_lifetime.py", line 170, in test_reverse_detach_keeps_all_nested_reader_tables
+    self.run_case("layered")
+  File "REBUILD\scripts\test_clone_reader_lifetime.py", line 158, in run_case
+    self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+AssertionError: 1 != 0 : stale reader table was freed by rollback
+
+
+======================================================================
+FAIL: test_static_owner_keeps_clone_record (test_clone_reader_lifetime.CloneReaderLifetime.test_static_owner_keeps_clone_record)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "REBUILD\scripts\test_clone_reader_lifetime.py", line 167, in test_static_owner_keeps_clone_record
+    self.run_case("static")
+  File "REBUILD\scripts\test_clone_reader_lifetime.py", line 158, in run_case
+    self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+AssertionError: 1 != 0 : stale reader table was freed by rollback
+
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.004s
+
+FAILED (failures=5)

@@ -1,0 +1,466 @@
+# Original-byte replay of 0x2F4ED0 (avoid collision).
+# config/netvar/InitRay/trace/atan2/remainder substituted at call sites.
+# row / speed / ref_in / trace results / ref_out
+row gate_no_config
+  cfg 0
+  pawn 1
+  trace_global 1
+  globals 1
+  speed 300
+  ref_in 90
+  origin 128:-64:16
+  mins -16:-16:0
+  maxs 16:16:72
+  have_mins 1
+  have_maxs 1
+  step 18
+  interval 0.015
+  cvar 320
+  trace_count 0
+result ref_out 90 ref_bits 0x42b40000
+
+row gate_no_pawn
+  cfg 1
+  pawn 0
+  trace_global 1
+  globals 1
+  speed 300
+  ref_in 90
+  origin 128:-64:16
+  mins -16:-16:0
+  maxs 16:16:72
+  have_mins 1
+  have_maxs 1
+  step 18
+  interval 0.015
+  cvar 320
+  trace_count 0
+result ref_out 90 ref_bits 0x42b40000
+
+row gate_no_trace
+  cfg 1
+  pawn 1
+  trace_global 0
+  globals 1
+  speed 300
+  ref_in 90
+  origin 128:-64:16
+  mins -16:-16:0
+  maxs 16:16:72
+  have_mins 1
+  have_maxs 1
+  step 18
+  interval 0.015
+  cvar 320
+  trace_count 0
+result ref_out 90 ref_bits 0x42b40000
+
+row gate_no_globals
+  cfg 1
+  pawn 1
+  trace_global 1
+  globals 0
+  speed 300
+  ref_in 90
+  origin 128:-64:16
+  mins -16:-16:0
+  maxs 16:16:72
+  have_mins 1
+  have_maxs 1
+  step 18
+  interval 0.015
+  cvar 320
+  trace_count 0
+result ref_out 90 ref_bits 0x42b40000
+
+row speed_below_half
+  cfg 1
+  pawn 1
+  trace_global 1
+  globals 1
+  speed 0.499
+  ref_in 90
+  origin 128:-64:16
+  mins -16:-16:0
+  maxs 16:16:72
+  have_mins 1
+  have_maxs 1
+  step 18
+  interval 0.015
+  cvar 320
+  trace_count 0
+result ref_out 90 ref_bits 0x42b40000
+
+row speed_nan
+  cfg 1
+  pawn 1
+  trace_global 1
+  globals 1
+  speed nan
+  ref_in 90
+  origin 128:-64:16
+  mins -16:-16:0
+  maxs 16:16:72
+  have_mins 1
+  have_maxs 1
+  step 18
+  interval 0.015
+  cvar 320
+  trace_count 1
+  trace1 from 128:-64:52 to nan:nan:nan mins -16:-16:0 maxs 16:16:72 frac 1 normal 0:0:1 all 0 start 0
+result ref_out 90 ref_bits 0x42b40000
+
+row fraction_one
+  cfg 1
+  pawn 1
+  trace_global 1
+  globals 1
+  speed 300
+  ref_in 90
+  origin 128:-64:16
+  mins -16:-16:0
+  maxs 16:16:72
+  have_mins 1
+  have_maxs 1
+  step 18
+  interval 0.015
+  cvar 320
+  trace_count 1
+  trace1 from 128:-64:52 to 128:-50.5:52 mins -16:-16:0 maxs 16:16:72 frac 1 normal 0:0:1 all 0 start 0
+result ref_out 90 ref_bits 0x42b40000
+
+row fraction_nan
+  cfg 1
+  pawn 1
+  trace_global 1
+  globals 1
+  speed 300
+  ref_in 90
+  origin 128:-64:16
+  mins -16:-16:0
+  maxs 16:16:72
+  have_mins 1
+  have_maxs 1
+  step 18
+  interval 0.015
+  cvar 320
+  trace_count 1
+  trace1 from 128:-64:52 to 128:-50.5:52 mins -16:-16:0 maxs 16:16:72 frac nan normal 0:0:1 all 0 start 0
+result ref_out 90 ref_bits 0x42b40000
+
+row normal_z_floor
+  cfg 1
+  pawn 1
+  trace_global 1
+  globals 1
+  speed 300
+  ref_in 90
+  origin 128:-64:16
+  mins -16:-16:0
+  maxs 16:16:72
+  have_mins 1
+  have_maxs 1
+  step 18
+  interval 0.015
+  cvar 320
+  trace_count 1
+  trace1 from 128:-64:52 to 128:-50.5:52 mins -16:-16:0 maxs 16:16:72 frac 0.9 normal 0:0:0.0001 all 0 start 0
+result ref_out 90 ref_bits 0x42b40000
+
+row normal_z_tiny
+  cfg 1
+  pawn 1
+  trace_global 1
+  globals 1
+  speed 300
+  ref_in 90
+  origin 128:-64:16
+  mins -16:-16:0
+  maxs 16:16:72
+  have_mins 1
+  have_maxs 1
+  step 18
+  interval 0.015
+  cvar 320
+  trace_count 2
+  trace1 from 128:-64:52 to 128:-50.5:52 mins -16:-16:0 maxs 16:16:72 frac 0.9 normal 0:0:1e-05 all 0 start 0
+  trace2 from 128:-47.0499992:88 to 128:-47.0499992:106.03125 mins -16:-16:0 maxs 16:16:72 frac 1 normal 0:0:1 all 0 start 0
+result ref_out 90 ref_bits 0x42b40000
+
+row normal_z_nan
+  cfg 1
+  pawn 1
+  trace_global 1
+  globals 1
+  speed 300
+  ref_in 90
+  origin 128:-64:16
+  mins -16:-16:0
+  maxs 16:16:72
+  have_mins 1
+  have_maxs 1
+  step 18
+  interval 0.015
+  cvar 320
+  trace_count 1
+  trace1 from 128:-64:52 to 128:-50.5:52 mins -16:-16:0 maxs 16:16:72 frac 0.9 normal 0:0:nan all 0 start 0
+result ref_out 90 ref_bits 0x42b40000
+
+row slide_pos_proj
+  cfg 1
+  pawn 1
+  trace_global 1
+  globals 1
+  speed 300
+  ref_in 45
+  origin 128:-64:16
+  mins -16:-16:0
+  maxs 16:16:72
+  have_mins 1
+  have_maxs 1
+  step 18
+  interval 0.015
+  cvar 320
+  trace_count 2
+  trace1 from 128:-64:52 to 137.545944:-54.4540558:52 mins -16:-16:0 maxs 16:16:72 frac 0.9 normal 0.2:0.98:0 all 0 start 0
+  trace2 from 139.985474:-52.0145378:88 to 139.985474:-52.0145378:106.03125 mins -16:-16:0 maxs 16:16:72 frac 1 normal 0:0:1 all 0 start 0
+result ref_out -11.534606 ref_bits 0xc1388dbf
+
+row slide_neg_proj
+  cfg 1
+  pawn 1
+  trace_global 1
+  globals 1
+  speed 300
+  ref_in 45
+  origin 128:-64:16
+  mins -16:-16:0
+  maxs 16:16:72
+  have_mins 1
+  have_maxs 1
+  step 18
+  interval 0.015
+  cvar 320
+  trace_count 2
+  trace1 from 128:-64:52 to 137.545944:-54.4540558:52 mins -16:-16:0 maxs 16:16:72 frac 0.9 normal -0.2:-0.98:0 all 0 start 0
+  trace2 from 139.985474:-52.0145378:88 to 139.985474:-52.0145378:106.03125 mins -16:-16:0 maxs 16:16:72 frac 1 normal 0:0:1 all 0 start 0
+result ref_out -11.569294 ref_bits 0xc1391bd4
+
+row slide_tangent_tiny
+  cfg 1
+  pawn 1
+  trace_global 1
+  globals 1
+  speed 300
+  ref_in 0
+  origin 128:-64:16
+  mins -16:-16:0
+  maxs 16:16:72
+  have_mins 1
+  have_maxs 1
+  step 18
+  interval 0.015
+  cvar 320
+  trace_count 1
+  trace1 from 128:-64:52 to 141.5:-64:52 mins -16:-16:0 maxs 16:16:72 frac 0.9 normal 1:0:0 all 0 start 0
+result ref_out 0 ref_bits 0x00000000
+
+row slide_flip_180
+  cfg 1
+  pawn 1
+  trace_global 1
+  globals 1
+  speed 300
+  ref_in 90
+  origin 128:-64:16
+  mins -16:-16:0
+  maxs 16:16:72
+  have_mins 1
+  have_maxs 1
+  step 18
+  interval 0.015
+  cvar 320
+  trace_count 1
+  trace1 from 128:-64:52 to 128:-50.5:52 mins -16:-16:0 maxs 16:16:72 frac 0.9 normal 0:1:0 all 0 start 0
+result ref_out 90 ref_bits 0x42b40000
+
+row trace2_start_solid
+  cfg 1
+  pawn 1
+  trace_global 1
+  globals 1
+  speed 300
+  ref_in 45
+  origin 128:-64:16
+  mins -16:-16:0
+  maxs 16:16:72
+  have_mins 1
+  have_maxs 1
+  step 18
+  interval 0.015
+  cvar 320
+  trace_count 2
+  trace1 from 128:-64:52 to 137.545944:-54.4540558:52 mins -16:-16:0 maxs 16:16:72 frac 0.9 normal -0.2:-0.98:0 all 0 start 0
+  trace2 from 139.985474:-52.0145378:88 to 139.985474:-52.0145378:106.03125 mins -16:-16:0 maxs 16:16:72 frac 0 normal 0:0:1 all 0 start 1
+result ref_out 45 ref_bits 0x42340000
+
+row trace2_all_solid
+  cfg 1
+  pawn 1
+  trace_global 1
+  globals 1
+  speed 300
+  ref_in 45
+  origin 128:-64:16
+  mins -16:-16:0
+  maxs 16:16:72
+  have_mins 1
+  have_maxs 1
+  step 18
+  interval 0.015
+  cvar 320
+  trace_count 2
+  trace1 from 128:-64:52 to 137.545944:-54.4540558:52 mins -16:-16:0 maxs 16:16:72 frac 0.9 normal -0.2:-0.98:0 all 0 start 0
+  trace2 from 139.985474:-52.0145378:88 to 139.985474:-52.0145378:106.03125 mins -16:-16:0 maxs 16:16:72 frac 0 normal 0:0:1 all 1 start 1
+result ref_out -11.569294 ref_bits 0xc1391bd4
+
+row cvar_missing
+  cfg 1
+  pawn 1
+  trace_global 1
+  globals 1
+  speed 300
+  ref_in 45
+  origin 128:-64:16
+  mins -16:-16:0
+  maxs 16:16:72
+  have_mins 1
+  have_maxs 1
+  step 18
+  interval 0.015
+  cvar missing
+  trace_count 2
+  trace1 from 128:-64:52 to 137.545944:-54.4540558:52 mins -16:-16:0 maxs 16:16:72 frac 0.9 normal -0.2:-0.98:0 all 0 start 0
+  trace2 from 139.985474:-52.0145378:88 to 139.985474:-52.0145378:106.03125 mins -16:-16:0 maxs 16:16:72 frac 1 normal 0:0:1 all 0 start 0
+result ref_out -11.569294 ref_bits 0xc1391bd4
+
+row cvar_250
+  cfg 1
+  pawn 1
+  trace_global 1
+  globals 1
+  speed 300
+  ref_in 45
+  origin 128:-64:16
+  mins -16:-16:0
+  maxs 16:16:72
+  have_mins 1
+  have_maxs 1
+  step 18
+  interval 0.015
+  cvar 250
+  trace_count 2
+  trace1 from 128:-64:52 to 137.545944:-54.4540558:52 mins -16:-16:0 maxs 16:16:72 frac 0.9 normal -0.2:-0.98:0 all 0 start 0
+  trace2 from 139.243011:-52.757:88 to 139.243011:-52.757:106.03125 mins -16:-16:0 maxs 16:16:72 frac 1 normal 0:0:1 all 0 start 0
+result ref_out -11.569294 ref_bits 0xc1391bd4
+
+row step_zero
+  cfg 1
+  pawn 1
+  trace_global 1
+  globals 1
+  speed 300
+  ref_in 45
+  origin 128:-64:16
+  mins -16:-16:0
+  maxs 16:16:72
+  have_mins 1
+  have_maxs 1
+  step 0
+  interval 0.015
+  cvar 320
+  trace_count 2
+  trace1 from 128:-64:52 to 137.545944:-54.4540558:52 mins -16:-16:0 maxs 16:16:72 frac 0.9 normal -0.2:-0.98:0 all 0 start 0
+  trace2 from 139.985474:-52.0145378:88 to 139.985474:-52.0145378:106.03125 mins -16:-16:0 maxs 16:16:72 frac 1 normal 0:0:1 all 0 start 0
+result ref_out -11.569294 ref_bits 0xc1391bd4
+
+row step_negative
+  cfg 1
+  pawn 1
+  trace_global 1
+  globals 1
+  speed 300
+  ref_in 45
+  origin 128:-64:16
+  mins -16:-16:0
+  maxs 16:16:72
+  have_mins 1
+  have_maxs 1
+  step -4
+  interval 0.015
+  cvar 320
+  trace_count 2
+  trace1 from 128:-64:52 to 137.545944:-54.4540558:52 mins -16:-16:0 maxs 16:16:72 frac 0.9 normal -0.2:-0.98:0 all 0 start 0
+  trace2 from 139.985474:-52.0145378:88 to 139.985474:-52.0145378:106.03125 mins -16:-16:0 maxs 16:16:72 frac 1 normal 0:0:1 all 0 start 0
+result ref_out -11.569294 ref_bits 0xc1391bd4
+
+row mins_missing
+  cfg 1
+  pawn 1
+  trace_global 1
+  globals 1
+  speed 300
+  ref_in 45
+  origin 128:-64:16
+  mins -16:-16:0
+  maxs 16:16:72
+  have_mins 0
+  have_maxs 1
+  step 18
+  interval 0.015
+  cvar 320
+  trace_count 2
+  trace1 from 136:-56:52 to 145.545944:-46.4540558:52 mins 0:0:0 maxs 16:16:72 frac 0.9 normal -0.2:-0.98:0 all 0 start 0
+  trace2 from 155.985474:-36.0145378:88 to 155.985474:-36.0145378:106.03125 mins 0:0:0 maxs 16:16:72 frac 1 normal 0:0:1 all 0 start 0
+result ref_out -11.569294 ref_bits 0xc1391bd4
+
+row maxs_missing
+  cfg 1
+  pawn 1
+  trace_global 1
+  globals 1
+  speed 300
+  ref_in 45
+  origin 128:-64:16
+  mins -16:-16:0
+  maxs 16:16:72
+  have_mins 1
+  have_maxs 0
+  step 18
+  interval 0.015
+  cvar 320
+  trace_count 2
+  trace1 from 120:-72:16 to 129.545944:-62.4540558:16 mins -16:-16:0 maxs 0:0:0 frac 0.9 normal -0.2:-0.98:0 all 0 start 0
+  trace2 from 123.985474:-68.0145416:16 to 123.985474:-68.0145416:34.03125 mins -16:-16:0 maxs 0:0:0 frac 1 normal 0:0:1 all 0 start 0
+result ref_out -11.569294 ref_bits 0xc1391bd4
+
+row ref_450
+  cfg 1
+  pawn 1
+  trace_global 1
+  globals 1
+  speed 300
+  ref_in 450
+  origin 128:-64:16
+  mins -16:-16:0
+  maxs 16:16:72
+  have_mins 1
+  have_maxs 1
+  step 18
+  interval 0.015
+  cvar 320
+  trace_count 2
+  trace1 from 128:-64:52 to 128:-50.5:52 mins -16:-16:0 maxs 16:16:72 frac 0.9 normal 0.2:0.98:0 all 0 start 0
+  trace2 from 128:-47.0499992:88 to 128:-47.0499992:106.03125 mins -16:-16:0 maxs 16:16:72 frac 1 normal 0:0:1 all 0 start 0
+result ref_out 168.465317 ref_bits 0x4328771f
+

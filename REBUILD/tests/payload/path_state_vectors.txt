@@ -1,0 +1,145 @@
+# Original-byte replay of the pathfinder state resets (0x1A4D20,
+# 0x1A6DD0, 0x197490). Image windows are seeded; each w line is a
+# contiguous run of changed bytes the original produced.
+# seed = xorshift32(seed ^ (seed << 13) ^ ...) per window; sentinel
+# descriptors hold valid empty std::_Tree blocks.
+row clear_null
+body clear
+entity 0
+seed 305419896
+w b6942a 00
+w b6970b 01
+w b69ae0 b53d20babeac4e0f
+w b69af8 082a77ff73c5f25c
+w b69b08 0000000000000000
+w b69b18 b4c4fbf0c210cd85
+w b69b30 13dc9392fbdb28cb
+w b69b48 41d80342447c7718
+w b69b58 0000000000
+w b69bd0 cb12b239fea88206
+w b69be8 43a93a648ae84813
+w b69bf8 feffffff
+w b69c08 edaf79b4cfaa0db1
+w b69c60 4cdd4275190d82f3
+w b69c78 456117881a98c1e3
+w b6b5d0 0000000000000000
+w b6b5fc 00000000
+changed 111
+
+row clear_entity
+body clear
+entity 1
+origin 12.5 -42.25 1000.75
+seed 195948557
+w b6942a 00
+w b6970b 01
+w b69ae0 ccad21cc007192ca
+w b69af8 d52d0693eb772881
+w b69b08 0000000000000000
+w b69b18 9a7ee4362122db9f
+w b69b30 d5f5425b09b2f2ba
+w b69b48 5d6c78ca245b8639
+w b69b58 0000000000
+w b69bd0 663b7b29cd51ec8c
+w b69be8 856caaa8187d6d42
+w b69bf8 feffffff
+w b69c08 cfa1b202ca3be687
+w b69c60 daeb3666fc39f3d2
+w b69c78 606256154dd35bfa
+w b6b5d0 0000000000000000
+w b6b5fc 00000000
+w b6b678 0000
+w b6b67b 41000029c200307a44
+changed 122
+
+row reset_global
+body reset_global
+entity 0
+seed 4277009102
+w b6942a 00
+w b6970b 01
+w b69ac0 00
+w b69ad0 00
+w b69ae0 79842e7c09b79f38
+w b69af8 f80da9c613b0d905
+w b69b09 00000000000000
+w b69b18 1e8e6b6b0a2aa04f
+w b69b30 3af487a27add13dc
+w b69b48 5b7fe9e71a104dc8
+w b69b58 0000000000
+w b69ba0 000000000000000000000000
+w b69bb8 1022e293c071a923
+w b69bd0 51f1fd39fac5257d
+w b69be8 b839ae8974c0ba9d
+w b69bf8 feffffff
+w b69c08 79c8dd0090268483
+w b69c50 00000000
+w b69c60 475dab1a063d7351
+w b69c78 1a4d9214c25315fb
+w b69c88 00
+w b69c8c 0000000000
+w b69c94 00002042
+w b6b5d0 0000000000000000
+w b6b5fc 00000000
+changed 146
+
+row reset_path
+body reset_path
+entity 0
+seed 3237998081
+w 6fa770 ffffffffffffffffffffffffffffffffffffffff
+w 6fa79c ffffffff
+w 6fa7f4 ffffffffffffffff
+w 6fa98c ffffffff
+w 6fa9a8 ffffffff
+w 83c64e 00
+w b693ec 000000
+w b6942a 01
+w b6942c 00
+w b6942e 00
+w b69679 00
+w b6967b 0000
+w b6967f 00
+w b69709 00
+w b69788 0000
+w b69818 0000
+w b69a08 00
+w b69a70 00
+w b6b178 00000000
+w b6b5bc 00000000
+w b6b5cc 00000000
+w b6b5d8 00000000
+w b6b6b4 00000000
+w b6b6f4 00000000
+changed 82
+
+row reset_path_b
+body reset_path
+entity 0
+seed 1592614637
+w 6fa770 ffffffffffffffffffffffffffffffffffffffff
+w 6fa79c ffffffff
+w 6fa7f4 ffffffffffffffff
+w 6fa98c ffffffff
+w 6fa9a8 ffffffff
+w 83c64e 00
+w b693ec 000000
+w b6942a 01
+w b6942c 00
+w b6942e 00
+w b69679 00
+w b6967b 0000
+w b6967f 00
+w b69709 00
+w b69788 0000
+w b69818 0000
+w b69a08 00
+w b69a70 00
+w b6b178 00000000
+w b6b5bc 00000000
+w b6b5cc 00000000
+w b6b5d8 00000000
+w b6b6b4 00000000
+w b6b6f4 00000000
+changed 82
+

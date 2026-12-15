@@ -1,0 +1,25 @@
+[1 02:52:18.203] fail #1 stage=fingerprint predicate=exact_present index=16 address=0x00007FFA34640000 observed=0x0000000000000000 expected=0x0000000000000001 error=0 carrier=0 carrier_faulted=0 fault=0x0 rip=0x0 access=0@0x0
+[1 02:52:18.204] sequence 1 is advisory (tolerated); not a root cause
+[1 02:52:18.204] diagnostic row index=16 unresolved (stage=fingerprint predicate=exact_present observed=0x0 expected=0x1)
+[2 02:52:18.213] fail #2 stage=fingerprint predicate=exact_present index=17 address=0x00007FFA34640000 observed=0x0000000000000000 expected=0x0000000000000001 error=0 carrier=0 carrier_faulted=0 fault=0x0 rip=0x0 access=0@0x0
+[2 02:52:18.213] sequence 2 is advisory (tolerated); not a root cause
+[2 02:52:18.213] diagnostic row index=17 unresolved (stage=fingerprint predicate=exact_present observed=0x0 expected=0x1)
+[3 02:52:18.382] fail #3 stage=fingerprint predicate=exact_present index=26 address=0x00007FFA34640000 observed=0x0000000000000000 expected=0x0000000000000001 error=0 carrier=0 carrier_faulted=0 fault=0x0 rip=0x0 access=0@0x0
+[3 02:52:18.382] sequence 3 is advisory (tolerated); not a root cause
+[3 02:52:18.382] diagnostic row index=26 unresolved (stage=fingerprint predicate=exact_present observed=0x0 expected=0x1)
+[4 02:52:18.398] fail #4 stage=fingerprint predicate=exact_present index=28 address=0x00007FFA34640000 observed=0x0000000000000000 expected=0x0000000000000001 error=0 carrier=0 carrier_faulted=0 fault=0x0 rip=0x0 access=0@0x0
+[4 02:52:18.398] sequence 4 is advisory (tolerated); not a root cause
+[4 02:52:18.398] diagnostic row index=28 unresolved (stage=fingerprint predicate=exact_present observed=0x0 expected=0x1)
+[5 02:52:18.683] fail #5 stage=fingerprint_normalized predicate=unique index=61 address=0x00007FFA34640000 observed=0x0000000000000000 expected=0x0000000000000001 error=0 carrier=0 carrier_faulted=0 fault=0x0 rip=0x0 access=0@0x0
+[5 02:52:18.683] sequence 5 is advisory (tolerated); not a root cause
+[5 02:52:18.683] diagnostic row index=61 unresolved (stage=fingerprint_normalized predicate=unique observed=0x0 expected=0x1)
+[5 02:52:19.735] state chain_enter module count=0 begin=0x0 end=0x0 cap=0x0 readable=1
+[5 02:52:19.735] state chain_enter restricted layout=0 count=0 begin=0x0
+[5 02:52:19.735] state chain_enter guards=1/1 compression=5 api_count=0 tls_index=82 readable=1
+[5 02:52:19.874] linker initializer skipped by policy rva=0x0009CD90 module_index=15 reason=deliberate_STATUS_STACK_OVERFLOW_raise_on_this_build evidence=code_0xC00000FD_site_off_0x101
+[5 02:52:19.878] generic linker registrar appended count=16
+[5 02:52:19.878] synthesizing restricted linker record (initializer unavailable on this build)
+[5 02:52:19.878] restricted record synthesized at 0x8D0000
+[5 02:52:19.878] linker deps populated (7 slots)
+[5 02:52:19.878] globals vector already populated begin=0x7AEC0170
+[5 02:52:19.878] synthesis complete

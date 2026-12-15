@@ -1,0 +1,23 @@
+// RVA 0x3E740  EA 0x1E5DCC3E740  size 97
+// name sub_1E5DCC3E740
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+__int64 __fastcall sub_1E5DCC3E740(__int64 a1, int a2, __int64 a3)
+{
+  __int64 v5; // [rsp+20h] [rbp-18h] BYREF
+  char v6; // [rsp+28h] [rbp-10h]
+
+  v5 = a3;
+  *(_OWORD *)(a1 + 8) = 0;
+  *(_DWORD *)(a1 + 24) = a2;
+  *(_QWORD *)a1 = &nlohmann::json_abi_v3_11_2::detail::exception::`vftable';
+  v6 = 1;
+  *(_QWORD *)(a1 + 32) = &std::exception::`vftable';
+  *(_OWORD *)(a1 + 40) = 0;
+  _std_exception_copy(&v5);
+  *(_QWORD *)(a1 + 32) = &std::runtime_error::`vftable';
+  *(_QWORD *)a1 = &nlohmann::json_abi_v3_11_2::detail::type_error::`vftable';
+  return a1;
+}
+

@@ -1,0 +1,24 @@
+{
+  "family": "pathfinder coordinate quantiser",
+  "rva": "0x1A5520",
+  "vectors": 320,
+  "functions": 1,
+  "fragments": 0,
+  "green": "PASS",
+  "mutants_killed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "mutants_survived": [],
+  "boundary": "leaf; oracle asserts code containment and stack guards"
+}

@@ -1,0 +1,3 @@
+rva,triage_family,disputed_reading,evidence_for_dispute,status
+0x2A6A00,exception-compare,application membership test,"callee 0x49F6C0 -> 0x49E960 is MSVC __std_find_trivial_8 (vendored); the searched range is an application global pair at 0xB6B810/0xB6B818; the function itself loads a key from *arg0 and stores found?1:0 as one byte at *arg1",unresolved
+0x2A6B00,exception-compare,application membership test,"same shape; searched range is the global pair at 0xB6B828/0xB6B830; a mutation-gated recovery exists at tests/utility-recovery/verify_esp_opt.py with 373 vectors per function and 8 of 8 mutants killed",unresolved

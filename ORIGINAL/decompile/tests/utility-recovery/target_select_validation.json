@@ -1,0 +1,24 @@
+{
+  "family": "target selection fragment",
+  "rva": "0x194150",
+  "vectors": 192,
+  "functions": 0,
+  "fragments": 1,
+  "green": "PASS",
+  "mutants_killed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "mutants_survived": [],
+  "boundary": "tail jump into 0x192C60 asserted, not executed"
+}

@@ -1,0 +1,80 @@
+2026-10-26 15:56:59 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Tools/ghidra_12.1.3_PUBLIC/ghidra_12.1.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-10-26 15:56:59 INFO  (LoggingInitialization) Using log file: decompile\ghidra-decompilation\alternative\extended-groups\headless.log  
+2026-10-26 15:56:59 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-10-26 15:56:59 INFO  (Preferences) Loading user preferences: decompile\ghidra-decompilation\alternative\extended-groups\settings\user-ghidra\ghidra_12.1.3_PUBLIC\preferences  
+2026-10-26 15:56:59 INFO  (ClassSearcher) Searching for classes...  
+2026-10-26 15:57:01 INFO  (ClassSearcher) Class search complete (2039 ms)  
+2026-10-26 15:57:01 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-10-26 15:57:01 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-10-26 15:57:01 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-10-26 15:57:01 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-10-26 15:57:02 INFO  (FileCacheMaintenanceDaemon) Starting cache cleanup: decompile\ghidra-decompilation\alternative\extended-groups\cache\user-ghidra\fscache2  
+2026-10-26 15:57:02 INFO  (FileCacheMaintenanceDaemon) Finished cache cleanup, estimated storage used: 0  
+2026-10-26 15:57:03 INFO  (AnalyzeHeadless) Headless startup complete (6049 ms)  
+2026-10-26 15:57:03 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
+2026-10-26 15:57:03 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    decompile\ghidra-decompilation\alternative
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts  
+2026-10-26 15:57:03 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-10-26 15:57:03 INFO  (HeadlessAnalyzer) Opening existing project: decompile\ghidra-decompilation\alternative\extended-groups\project\FreshKirkware  
+2026-10-26 15:57:03 DEBUG (DefaultProjectManager) No tools found; Installing default tools  
+2026-10-26 15:57:03 DEBUG (DefaultProjectManager) 	no recent project directories found  
+2026-10-26 15:57:04 INFO  (HeadlessProject) Opening project: decompile\ghidra-decompilation\alternative\extended-groups\project\FreshKirkware  
+2026-10-26 15:57:10 INFO  (HeadlessAnalyzer) REPORT: Processing read-only project file: /bootstrap-b1-oracle.dll  
+2026-10-26 15:57:11 INFO  (HeadlessAnalyzer) REPORT: Execute script: AlternativeDecompile.java 'decompile\ghidra-decompilation\alternative\extended-groups\results'   
+2026-10-26 15:57:13 INFO  (HeadlessAnalyzer) SCRIPT: decompile\ghidra-decompilation\alternative\AlternativeDecompile.java  
+2026-10-26 15:57:14 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x12EC00 groups_off_analysis decompile completed=false c=false ms=523 
+Recoverable Error: Unable to find unique hash for varnode  
+2026-10-26 15:57:14 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x12EC00 groups_off_protorecovery decompile completed=false c=false ms=343 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+  
+2026-10-26 15:57:15 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x12EC00 groups_off_deadcode decompile completed=false c=false ms=520 
+Recoverable Error: Unable to find unique hash for varnode  
+2026-10-26 15:57:15 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x12EC00 groups_off_stackptrflow decompile completed=false c=false ms=412 
+Low-level Error: Free varnode has multiple descendants  
+2026-10-26 15:57:16 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x12EC00 groups_off_deadcontrolflow decompile completed=false c=false ms=338 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+  
+2026-10-26 15:57:16 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x12EC00 groups_off_blockrecovery decompile completed=false c=false ms=343 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+  
+2026-10-26 15:57:16 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x12EC00 groups_off_segment decompile completed=false c=false ms=389 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+  
+2026-10-26 15:57:17 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x12EC00 groups_off_returnsplit decompile completed=false c=false ms=357 
+Low-level Error: Free varnode has multiple descendants  
+2026-10-26 15:57:17 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x12EC00 groups_off_fixateproto decompile completed=false c=false ms=328 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+  
+2026-10-26 15:57:17 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x12EC00 groups_off_fixateglobals decompile completed=false c=false ms=298 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+  
+2026-10-26 15:57:18 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x12EC00 groups_off_casts decompile completed=false c=false ms=295 
+Low-level Error: Free varnode has multiple descendants  
+2026-10-26 15:57:18 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x12EC00 groups_off_conditionalexe decompile completed=false c=false ms=303 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+  
+2026-10-26 15:57:18 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x12EC00 groups_off_splitcopy decompile completed=false c=false ms=313 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+  
+2026-10-26 15:57:19 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x12EC00 groups_off_splitpointer decompile completed=false c=false ms=298 
+Low-level Error: Free varnode has multiple descendants  
+2026-10-26 15:57:19 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x12EC00 groups_off_analysis+subvar decompile completed=false c=false ms=320 
+Recoverable Error: Unable to find unique hash for varnode  
+2026-10-26 15:57:19 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x12EC00 groups_off_analysis+doubleprecis decompile completed=false c=false ms=361 
+Recoverable Error: Unable to find unique hash for varnode  
+2026-10-26 15:57:20 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x12EC00 groups_off_analysis+subvar+nodejoin+doubleprecis decompile completed=false c=false ms=331 
+Recoverable Error: Unable to find unique hash for varnode  

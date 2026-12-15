@@ -1,0 +1,18 @@
+// RVA 0x3BA70  EA 0x1E5DCC3BA70  size 60
+// name sub_1E5DCC3BA70
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+void __fastcall sub_1E5DCC3BA70(__int64 *a1)
+{
+  __int64 v1; // rdi
+  __int64 i; // rbx
+
+  v1 = a1[1];
+  for ( i = *a1; i != v1; i += 64 )
+  {
+    sub_1E5DCC38830((_QWORD *)(i + 40));
+    sub_1E5DCC0E9C0(i + 16);
+  }
+}
+

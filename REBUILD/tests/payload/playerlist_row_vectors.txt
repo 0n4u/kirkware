@@ -1,0 +1,211 @@
+# Original-byte replay of 0x289950 (player-list row colour resolver).
+# Config getters, allocator and delete are substituted at their
+# measured call sites; the colour packer 0x2898B0, branch order and
+# clamps run as original code.
+row self_row
+  flags 1 0 0 0 0 0
+  cfg_staff 0
+  color playerlist_secretservice_color 0 0.5 1
+  color playerlist_highlight_staff_color 1 0 0
+  color esp_player_friend_color 0 1 0
+  color esp_player_priority_color 1 0 1
+result 30D28237 FFFFD2A0
+
+row self_over_marked
+  flags 1 1 0 0 0 1
+  cfg_staff 0
+  color playerlist_secretservice_color 0 0.5 1
+  color playerlist_highlight_staff_color 1 0 0
+  color esp_player_friend_color 0 1 0
+  color esp_player_priority_color 1 0 1
+result 30D28237 FFFFD2A0
+
+row marked_row
+  flags 0 0 0 0 0 1
+  cfg_staff 0
+  color playerlist_secretservice_color 0 0.5 1
+  color playerlist_highlight_staff_color 1 0 0
+  color esp_player_friend_color 0 1 0
+  color esp_player_priority_color 1 0 1
+result 262D8C8C FFA0D2D2
+
+row marked_over_ss
+  flags 0 1 1 1 1 1
+  cfg_staff 1
+  color playerlist_secretservice_color 0 0.5 1
+  color playerlist_highlight_staff_color 1 0 0
+  color esp_player_friend_color 0 1 0
+  color esp_player_priority_color 1 0 1
+result 262D8C8C FFA0D2D2
+
+row ss_row
+  flags 0 1 0 0 0 0
+  cfg_staff 0
+  color playerlist_secretservice_color 0.25 0.5 0.75
+  color playerlist_highlight_staff_color 1 0 0
+  color esp_player_friend_color 0 1 0
+  color esp_player_priority_color 1 0 1
+result 2ABF7F3F FFBF7F3F
+
+row ss_over_staff_friend_priority
+  flags 0 1 1 1 1 0
+  cfg_staff 1
+  color playerlist_secretservice_color 0 0.5 1
+  color playerlist_highlight_staff_color 1 0 0
+  color esp_player_friend_color 0 1 0
+  color esp_player_priority_color 1 0 1
+result 2AFF7F00 FFFF7F00
+
+row staff_row_cfg_on
+  flags 0 0 1 0 0 0
+  cfg_staff 1
+  color playerlist_secretservice_color 0 0.5 1
+  color playerlist_highlight_staff_color 0.1 0.2 0.3
+  color esp_player_friend_color 0 1 0
+  color esp_player_priority_color 1 0 1
+result 224C3319 FF4C3319
+
+row staff_flag_cfg_off
+  flags 0 0 1 1 0 0
+  cfg_staff 0
+  color playerlist_secretservice_color 0 0.5 1
+  color playerlist_highlight_staff_color 1 0 0
+  color esp_player_friend_color 0 1 0
+  color esp_player_priority_color 1 0 1
+result 2200FF00 FF00FF00
+
+row staff_cfg_on_no_flag
+  flags 0 0 0 0 1 0
+  cfg_staff 1
+  color playerlist_secretservice_color 0 0.5 1
+  color playerlist_highlight_staff_color 1 0 0
+  color esp_player_friend_color 0 1 0
+  color esp_player_priority_color 1 0 1
+result 20FF00FF FFFF00FF
+
+row staff_over_friend_priority
+  flags 0 0 1 1 1 0
+  cfg_staff 1
+  color playerlist_secretservice_color 0 0.5 1
+  color playerlist_highlight_staff_color 0.9 0.8 0.7
+  color esp_player_friend_color 0 1 0
+  color esp_player_priority_color 1 0 1
+result 22B2CCE5 FFB2CCE5
+
+row friend_row
+  flags 0 0 0 1 0 0
+  cfg_staff 0
+  color playerlist_secretservice_color 0 0.5 1
+  color playerlist_highlight_staff_color 1 0 0
+  color esp_player_friend_color 0 0.6 0.4
+  color esp_player_priority_color 1 0 1
+result 22669900 FF669900
+
+row friend_over_priority
+  flags 0 0 0 1 1 0
+  cfg_staff 0
+  color playerlist_secretservice_color 0 0.5 1
+  color playerlist_highlight_staff_color 1 0 0
+  color esp_player_friend_color 0 1 0
+  color esp_player_priority_color 1 0 1
+result 2200FF00 FF00FF00
+
+row priority_row
+  flags 0 0 0 0 1 0
+  cfg_staff 0
+  color playerlist_secretservice_color 0 0.5 1
+  color playerlist_highlight_staff_color 1 0 0
+  color esp_player_friend_color 0 1 0
+  color esp_player_priority_color 0.7 0.2 0.9
+result 20E533B2 FFE533B2
+
+row default_row
+  flags 0 0 0 0 0 0
+  cfg_staff 0
+  color playerlist_secretservice_color 0 0.5 1
+  color playerlist_highlight_staff_color 1 0 0
+  color esp_player_friend_color 0 1 0
+  color esp_player_priority_color 1 0 1
+result 1C524C48 FFBEB6B2
+
+row clamp_low
+  flags 0 1 0 0 0 0
+  cfg_staff 0
+  color playerlist_secretservice_color -0.5 0 1.5
+  color playerlist_highlight_staff_color 1 0 0
+  color esp_player_friend_color 0 1 0
+  color esp_player_priority_color 1 0 1
+result 2AFF0000 FFFF0000
+
+row clamp_high
+  flags 0 1 0 0 0 0
+  cfg_staff 0
+  color playerlist_secretservice_color 2 1 0.999
+  color playerlist_highlight_staff_color 1 0 0
+  color esp_player_friend_color 0 1 0
+  color esp_player_priority_color 1 0 1
+result 2AFEFFFF FFFEFFFF
+
+row truncate_127
+  flags 0 1 0 0 0 0
+  cfg_staff 0
+  color playerlist_secretservice_color 0.5 0.5 0.5
+  color playerlist_highlight_staff_color 1 0 0
+  color esp_player_friend_color 0 1 0
+  color esp_player_priority_color 1 0 1
+result 2A7F7F7F FF7F7F7F
+
+row zero_color
+  flags 0 0 0 0 1 0
+  cfg_staff 0
+  color playerlist_secretservice_color 0 0.5 1
+  color playerlist_highlight_staff_color 1 0 0
+  color esp_player_friend_color 0 1 0
+  color esp_player_priority_color 0 0 0
+result 20000000 FF000000
+
+row full_color
+  flags 0 0 0 1 0 0
+  cfg_staff 0
+  color playerlist_secretservice_color 0 0.5 1
+  color playerlist_highlight_staff_color 1 0 0
+  color esp_player_friend_color 1 1 1
+  color esp_player_priority_color 1 0 1
+result 22FFFFFF FFFFFFFF
+
+row tiny_epsilon
+  flags 0 1 0 0 0 0
+  cfg_staff 0
+  color playerlist_secretservice_color 1e-09 3e-09 5e-09
+  color playerlist_highlight_staff_color 1 0 0
+  color esp_player_friend_color 0 1 0
+  color esp_player_priority_color 1 0 1
+result 2A000000 FF000000
+
+row almost_one
+  flags 0 1 0 0 0 0
+  cfg_staff 0
+  color playerlist_secretservice_color 0.9999 0.99999 0.999999
+  color playerlist_highlight_staff_color 1 0 0
+  color esp_player_friend_color 0 1 0
+  color esp_player_priority_color 1 0 1
+result 2AFEFEFE FFFEFEFE
+
+row alpha_staff_0x22
+  flags 0 0 1 0 0 0
+  cfg_staff 1
+  color playerlist_secretservice_color 0 0.5 1
+  color playerlist_highlight_staff_color 0.25 0.25 0.25
+  color esp_player_friend_color 0 1 0
+  color esp_player_priority_color 1 0 1
+result 223F3F3F FF3F3F3F
+
+row alpha_priority_0x20
+  flags 0 0 0 0 1 0
+  cfg_staff 0
+  color playerlist_secretservice_color 0 0.5 1
+  color playerlist_highlight_staff_color 1 0 0
+  color esp_player_friend_color 0 1 0
+  color esp_player_priority_color 0.25 0.25 0.25
+result 203F3F3F FF3F3F3F
+

@@ -1,0 +1,167 @@
+﻿Phase 2r - auto-strafe style entry 0x2F5F10 (2026-12-12)
+=========================================================
+
+Images
+------
+- Active payload image: kirkware/source/assets/active-image-b1.bin
+  SHA-256 22679533585d62dc8bad322938823d6e89a7b4a92def46aa0ebb9f00f48e56ac
+- Body decompile: research/decompile/ida-decompilation-named/functions/002f5f10.c
+  (1,346 bytes; the IDA prototype drops the math call arguments, so every
+  argument below was recovered from the instruction stream.)
+- Call site: 0x2F8F20 CreateMove pass, RVA 0x2F993A, before 0x2F994D
+  (0x2F6460 full path) and 0x2F9958 (fast stop consumer).
+
+Measured gates (instruction level)
+----------------------------------
+Order of evaluation, all before any style dispatch:
+  0x2F5F4D  cmd->command_number (+0x00) == 0            -> return 0
+  0x2F5F56  entity->m_MoveType (+0x1FC) byte != 2       -> return 0
+  0x2F5F6D  LookupNetvarOffset("m_fFlags"); missing     -> flags = 0
+  0x2F5F77  flags & 0x400 (FL_FLY)                      -> return 0
+  0x2F5F84  LookupNetvarOffset("m_fFlags") again       -> (0 .. same zero)
+  0x2F5F9B  flags & 1 (FL_ONGROUND)                     -> return 0
+  0x2F5FAF  config cache getter 0x10600 "misc_auto_strafe" == 0 -> return 0
+  0x2F6048  keybind resolver 0x65E0 "misc_auto_strafe_key" == 0 -> return 0
+  0x2F6100  config int getter 0x10150 "misc_air_strafe_style"
+Style >= 4 returns 0 untouched (0x2F63F6).
+
+Style 0 - velocity-yaw kernel (default)
+---------------------------------------
+  0x2F6158  m_vecVelocity[0] netvar (missing -> 0,0,0)
+  0x2F618F  speed3d = (vy*vy + vx*vx) + vz*vz, sequential adds
+  0x2F61A6  ucomiss 0.0, sum / JA sqrt-helper 0x5695E0 when below zero
+  0x2F61C4  comiss 10.0, speed3d / JA return 1, no writes
+            (10.0f at 0x1E5DD283520; NaN passes like the fast stop arm)
+  0x2F61D7  m_vecVelocity[0] again; speed2d = (vy*vy + vx*vx) + 0.0
+  0x2F623B  reference = remainderf(viewangles.y (+0x0C), 360.0)
+            0x4C2070 self-identifies as remainderf (half-even)
+  0x2F6251  shared reference yaw global 0x7CE984 := reference   <-- producer
+  0x2F625A  comiss 0.5, speed2d / JB -> (move.x, move.y) = (450, 0)
+            (0.5f at 0x1E5DD283220; NaN enters the kernel branch)
+  0x2F6277  atan2f(vy, vx) * 57.295776 (RAD2DEG 0x1E5DD2835C4)
+  0x2F6290  a = remainderf(reference - angle, 360.0)
+  5850.0f (0x1E5DD283704) / speed2d, then clamp to +-450.0f
+  (0x1E5DD2836C0 / 0x1E5DD2837D0)
+  0x2F62F2  move.y = a > 0.0 ? -450.0 : +450.0
+  0x2F6300  reference := remainderf(reference - a, 360.0)
+  0x2F6319  shared reference yaw global 0x7CE984 := reference   <-- producer
+  0x2F6321  return 1
+  Move.x is always +5850/speed2d (a magnitude); direction lives in move.y.
+
+Style 1 - turn
+--------------
+  0x2F6331  d = (int16)mousedx (+0x30); if zero, d = float global 0x7D4AA0
+  0x2F6347  d < 0 -> move.y = -10000.0 (immediate 0xC61C4000 at 0x2F634F)
+  0x2F635D  d > 0 -> move.y = +10000.0 (immediate 0x461C4000 at 0x2F6362)
+  d == 0 returns 1 with no writes.
+
+Style 2 - direction
+-------------------
+  0x2F6375  same delta source
+  0x2F6397  d > 1.0  -> move.y = +10000.0
+  0x2F639C  d < -1.0 -> move.y = -10000.0
+  otherwise move.x = +10000.0 and move.y = (command_number & 1) ? +10000 : -10000
+  (the parity branch is 0x2F63B7 test al,1, not the buttons mask).
+
+Style 3 - delegate
+------------------
+  0x2F63ED  call 0x2F56E0(cmd, entity); return 1. 0x2F56E0 (2,090 bytes,
+  smooth producer) stays missing; the model marks delegated_style3 and the
+  caller keeps the previous approximation at exactly that call boundary.
+
+Mouse delta scratch (measured, NOT ported as a producer)
+--------------------------------------------------------
+0x2F1BD0 (5,415-byte input callback) writes the raw deltas before calling the
+orchestrator (002f1bd0.c lines 271-287):
+  0x2F224B/0x2F225D  globals 0x7D4AA0/0x7D4AA4 = exact float dx/dy
+  0x2F2276/0x2F2287  cmd+0x30 / cmd+0x32 = (int16)dx / (int16)dy
+  0x2F228B            call 0x2FC560(cmd)  (the cheat orchestrator)
+  0x2F22FC/0x2F2306  dx = (float)*(int16 *)(cmd+0x30); dy likewise (decompile
+                      lines 281-282)
+  0x2F2310           dword cmd+0x30 = 0 before the original CreateMove call
+                      (decompile lines 286-287)
+The style 1/2 kernels read the same two sources (word, then float global).
+This means the payload treats cmd+0x30/+0x32 as scratch and zeroes them before
+the game's CreateMove returns. Our wrapper feeds RunStrafeStyle from our own
+CUserCmd::mousedx and passes the same value as the float fallback (the wrapper
+retains only the int16). The engine-side offset of mousedx vs random_seed in
+GMod x64 is an open measurement: the current SDK struct places random_seed at
++0x30 and mousedx at +0x34 (Source 2013 x64), while the payload's scratch
+channel is +0x30/+0x32. This does not affect style 0 (the default, no mouse
+input) and is queued as the next live probe. No offset was changed blind.
+
+Shared reference yaw 0x7CE984
+-----------------------------
+Same global consumed by fast stop (phase 2q). Producers in this body are
+0x2F6251/0x2F6319 (style 0 only). Style 1/2/3 do not write it. The model
+carries it in MovementState::reference_yaw across ticks (the image's .data
+initialiser is zero) and writes it back only on the style-0 paths.
+
+Original-byte oracle
+--------------------
+tools/autostrafe_oracle.py runs [0x2F5F10, 0x2F6452) from the frozen active
+image in Unicorn and substitutes only external call sites:
+  0x2F5F6D 0x2F5F8E   LookupNetvarOffset m_fFlags        -> 0x2C8 or 0
+  0x2F6158 0x2F61D7   LookupNetvarOffset m_vecVelocity[0]-> 0x6A0 or 0
+  0x2F5FF0 0x2F6012   operator new 0x108E0                -> bump allocator
+  0x2F5FB6 0x2F60BA
+  0x2F608F 0x2F6141   operator delete 0x9C290             -> no-op
+  0x2F6048            keybind resolver 0x65E0             -> scripted key
+  0x2F6100            int getter 0x10150                  -> style
+  0x2F6248 0x2F629C   remainderf 0x4C2070                -> math.remainder
+  0x2F6314
+  0x2F627E            atan2f 0x566610                     -> math.atan2
+  0x2F61B7 0x2F6232   sqrt helper 0x5695E0                -> math.sqrt
+  0x2F63ED            style-3 delegate 0x2F56E0           -> recorded stub
+Globals 0x7CE984 and 0x7D4AA0 are image memory, seeded per row and captured.
+34 rows frozen in tests/payload/autostrafe_vectors.txt: 10 gate rows,
+missing-netvar rows, style 0 (slow 3D/2D, 450 clamp, velocity direction,
+negative velocity, yaw wrap, vz ignored, NaN), style 1 left/right/zero/
+fallback, style 2 edges/parity, style 3 delegation.
+Measured surprises frozen by the oracle: move.x is the +5850/speed magnitude
+(58.5 at speed 100) regardless of velocity direction; the style 2 center
+parity comes from command_number, not buttons; style 1 writes only move.y.
+A cold run fails if the vectors drift.
+
+Model
+-----
+source/payload/gameplay-next/autostrafe_style.hpp
+- RunStrafeStyle(StrafeStyleInput, reference_yaw) -> StrafeStyleOutput,
+  engine-free; mirrors the measured gate order and the COMISS/JA/UCOMISS
+  unordered behavior ((10.0 > speed3d), !(speed2d <= 0.5f)).
+- StrafeMouseDelta: int16 word when non-zero, else the float global.
+- Style 0 writes reference_yaw twice, matching the two producer stores.
+- Style 3 sets delegated_style3; Movement::RunSmoothStandIn is the previous
+  approximation kept at that exact boundary (marked stand-in, not ported).
+source/payload/gameplay-next/movement.hpp
+- MovementEnv carries m_MoveType / m_fFlags / m_vecVelocity[0] per tick;
+  RunAutoStrafe feeds the kernel; Run() gained the env parameter.
+- MovementConfig grew auto_strafe_key_active so the config bool and the key
+  resolver stay separate exactly like the measured gate.
+source/payload/core.cpp
+- misc_auto_strafe config and misc_auto_strafe_key resolver are now split;
+  the avoid-collision trace precompute also requires the key.
+source/payload/gameplay-next/combat_tick.hpp
+- Builds MovementEnv from the world snapshot (move type, flags, velocity) and
+  passes it to Movement::Run.
+tests/payload/autostrafe_test.cpp replays all 34 rows (1e-4 float epsilon,
+exact write decisions, NaN as qNaN bits).
+Tests updated: movement_test M2 now exercises the measured gate set and the
+style-3 stand-in boundary; combat_tick_test auto-strafe row sets the key and
+style 1 explicitly.
+
+Verification
+------------
+- data plane PASS incl. "frozen auto-strafe vectors match" and
+  "PASS auto-strafe: 34 original-byte rows (gates, styles 0/1/2, delegation,
+  reference yaw, NaN)"; full suite RC=0.
+- Full gate after rebuild: see PROGRESS.md entry (recorded below at run time).
+
+Notes
+-----
+- 0x2F56E0 (style 3) and 0x2F6460 (full auto-strafe path) stay missing.
+- 0x2F4ED0 (avoid-collision) stays missing; the collision stand-in semantics
+  remain only behind style 3.
+- Open measurement queued: GMod x64 CUserCmd field layout (+0x30 word scratch
+  vs random_seed/mousedx) via live dump; affects styles 1/2 input and the
+  ragebot seed write, not the default style 0.

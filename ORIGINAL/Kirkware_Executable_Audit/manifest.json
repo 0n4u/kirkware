@@ -1,0 +1,716 @@
+{
+  "exe": "kirkware-mouse-retarget-EXPERIMENTAL.exe",
+  "size": 65408512,
+  "sha256": "1526d69bcae398ff410bc78c134193764f866002c70f30371efb57917bb1f6df",
+  "machine": "0x8664",
+  "entry_point_rva": "0x1000",
+  "pe_timestamp": 0,
+  "certificate_table_size": 0,
+  "resources_directory": {
+    "rva": "0x2a7000",
+    "size": 62663992
+  },
+  "sections": [
+    {
+      "name": ".text",
+      "virtual_size": 2142182,
+      "rva": 4096,
+      "raw_size": 2142208,
+      "offset": 1024,
+      "flags": 1610612768
+    },
+    {
+      "name": ".rdata",
+      "virtual_size": 534308,
+      "rva": 2146304,
+      "raw_size": 534528,
+      "offset": 2143232,
+      "flags": 1073741888
+    },
+    {
+      "name": ".data",
+      "virtual_size": 33016,
+      "rva": 2682880,
+      "raw_size": 1536,
+      "offset": 2677760,
+      "flags": 3221225536
+    },
+    {
+      "name": ".pdata",
+      "virtual_size": 45228,
+      "rva": 2719744,
+      "raw_size": 45568,
+      "offset": 2679296,
+      "flags": 1073741888
+    },
+    {
+      "name": ".kw_evt",
+      "virtual_size": 6704,
+      "rva": 2768896,
+      "raw_size": 7168,
+      "offset": 2724864,
+      "flags": 1610612768
+    },
+    {
+      "name": ".tls",
+      "virtual_size": 40,
+      "rva": 2777088,
+      "raw_size": 512,
+      "offset": 2732032,
+      "flags": 3221225536
+    },
+    {
+      "name": ".rsrc",
+      "virtual_size": 62663992,
+      "rva": 2781184,
+      "raw_size": 62664192,
+      "offset": 2732544,
+      "flags": 1073741888
+    },
+    {
+      "name": ".reloc",
+      "virtual_size": 11324,
+      "rva": 65445888,
+      "raw_size": 11776,
+      "offset": 65396736,
+      "flags": 1107296320
+    }
+  ],
+  "resource_entries": [
+    {
+      "path": [
+        3,
+        1,
+        1033
+      ],
+      "offset": 65026472,
+      "rva": 65075112,
+      "size": 1128,
+      "sha256": "8d4ece959fb935682afac1067604b07b3de992fed2bf49acbe2b5a0272985b97",
+      "extracted_as": "resource-3-1-1033.bin"
+    },
+    {
+      "path": [
+        3,
+        2,
+        1033
+      ],
+      "offset": 65027600,
+      "rva": 65076240,
+      "size": 4264,
+      "sha256": "1a00668603ef29b62bead9fc8b22def09d4facc312e0c2652a1c9fe0d28b18d8",
+      "extracted_as": "resource-3-2-1033.bin"
+    },
+    {
+      "path": [
+        3,
+        3,
+        1033
+      ],
+      "offset": 65031864,
+      "rva": 65080504,
+      "size": 9640,
+      "sha256": "627c419254058e6611fc987999cf7f51f4796b4020a8ea12b00dde76bd20150d",
+      "extracted_as": "resource-3-3-1033.bin"
+    },
+    {
+      "path": [
+        3,
+        4,
+        1033
+      ],
+      "offset": 65041504,
+      "rva": 65090144,
+      "size": 16936,
+      "sha256": "617d61456a7a90d7f664ebc34625cc2574cfcfb795770bad310fb7e8c56fda12",
+      "extracted_as": "resource-3-4-1033.bin"
+    },
+    {
+      "path": [
+        3,
+        5,
+        1033
+      ],
+      "offset": 65058440,
+      "rva": 65107080,
+      "size": 67624,
+      "sha256": "8c030d49352632baef044d9fd85d28ef36dacdbd96bd0fb9dac3b39502097162",
+      "extracted_as": "resource-3-5-1033.bin"
+    },
+    {
+      "path": [
+        3,
+        6,
+        1033
+      ],
+      "offset": 65126064,
+      "rva": 65174704,
+      "size": 270376,
+      "sha256": "1cbb027e5774bfd8d3ff553df69ddc35c847a8187c6895a3a74b0ec5e931391b",
+      "extracted_as": "resource-3-6-1033.bin"
+    },
+    {
+      "path": [
+        10,
+        401,
+        1033
+      ],
+      "offset": 2733376,
+      "rva": 2782016,
+      "size": 18227200,
+      "sha256": "22679533585d62dc8bad322938823d6e89a7b4a92def46aa0ebb9f00f48e56ac",
+      "extracted_as": "resource-10-401-1033.bin"
+    },
+    {
+      "path": [
+        10,
+        402,
+        1033
+      ],
+      "offset": 20960576,
+      "rva": 21009216,
+      "size": 18227712,
+      "sha256": "0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e",
+      "extracted_as": "resource-10-402-1033.bin"
+    },
+    {
+      "path": [
+        10,
+        403,
+        1033
+      ],
+      "offset": 39188288,
+      "rva": 39236928,
+      "size": 18227712,
+      "sha256": "5281d7d5f6d6d70f2f912281dd9e05169683898a2735452e87c07b0e82fdf143",
+      "extracted_as": "resource-10-403-1033.bin"
+    },
+    {
+      "path": [
+        10,
+        404,
+        1033
+      ],
+      "offset": 57416000,
+      "rva": 57464640,
+      "size": 3793632,
+      "sha256": "91a018e36198ab386d087e491f22699d630a77e02665e3262e7349080f542e0f",
+      "extracted_as": "resource-10-404-1033.bin"
+    },
+    {
+      "path": [
+        10,
+        405,
+        1033
+      ],
+      "offset": 61209632,
+      "rva": 61258272,
+      "size": 3793632,
+      "sha256": "be398e8d90596aa32a6e816ca17d79cc5b1eec891b8cf98bb14cfdd8bbd37666",
+      "extracted_as": "resource-10-405-1033.bin"
+    },
+    {
+      "path": [
+        10,
+        406,
+        1033
+      ],
+      "offset": 65003264,
+      "rva": 65051904,
+      "size": 1024,
+      "sha256": "5961c808737fb64beb30cbe80838deb4c2806f4ab9cde4dd98ceafee921134b7",
+      "extracted_as": "resource-10-406-1033.bin"
+    },
+    {
+      "path": [
+        10,
+        502,
+        1033
+      ],
+      "offset": 65004288,
+      "rva": 65052928,
+      "size": 21246,
+      "sha256": "fe08f972935a461f5a1d8b103b185b0d685deda71572aaf084fad94ccd7610b1",
+      "extracted_as": "resource-10-502-1033.bin"
+    },
+    {
+      "path": [
+        14,
+        101,
+        1033
+      ],
+      "offset": 65396440,
+      "rva": 65445080,
+      "size": 90,
+      "sha256": "c369bebe3271775e43301281caa7efcd03938e3bc1f620212d6c5617edaad403",
+      "extracted_as": "resource-14-101-1033.bin"
+    },
+    {
+      "path": [
+        24,
+        1,
+        1033
+      ],
+      "offset": 65025536,
+      "rva": 65074176,
+      "size": 930,
+      "sha256": "aea322795c235894725903cf359218a5eae4e0890c09c73af19a4735f86cc183",
+      "extracted_as": "resource-24-1-1033.bin"
+    }
+  ],
+  "imports": [
+    {
+      "dll": "bcrypt.dll",
+      "symbols": [
+        "BCryptCloseAlgorithmProvider",
+        "BCryptDestroyKey",
+        "BCryptEncrypt",
+        "BCryptGenRandom",
+        "BCryptGenerateSymmetricKey",
+        "BCryptOpenAlgorithmProvider",
+        "BCryptSetProperty"
+      ]
+    },
+    {
+      "dll": "d3d9.dll",
+      "symbols": [
+        "Direct3DCreate9"
+      ]
+    },
+    {
+      "dll": "dwmapi.dll",
+      "symbols": [
+        "DwmEnableBlurBehindWindow",
+        "DwmGetColorizationColor",
+        "DwmIsCompositionEnabled"
+      ]
+    },
+    {
+      "dll": "GDI32.dll",
+      "symbols": [
+        "CreateRectRgn",
+        "CreateRoundRectRgn",
+        "DeleteObject",
+        "GetDeviceCaps"
+      ]
+    },
+    {
+      "dll": "ole32.dll",
+      "symbols": [
+        "CoCreateInstance",
+        "CoInitializeEx",
+        "CoUninitialize",
+        "CreateStreamOnHGlobal"
+      ]
+    },
+    {
+      "dll": "USER32.dll",
+      "symbols": [
+        "ClientToScreen",
+        "CloseClipboard",
+        "CreateWindowExA",
+        "DefWindowProcA",
+        "DestroyWindow",
+        "DispatchMessageW",
+        "EmptyClipboard",
+        "EnumWindows",
+        "GetCapture",
+        "GetClientRect",
+        "GetClipboardData",
+        "GetCursorPos",
+        "GetDC",
+        "GetForegroundWindow",
+        "GetKeyState",
+        "GetKeyboardLayout",
+        "GetMessageExtraInfo",
+        "GetSystemMetrics",
+        "GetWindow",
+        "GetWindowLongPtrW",
+        "GetWindowRect",
+        "GetWindowThreadProcessId",
+        "IsWindow",
+        "IsWindowUnicode",
+        "IsWindowVisible",
+        "LoadCursorW",
+        "LoadImageA",
+        "MessageBoxW",
+        "MonitorFromWindow",
+        "OpenClipboard",
+        "PeekMessageW",
+        "PostMessageW",
+        "PostQuitMessage",
+        "RegisterClassExA",
+        "ReleaseCapture",
+        "ReleaseDC",
+        "ScreenToClient",
+        "SendMessageA",
+        "SendMessageTimeoutW",
+        "SetCapture",
+        "SetClipboardData",
+        "SetCursor",
+        "SetCursorPos",
+        "SetProcessDPIAware",
+        "SetWindowPos",
+        "SetWindowRgn",
+        "ShowWindow",
+        "TrackMouseEvent",
+        "TranslateMessage",
+        "UnregisterClassA",
+        "UpdateWindow"
+      ]
+    },
+    {
+      "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "symbols": [
+        "__acrt_iob_func",
+        "__p__commode",
+        "__p__fmode",
+        "__stdio_common_vfprintf",
+        "__stdio_common_vfwprintf",
+        "__stdio_common_vsprintf",
+        "__stdio_common_vsscanf",
+        "_fileno",
+        "_fseeki64",
+        "_ftelli64",
+        "_setmode",
+        "_wfopen",
+        "fclose",
+        "fflush",
+        "fgetwc",
+        "fopen",
+        "fputc",
+        "fputwc",
+        "fread",
+        "fseek",
+        "ftell",
+        "fwrite",
+        "getc",
+        "setbuf",
+        "setvbuf",
+        "ungetc",
+        "ungetwc"
+      ]
+    },
+    {
+      "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "symbols": [
+        "_assert",
+        "__p___argc",
+        "__p___wargv",
+        "__p__wcmdln",
+        "__sys_nerr",
+        "_beginthreadex",
+        "_cexit",
+        "_configure_wide_argv",
+        "_crt_atexit",
+        "_errno",
+        "_exit",
+        "_initialize_wide_environment",
+        "_initterm",
+        "_initterm_e",
+        "_seh_filter_exe",
+        "_set_app_type",
+        "_set_invalid_parameter_handler",
+        "_wassert",
+        "abort",
+        "exit",
+        "strerror",
+        "strerror_s"
+      ]
+    },
+    {
+      "dll": "api-ms-win-crt-environment-l1-1-0.dll",
+      "symbols": [
+        "__p__wenviron",
+        "_putenv_s",
+        "getenv"
+      ]
+    },
+    {
+      "dll": "api-ms-win-crt-string-l1-1-0.dll",
+      "symbols": [
+        "_iswalpha_l",
+        "_iswcntrl_l",
+        "_iswdigit_l",
+        "_iswlower_l",
+        "_iswprint_l",
+        "_iswpunct_l",
+        "_iswspace_l",
+        "_iswupper_l",
+        "_iswxdigit_l",
+        "_strcoll_l",
+        "_strdup",
+        "_stricmp",
+        "_strnicmp",
+        "_strxfrm_l",
+        "_tolower_l",
+        "_toupper_l",
+        "_towlower_l",
+        "_towupper_l",
+        "_wcscoll_l",
+        "_wcsicmp",
+        "_wcsxfrm_l",
+        "isdigit",
+        "isspace",
+        "isxdigit",
+        "mbrlen",
+        "memset",
+        "strcat",
+        "strcmp",
+        "strcpy",
+        "strlen",
+        "strncmp",
+        "strncpy",
+        "strnlen",
+        "tolower",
+        "toupper",
+        "wcslen",
+        "wcsnlen"
+      ]
+    },
+    {
+      "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+      "symbols": [
+        "_strtod_l",
+        "_strtoui64",
+        "atof",
+        "mbrtowc",
+        "mbsrtowcs",
+        "strtof",
+        "strtol",
+        "strtoll",
+        "strtoul",
+        "strtoull",
+        "wcrtomb",
+        "wcrtomb_s",
+        "wcstod",
+        "wcstol",
+        "wcstoll",
+        "wcstoul",
+        "wcstoull"
+      ]
+    },
+    {
+      "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+      "symbols": [
+        "___lc_codepage_func",
+        "___mb_cur_max_func",
+        "__pctype_func",
+        "_configthreadlocale",
+        "_create_locale",
+        "_free_locale",
+        "localeconv",
+        "setlocale"
+      ]
+    },
+    {
+      "dll": "api-ms-win-crt-time-l1-1-0.dll",
+      "symbols": [
+        "_strftime_l",
+        "_time64"
+      ]
+    },
+    {
+      "dll": "api-ms-win-crt-math-l1-1-0.dll",
+      "symbols": [
+        "__setusermatherr",
+        "acosf",
+        "atan2f",
+        "ceilf",
+        "cosf",
+        "fmodf",
+        "log",
+        "logf",
+        "lroundf",
+        "pow",
+        "powf",
+        "sinf",
+        "sqrtf"
+      ]
+    },
+    {
+      "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+      "symbols": [
+        "_aligned_free",
+        "_aligned_malloc",
+        "_set_new_mode",
+        "calloc",
+        "free",
+        "malloc",
+        "realloc"
+      ]
+    },
+    {
+      "dll": "api-ms-win-crt-private-l1-1-0.dll",
+      "symbols": [
+        "__intrinsic_setjmp",
+        "longjmp",
+        "memchr",
+        "memcmp",
+        "memcpy",
+        "memmove",
+        "strrchr",
+        "strstr"
+      ]
+    },
+    {
+      "dll": "api-ms-win-crt-utility-l1-1-0.dll",
+      "symbols": [
+        "qsort"
+      ]
+    },
+    {
+      "dll": "KERNEL32.dll",
+      "symbols": [
+        "AcquireSRWLockExclusive",
+        "AreFileApisANSI",
+        "CloseHandle",
+        "CopyFileW",
+        "CreateDirectoryA",
+        "CreateDirectoryW",
+        "CreateEventW",
+        "CreateFileA",
+        "CreateFileMappingW",
+        "CreateFileW",
+        "CreateMutexW",
+        "CreateRemoteThread",
+        "CreateToolhelp32Snapshot",
+        "DeleteCriticalSection",
+        "DeleteFileA",
+        "DeleteFileW",
+        "DuplicateHandle",
+        "EnterCriticalSection",
+        "FindClose",
+        "FindFirstFileA",
+        "FindFirstFileW",
+        "FindNextFileA",
+        "FindNextFileW",
+        "FindResourceW",
+        "FlsAlloc",
+        "FlsGetValue",
+        "FlsSetValue",
+        "FlushFileBuffers",
+        "FlushInstructionCache",
+        "FormatMessageA",
+        "FreeLibrary",
+        "GetACP",
+        "GetActiveProcessorCount",
+        "GetCurrentProcess",
+        "GetCurrentProcessId",
+        "GetCurrentThreadId",
+        "GetEnvironmentVariableA",
+        "GetExitCodeProcess",
+        "GetExitCodeThread",
+        "GetFileAttributesA",
+        "GetFileAttributesExA",
+        "GetFileAttributesW",
+        "GetFileSizeEx",
+        "GetFullPathNameW",
+        "GetHandleInformation",
+        "GetLastError",
+        "GetLocalTime",
+        "GetLocaleInfoA",
+        "GetLocaleInfoEx",
+        "GetModuleFileNameA",
+        "GetModuleHandleA",
+        "GetModuleHandleExA",
+        "GetModuleHandleW",
+        "GetProcAddress",
+        "GetProcessId",
+        "GetProcessTimes",
+        "GetStartupInfoW",
+        "GetSystemInfo",
+        "GetSystemTimeAsFileTime",
+        "GetTempPathA",
+        "GetTempPathW",
+        "GetThreadId",
+        "GetTickCount64",
+        "GlobalAlloc",
+        "GlobalFree",
+        "GlobalLock",
+        "GlobalUnlock",
+        "InitOnceExecuteOnce",
+        "InitializeCriticalSection",
+        "LeaveCriticalSection",
+        "LoadLibraryA",
+        "LoadLibraryExA",
+        "LoadLibraryExW",
+        "LoadResource",
+        "LocalFree",
+        "LockResource",
+        "MapViewOfFile",
+        "Module32First",
+        "Module32FirstW",
+        "Module32Next",
+        "Module32NextW",
+        "MoveFileExW",
+        "MultiByteToWideChar",
+        "OpenProcess",
+        "OpenThread",
+        "Process32FirstW",
+        "Process32NextW",
+        "ProcessIdToSessionId",
+        "QueryPerformanceCounter",
+        "QueryPerformanceFrequency",
+        "RaiseException",
+        "ReadFile",
+        "ReadProcessMemory",
+        "ReleaseSRWLockExclusive",
+        "RemoveDirectoryA",
+        "ResumeThread",
+        "RtlCaptureContext",
+        "RtlLookupFunctionEntry",
+        "RtlRestoreContext",
+        "RtlUnwindEx",
+        "RtlVirtualUnwind",
+        "SetEndOfFile",
+        "SetErrorMode",
+        "SetEvent",
+        "SetFileAttributesA",
+        "SetFilePointerEx",
+        "SetLastError",
+        "SetThreadPriority",
+        "SetUnhandledExceptionFilter",
+        "SizeofResource",
+        "Sleep",
+        "SleepConditionVariableSRW",
+        "SuspendThread",
+        "SwitchToThread",
+        "TerminateThread",
+        "Thread32First",
+        "Thread32Next",
+        "TryAcquireSRWLockExclusive",
+        "TryEnterCriticalSection",
+        "UnmapViewOfFile",
+        "VerSetConditionMask",
+        "VirtualAllocEx",
+        "VirtualFreeEx",
+        "VirtualProtect",
+        "VirtualProtectEx",
+        "VirtualQuery",
+        "VirtualQueryEx",
+        "WaitForMultipleObjects",
+        "WaitForSingleObject",
+        "WaitForSingleObjectEx",
+        "WakeAllConditionVariable",
+        "WakeConditionVariable",
+        "WideCharToMultiByte",
+        "WriteFile",
+        "WriteProcessMemory"
+      ]
+    },
+    {
+      "dll": "api-ms-win-crt-multibyte-l1-1-0.dll",
+      "symbols": [
+        "_mbtowc_l"
+      ]
+    },
+    {
+      "dll": "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "symbols": [
+        "_lock_file",
+        "_unlock_file"
+      ]
+    }
+  ]
+}

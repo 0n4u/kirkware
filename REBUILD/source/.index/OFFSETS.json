@@ -1,0 +1,16 @@
+{
+  "build": {
+    "image": "bootstrap-b1.dll",
+    "sha256": "0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e",
+    "payload_base": "0x1E5DCC00000"
+  },
+  "ifaces": {
+    "IClientNetworkable": {
+      "slot_3": "GetClientClass"
+    },
+    "IVEngineClient": {
+      "slot_95": "GetScreenAspect"
+    }
+  },
+  "evidence": "docs/reconstruction/symbol_table.json carries per-body payload RVAs"
+}

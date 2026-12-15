@@ -1,0 +1,105 @@
+# Original-byte replay of 0x2F5F10 (auto-strafe style body); config/
+# netvar/keybind/remainder/atan2/sqrt calls substituted at call sites.
+# row / inputs / ret / written fields / final reference yaw / call log
+row cmdnum_zero cmdnum=0 mt=2 flags=0x000/flags cfg=1 key=1 style=0 view=90 vel=100:0:0 velmode=ok btn=0x0 mdx=0 fb=0
+result ret=0 wx=0 wy=0 mx=12345 my=12345 ref=0 delegates=0
+calls -
+row movetype_none cmdnum=1 mt=0 flags=0x000/flags cfg=1 key=1 style=0 view=90 vel=100:0:0 velmode=ok btn=0x0 mdx=0 fb=0
+result ret=0 wx=0 wy=0 mx=12345 my=12345 ref=0 delegates=0
+calls -
+row movetype_noclip cmdnum=1 mt=8 flags=0x000/flags cfg=1 key=1 style=0 view=90 vel=100:0:0 velmode=ok btn=0x0 mdx=0 fb=0
+result ret=0 wx=0 wy=0 mx=12345 my=12345 ref=0 delegates=0
+calls -
+row flying cmdnum=1 mt=2 flags=0x400/flags cfg=1 key=1 style=0 view=90 vel=100:0:0 velmode=ok btn=0x0 mdx=0 fb=0
+result ret=0 wx=0 wy=0 mx=12345 my=12345 ref=0 delegates=0
+calls nv:flags=0x2c8
+row flying_onground cmdnum=1 mt=2 flags=0x401/flags cfg=1 key=1 style=0 view=90 vel=100:0:0 velmode=ok btn=0x0 mdx=0 fb=0
+result ret=0 wx=0 wy=0 mx=12345 my=12345 ref=0 delegates=0
+calls nv:flags=0x2c8
+row cfg_off cmdnum=1 mt=2 flags=0x000/flags cfg=0 key=1 style=0 view=90 vel=100:0:0 velmode=ok btn=0x0 mdx=0 fb=0
+result ret=0 wx=0 wy=0 mx=12345 my=12345 ref=0 delegates=0
+calls nv:flags=0x2c8 nv:flags=0x2c8 new cfg=0 free
+row key_off cmdnum=1 mt=2 flags=0x000/flags cfg=1 key=0 style=0 view=90 vel=100:0:0 velmode=ok btn=0x0 mdx=0 fb=0
+result ret=0 wx=0 wy=0 mx=12345 my=12345 ref=0 delegates=0
+calls nv:flags=0x2c8 nv:flags=0x2c8 new cfg=1 new key=0 free
+row on_ground cmdnum=1 mt=2 flags=0x001/flags cfg=1 key=1 style=0 view=90 vel=100:0:0 velmode=ok btn=0x0 mdx=0 fb=0
+result ret=0 wx=0 wy=0 mx=12345 my=12345 ref=0 delegates=0
+calls nv:flags=0x2c8 nv:flags=0x2c8 new cfg=1 new key=1 free
+row style_4 cmdnum=1 mt=2 flags=0x000/flags cfg=1 key=1 style=4 view=90 vel=100:0:0 velmode=ok btn=0x0 mdx=0 fb=0
+result ret=0 wx=0 wy=0 mx=12345 my=12345 ref=0 delegates=0
+calls nv:flags=0x2c8 nv:flags=0x2c8 new cfg=1 new key=1 free new style=4 free
+row style_5 cmdnum=1 mt=2 flags=0x000/flags cfg=1 key=1 style=5 view=90 vel=100:0:0 velmode=ok btn=0x0 mdx=0 fb=0
+result ret=0 wx=0 wy=0 mx=12345 my=12345 ref=0 delegates=0
+calls nv:flags=0x2c8 nv:flags=0x2c8 new cfg=1 new key=1 free new style=5 free
+row missing_flags_move cmdnum=1 mt=2 flags=0x000/missing cfg=1 key=1 style=0 view=90 vel=100:0:0 velmode=ok btn=0x0 mdx=0 fb=0
+result ret=1 wx=1 wy=1 mx=58.5 my=-450 ref=0 delegates=0
+calls nv:flags=0x0 nv:flags=0x0 new cfg=1 new key=1 free new style=0 free nv:velocity=0x6a0 nv:velocity=0x6a0 rem(90,360) atan2 rem(90,360) rem(0,360)
+row missing_velocity cmdnum=1 mt=2 flags=0x000/flags cfg=1 key=1 style=0 view=90 vel=100:0:0 velmode=missing btn=0x0 mdx=0 fb=0
+result ret=1 wx=0 wy=0 mx=12345 my=12345 ref=0 delegates=0
+calls nv:flags=0x2c8 nv:flags=0x2c8 new cfg=1 new key=1 free new style=0 free nv:velocity=0x0
+row slow_3d_9 cmdnum=1 mt=2 flags=0x000/flags cfg=1 key=1 style=0 view=90 vel=9:0:0 velmode=ok btn=0x0 mdx=0 fb=0
+result ret=1 wx=0 wy=0 mx=12345 my=12345 ref=0 delegates=0
+calls nv:flags=0x2c8 nv:flags=0x2c8 new cfg=1 new key=1 free new style=0 free nv:velocity=0x6a0
+row slow_9 cmdnum=1 mt=2 flags=0x000/flags cfg=1 key=1 style=0 view=10 vel=9:0:0 velmode=ok btn=0x0 mdx=0 fb=0
+result ret=1 wx=0 wy=0 mx=12345 my=12345 ref=0 delegates=0
+calls nv:flags=0x2c8 nv:flags=0x2c8 new cfg=1 new key=1 free new style=0 free nv:velocity=0x6a0
+row speed3d_10 cmdnum=1 mt=2 flags=0x000/flags cfg=1 key=1 style=0 view=90 vel=10:0:0 velmode=ok btn=0x0 mdx=0 fb=0
+result ret=1 wx=1 wy=1 mx=450 my=-450 ref=0 delegates=0
+calls nv:flags=0x2c8 nv:flags=0x2c8 new cfg=1 new key=1 free new style=0 free nv:velocity=0x6a0 nv:velocity=0x6a0 rem(90,360) atan2 rem(90,360) rem(0,360)
+row two_d_only cmdnum=1 mt=2 flags=0x000/flags cfg=1 key=1 style=0 view=90 vel=0:0:50 velmode=ok btn=0x0 mdx=0 fb=0
+result ret=1 wx=1 wy=1 mx=450 my=0 ref=90 delegates=0
+calls nv:flags=0x2c8 nv:flags=0x2c8 new cfg=1 new key=1 free new style=0 free nv:velocity=0x6a0 nv:velocity=0x6a0 rem(90,360)
+row kernel_east cmdnum=1 mt=2 flags=0x000/flags cfg=1 key=1 style=0 view=90 vel=100:0:0 velmode=ok btn=0x0 mdx=0 fb=0
+result ret=1 wx=1 wy=1 mx=58.5 my=-450 ref=0 delegates=0
+calls nv:flags=0x2c8 nv:flags=0x2c8 new cfg=1 new key=1 free new style=0 free nv:velocity=0x6a0 nv:velocity=0x6a0 rem(90,360) atan2 rem(90,360) rem(0,360)
+row kernel_diag cmdnum=1 mt=2 flags=0x000/flags cfg=1 key=1 style=0 view=45 vel=100:100:0 velmode=ok btn=0x0 mdx=0 fb=0
+result ret=1 wx=1 wy=1 mx=41.3657455 my=450 ref=45 delegates=0
+calls nv:flags=0x2c8 nv:flags=0x2c8 new cfg=1 new key=1 free new style=0 free nv:velocity=0x6a0 nv:velocity=0x6a0 rem(45,360) atan2 rem(0,360) rem(45,360)
+row kernel_neg_x cmdnum=1 mt=2 flags=0x000/flags cfg=1 key=1 style=0 view=0 vel=-100:0:0 velmode=ok btn=0x0 mdx=0 fb=0
+result ret=1 wx=1 wy=1 mx=58.5 my=450 ref=180 delegates=0
+calls nv:flags=0x2c8 nv:flags=0x2c8 new cfg=1 new key=1 free new style=0 free nv:velocity=0x6a0 nv:velocity=0x6a0 rem(0,360) atan2 rem(-180,360) rem(180,360)
+row kernel_high_speed cmdnum=1 mt=2 flags=0x000/flags cfg=1 key=1 style=0 view=0 vel=1000:0:0 velmode=ok btn=0x0 mdx=0 fb=0
+result ret=1 wx=1 wy=1 mx=5.8499999 my=450 ref=0 delegates=0
+calls nv:flags=0x2c8 nv:flags=0x2c8 new cfg=1 new key=1 free new style=0 free nv:velocity=0x6a0 nv:velocity=0x6a0 rem(0,360) atan2 rem(0,360) rem(0,360)
+row yaw_wrap cmdnum=1 mt=2 flags=0x000/flags cfg=1 key=1 style=0 view=720.5 vel=100:0:0 velmode=ok btn=0x0 mdx=0 fb=0
+result ret=1 wx=1 wy=1 mx=58.5 my=-450 ref=0 delegates=0
+calls nv:flags=0x2c8 nv:flags=0x2c8 new cfg=1 new key=1 free new style=0 free nv:velocity=0x6a0 nv:velocity=0x6a0 rem(720.5,360) atan2 rem(0.5,360) rem(0,360)
+row vz_ignored cmdnum=1 mt=2 flags=0x000/flags cfg=1 key=1 style=0 view=90 vel=100:0:50 velmode=ok btn=0x0 mdx=0 fb=0
+result ret=1 wx=1 wy=1 mx=58.5 my=-450 ref=0 delegates=0
+calls nv:flags=0x2c8 nv:flags=0x2c8 new cfg=1 new key=1 free new style=0 free nv:velocity=0x6a0 nv:velocity=0x6a0 rem(90,360) atan2 rem(90,360) rem(0,360)
+row nan_velocity cmdnum=1 mt=2 flags=0x000/flags cfg=1 key=1 style=0 view=90 vel=nan:0:0 velmode=ok btn=0x0 mdx=0 fb=0
+result ret=1 wx=1 wy=1 mx=nan my=450 ref=nan delegates=0
+calls nv:flags=0x2c8 nv:flags=0x2c8 new cfg=1 new key=1 free new style=0 free nv:velocity=0x6a0 nv:velocity=0x6a0 rem(90,360) atan2 rem(nan,360) rem(nan,360)
+row style1_left cmdnum=1 mt=2 flags=0x000/flags cfg=1 key=1 style=1 view=90 vel=100:0:0 velmode=ok btn=0x0 mdx=-5 fb=0
+result ret=1 wx=0 wy=1 mx=12345 my=-10000 ref=0 delegates=0
+calls nv:flags=0x2c8 nv:flags=0x2c8 new cfg=1 new key=1 free new style=1 free
+row style1_right cmdnum=1 mt=2 flags=0x000/flags cfg=1 key=1 style=1 view=90 vel=100:0:0 velmode=ok btn=0x0 mdx=5 fb=0
+result ret=1 wx=0 wy=1 mx=12345 my=10000 ref=0 delegates=0
+calls nv:flags=0x2c8 nv:flags=0x2c8 new cfg=1 new key=1 free new style=1 free
+row style1_zero cmdnum=1 mt=2 flags=0x000/flags cfg=1 key=1 style=1 view=90 vel=100:0:0 velmode=ok btn=0x0 mdx=0 fb=0
+result ret=1 wx=0 wy=0 mx=12345 my=12345 ref=0 delegates=0
+calls nv:flags=0x2c8 nv:flags=0x2c8 new cfg=1 new key=1 free new style=1 free
+row style1_fallback cmdnum=1 mt=2 flags=0x000/flags cfg=1 key=1 style=1 view=90 vel=100:0:0 velmode=ok btn=0x0 mdx=0 fb=-3.5
+result ret=1 wx=0 wy=1 mx=12345 my=-10000 ref=0 delegates=0
+calls nv:flags=0x2c8 nv:flags=0x2c8 new cfg=1 new key=1 free new style=1 free
+row style2_hi cmdnum=1 mt=2 flags=0x000/flags cfg=1 key=1 style=2 view=90 vel=100:0:0 velmode=ok btn=0x0 mdx=5 fb=0
+result ret=1 wx=0 wy=1 mx=12345 my=10000 ref=0 delegates=0
+calls nv:flags=0x2c8 nv:flags=0x2c8 new cfg=1 new key=1 free new style=2 free
+row style2_lo cmdnum=1 mt=2 flags=0x000/flags cfg=1 key=1 style=2 view=90 vel=100:0:0 velmode=ok btn=0x0 mdx=-5 fb=0
+result ret=1 wx=0 wy=1 mx=12345 my=-10000 ref=0 delegates=0
+calls nv:flags=0x2c8 nv:flags=0x2c8 new cfg=1 new key=1 free new style=2 free
+row style2_edge_1 cmdnum=1 mt=2 flags=0x000/flags cfg=1 key=1 style=2 view=90 vel=100:0:0 velmode=ok btn=0x1 mdx=1 fb=0
+result ret=1 wx=1 wy=1 mx=10000 my=10000 ref=0 delegates=0
+calls nv:flags=0x2c8 nv:flags=0x2c8 new cfg=1 new key=1 free new style=2 free
+row style2_edge_m1 cmdnum=1 mt=2 flags=0x000/flags cfg=1 key=1 style=2 view=90 vel=100:0:0 velmode=ok btn=0x0 mdx=-1 fb=0
+result ret=1 wx=1 wy=1 mx=10000 my=10000 ref=0 delegates=0
+calls nv:flags=0x2c8 nv:flags=0x2c8 new cfg=1 new key=1 free new style=2 free
+row style2_center_odd cmdnum=1 mt=2 flags=0x000/flags cfg=1 key=1 style=2 view=90 vel=100:0:0 velmode=ok btn=0x1 mdx=0 fb=0
+result ret=1 wx=1 wy=1 mx=10000 my=10000 ref=0 delegates=0
+calls nv:flags=0x2c8 nv:flags=0x2c8 new cfg=1 new key=1 free new style=2 free
+row style2_center_even cmdnum=2 mt=2 flags=0x000/flags cfg=1 key=1 style=2 view=90 vel=100:0:0 velmode=ok btn=0x1 mdx=0 fb=0
+result ret=1 wx=1 wy=1 mx=10000 my=-10000 ref=0 delegates=0
+calls nv:flags=0x2c8 nv:flags=0x2c8 new cfg=1 new key=1 free new style=2 free
+row style3_delegate cmdnum=1 mt=2 flags=0x000/flags cfg=1 key=1 style=3 view=90 vel=100:0:0 velmode=ok btn=0x0 mdx=0 fb=0
+result ret=1 wx=0 wy=0 mx=12345 my=12345 ref=0 delegates=1
+calls nv:flags=0x2c8 nv:flags=0x2c8 new cfg=1 new key=1 free new style=3 free delegate

@@ -1,0 +1,25 @@
+// RVA 0x4F0D10  EA 0x1E5DD0F0D10  size 82
+// name sub_1E5DD0F0D10
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+void **__fastcall sub_1E5DD0F0D10(_QWORD *a1)
+{
+  void **result; // rax
+  __int64 v3; // rcx
+
+  *a1 = &boost::exception_detail::bad_exception_::`vftable';
+  a1[5] = &std::exception::`vftable';
+  sub_1E5DD0BD9B0((__int64)(a1 + 6));
+  result = &boost::exception::`vftable';
+  *a1 = &boost::exception::`vftable';
+  v3 = a1[1];
+  if ( v3 )
+  {
+    result = (void **)(*(__int64 (__fastcall **)(__int64))(*(_QWORD *)v3 + 32LL))(v3);
+    if ( (_BYTE)result )
+      a1[1] = 0;
+  }
+  return result;
+}
+

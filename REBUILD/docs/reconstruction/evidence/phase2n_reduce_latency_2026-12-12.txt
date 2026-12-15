@@ -1,0 +1,112 @@
+Phase 2n reconcile evidence — reduce latency consumer (0x2F9D60 / 0x2BB590)
+Date: 2026-12-12 (night loop)
+Author: P
+
+Scope
+-----
+Port the measured reduce-latency consumer from the original payload image to the
+reconstructed payload, replacing the earlier cl_interp reconstruction with the
+behaviour the original actually implements: cl_cmdrate, no restore on disable,
+drift-repair + marker clear, level-init reset, and a live-derived slider max.
+
+Original bodies
+---------------
+* 0x2F9D60 lines 209-296 (research/decompile/ida-decompilation-named/functions/002f9d60.c)
+  - Resolves cl_cmdrate through ICvar FindVar.
+  - While enabled: writes cl_cmdrate only when the desired value changes.
+  - While disabled: if marker byte_1E5DD76C854 is set and the live cvar differs
+    from dword_1E5DD2FA188 (last written), it re-issues the *current* value
+    (numeric no-op) and clears the marker. It never restores the pre-enable
+    rate.
+  - Level init sets dword_1E5DD2FA188 = -1 (0x1E4210 / 0x2F8F20 refs).
+* 0x2BB590 lines 27-70: "desired latency" slider.
+  - Widget kind 4, min 1, max = clamp(cl_cmdrate, 1, 128), default 66.
+  - Suffix " - no change" is appended when the config value equals that
+    reference value.
+
+Live engine measurements (this install), 2026-12-12
+---------------------------------------------------
+Listen-server clamp on cl_cmdrate is [46, 66]:
+  cl_cmdrate 10 -> echo 46
+  cl_cmdrate 50 -> 50, 60 -> 60, 66 -> 66 (stick)
+  cl_cmdrate 76/80/86 -> 66 (ceiling, sv_maxcmdrate 66)
+Earlier probe runs that wrote 70/80 therefore observed 66; the applier wrote
+the requested value, the engine clamped it.
+
+ICvar binding (vstdlib.dll), measured slot by slot with two discriminating
+names (`cl_cmdrate` vs `+forward`):
+  slot 12: cl_cmdrate -> ConVar cl_cmdrate, +forward -> null   [FindVar]
+  slot 13: same answers                                          [FindVar const]
+  slot 14: cl_cmdrate -> null, +forward -> ConCommand            [FindCommandBase]
+  slot 15: same answers                                          [FindCommandBase const]
+  slot 16: both -> first registered command (sb_mod_suggested_maxplayers)
+  slot 17: both -> first registered command                      [GetCommands]
+ConVar layout used by both readers:
+  name pointer at +0x18
+  integer value as a plain int32 at +0x58
+  live sample: cl_cmdrate = 66 reads 66; sb_mod_suggested_maxplayers = 0 reads 0.
+vstdlib.dll on this install contains only the string "VEngineCvar004"; the
+original image's slot 17 / XOR-at-+0x58 decode belongs to its newer
+VEngineCvar007 and was not copied.
+
+Implementation (payload)
+------------------------
+* sdk_interfaces.hpp/.cpp: VEngineCvar004 preferred, VEngineCvar007 fallback;
+  g_int.cvar bound from vstdlib via CreateInterface.
+* sdk/convars.hpp: FindConVar (slot 12), ConVarInt (+0x58), CmdrateValue,
+  CmdrateSliderReference (clamp 1..128, fallback 66).
+* core.cpp RunUtilitySystems M11: enabled -> write on change; disabled and
+  marker armed -> repair only on drift (re-issue live value, clear marker);
+  never restore on plain disable.
+* core.cpp UpdateLocalPlayer: not-in-game path resets latency_last_ = -1
+  (level-init reset emulation; RunUtilitySystems early-returns out of game).
+* core.cpp `kw latency` / `kw latency reset` / `kw latency dump`: deterministic
+  state read and the measured level-init reset for live verification.
+* menu/recovered_menu.cpp: slider format cond 'l' compares against the live
+  reference and the slider bounds become 1..reference, matching 0x2BB590.
+
+Live probe (tools/reduce_latency_probe.py)
+------------------------------------------
+Ground truth: `kw latency` live field, which reads cl_cmdrate through the
+ICvar binding above (the engine's stored value). PASS, full run:
+
+  fresh map
+  baseline cl_cmdrate = 50
+  after enable cl_cmdrate = 58 (want 58)
+  after amt change cl_cmdrate = 50 (want 50)
+  after disable cl_cmdrate = 50 (want 50, no restore)
+  after external drift cl_cmdrate = 66 (want 66)
+  after manual change cl_cmdrate = 62 (want 62)
+  after map load cl_cmdrate = 58 (want 58)
+  PASS reduce-latency cl_cmdrate applier
+
+What each step proves:
+  A enable + reset: applied=1 last=amt live=amt cfg=1; no cl_interp write.
+  B amt change while enabled: exactly one new write; live follows.
+  C disable with no drift: no write at all, live unchanged, marker stays 1.
+  D external drift while disabled: one repair line `utility: cl_cmdrate 66`
+    (re-issues the live value, numeric no-op) then applied=0, last=drift.
+  D2 after the marker cleared: a manual change sticks and is not repaired.
+  E map load: level-init reset -> one re-assert write of the configured value;
+    live follows after the load.
+
+Offline coverage
+----------------
+tests/payload/convar_decode_test.cpp (data plane, run by
+scripts/test_payload_data_plane.sh): 12 checks.
+  - plain int32 at +0x58 round-trips 0,1,46,60,66,128,150
+  - value bytes are pointer-independent (no XOR on this engine)
+  - neighbouring bytes/regions do not leak into the value
+  - null ICvar refuses FindVar; unknown cmdrate is -1; slider reference
+    falls back to 66.
+  Output: `convar decode: 12 checks passed`.
+
+Cleanup
+-------
+The earlier console-echo read-back (ArmCmdrateQuery / ParseCmdrateEcho in
+logger/console_tail.hpp) was removed once the ICvar binding was measured; the
+payload now reads the cvar the same way the original does.
+
+Gate
+----
+Full GATE.ps1 run after these edits: result appended below when it completes.

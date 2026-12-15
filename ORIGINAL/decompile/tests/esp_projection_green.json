@@ -1,0 +1,374 @@
+{
+  "phase": "green",
+  "oracle_sha256": "0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e",
+  "rva": "0x7930",
+  "code_sha256": "1c72b4b30c971314d9b10c607704992f37b5bdb805b91963ae9d0b77e86163eb",
+  "original_vectors": 2110,
+  "fixture_sha256": "4540a4156bec48d34a1f235ebda5c31ec7f557d8d1b846e33b446c49ae545657",
+  "comparison": "exact float bits except NaNs compared by classification",
+  "tools": {
+    "python": "3.11.16 (main, Aug 14 2026, 15:34:35) [MSC v.1944 64 bit (AMD64)]",
+    "capstone": "5.0.7",
+    "unicorn": "2.1.4",
+    "pefile": "2024.8.26"
+  },
+  "checks": [
+    {
+      "command": [
+        "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+        "-std=c++20",
+        "-O0",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-static",
+        "-ffp-contract=off",
+        "-fno-fast-math",
+        "-I",
+        "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\esp",
+        "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\esp_projection_test.cpp",
+        "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\esp\\projection_7930.cpp",
+        "-o",
+        "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\projection-O0.exe"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\projection-O0.exe",
+        "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\original_vectors.txt"
+      ],
+      "exit_code": 0,
+      "stdout": "PASS original-byte projection vectors=2110\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+        "-std=c++20",
+        "-O2",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-static",
+        "-ffp-contract=off",
+        "-fno-fast-math",
+        "-I",
+        "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\esp",
+        "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\esp_projection_test.cpp",
+        "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\esp\\projection_7930.cpp",
+        "-o",
+        "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\projection-O2.exe"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\projection-O2.exe",
+        "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\original_vectors.txt"
+      ],
+      "exit_code": 0,
+      "stdout": "PASS original-byte projection vectors=2110\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\projection-O2.exe",
+        "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\original_vectors.txt"
+      ],
+      "exit_code": 0,
+      "stdout": "PASS original-byte projection vectors=2110\n",
+      "stderr": ""
+    }
+  ],
+  "production_sha256": "b619d7c015aff42a9904a637416000ca11830f98ce70ab076ce6874dc2077220",
+  "header_sha256": "f68eeb2ea758c0c9dd192e0d695cdce8269b14a777d4d6e11306e07a21f083dc",
+  "driver_sha256": "c78542e82fec79783dcce92003b6e8cdabf80fc6cdfd6fb1eb7368fa0d1f23be",
+  "compiler": {
+    "command": [
+      "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+      "--version"
+    ],
+    "exit_code": 0,
+    "stdout": "clang version 23.1.0 (https://github.com/llvm/llvm-project.git ea7d852a70e8bdfaf601d6626a760f9771b2c4b4)\nTarget: x86_64-w64-windows-gnu\nThread model: posix\nInstalledDir: C:/Tools/llvm-mingw/bin\nConfiguration file: C:/Tools/llvm-mingw/bin/x86_64-w64-windows-gnu.cfg\n",
+    "stderr": ""
+  },
+  "mutations": [
+    {
+      "name": "reject_epsilon_equality",
+      "build": {
+        "command": [
+          "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+          "-std=c++20",
+          "-O2",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-static",
+          "-ffp-contract=off",
+          "-fno-fast-math",
+          "-I",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\esp",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\esp_projection_test.cpp",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\reject_epsilon_equality.cpp",
+          "-o",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\reject_epsilon_equality.exe"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "test": {
+        "command": [
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\reject_epsilon_equality.exe",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\original_vectors.txt"
+        ],
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "FAIL epsilon_-1_0 bool=0 expected=0 xyz=2880,2160,17 expected=240960,270540,-0.001\n"
+      }
+    },
+    {
+      "name": "accept_behind",
+      "build": {
+        "command": [
+          "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+          "-std=c++20",
+          "-O2",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-static",
+          "-ffp-contract=off",
+          "-fno-fast-math",
+          "-I",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\esp",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\esp_projection_test.cpp",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\accept_behind.cpp",
+          "-o",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\accept_behind.exe"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "test": {
+        "command": [
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\accept_behind.exe",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\original_vectors.txt"
+        ],
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "FAIL behind bool=1 expected=0 xyz=480,1080,-2 expected=1440,0,-2\n"
+      }
+    },
+    {
+      "name": "ignore_bounds",
+      "build": {
+        "command": [
+          "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+          "-std=c++20",
+          "-O2",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-static",
+          "-ffp-contract=off",
+          "-fno-fast-math",
+          "-I",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\esp",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\esp_projection_test.cpp",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\ignore_bounds.cpp",
+          "-o",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\ignore_bounds.exe"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "test": {
+        "command": [
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\ignore_bounds.exe",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\original_vectors.txt"
+        ],
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "FAIL outside_checked bool=1 expected=0 xyz=2880,-1080,1 expected=2880,-1080,1\n"
+      }
+    },
+    {
+      "name": "exclusive_right_edge",
+      "build": {
+        "command": [
+          "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+          "-std=c++20",
+          "-O2",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-static",
+          "-ffp-contract=off",
+          "-fno-fast-math",
+          "-I",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\esp",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\esp_projection_test.cpp",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\exclusive_right_edge.cpp",
+          "-o",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\exclusive_right_edge.exe"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "test": {
+        "command": [
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\exclusive_right_edge.exe",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\original_vectors.txt"
+        ],
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "FAIL bottom_right bool=0 expected=1 xyz=1920,1080,1 expected=1920,1080,1\n"
+      }
+    },
+    {
+      "name": "wrong_y_direction",
+      "build": {
+        "command": [
+          "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+          "-std=c++20",
+          "-O2",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-static",
+          "-ffp-contract=off",
+          "-fno-fast-math",
+          "-I",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\esp",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\esp_projection_test.cpp",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\wrong_y_direction.cpp",
+          "-o",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\wrong_y_direction.exe"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "test": {
+        "command": [
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\wrong_y_direction.exe",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\original_vectors.txt"
+        ],
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "FAIL top_left bool=1 expected=1 xyz=0,1080,1 expected=0,0,1\n"
+      }
+    },
+    {
+      "name": "fixed_viewport",
+      "build": {
+        "command": [
+          "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+          "-std=c++20",
+          "-O2",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-static",
+          "-ffp-contract=off",
+          "-fno-fast-math",
+          "-I",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\esp",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\esp_projection_test.cpp",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\fixed_viewport.cpp",
+          "-o",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\fixed_viewport.exe"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "test": {
+        "command": [
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\fixed_viewport.exe",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\original_vectors.txt"
+        ],
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "FAIL viewport_801_603_0_(0,0,0) bool=1 expected=1 xyz=960,301.5,1 expected=400.5,301.5,1\n"
+      }
+    },
+    {
+      "name": "erase_nearzero_z",
+      "build": {
+        "command": [
+          "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+          "-std=c++20",
+          "-O2",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-static",
+          "-ffp-contract=off",
+          "-fno-fast-math",
+          "-I",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\esp",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\esp_projection_test.cpp",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\erase_nearzero_z.cpp",
+          "-o",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\erase_nearzero_z.exe"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "test": {
+        "command": [
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\erase_nearzero_z.exe",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\original_vectors.txt"
+        ],
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "FAIL near_zero_seed bool=0 expected=0 xyz=2880,2160,0 expected=2880,2160,17\n"
+      }
+    },
+    {
+      "name": "transpose_w_row",
+      "build": {
+        "command": [
+          "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+          "-std=c++20",
+          "-O2",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-static",
+          "-ffp-contract=off",
+          "-fno-fast-math",
+          "-I",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\esp",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\esp_projection_test.cpp",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\transpose_w_row.cpp",
+          "-o",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\transpose_w_row.exe"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "test": {
+        "command": [
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\transpose_w_row.exe",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\original_vectors.txt"
+        ],
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "FAIL asymmetric_rows bool=1 expected=1 xyz=1096.64,319.27,68.5 expected=1081.56,343.636,77\n"
+      }
+    }
+  ]
+}

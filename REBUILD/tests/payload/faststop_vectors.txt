@@ -1,0 +1,54 @@
+# Original-byte replay of 0x2F4C20 (fast stop); config/netvar/atan2/
+# cos/sin substituted at call sites, 0x5F00 executes as original code.
+# row / inputs / wrote / move / substituted call log
+row disabled enabled=0 netvar=flags buttons=0x000 vel=30:40:0 ref=0
+result wrote=0 mx=12345 my=12345
+calls cfg:misc_faststop=0
+row no_flags enabled=1 netvar=missing buttons=0x000 vel=30:40:0 ref=0
+result wrote=0 mx=12345 my=12345
+calls cfg:misc_faststop=1 nv:flags=0x0
+row airborne enabled=1 netvar=no_ground buttons=0x000 vel=30:40:0 ref=0
+result wrote=0 mx=12345 my=12345
+calls cfg:misc_faststop=1 nv:flags=0x2c8
+row jump_held enabled=1 netvar=flags buttons=0x002 vel=30:40:0 ref=0
+result wrote=0 mx=12345 my=12345
+calls cfg:misc_faststop=1 nv:flags=0x2c8
+row forward_held enabled=1 netvar=flags buttons=0x008 vel=30:40:0 ref=0
+result wrote=0 mx=12345 my=12345
+calls cfg:misc_faststop=1 nv:flags=0x2c8
+row moveleft enabled=1 netvar=flags buttons=0x200 vel=30:40:0 ref=0
+result wrote=0 mx=12345 my=12345
+calls cfg:misc_faststop=1 nv:flags=0x2c8
+row attack_duck enabled=1 netvar=flags buttons=0x005 vel=30:40:0 ref=0
+result wrote=1 mx=-30.0000038 my=39.9999962
+calls cfg:misc_faststop=1 nv:flags=0x2c8 nv:velocity=0x6a0
+row speed_4_99 enabled=1 netvar=flags buttons=0x000 vel=4.99:0:0 ref=0
+result wrote=0 mx=12345 my=12345
+calls cfg:misc_faststop=1 nv:flags=0x2c8 nv:velocity=0x6a0
+row speed_5 enabled=1 netvar=flags buttons=0x000 vel=5:0:0 ref=0
+result wrote=1 mx=0 my=0
+calls cfg:misc_faststop=1 nv:flags=0x2c8 nv:velocity=0x6a0
+row speed_13 enabled=1 netvar=flags buttons=0x000 vel=13:0:0 ref=0
+result wrote=1 mx=0 my=0
+calls cfg:misc_faststop=1 nv:flags=0x2c8 nv:velocity=0x6a0
+row speed_13_1 enabled=1 netvar=flags buttons=0x000 vel=13.1:0:0 ref=0
+result wrote=1 mx=-13.1000004 my=-0
+calls cfg:misc_faststop=1 nv:flags=0x2c8 nv:velocity=0x6a0
+row diag_50 enabled=1 netvar=flags buttons=0x000 vel=30:40:0 ref=0
+result wrote=1 mx=-30.0000038 my=39.9999962
+calls cfg:misc_faststop=1 nv:flags=0x2c8 nv:velocity=0x6a0
+row with_vz enabled=1 netvar=flags buttons=0x000 vel=30:40:30 ref=0
+result wrote=1 mx=-30.0000057 my=40
+calls cfg:misc_faststop=1 nv:flags=0x2c8 nv:velocity=0x6a0
+row ref_90 enabled=1 netvar=flags buttons=0x000 vel=30:40:0 ref=90
+result wrote=1 mx=-40.0000038 my=-30.0000038
+calls cfg:misc_faststop=1 nv:flags=0x2c8 nv:velocity=0x6a0
+row ref_170 enabled=1 netvar=flags buttons=0x000 vel=30:40:0 ref=170
+result wrote=1 mx=22.5983105 my=-44.6017532
+calls cfg:misc_faststop=1 nv:flags=0x2c8 nv:velocity=0x6a0
+row negative_vel enabled=1 netvar=flags buttons=0x000 vel=-30:-40:0 ref=0
+result wrote=1 mx=29.9999962 my=-40.0000038
+calls cfg:misc_faststop=1 nv:flags=0x2c8 nv:velocity=0x6a0
+row nan_velocity enabled=1 netvar=flags buttons=0x000 vel=nan:0:0 ref=0
+result wrote=1 mx=0 my=0
+calls cfg:misc_faststop=1 nv:flags=0x2c8 nv:velocity=0x6a0

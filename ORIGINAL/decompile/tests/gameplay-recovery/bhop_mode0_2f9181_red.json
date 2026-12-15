@@ -1,0 +1,16 @@
+{
+  "stage": "declaration-only RED",
+  "returncode": 1,
+  "command": [
+    "C:/tools/llvm-mingw/bin/clang++.exe",
+    "-std=c++20",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-static",
+    "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\bhop_mode0_2f9181_test.cpp",
+    "-o",
+    "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\red-probe.exe"
+  ],
+  "stderr": "ld.lld: error: undefined symbol: kirkware::recovered::gameplay::BhopModeZeroButtons(unsigned int, unsigned int, int, int)\n>>> referenced by %USERPROFILE%/AppData/Local/Temp/bhop_mode0_2f9181_test-94d50b.o:(main)\nclang-23: error: linker command failed with exit code 1 (use -v to see invocation)\n"
+}

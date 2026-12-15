@@ -1,0 +1,14 @@
+{
+  "rva": "0x153e0",
+  "vectors": 16,
+  "green": "PASS",
+  "mutants_killed": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "mutants_survived": [],
+  "fragment": true,
+  "note": "address computation only; load base explicit, ABI not preserved"
+}

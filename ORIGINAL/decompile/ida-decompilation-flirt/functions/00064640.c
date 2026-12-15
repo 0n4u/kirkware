@@ -1,0 +1,27 @@
+// RVA 0x64640  EA 0x1E5DCC64640  size 75
+// name sub_1E5DCC64640
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+__int64 __fastcall sub_1E5DCC64640(__int64 a1)
+{
+  __int64 v2; // rcx
+  __int64 result; // rax
+  _BYTE pExceptionObject[72]; // [rsp+20h] [rbp-48h] BYREF
+
+  v2 = a1 + 8;
+  if ( !a1 )
+    v2 = 0;
+  result = sub_1E5DCF51430(v2);
+  *(_DWORD *)(a1 + 92) = result;
+  if ( (_DWORD)result )
+  {
+    if ( (_DWORD)result != 4 )
+    {
+      sub_1E5DCC640E0((__int64)pExceptionObject, result);
+      throw (bxz::bzException *)pExceptionObject;
+    }
+  }
+  return result;
+}
+

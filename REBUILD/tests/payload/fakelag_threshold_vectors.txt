@@ -1,0 +1,41 @@
+# Original-byte replay of 0x2FDC10; alloc/cfg/free/rng substituted at call sites.
+# row / inputs / result / substituted call log
+row span_zero span=0 ticks=10 cfg=10 last=0 delta=- coin=-
+result 10
+calls -
+row ticks_zero span=4 ticks=0 cfg=0 last=0 delta=- coin=-
+result 0
+calls -
+row span_negative span=-3 ticks=10 cfg=10 last=0 delta=- coin=-
+result 10
+calls -
+row normal span=4 ticks=10 cfg=10 last=0 delta=-3 coin=-
+result 7
+calls cfg:misc_fakelag_ticks=10 rng:-4:0:-3
+row span_gt_ticks span=12 ticks=5 cfg=5 last=0 delta=-5 coin=-
+result 1
+calls cfg:misc_fakelag_ticks=5 rng:-5:0:-5 cfg:misc_fakelag_ticks=5
+row span_gt_ticks_clean span=12 ticks=5 cfg=5 last=99 delta=-5 coin=-
+result 0
+calls cfg:misc_fakelag_ticks=5 rng:-5:0:-5
+row cfg_above span=6 ticks=10 cfg=15 last=0 delta=-4 coin=-
+result 6
+calls cfg:misc_fakelag_ticks=15 rng:-6:5:-4
+row cfg_below span=6 ticks=10 cfg=8 last=0 delta=-2 coin=-
+result 8
+calls cfg:misc_fakelag_ticks=8 rng:-6:-2:-2
+row budget_capped span=4 ticks=10 cfg=20 last=0 delta=-3 coin=-
+result 7
+calls cfg:misc_fakelag_ticks=20 rng:-4:4:-3
+row collision_full span=4 ticks=10 cfg=10 last=10 delta=0 coin=-
+result 9
+calls cfg:misc_fakelag_ticks=10 rng:-4:0:0 cfg:misc_fakelag_ticks=10
+row collision_low span=4 ticks=10 cfg=10 last=6 delta=-4 coin=1
+result 7
+calls cfg:misc_fakelag_ticks=10 rng:-4:0:-4 cfg:misc_fakelag_ticks=10 rng:0:1:1
+row collision_low_release span=4 ticks=10 cfg=10 last=6 delta=-4 coin=0
+result 5
+calls cfg:misc_fakelag_ticks=10 rng:-4:0:-4 cfg:misc_fakelag_ticks=10 rng:0:1:0
+row collision_tiny span=9 ticks=10 cfg=10 last=1 delta=-9 coin=1
+result 2
+calls cfg:misc_fakelag_ticks=10 rng:-9:0:-9 cfg:misc_fakelag_ticks=10

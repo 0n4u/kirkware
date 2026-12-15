@@ -1,0 +1,10 @@
+{
+  "baseline": "%USERPROFILE%\\Desktop\\new\\docs\\reliability-20261030\\baseline-090815",
+  "artifact_sha256": "a5397d7f524b1701f7478065ebd5c8590be83ea6440e049d76e460dc2d2eabde",
+  "credential_pattern_findings_locations_only": [],
+  "gui_hashes": {
+    "main.cpp": "3be2eba491ae452dc04342943972ff6ebf1610538792308819f3611b69bc3cab",
+    "kirkware_ui.cpp": "bdba8c2b92bff4c2a2ca9baf5bc38ae73fdfd7bb5b3856a506e6e282a78e6808",
+    "kirkware_ui.h": "eea8b35c34038054ea03c4c47146a23086219656a87dc4ef077b3ff026a858c5"
+  }
+}

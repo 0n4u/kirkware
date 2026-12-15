@@ -1,0 +1,4 @@
+rva,body_bytes,family,evidence,body_sha256
+0x2F420,726,game-interface,"Garry's Mod networked-variable read: literals GetNWString, Entity, GLOBAL, usergroup, fallback unknown, driven through a Lua-style interface vtable (slots +0xF0/+0x100/+0x58/+0xE8)",e2867c5ade4fabb15c5e10e0d1d2ad8154230f3a2f223ca6c0e07d9ae9696bb4
+0x57A60,769,application-logic,"Lua metatable glue: literals __class, __type, __reference, two app-owned registries at 0xB69430/0xB694B0, calls through the app's resolved Lua API table at 0x7EA158/0x7EA168/0x7EA590",67622fa381a74f116df50bb3e7f89c30d360cfaa0e5cfa02f116887c01ccb059
+0x9740,371,game-interface,"Source-engine trace: builds a 0x100-byte Ray_t/trace_t pair from start and delta, calls slot +0x20 on the engine interface at 0x7EA898 with content mask 0x46004003, then compares the hit entity against the requested one",0c2e94b1f47ae27a51f15e85809e5ae5a4f67640f711a42a8577a3f8c940b14a

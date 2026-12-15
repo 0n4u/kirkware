@@ -1,0 +1,6 @@
+{
+  "status": "COMPLETE: scoped reviewed reliability build and bounded private/local main-menu trial",
+  "commit": "c29f4b26f2763d0f5df7189f9d79df606a834e52",
+  "sha256": "642202339a81bf19931007455d91990184c3d72655a6c62a773c1d0c498de9ef",
+  "limitations": "gameplay/settings persistence/online/unload/reinjection unverified"
+}

@@ -1,0 +1,78 @@
+// RVA 0x349ED0  EA 0x1E5DCF49ED0  size 274
+// name sub_1E5DCF49ED0
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+__int64 __fastcall sub_1E5DCF49ED0(__int64 a1, __int64 a2, unsigned int a3)
+{
+  __int64 v3; // rbx
+  __int64 v5; // rbp
+  __int64 v6; // r9
+  __int64 v7; // rax
+  unsigned int v9; // edi
+  unsigned int v10; // eax
+  __int64 v11; // rcx
+  unsigned int v12; // edi
+  unsigned int v13; // ebp
+  unsigned int v14; // edx
+  unsigned int v15; // ecx
+  unsigned int v16; // eax
+
+  v3 = *(_QWORD *)(a1 + 40);
+  v5 = a3;
+  v6 = *(_QWORD *)(v3 + 64);
+  if ( !v6 )
+  {
+    v7 = (*(__int64 (__fastcall **)(_QWORD, _QWORD, __int64))(a1 + 48))(
+           *(_QWORD *)(a1 + 64),
+           (unsigned int)(1 << *(_DWORD *)(v3 + 48)),
+           1);
+    *(_QWORD *)(v3 + 64) = v7;
+    v6 = v7;
+    if ( !v7 )
+      return 1;
+  }
+  v9 = *(_DWORD *)(v3 + 52);
+  if ( !v9 )
+  {
+    v9 = 1 << *(_DWORD *)(v3 + 48);
+    *(_DWORD *)(v3 + 52) = v9;
+    *(_QWORD *)(v3 + 56) = 0;
+  }
+  if ( (unsigned int)v5 < v9 )
+  {
+    v11 = *(unsigned int *)(v3 + 60);
+    v12 = v9 - v11;
+    if ( v12 > (unsigned int)v5 )
+      v12 = v5;
+    sub_1E5DD16B4D0(v6 + v11, a2 - v5, v12);
+    v13 = v5 - v12;
+    if ( v13 )
+    {
+      sub_1E5DD16B4D0(*(_QWORD *)(v3 + 64), a2 - v13, v13);
+      v10 = *(_DWORD *)(v3 + 52);
+      *(_DWORD *)(v3 + 60) = v13;
+    }
+    else
+    {
+      v14 = *(_DWORD *)(v3 + 52);
+      v15 = v12 + *(_DWORD *)(v3 + 60);
+      *(_DWORD *)(v3 + 60) = v15;
+      if ( v15 == v14 )
+        *(_DWORD *)(v3 + 60) = 0;
+      v16 = *(_DWORD *)(v3 + 56);
+      if ( v16 >= v14 )
+        return 0;
+      v10 = v12 + v16;
+    }
+  }
+  else
+  {
+    sub_1E5DD16B4D0(v6, a2 - v9, v9);
+    v10 = *(_DWORD *)(v3 + 52);
+    *(_DWORD *)(v3 + 60) = 0;
+  }
+  *(_DWORD *)(v3 + 56) = v10;
+  return 0;
+}
+

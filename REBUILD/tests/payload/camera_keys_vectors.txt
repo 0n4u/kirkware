@@ -1,0 +1,153 @@
+# Original-byte replay of 0x1D4B0 (camera key predicate).
+# config getter 0x10600, resolver 0x65E0, allocator/delete substituted.
+# row inputs are the three feature enable bytes and resolver results.
+row all_off
+  freecam_enabled 0
+  freecam_key 0
+  thirdperson_enabled 0
+  thirdperson_key 0
+  zoom_enabled 0
+  zoom_key 0
+  calls cfg:freecam,new,cfg:thirdperson,free,cfg:zoom
+result any 0 parts 0:0:0
+
+row keys_only_disabled
+  freecam_enabled 0
+  freecam_key 1
+  thirdperson_enabled 0
+  thirdperson_key 1
+  zoom_enabled 0
+  zoom_key 1
+  calls cfg:freecam,new,cfg:thirdperson,free,cfg:zoom
+result any 0 parts 0:0:0
+
+row freecam_no_key
+  freecam_enabled 1
+  freecam_key 0
+  thirdperson_enabled 0
+  thirdperson_key 0
+  zoom_enabled 0
+  zoom_key 0
+  calls cfg:freecam,new,key:freecam,new,cfg:thirdperson,free,cfg:zoom
+result any 0 parts 0:0:0
+
+row freecam_key
+  freecam_enabled 1
+  freecam_key 1
+  thirdperson_enabled 0
+  thirdperson_key 0
+  zoom_enabled 0
+  zoom_key 0
+  calls cfg:freecam,new,key:freecam
+result any 1 parts 1:0:0
+
+row thirdperson_no_key
+  freecam_enabled 0
+  freecam_key 0
+  thirdperson_enabled 1
+  thirdperson_key 0
+  zoom_enabled 0
+  zoom_key 0
+  calls cfg:freecam,new,cfg:thirdperson,new,key:thirdperson,free,cfg:zoom
+result any 0 parts 0:0:0
+
+row thirdperson_key
+  freecam_enabled 0
+  freecam_key 0
+  thirdperson_enabled 1
+  thirdperson_key 1
+  zoom_enabled 0
+  zoom_key 0
+  calls cfg:freecam,new,cfg:thirdperson,new,key:thirdperson,free
+result any 1 parts 0:1:0
+
+row zoom_no_key
+  freecam_enabled 0
+  freecam_key 0
+  thirdperson_enabled 0
+  thirdperson_key 0
+  zoom_enabled 1
+  zoom_key 0
+  calls cfg:freecam,new,cfg:thirdperson,free,cfg:zoom,key:zoom
+result any 0 parts 0:0:0
+
+row zoom_key
+  freecam_enabled 0
+  freecam_key 0
+  thirdperson_enabled 0
+  thirdperson_key 0
+  zoom_enabled 1
+  zoom_key 1
+  calls cfg:freecam,new,cfg:thirdperson,free,cfg:zoom,key:zoom
+result any 1 parts 0:0:1
+
+row all_enabled_no_keys
+  freecam_enabled 1
+  freecam_key 0
+  thirdperson_enabled 1
+  thirdperson_key 0
+  zoom_enabled 1
+  zoom_key 0
+  calls cfg:freecam,new,key:freecam,new,cfg:thirdperson,new,key:thirdperson,free,cfg:zoom,key:zoom
+result any 0 parts 0:0:0
+
+row freecam_first
+  freecam_enabled 1
+  freecam_key 1
+  thirdperson_enabled 1
+  thirdperson_key 1
+  zoom_enabled 1
+  zoom_key 1
+  calls cfg:freecam,new,key:freecam
+result any 1 parts 1:1:1
+
+row thirdperson_first
+  freecam_enabled 1
+  freecam_key 0
+  thirdperson_enabled 1
+  thirdperson_key 1
+  zoom_enabled 1
+  zoom_key 1
+  calls cfg:freecam,new,key:freecam,new,cfg:thirdperson,new,key:thirdperson,free
+result any 1 parts 0:1:1
+
+row zoom_only_active
+  freecam_enabled 0
+  freecam_key 1
+  thirdperson_enabled 0
+  thirdperson_key 1
+  zoom_enabled 1
+  zoom_key 1
+  calls cfg:freecam,new,cfg:thirdperson,free,cfg:zoom,key:zoom
+result any 1 parts 0:0:1
+
+row disabled_freecam_others
+  freecam_enabled 0
+  freecam_key 1
+  thirdperson_enabled 1
+  thirdperson_key 0
+  zoom_enabled 1
+  zoom_key 1
+  calls cfg:freecam,new,cfg:thirdperson,new,key:thirdperson,free,cfg:zoom,key:zoom
+result any 1 parts 0:0:1
+
+row freecam_key_thirdperson
+  freecam_enabled 1
+  freecam_key 0
+  thirdperson_enabled 1
+  thirdperson_key 1
+  zoom_enabled 0
+  zoom_key 0
+  calls cfg:freecam,new,key:freecam,new,cfg:thirdperson,new,key:thirdperson,free
+result any 1 parts 0:1:0
+
+row thirdperson_key_zoom
+  freecam_enabled 0
+  freecam_key 0
+  thirdperson_enabled 1
+  thirdperson_key 1
+  zoom_enabled 1
+  zoom_key 0
+  calls cfg:freecam,new,cfg:thirdperson,new,key:thirdperson,free
+result any 1 parts 0:1:0
+

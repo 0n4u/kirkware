@@ -1,0 +1,97 @@
+Phase 2v - camera key predicate 0x1D4B0 (2026-12-12)
+====================================================
+
+Images
+------
+- Active payload image: kirkware/source/assets/active-image-b1.bin
+  SHA-256 22679533585d62dc8bad322938823d6e89a7b4a92def46aa0ebb9f00f48e56ac
+- Decompile: research/decompile/ida-decompilation-named/functions/0001d4b0.c
+  (805 bytes; the IDA prototype prints the getter/resolver arguments because
+  the string objects are constructed inline, so every call site below was
+  confirmed against the instruction stream)
+- Annotated disassembly: %TEMP%\kwdump\disasm_1d4b0.txt
+
+Consumers (measured, named decompiles)
+--------------------------------------
+The predicate is the shared "a camera feature's bind is active" query:
+  0x1BF8E0 View::vfunc4      camera yaw/pitch persistence gate
+  0x300D80 CViewSetup override writes the freecam origin/angles into the view
+  0x31BAF0 / 0x31BD50 / 0x31E550 / 0x31F8C0 / 0x31FC20 / 0x3358F0 / 0x335950
+           local model / render gates
+The reference CreateMove detour 0x2F1BD0 does not call it: its mouse-word
+write is unconditional, so the live WM_INPUT seam stays ungated.
+
+Measured flow
+-------------
+  0x1D4FF  config getter 0x10600 "misc_freecam"; byte +0x30
+  0x1D55D  resolver 0x65E0 "misc_freecam_key", toggle_only = 0 -> true stops
+  0x1D5FC  config getter 0x10600 "misc_thirdperson"
+  0x1D652  resolver 0x65E0 "misc_thirdperson_key" -> true stops after the
+           generic string free at 0x1D697
+  0x1D6E8  config getter 0x10600 "misc_zoom"
+  0x1D732  resolver 0x65E0 "misc_zoom_key" -> result is the return value
+Returns true as soon as an enabled feature's bind is active. Disabled
+features never consult their resolver. String construction detail measured:
+"misc_thirdperson" (16 chars) is heap-allocated (operator new 0x1D530 /
+0x1D5C3 / 0x1D61D) and freed at 0x1D697; "misc_zoom_key" (13 chars) stays
+inline so the zoom block performs no allocation.
+
+Frozen replay
+-------------
+- tools/camera_keys_oracle.py runs [0x1D4B0, 0x1D7D5) from the frozen image
+  with the config getter, resolver, allocator and delete substituted; the
+  original-body call sequence is asserted per row (including the always-taken
+  thirdperson allocation and the inline zoom key).
+- 15 rows frozen in tests/payload/camera_keys_vectors.txt: all-off, keys
+  without features, each feature alone (bound/unbound), all enabled, the
+  precedence rows, disabled-freecam with later hits, and mixed pairs.
+- Port: gameplay-next/camera_keys.hpp (EvaluateCameraKeys). Test:
+  tests/payload/camera_keys_test.cpp replays every row:
+  PASS camera keys: 15 original-byte rows (order, disabled-feature skip,
+       resolver gate)
+
+Unbound semantics correction (measured against 0x65E0)
+------------------------------------------------------
+The synthetic resolver returns true for vk == 0 when style != 2 ("no key =
+always"). The live zoom gate used allow_unbound=false, so enabling Zoom with
+no key assigned did nothing. 0x1D4B0's measured resolver calls all pass
+toggle_only = 0, and the resolver's unbound branch returns `a2 ? 0 : 1`, so
+the original camera predicate treats unbound as always-active. The live host
+now evaluates each feature resolver once per tick with allow_unbound=true:
+  - zoom with no key is always on while the checkbox is set (original
+    behavior, live-proven below);
+  - thirdperson behavior is unchanged (it already used allow_unbound=true);
+  - freecam already modeled the same unbound branch inline and is untouched.
+
+Live wiring
+-----------
+- core.cpp RunUtilitySystems: three resolver children are evaluated once per
+  tick through the existing KeybindPoller (hold/toggle/always semantics, menu
+  keyboard block honored); EvaluateCameraKeys applies the measured
+  freecam -> thirdperson -> zoom precedence and both camera features read
+  their cached child result, so a style-1 toggle is not double-ticked.
+- Proof line `[console] camera_keys` (1 s) reports active/source plus the
+  per-feature (enabled, active) pairs, zoom_on and third_on.
+- tools/read_shapes.py recognizes the camera_child accessor shape so
+  misc_*_key / misc_*_key_style stay counted as real consumers in
+  FEATURE_MATRIX.
+
+Live proof (gm_construct, 2026-12-12)
+------------------------------------
+  11:13:50  zoom set, no key:      active=1 source=3 zoom=(1,1) zoom_on=1
+  11:14:07  zoom key 88 style 0:   active=0 source=0 zoom=(1,0) zoom_on=0
+            (held-key rows could not be sampled: SendInput does not update
+            this session's async key state; the style-2 rows prove state)
+  11:17:21  thirdperson+zoom style 2: active=1 source=2
+            thirdperson=(1,1) zoom=(1,1) zoom_on=1 third_on=1
+  11:17:35  thirdperson off:      active=1 source=3 zoom=(1,1)
+  11:17:41  freecam on, unbound:  active=1 source=1 freecam=(1,1)
+  11:18:01  cleanup:              active=0 source=0 all children (0,0)
+
+Verification
+------------
+- Data plane: PASS camera keys 15 rows; full suite RC=0.
+- .\GATE.ps1 after FEATURE_MATRIX regen: data-plane, phase2..2l,
+  chams-relation, gui-parity all PASS (187 tests).
+- original-parity.csv regenerated: 246 rows -> 109 ported / 34 aliased /
+  103 missing (cheat 52/34/11); 0x1D4B0 now ported with real source hits.

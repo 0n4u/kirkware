@@ -1,0 +1,87 @@
+/*
+ * Program: bootstrap-b1-oracle.dll
+ * Address: 1e5dcc362b0
+ * RVA: 0x362B0
+ * Ghidra symbol: FUN_1e5dcc362b0
+ * Signature: undefined FUN_1e5dcc362b0(void)
+ */
+
+longlong * FUN_1e5dcc362b0(undefined8 param_1,undefined8 *param_2)
+
+{
+  longlong *plVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  undefined8 uVar5;
+  longlong *plVar6;
+  char cVar7;
+  undefined8 *puVar8;
+  longlong *plVar9;
+  longlong *plVar10;
+  longlong *local_38;
+  undefined8 uStack_30;
+  longlong *local_28;
+  uint uStack_20;
+  undefined4 uStack_1c;
+  
+  plVar6 = DAT_1e5dd769e70;
+  plVar1 = (longlong *)DAT_1e5dd769e70[1];
+  uStack_20 = 0;
+  cVar7 = *(char *)((longlong)plVar1 + 0x19);
+  local_28 = plVar1;
+  plVar9 = DAT_1e5dd769e70;
+  while (cVar7 == '\0') {
+    local_28 = plVar1;
+    cVar7 = FUN_1e5dcc2e140(plVar1 + 4,param_2);
+    plVar10 = plVar1;
+    if (-1 >= cVar7) {
+      plVar10 = plVar9;
+    }
+    uStack_20 = (uint)(-1 < cVar7);
+    plVar9 = plVar1 + 2;
+    if (-1 < cVar7) {
+      plVar9 = plVar1;
+    }
+    plVar1 = (longlong *)*plVar9;
+    plVar9 = plVar10;
+    cVar7 = *(char *)((longlong)plVar1 + 0x19);
+  }
+  if ((*(char *)((longlong)plVar9 + 0x19) != '\0') ||
+     (cVar7 = FUN_1e5dcc2e140(param_2,plVar9 + 4), cVar7 < '\0')) {
+    if (DAT_1e5dd769e78 == 0x38e38e38e38e38e) {
+                    /* WARNING: Subroutine does not return */
+      FUN_1e5dcc2d740();
+    }
+    local_38 = (longlong *)&DAT_1e5dd769e70;
+    uStack_30 = 0;
+    puVar8 = (undefined8 *)FUN_1e5dd09bee4(0x48);
+    puVar8[4] = 0;
+    puVar8[5] = 0;
+    puVar8[6] = 0;
+    puVar8[7] = 0;
+    uVar5 = param_2[1];
+    puVar8[4] = *param_2;
+    puVar8[5] = uVar5;
+    uVar2 = *(undefined4 *)((longlong)param_2 + 0x14);
+    uVar3 = *(undefined4 *)(param_2 + 3);
+    uVar4 = *(undefined4 *)((longlong)param_2 + 0x1c);
+    *(undefined4 *)(puVar8 + 6) = *(undefined4 *)(param_2 + 2);
+    *(undefined4 *)((longlong)puVar8 + 0x34) = uVar2;
+    *(undefined4 *)(puVar8 + 7) = uVar3;
+    *(undefined4 *)((longlong)puVar8 + 0x3c) = uVar4;
+    *(undefined1 *)param_2 = 0;
+    param_2[2] = 0;
+    param_2[3] = 0xf;
+    *(undefined1 *)(puVar8 + 8) = 0;
+    *puVar8 = plVar6;
+    puVar8[1] = plVar6;
+    puVar8[2] = plVar6;
+    *(undefined2 *)(puVar8 + 3) = 0;
+    local_38 = local_28;
+    uStack_30 = CONCAT44(uStack_1c,uStack_20);
+    plVar9 = (longlong *)FUN_1e5dcc2e560(&DAT_1e5dd769e70,&local_38,puVar8);
+  }
+  return plVar9 + 8;
+}
+

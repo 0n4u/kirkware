@@ -1,0 +1,125 @@
+# Original-byte replay of 0x192730 (path target finder).
+# Format: row / index / skip / allow / name / getmax / entity /
+#         ret / out.
+row null_list
+index -1
+skip 0
+allow 0
+getmax 2
+list 0
+name 
+ret 0
+out 000000000000000000000000
+
+row direct_hit
+index 0
+skip 0
+allow 0
+getmax 2
+list 1
+name 
+entity 1 0 npc 1 2 3
+ret 1
+out 0000803f0000004000004040
+
+row direct_dormant_denied
+index 0
+skip 0
+allow 0
+getmax 2
+list 1
+name 
+entity 1 1 npc 4 5 6
+ret 0
+out 000000000000000000000000
+
+row direct_dormant_allowed
+index 0
+skip 0
+allow 1
+getmax 2
+list 1
+name 
+entity 1 1 npc 7 8 9
+ret 1
+out 0000e0400000004100001041
+
+row direct_missing
+index 2
+skip 0
+allow 0
+getmax 2
+list 1
+name 
+entity 1 0  0 0 0
+ret 0
+out 000000000000000000000000
+
+row scan_skip
+index -1
+skip 0
+allow 0
+getmax 2
+list 1
+name second
+entity 1 0 first 0 0 0
+entity 1 0 second 1.5 2.5 3.5
+ret 1
+out 0000c03f0000204000006040
+
+row scan_name_miss
+index -1
+skip -1
+allow 0
+getmax 2
+list 1
+name zzz
+entity 1 0 npc 1 1 1
+ret 0
+out 000000000000000000000000
+
+row scan_empty_name
+index -1
+skip -1
+allow 0
+getmax 2
+list 1
+name 
+entity 1 0 anything 2 3 4
+ret 1
+out 000000400000404000008040
+
+row scan_dormant_allow
+index -1
+skip -1
+allow 1
+getmax 2
+list 1
+name wake
+entity 1 1 sleep 5 6 7
+entity 1 1 wake 8 9 10
+ret 1
+out 000000410000104100002041
+
+row scan_negative_limit
+index -1
+skip 0
+allow 0
+getmax -2
+list 1
+name 
+entity 1 0  0 0 0
+ret 0
+out 000000000000000000000000
+
+row scan_skip_denies
+index -1
+skip 0
+allow 0
+getmax 2
+list 1
+name 
+entity 1 0 only 0 0 0
+ret 0
+out 000000000000000000000000
+

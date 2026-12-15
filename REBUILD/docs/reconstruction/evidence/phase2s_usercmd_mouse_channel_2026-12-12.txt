@@ -1,0 +1,104 @@
+Phase 2s - CUserCmd mouse channel: engine layout + payload producer (2026-12-12)
+================================================================================
+
+Question (carried from phase 2r)
+--------------------------------
+The reference payload's auto-strafe entry (RVA 0x2F5F10) reads an int16 mouse
+delta from cmd+0x30 and falls back to float global 0x7D4AA0. The same build's
+input detour (RVA 0x2F1BD0) writes both sources before calling the cheat
+orchestrator (0x2FC560) and then zeroes dword cmd+0x30 before the engine's own
+CreateMove. Our SDK struct had random_seed at +0x30 and mousedx at +0x34
+(Source 2013 x64). Which layout does this build actually have?
+
+Measurement 1 - engine ground truth (GMod x64 client.dll, installed build)
+---------------------------------------------------------------------------
+Function 0x18027f4c0 (win64 client.dll) is the input-side CreateMove path. It
+receives the command as its second argument (`mov rdi, rdx` at 0x27f4f0) and
+calls the ApplyMouse worker 0x18027e870 with `r8 = rdi`.
+
+0x18027e870 head:
+  0027e897  mov  rdi, r8                ; rdi = CUserCmd*
+  0027e980  cvttss2si eax, xmm11       ; float delta x
+  0027e985  mov  word ptr [rdi+0x30], ax
+  0027e989  cvttss2si eax, xmm10       ; float delta y
+  0027e98e  mov  word ptr [rdi+0x32], ax
+
+The paired stores at 0x27e985/0x27e98e are the only cvttss2si + adjacent
+int16-pair pattern in the executable sections of client.dll whose second store
+lands at +0x32 on the same base register. QED: in this build mousedx sits at
+cmd+0x30 and mousedy at cmd+0x32. The Source 2013 random_seed word is not at
++0x30 (engine never reads it there; no `and ...,0x7FFFFFFF` command-word mask
+exists in either module).
+
+Measurement 2 - reference payload source and consumer
+------------------------------------------------------
+RVA 0x2F1BD0 (5,415 bytes, decompile 002f1bd0.c):
+  0x2F224B/0x2F225D  globals 0x7D4AA0/0x7D4AA4 = exact float dx/dy
+  0x2F2276/0x2F2287  cmd+0x30 / cmd+0x32 = (int16)dx / (int16)dy
+  0x2F228B            call 0x2FC560  (cheat pass that runs the styles)
+  0x2F22FC/0x2F2306  re-read the words back into floats
+  0x2F2310            dword cmd+0x30 = 0 before the original CreateMove
+Consumer: RVA 0x2F5F10 style 1/2 read the same words (phase 2r).
+Therefore the command's +0x30..+0x33 words are the payload's mouse channel for
+the duration of its own pass; it restores the engine's zero before yielding.
+
+Measurement 3 - live seam probe (fresh run, gm_construct)
+---------------------------------------------------------
+Instrumented "kw diag cmd" dumps the raw words of every command that reaches
+ClientMode::CreateMove, before any payload write. Ten real ticks during a
+mouse wiggle:
+  num=6030..6087  w30=0 w32=0 w34=0 w36=0  d38=0x0
+while viewangles moved 178.27 -> 176.51 (yaw decreases on leftward motion),
+proving the engine consumed the packet and cleared the command words at this
+seam. Conclusion: at our hook point the words are always zero, so the payload
+must produce the channel itself, exactly like the reference detour does.
+
+Implementation
+--------------
+sdk/sdk_types.hpp
+  CUserCmd now matches the measured layout:
+    +0x30 int16 mousedx, +0x32 int16 mousedy, +0x34 int random_seed
+    (the last is explicitly documented as the unverified slot the nospread
+    seed writer owns; it is no longer overlaid on the mouse words).
+  The createmove scheduler mirror already used mousedx at +0x30, so the two
+  now agree.
+hooks/hooks.cpp / hooks.hpp
+  PeekRawMouseDelta(): peeks every WM_INPUT packet in hkWndProc regardless of
+  menu state and accumulates lLastX/lLastY into atomics; peeking does not
+  consume the packet for the menu accumulator or the engine's own proc.
+  ConsumeRawMouseDelta(): exchange-resets the accumulated delta.
+core.cpp OnCreateMove
+  After the menu-open gate, consumes the accumulated delta into
+  cmd->mousedx/mousedy (int16 truncation matches the reference store) and logs
+  the write through the throttled Input channel. The write happens before
+  UpdateViewAngles, i.e. before the bonus/desync/pathfinder writes and before
+  the game's own CreateMove consumes the command, mirroring the reference
+  order. While the menu owns input the accumulated deltas are drained and
+  discarded, so the first gameplay tick after closing it never reads a stale
+  packet. A new "kw diag cmd" probe (600 ticks) remains for re-measurement.
+
+Verification
+------------
+- Build green 2026-12-12 08:23 (libkirkware_payload.dll 4,502,016 bytes).
+- Data plane RC=0 with the new struct (all suites, autostrafe 34 rows); the
+  combat test now carries static_asserts for the verified offsets.
+- Live producer proof (gm_construct, fresh inject at 08:33): moving the mouse
+  while the game is foreground produces
+    08:34:05.543 [DEBUG] [input] wrote mouse words dx=-24 dy=-7
+  at the 250 ms throttle, on real command ticks (num 6085..6087 in the same
+  run's earlier probe). The pair matches the injected -24,-7 packet, so the
+  sign and int16 truncation are live-verified.
+- Live seam before the producer wrote nothing: all words zero (measurement 3).
+
+Notes / limits
+--------------
+- The producer is not a byte port of 0x2F1BD0 (5,415 bytes: full raw-input
+  pipeline, menu suppression, engine view apply). It reproduces the measured
+  channel semantics at the seam our hook owns: sign, int16 truncation, and
+  consumption order. 0x2F1BD0 remains unclassified in the parity ledger.
+- The nospread seed writer keeps writing +0x34; the engine does not read that
+  slot, and the reference seed kernel call sites (0x2F6D04, 0x2F919B,
+  0x2F9243) live in bodies that remain missing (0x2F6460 / 0x2F8F20 region).
+  When those bodies are ported the seed slot will be re-derived from them.
+- Steam's cloud-sync modal blocked the first relaunch; the scripted click on
+  "Play anyway" resumed the run. The launcher itself is unchanged.

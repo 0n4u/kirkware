@@ -1,0 +1,8 @@
+REBUILD/source/core/install_kirkware_game_hooks.cpp:10238:9: warning: Value stored to 'live_target' is never read [clang-analyzer-deadcode.DeadStores]
+ 10238 |         live_target = state.target;
+       |         ^             ~~~~~~~~~~~~
+REBUILD/source/core/install_kirkware_game_hooks.cpp:10238:9: note: Value stored to 'live_target' is never read
+ 10238 |         live_target = state.target;
+       |         ^             ~~~~~~~~~~~~
+[1/2] Processing file REBUILD/source/core/install_kirkware_game_hooks.cpp.
+[2/2] Processing file REBUILD/source/core/manual_map_kirkware_active.cpp.

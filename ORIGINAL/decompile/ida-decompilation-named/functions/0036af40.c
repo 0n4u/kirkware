@@ -1,0 +1,33 @@
+// RVA 0x36AF40  EA 0x1E5DCF6AF40  size 179
+// name sub_1E5DCF6AF40
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+_QWORD *__fastcall sub_1E5DCF6AF40(_QWORD *a1, __int64 a2, int a3, __int128 *a4, __int64 a5)
+{
+  float v5; // xmm2_4
+  __int128 v9; // xmm0
+  __int128 v11; // [rsp+30h] [rbp-78h] BYREF
+  __int64 v12; // [rsp+40h] [rbp-68h]
+  __int128 v13; // [rsp+50h] [rbp-58h] BYREF
+  __int64 v14; // [rsp+70h] [rbp-38h]
+
+  if ( (*((_BYTE *)a4 + 10) & 2) != 0
+    && (v9 = v13,
+        LODWORD(v14) = 9,
+        *(float *)&v9 = v5,
+        v13 = v9,
+        v11 = v9,
+        v12 = v14,
+        (unsigned __int8)sub_1E5DCF74250(a2, &v11, a4, a5)) )
+  {
+    *a1 = a2;
+  }
+  else
+  {
+    v11 = *a4;
+    *a1 = *(_QWORD *)sub_1E5DCF6BCA0((unsigned int)&v13, a2, a3, (unsigned int)&v11, a5);
+  }
+  return a1;
+}
+

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+      <requestedPrivileges>
+        <!-- AUTOMATION BUILD: was requireAdministrator. The original manifest
+             makes the loader run at High integrity, which (a) raises a UAC
+             prompt on every launch and (b) blocks UI automation because UIPI
+             silently drops input posted from a Medium-integrity driver to a
+             High-integrity window. Injecting into gmod.exe only needs matching
+             integrity - gmod runs at Medium - and the destructive clean_traces
+             stage that wanted elevation is disabled in this build. -->
+        <requestedExecutionLevel level='asInvoker' uiAccess='false' />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+</assembly>

@@ -1,0 +1,62 @@
+# Original-byte replay of 0x2F6D40 (whole body); alloc/cfg/key/netvar/free substituted.
+# row / inputs / out / substituted call log
+row null_entity ent=0 alive=1 off1=1536 flags1=1 enabled=1 key=1 ticks=10 timer=5 tick=3 off2=1540 flags2=3 buttons=2053 send=1 active=1
+out active=0 timer=5 send=1 buttons=2053
+calls -
+row dead ent=1 alive=0 off1=1536 flags1=1 enabled=1 key=1 ticks=10 timer=5 tick=3 off2=1540 flags2=3 buttons=2053 send=1 active=1
+out active=0 timer=5 send=1 buttons=2053
+calls alive:0
+row netvar_missing ent=1 alive=1 off1=0 flags1=1 enabled=1 key=1 ticks=10 timer=5 tick=3 off2=1540 flags2=3 buttons=2053 send=1 active=1
+out active=0 timer=5 send=1 buttons=2053
+calls alive:1 netvar:0
+row not_ground ent=1 alive=1 off1=1536 flags1=2 enabled=1 key=1 ticks=10 timer=5 tick=3 off2=1540 flags2=3 buttons=2053 send=1 active=1
+out active=0 timer=5 send=1 buttons=2053
+calls alive:1 netvar:1536
+row config_off ent=1 alive=1 off1=1536 flags1=1 enabled=0 key=1 ticks=10 timer=5 tick=3 off2=1540 flags2=3 buttons=2053 send=1 active=1
+out active=0 timer=5 send=1 buttons=2053
+calls alive:1 netvar:1536 cfg:exploits_fakeduck=0
+row key_released ent=1 alive=1 off1=1536 flags1=1 enabled=1 key=0 ticks=10 timer=7 tick=3 off2=1540 flags2=3 buttons=2053 send=1 active=1
+out active=0 timer=7 send=1 buttons=2053
+calls alive:1 netvar:1536 cfg:exploits_fakeduck=1 key:exploits_fakeduck_key=0
+row choke_ducking_set ent=1 alive=1 off1=1536 flags1=1 enabled=1 key=1 ticks=10 timer=5 tick=3 off2=1540 flags2=3 buttons=2053 send=1 active=0
+out active=1 timer=6 send=0 buttons=2049
+calls alive:1 netvar:1536 cfg:exploits_fakeduck=1 key:exploits_fakeduck_key=1 ticks:10 netvar:1540 ticks:10
+row choke_ducking_clear ent=1 alive=1 off1=1536 flags1=1 enabled=1 key=1 ticks=10 timer=5 tick=3 off2=1540 flags2=1 buttons=2053 send=1 active=0
+out active=1 timer=6 send=0 buttons=2048
+calls alive:1 netvar:1536 cfg:exploits_fakeduck=1 key:exploits_fakeduck_key=1 ticks:10 netvar:1540 ticks:10
+row send_tick ent=1 alive=1 off1=1536 flags1=1 enabled=1 key=1 ticks=10 timer=11 tick=6 off2=1540 flags2=3 buttons=2048 send=0 active=0
+out active=1 timer=1 send=1 buttons=2052
+calls alive:1 netvar:1536 cfg:exploits_fakeduck=1 key:exploits_fakeduck_key=1 ticks:10 ticks:10
+row timer_equal_ticks ent=1 alive=1 off1=1536 flags1=1 enabled=1 key=1 ticks=10 timer=10 tick=5 off2=1540 flags2=3 buttons=2049 send=1 active=0
+out active=1 timer=11 send=0 buttons=2053
+calls alive:1 netvar:1536 cfg:exploits_fakeduck=1 key:exploits_fakeduck_key=1 ticks:10 netvar:1540 ticks:10
+row duck_boundary ent=1 alive=1 off1=1536 flags1=1 enabled=1 key=1 ticks=10 timer=0 tick=5 off2=1540 flags2=3 buttons=2049 send=1 active=0
+out active=1 timer=1 send=0 buttons=2053
+calls alive:1 netvar:1536 cfg:exploits_fakeduck=1 key:exploits_fakeduck_key=1 ticks:10 netvar:1540 ticks:10
+row duck_below ent=1 alive=1 off1=1536 flags1=1 enabled=1 key=1 ticks=10 timer=0 tick=4 off2=1540 flags2=3 buttons=2049 send=1 active=0
+out active=1 timer=1 send=0 buttons=2049
+calls alive:1 netvar:1536 cfg:exploits_fakeduck=1 key:exploits_fakeduck_key=1 ticks:10 netvar:1540 ticks:10
+row second_netvar_missing ent=1 alive=1 off1=1536 flags1=1 enabled=1 key=1 ticks=10 timer=0 tick=0 off2=0 flags2=3 buttons=2053 send=1 active=0
+out active=1 timer=1 send=0 buttons=2048
+calls alive:1 netvar:1536 cfg:exploits_fakeduck=1 key:exploits_fakeduck_key=1 ticks:10 netvar:0 ticks:10
+row ticks_negative ent=1 alive=1 off1=1536 flags1=1 enabled=1 key=1 ticks=-3 timer=5 tick=-2 off2=1540 flags2=3 buttons=2053 send=0 active=0
+out active=1 timer=1 send=1 buttons=2049
+calls alive:1 netvar:1536 cfg:exploits_fakeduck=1 key:exploits_fakeduck_key=1 ticks:-3 ticks:-3
+row ticks_zero ent=1 alive=1 off1=1536 flags1=1 enabled=1 key=1 ticks=0 timer=0 tick=0 off2=1540 flags2=3 buttons=2053 send=1 active=0
+out active=1 timer=1 send=0 buttons=2053
+calls alive:1 netvar:1536 cfg:exploits_fakeduck=1 key:exploits_fakeduck_key=1 ticks:0 netvar:1540 ticks:0
+row timer_wrap ent=1 alive=1 off1=1536 flags1=1 enabled=1 key=1 ticks=2147483647 timer=2147483647 tick=0 off2=1540 flags2=3 buttons=2053 send=1 active=0
+out active=1 timer=-2147483648 send=0 buttons=2049
+calls alive:1 netvar:1536 cfg:exploits_fakeduck=1 key:exploits_fakeduck_key=1 ticks:2147483647 netvar:1540 ticks:2147483647
+row tick_extreme ent=1 alive=1 off1=1536 flags1=1 enabled=1 key=1 ticks=2147483647 timer=0 tick=2147483647 off2=1540 flags2=3 buttons=2048 send=1 active=0
+out active=1 timer=1 send=0 buttons=2052
+calls alive:1 netvar:1536 cfg:exploits_fakeduck=1 key:exploits_fakeduck_key=1 ticks:2147483647 netvar:1540 ticks:2147483647
+row attack_preserved ent=1 alive=1 off1=1536 flags1=1 enabled=1 key=1 ticks=10 timer=0 tick=10 off2=1540 flags2=3 buttons=1 send=1 active=0
+out active=1 timer=1 send=0 buttons=5
+calls alive:1 netvar:1536 cfg:exploits_fakeduck=1 key:exploits_fakeduck_key=1 ticks:10 netvar:1540 ticks:10
+row config_off_active ent=1 alive=1 off1=1536 flags1=3 enabled=0 key=1 ticks=10 timer=9 tick=3 off2=1540 flags2=3 buttons=2053 send=1 active=1
+out active=0 timer=9 send=1 buttons=2053
+calls alive:1 netvar:1536 cfg:exploits_fakeduck=0
+row ground_ducking ent=1 alive=1 off1=1536 flags1=3 enabled=1 key=1 ticks=10 timer=5 tick=3 off2=1540 flags2=3 buttons=0 send=1 active=0
+out active=1 timer=6 send=0 buttons=0
+calls alive:1 netvar:1536 cfg:exploits_fakeduck=1 key:exploits_fakeduck_key=1 ticks:10 netvar:1540 ticks:10

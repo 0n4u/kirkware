@@ -1,0 +1,14 @@
+[
+  {
+    "key": "esp_player_hitsound_name",
+    "value": "full path"
+  },
+  {
+    "key": "executor_source_name",
+    "value": "my_script"
+  },
+  {
+    "key": "esp_font_path",
+    "value": "C:\\Windows\\Fonts\\verdana.ttf"
+  }
+]

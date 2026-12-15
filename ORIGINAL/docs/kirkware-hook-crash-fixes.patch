@@ -1,0 +1,82 @@
+From: outcome (P) <modest_coffee@proton.me>
+Subject: [PATCH] loader: tolerate payload config-binding AV + harden rollback
+
+Companion to research/docs/kirkware-hook-crash-diagnosis.md.
+
+Two patches against source/core/install_kirkware_game_hooks.cpp:
+
+  A) EnsureConfigBindings treats a RemoteCall3 fault on image_base+0x188090
+     as advisory, mirroring the existing kSkipDynamicBindingInitializer[1]
+     tolerate-and-continue branch. Prevents the whole install cascade from
+     aborting on a payload-internal fault the loader cannot fix.
+
+  B) RollbackDynamicMinHook refuses to enter payload cleanup code when the
+     target's E9 detour is already gone. Prevents a secondary AV in payload
+     cleanup when the primary (advisory) fault left payload state partially
+     corrupt.
+
+Line numbers are against the current tree. Apply with `git apply` from the
+kirkware-superior repo root, or edit by hand using the diag doc as a map.
+
+---
+ source/core/install_kirkware_game_hooks.cpp | 38 +++++++++++++++++++--
+ 1 file changed, 36 insertions(+), 2 deletions(-)
+
+diff --git a/source/core/install_kirkware_game_hooks.cpp b/source/core/install_kirkware_game_hooks.cpp
+--- a/source/core/install_kirkware_game_hooks.cpp
++++ b/source/core/install_kirkware_game_hooks.cpp
+@@ -7003,8 +7003,22 @@ bool EnsureConfigBindings(HANDLE process, std::uint64_t image_base,
+         return Fail(failure, "config_bindings", "post_read", 0,
+                     image_base + vector_rva, 0, 0, GetLastError());
+     }
+-    if (!called)
+-        return false;
++    if (!called) {
++        // Payload-internal fault inside the initializer at image_base+0x188090
++        // (one-shot sub_93AA0 walker; its sub_937E0 CreateInterface("client")
++        // chain can return a stale ClientClass** this early in client.dll
++        // startup). The game process survives via SEH; the remote stub's
++        // completion sentinel never writes. Mirror the kSkipDynamicBinding
++        // tolerance used for dynamic_hooks[1]: record diagnostic, mark
++        // advisory, let the cascade continue. The config vector stays empty;
++        // runtime recomputes it via CallConfigBindingRegistrar on demand.
++        state.initialization_attempted = true;
++        state.preserve_on_rollback = true;
++        failure.advisory = true;
++        AppendDiagf(
++            "tolerated payload config-binding initializer failure "
++            "(stage=%s predicate=%s fault_rip=0x%llx); progressing without "
++            "binding-vector growth",
++            failure.stage, failure.predicate,
++            static_cast<unsigned long long>(failure.fault_rip));
++        PrintFailure(failure);
++        return true;
++    }
+     if (!valid_vector())
+         return Fail(failure, "config_bindings", "post_vector_shape", 0,
+                     image_base + vector_rva, end, begin);
+@@ -10270,6 +10284,21 @@ bool RollbackDynamicMinHook(HANDLE process, std::uint64_t image_base,
+                          state.cleanup_prefix.data(),
+                          state.cleanup_prefix.size(), ignored,
+                          "rollback_dynamic", "cleanup_prefix", index))
+             return false;
++        // Sanity-check the detour is still live before entering payload-side
++        // cleanup. An earlier advisory fault (e.g. EnsureConfigBindings) can
++        // leave payload state inconsistent; its cleanup stub will AV when
++        // walking a half-populated structure. If the target's prefix is no
++        // longer the E9 we installed, the detour is already gone — treat
++        // the hook as rolled back.
++        std::array<std::uint8_t, kTargetPrefixSize> current_prefix{};
++        if (!ReadExact(process, state.target, current_prefix.data(),
++                       current_prefix.size()) ||
++            current_prefix[0] != 0xE9) {
++            AppendDiagf(
++                "rollback_dynamic skipped cleanup_rva index=%llu — "
++                "target prefix no longer E9 (payload advisory state)",
++                static_cast<unsigned long long>(index));
++            state.created = false;
++            return true;
++        }
+         std::uint64_t result = UINT64_MAX;
+         if (!RemoteCall3(process, image_base + state.cleanup_rva, 0, 0, 0,
+                          result, ignored, "rollback_dynamic_cleanup", index))

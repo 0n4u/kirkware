@@ -1,0 +1,109 @@
+Phase 2y - rage target scanner 0x1BA690 (2026-12-12)
+====================================================
+
+Body
+----
+- RVA 0x1BA690, 6060 bytes, next function 0x1BBE40. Measured via
+  research/decompile/ida-decompilation-named/functions/001ba690.c plus an
+  annotated disassembly dump (%TEMP%\kwdump\disasm_1ba690body.txt).
+- This is the body that owns the rage target lock. Called per tick from the
+  rage orchestrator with (ctx, local entity, cmd-like a3, float* out angle):
+  it validates the locked entity or scans the slot window, then returns the
+  chosen entity (ctx+0x10), record (ctx+0x18), start index (ctx+0x20) and the
+  pitch/yaw for the aim.
+
+Measured flow
+-------------
+  if (!config("rage_target_lock") || !ctx.lock) -> scan branch
+  lock branch:
+    entity = ctx.lock
+    !entity->alive -> clear, return 0
+    entity->player->team byte nonzero -> clear, return 0
+    six ignore rules with keys 6,5,4,3,2,1 chained into a bool (flags rule
+    skipped at the top level when nothing was matched before it):
+      rule6 byte cache+0x1B138, rule5 byte +0x1B139, rule4 byte +0x1B13A,
+      rule3 entity+0x1FC == 8, rule2 m_fFlags & 0x8000, rule1 flags byte
+      nonzero -> hit; each rule needs the rage_ignore map entry (0xECD0) and
+      the measured enabled byte (0xEF20) set
+    selector 0x1BA350(ctx, lock, local, aim, 0) fail -> clear, return 0
+    !hitscan && validator 0x1B7560(local, lock, local_origin, aim, owns
+    record) fail -> clear, return 0
+    aimpoint cache at 54*entity_index + 0x1E0/0x1E8, angles:
+      pitch = atan2(-(aim.z - origin.z), sqrt(dx^2+dy^2)) * 57.295776
+      yaw   = atan2(aim.y - origin.y, aim.x - origin.x) * 57.295776
+    return 1
+
+  scan branch:
+    ctx.tpt = config("rage_tpt")
+    start = ctx.start; if start < 0 or start > max_entities ->
+      start=0, clear, return 0
+    for i in [start, start+tpt) while i <= max_entities:
+      entity = entity_list->vfunc0x18(i); absent or local -> next
+      player = entity->vfunc0x20(); player->vfunc0x40() nonzero -> next
+      entity->vfunc0x418() false -> next
+      entity_list->vfunc0x40(i, buf) false -> next
+      max = config("rage_max_distance"); if max != 0:
+        int(origin_distance) >= max -> next
+      six ignore rules (same keys, same cache cells, plus effect byte & 0x20
+      for the rule-0 chain) -> next
+      script gate: slot = 0x77E0(cache, entity); if the slot is already in
+      the blocked vector -> next; else invoke
+      "should_aimbot_target" through qword_0xB6B160 (0x4CB00 find, 0x4D410
+      invoke, 0x55C00/0x52DC0 result) and skip when it returns false
+      selector 0x1BA350(ctx, entity, local, aim, 0) fail -> next
+      !hitscan && validator fail -> next
+      fov: angle = 0x63D0(a3 view, aim); > config("rage_fov") -> next
+      score: priority cache byte nonzero -> -1;
+             rage_sort 0 -> angle, 1 -> distance, 2 -> health,
+             3 -> rand()%100+1, else 0
+      strict smallest wins (comisd/jbe keeps the first on a tie)
+    winner -> ctx.lock = entity, aimpoint cache, angles, return 1
+    none   -> ctx.start = start+tpt (0 when beyond max), clear, return 0
+
+Frozen replay
+-------------
+- tools/rage_target_oracle.py runs the whole body [0x1BA690, 0x1BBE40) from
+  the frozen image (SHA-256 22679533585d62dc8bad322938823d6e89a7b4a92def46aa0ebb9f00f48e56ac,
+  base 0x1E5DCC00000) with every external call substituted at its measured
+  site: the entity/player vtable entries, the entity list, the config getter
+  holder->node chain, the real rage_ignore bucket map (so the inlined walks
+  run unchanged), netvar lookups, selector 0x1BA350, validator 0x1B7560,
+  the script bridge and atan2/sqrt/rand. The body's own arithmetic (cache
+  bytes, lock state, distance truncation, FOV ordering, score ordering) runs
+  as original code.
+- 45 frozen rows in tests/payload/rage_target_vectors.txt: lock accept and
+  every lock rejection (dead, team, each of the six rules, selector,
+  validator), empty scan, angle/distance/health/random sorts, priority,
+  FOV edge/reject, distance truncation, each ignore rule in the scan, team,
+  dead/dormant, absent slots, script blocked/reject/pass, selector and
+  validator rejects, hitscan skip, window rotation, start beyond/negative,
+  tpt zero, and exact angle output.
+- Kernel gameplay-next/rage_target.hpp (SelectRageTarget, pure input/output).
+  Test tests/payload/rage_target_test.cpp replays all rows:
+  PASS rage target: 45 original-byte rows.
+
+Live wiring
+-----------
+- The scan runs right after BuildRagePoints in the rage branch of the combat
+  orchestrator: it narrows this tick's pool to the selected player before
+  Ragebot::Run picks the hitbox/trace inside that player, updates
+  state.locked_rage_target between ticks (lock branch input) and keeps the
+  window cursor in state.rage_scan_start. Proof line (300 ms throttle):
+  "[combat] 0x1BA690 sel=1 idx=2 next=0 start=0 cand=1".
+- Config keys consumed: rage_target_lock, rage_tpt, rage_sort,
+  rage_max_distance, rage_fov, rage_hitscan; rules use the player-list
+  ignore mask as measured from the same six conditions.
+- Live proof: tools/rage_scan_probe.py (gm_construct, nextbot Zeta hp 73):
+  baseline selects the bot, rage_target_lock keeps the same index across
+  ticks, fov 5 looking away rejects every candidate, facing again selects.
+
+Verification
+------------
+- scripts/test_payload_data_plane.sh runs the scanner oracle + replay:
+  PASS rage target 45 rows; data plane RC=0.
+- GATE: all gates green (see HANDOFF last-green line).
+- original-parity.csv: 0x1BA690 ported; pathfinder 0x1A6E50 (subagent) also
+  ported. Total 246 rows -> 114 ported / 34 aliased / 98 missing
+  (cheat 56 ported / 34 aliased / 7 missing). Remaining missing cheat rows
+  are exactly the seven ports still in flight (0x1A2400, 0x289950, 0x2A6C30,
+  0x2B0CB0, 0x2B42B0, 0x2BFA70, 0x2C4A30).

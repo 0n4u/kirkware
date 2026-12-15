@@ -1,0 +1,13 @@
+// RVA 0x2E3400  EA 0x1E5DCEE3400  size 48
+// name sub_1E5DCEE3400
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+__int64 *__fastcall sub_1E5DCEE3400(__int64 *lpMem)
+{
+  sub_1E5DCC2A450(lpMem + 5);
+  sub_1E5DCC10CE0((__int64)lpMem);
+  sub_1E5DD09C290(lpMem);
+  return lpMem;
+}
+

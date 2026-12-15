@@ -1,0 +1,62 @@
+2026-10-26 16:01:15 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Tools/ghidra_12.1.3_PUBLIC/ghidra_12.1.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-10-26 16:01:15 INFO  (LoggingInitialization) Using log file: decompile\ghidra-decompilation\alternative\verified-recovery\headless.log  
+2026-10-26 16:01:15 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-10-26 16:01:15 INFO  (Preferences) Loading user preferences: decompile\ghidra-decompilation\alternative\verified-recovery\settings\user-ghidra\ghidra_12.1.3_PUBLIC\preferences  
+2026-10-26 16:01:15 INFO  (ClassSearcher) Searching for classes...  
+2026-10-26 16:01:16 INFO  (ClassSearcher) Class search complete (1403 ms)  
+2026-10-26 16:01:16 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-10-26 16:01:17 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-10-26 16:01:17 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-10-26 16:01:17 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-10-26 16:01:17 INFO  (FileCacheMaintenanceDaemon) Starting cache cleanup: decompile\ghidra-decompilation\alternative\verified-recovery\cache\user-ghidra\fscache2  
+2026-10-26 16:01:17 INFO  (FileCacheMaintenanceDaemon) Finished cache cleanup, estimated storage used: 0  
+2026-10-26 16:01:17 INFO  (AnalyzeHeadless) Headless startup complete (4141 ms)  
+2026-10-26 16:01:17 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
+2026-10-26 16:01:18 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    decompile\ghidra-decompilation\alternative\verified-recovery\scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts  
+2026-10-26 16:01:18 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-10-26 16:01:18 INFO  (HeadlessAnalyzer) Opening existing project: decompile\ghidra-decompilation\alternative\verified-recovery\project\FreshKirkware  
+2026-10-26 16:01:18 DEBUG (DefaultProjectManager) No tools found; Installing default tools  
+2026-10-26 16:01:18 DEBUG (DefaultProjectManager) 	no recent project directories found  
+2026-10-26 16:01:18 INFO  (HeadlessProject) Opening project: decompile\ghidra-decompilation\alternative\verified-recovery\project\FreshKirkware  
+2026-10-26 16:01:22 INFO  (HeadlessAnalyzer) REPORT: Processing read-only project file: /bootstrap-b1-oracle.dll  
+2026-10-26 16:01:23 INFO  (HeadlessAnalyzer) REPORT: Execute script: AlternativeDecompile.java 'decompile\ghidra-decompilation\alternative\verified-recovery\results'   
+2026-10-26 16:01:23 ERROR (GhidraScriptUtil) Failed to find script in any script directory: decompile\ghidra-decompilation\alternative\AlternativeDecompile.java  
+2026-10-26 16:01:23 ERROR (HeadlessAnalyzer) REPORT SCRIPT ERROR: AlternativeDecompile.java : The class could not be found. It must be the public class of the .java file: Failed to find source bundle containing script: decompile\ghidra-decompilation\alternative\AlternativeDecompile.java ghidra.app.script.GhidraScriptLoadException: The class could not be found. It must be the public class of the .java file: Failed to find source bundle containing script: decompile\ghidra-decompilation\alternative\AlternativeDecompile.java
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:114)
+	at ghidra.app.util.headless.HeadlessAnalyzer.runScriptsList(HeadlessAnalyzer.java:915)
+	at ghidra.app.util.headless.HeadlessAnalyzer.analyzeProgram(HeadlessAnalyzer.java:1085)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFileNoImport(HeadlessAnalyzer.java:1183)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFolderNoImport(HeadlessAnalyzer.java:1355)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processNoImport(HeadlessAnalyzer.java:1384)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processLocal(HeadlessAnalyzer.java:449)
+	at ghidra.app.util.headless.AnalyzeHeadless.launch(AnalyzeHeadless.java:199)
+	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:81)
+	at ghidra.Ghidra.main(Ghidra.java:54)
+Caused by: java.lang.ClassNotFoundException: Failed to find source bundle containing script: decompile\ghidra-decompilation\alternative\AlternativeDecompile.java
+	at ghidra.app.script.JavaScriptProvider.loadClass(JavaScriptProvider.java:155)
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:97)
+	... 9 more
+ 

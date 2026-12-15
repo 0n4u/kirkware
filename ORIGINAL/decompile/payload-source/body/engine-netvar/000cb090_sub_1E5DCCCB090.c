@@ -1,0 +1,21 @@
+// RVA 0xcb090  size 112 B  kind function
+// class -
+// symbol sub_1E5DCCCB090  category engine-netvar
+// body is Hex-Rays output, unmodified: 000cb090.c
+// RVA 0xCB090  EA 0x1E5DCCCB090  size 112
+// name sub_1E5DCCCB090
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+__int64 __fastcall sub_1E5DCCCB090(__int64 a1)
+{
+  __int64 v2; // [rsp+28h] [rbp-40h]
+  __int64 v3; // [rsp+38h] [rbp-30h]
+  _BYTE v4[40]; // [rsp+40h] [rbp-28h] BYREF
+
+  v2 = sub_1E5DCC0CA20((__int64)v4, (__int64)"cusercmd");
+  v3 = sub_1E5DCC580A0(a1, 1u, v2);
+  *(_WORD *)(v3 + 48) = (int)qword_1E5DD3EA108(a1, 2);
+  return 0;
+}
+

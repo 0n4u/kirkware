@@ -1,0 +1,72 @@
+[
+  {
+    "pid": 5656,
+    "create_time": 1793371337.2674325,
+    "cmdline": [
+      "C:\\Program Files (x86)\\Steam\\steamapps\\common\\GarrysMod\\bin\\win64\\gmod.exe",
+      "--type=utility",
+      "--utility-sub-type=network.mojom.NetworkService",
+      "--field-trial-handle=4612,16060973140146382352,16559566218422436862,131072",
+      "--enable-features=CastMediaRouteProvider",
+      "--disable-features=AsyncWheelEvents,TouchpadAndWheelScrollLatching",
+      "--lang=en-US",
+      "--service-sandbox-type=network",
+      "--locales-dir-path=C:\\Program Files (x86)\\Steam\\steamapps\\common\\GarrysMod/bin/chromium/locales",
+      "--log-file=C:\\Program Files (x86)\\Steam\\steamapps\\common\\GarrysMod/chromium.log",
+      "--resources-dir-path=C:\\Program Files (x86)\\Steam\\steamapps\\common\\GarrysMod/bin/chromium",
+      "--user-agent=Mozilla/5.0 (Windows NT; Valve Source Client) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4240.198 Safari/537.36 GMod/13",
+      "--lang=en-US",
+      "--log-file=C:\\Program Files (x86)\\Steam\\steamapps\\common\\GarrysMod/chromium.log",
+      "--mojo-platform-channel-handle=5072",
+      "/prefetch:8"
+    ],
+    "exe": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\GarrysMod\\bin\\win64\\gmod.exe",
+    "name": "gmod.exe"
+  },
+  {
+    "pid": 5676,
+    "create_time": 1793371338.0077603,
+    "cmdline": [
+      "C:\\Program Files (x86)\\Steam\\steamapps\\common\\GarrysMod\\bin\\win64\\gmod.exe",
+      "--type=renderer",
+      "--autoplay-policy=no-user-gesture-required",
+      "--log-file=C:\\Program Files (x86)\\Steam\\steamapps\\common\\GarrysMod/chromium.log",
+      "--field-trial-handle=4612,16060973140146382352,16559566218422436862,131072",
+      "--enable-features=CastMediaRouteProvider",
+      "--disable-features=AsyncWheelEvents,TouchpadAndWheelScrollLatching",
+      "--disable-gpu-compositing",
+      "--enable-blink-features=HTMLImports",
+      "--lang=en-US",
+      "--locales-dir-path=C:\\Program Files (x86)\\Steam\\steamapps\\common\\GarrysMod/bin/chromium/locales",
+      "--log-file=C:\\Program Files (x86)\\Steam\\steamapps\\common\\GarrysMod/chromium.log",
+      "--resources-dir-path=C:\\Program Files (x86)\\Steam\\steamapps\\common\\GarrysMod/bin/chromium",
+      "--user-agent=Mozilla/5.0 (Windows NT; Valve Source Client) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4240.198 Safari/537.36 GMod/13",
+      "--enable-system-flash",
+      "--device-scale-factor=1",
+      "--num-raster-threads=4",
+      "--enable-main-frame-before-activation",
+      "--renderer-client-id=4",
+      "--mojo-platform-channel-handle=4824",
+      "/prefetch:1"
+    ],
+    "exe": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\GarrysMod\\bin\\win64\\gmod.exe",
+    "name": "gmod.exe"
+  },
+  {
+    "pid": 10940,
+    "create_time": 1793371332.4669096,
+    "cmdline": [
+      "C:\\Program Files (x86)\\Steam\\steamapps\\common\\GarrysMod\\bin\\win64\\gmod.exe",
+      "-steam",
+      "-game",
+      "garrysmod",
+      "-insecure",
+      "-noaddons",
+      "-noworkshop",
+      "+sv_lan",
+      "1"
+    ],
+    "exe": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\GarrysMod\\bin\\win64\\gmod.exe",
+    "name": "gmod.exe"
+  }
+]

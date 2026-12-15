@@ -1,0 +1,62 @@
+# Original-byte replay of 0x65E0 (whole keybind resolver); all calls substituted.
+# row / inputs / out / substituted call log
+row unbound_hold_ui a2=0 vk=0 style=0 fg=1 gate=1 key=0 now=1000 last_tick=0 toggle=0 down=0 present=1
+out ret=1 toggle=0 down=0 last_tick=0
+calls find:present vk:0 style:0 toggle_write0
+row unbound_hold_noui a2=1 vk=0 style=0 fg=1 gate=1 key=0 now=1000 last_tick=0 toggle=0 down=0 present=1
+out ret=0 toggle=0 down=0 last_tick=0
+calls find:present vk:0 style:0 toggle_write0 toggle_read_return
+row unbound_style2_focused a2=1 vk=0 style=2 fg=1 gate=1 key=0 now=1000 last_tick=0 toggle=0 down=0 present=1
+out ret=1 toggle=1 down=0 last_tick=0
+calls find:present vk:0 style:2 fg:1 findwindow style:2 toggle_write1 toggle_read_return
+row unbound_style2_unfocused a2=1 vk=0 style=2 fg=0 gate=1 key=0 now=1000 last_tick=0 toggle=1 down=0 present=1
+out ret=1 toggle=1 down=0 last_tick=0
+calls find:present vk:0 style:2 fg:0 findwindow style:2 toggle_read_return
+row unbound_absent_reset a2=0 vk=0 style=0 fg=1 gate=1 key=0 now=1000 last_tick=0 toggle=1 down=0 present=0
+out ret=1 toggle=0 down=0 last_tick=0
+calls find:absent toggle_write0 vk:0 style:0 toggle_write0
+row hold_down a2=1 vk=65 style=0 fg=1 gate=1 key=1 now=1000 last_tick=0 toggle=0 down=0 present=1
+out ret=1 toggle=1 down=0 last_tick=0
+calls find:present vk:65 fg:1 findwindow style:0 vk:65 key:65:1 hold_write toggle_read_return
+row hold_up a2=1 vk=65 style=0 fg=1 gate=1 key=0 now=1000 last_tick=0 toggle=1 down=0 present=1
+out ret=0 toggle=0 down=0 last_tick=0
+calls find:present vk:65 fg:1 findwindow style:0 vk:65 key:65:0 hold_write toggle_read_return
+row hold_unfocused a2=1 vk=65 style=0 fg=0 gate=1 key=1 now=1000 last_tick=0 toggle=1 down=0 present=1
+out ret=0 toggle=1 down=0 last_tick=0
+calls find:present vk:65 fg:0 findwindow style:0
+row hold_gate_off a2=1 vk=65 style=0 fg=1 gate=0 key=1 now=1000 last_tick=0 toggle=1 down=0 present=1
+out ret=0 toggle=1 down=0 last_tick=0
+calls find:present vk:65 fg:1 findwindow style:0
+row toggle_first a2=1 vk=66 style=1 fg=1 gate=1 key=1 now=5000 last_tick=1000 toggle=0 down=0 present=1
+out ret=1 toggle=1 down=1 last_tick=5000
+calls find:present vk:66 fg:1 findwindow style:1 vk:66 key:66:1 down_get tick:5000 tick_cell_get toggle_get toggle_write tick_cell_set down_set1 toggle_read_return
+row toggle_debounce a2=1 vk=66 style=1 fg=1 gate=1 key=1 now=1149 last_tick=1000 toggle=0 down=0 present=1
+out ret=0 toggle=0 down=1 last_tick=1000
+calls find:present vk:66 fg:1 findwindow style:1 vk:66 key:66:1 down_get tick:1149 tick_cell_get down_set1 toggle_read_return
+row toggle_boundary a2=1 vk=66 style=1 fg=1 gate=1 key=1 now=1150 last_tick=1000 toggle=0 down=0 present=1
+out ret=1 toggle=1 down=1 last_tick=1150
+calls find:present vk:66 fg:1 findwindow style:1 vk:66 key:66:1 down_get tick:1150 tick_cell_get toggle_get toggle_write tick_cell_set down_set1 toggle_read_return
+row toggle_repeat a2=1 vk=66 style=1 fg=1 gate=1 key=1 now=5000 last_tick=1000 toggle=0 down=1 present=1
+out ret=0 toggle=0 down=1 last_tick=1000
+calls find:present vk:66 fg:1 findwindow style:1 vk:66 key:66:1 down_get down_set1 toggle_read_return
+row toggle_release a2=1 vk=66 style=1 fg=1 gate=1 key=0 now=5000 last_tick=1000 toggle=1 down=1 present=1
+out ret=1 toggle=1 down=0 last_tick=1000
+calls find:present vk:66 fg:1 findwindow style:1 vk:66 key:66:0 down_clear toggle_read_return
+row toggle_unfocused a2=1 vk=66 style=1 fg=0 gate=1 key=1 now=5000 last_tick=1000 toggle=1 down=0 present=1
+out ret=1 toggle=1 down=0 last_tick=1000
+calls find:present vk:66 fg:0 findwindow style:1 toggle_read_return
+row toggle_flip_off a2=1 vk=66 style=1 fg=1 gate=1 key=1 now=1150 last_tick=1000 toggle=1 down=0 present=1
+out ret=0 toggle=0 down=1 last_tick=1150
+calls find:present vk:66 fg:1 findwindow style:1 vk:66 key:66:1 down_get tick:1150 tick_cell_get toggle_get toggle_write tick_cell_set down_set1 toggle_read_return
+row toggle_wrap a2=1 vk=66 style=1 fg=1 gate=1 key=1 now=32 last_tick=4294967280 toggle=0 down=0 present=1
+out ret=0 toggle=0 down=1 last_tick=4294967280
+calls find:present vk:66 fg:1 findwindow style:1 vk:66 key:66:1 down_get tick:32 tick_cell_get down_set1 toggle_read_return
+row toggle_low32 a2=1 vk=66 style=1 fg=1 gate=1 key=1 now=4294967552 last_tick=240 toggle=0 down=0 present=1
+out ret=0 toggle=0 down=1 last_tick=240
+calls find:present vk:66 fg:1 findwindow style:1 vk:66 key:66:1 down_get tick:256 tick_cell_get down_set1 toggle_read_return
+row always_style2 a2=1 vk=67 style=2 fg=1 gate=1 key=0 now=1000 last_tick=0 toggle=0 down=0 present=1
+out ret=1 toggle=1 down=0 last_tick=0
+calls find:present vk:67 fg:1 findwindow style:2 toggle_write1 toggle_read_return
+row always_style3 a2=1 vk=67 style=3 fg=1 gate=1 key=0 now=1000 last_tick=0 toggle=0 down=0 present=1
+out ret=1 toggle=1 down=0 last_tick=0
+calls find:present vk:67 fg:1 findwindow style:3 toggle_write1 toggle_read_return

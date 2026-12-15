@@ -1,0 +1,120 @@
+Phase 2x - rage aim-record selector 0x1BA350 (2026-12-12)
+=========================================================
+
+Body
+----
+- RVA 0x1BA350, 831 bytes. Measured via
+  research/decompile/ida-decompilation-named/functions/001ba350.c and an
+  annotated disassembly dump (%TEMP%\kwdump\disasm_1ba350.txt).
+- Called twice from the rage target scanner 0x1BA690 (still missing), once
+  for the locked target and once per scanned candidate, with `blocked`
+  (5th argument) = 0 at both sites and 1/0 ("owns record") only in the
+  internal lock path.
+- Picks the record the aim trace will validate: simulation record (oldest
+  history), static current pose, or aim-backtrack record (newest history).
+
+Measured flow
+-------------
+  if (!entity) return false
+  handle = entity->vfunc5()->vfunc9()            // player handle
+  if (!handle) return false
+  target = entity_list->vfunc28(handle)          // handle -> entity
+  if (!target) return false
+  v9 = entity->vfunc4()
+  owner = v9 ? v9->vfunc9() : -1
+  newest = newest_record(owner)                  // 0x1B7D60, always fetched
+  oldest = oldest_record(owner)                  // 0x1B7D00, always fetched
+  if (config("rage_simulation") && oldest) {
+    if (!blocked) {
+      if (validate(oldest, entity, ...)) { out.record = oldest; return true }
+      if (static_trace(entity, ...)) {
+        if (engine_byte_0x7E8FA4) notify();
+        return true;                                // static pose, no record
+      }
+      if (newest && config("rage_aim_backtrack") && !blocked &&
+          validate(newest, ...)) { out.record = newest; return true }
+      return false;
+    }
+  }
+  // simulation off, no oldest, or blocked:
+  if (static_trace(entity, ...)) { if (engine_byte) notify(); return true }
+  if (newest && config("rage_aim_backtrack") && !blocked &&
+      validate(newest, ...)) { out.record = newest; return true }
+  return false;
+
+Ordering details the oracle asserts:
+- nothing is fetched or validated once entity/handle/target fails;
+- the static trace is tried even while `blocked`, so blocked only removes
+  record results;
+- a successful static trace returns before the backtrack config is read;
+- only the record the current branch would use is validated;
+- both record accessors run before the simulation config is read (the
+  decompiler's reordered reads hide that the newest fetch happens first).
+
+Frozen replay
+-------------
+- tools/aim_record_oracle.py runs the whole body [0x1BA350, 0x1BA690) from
+  the frozen image (SHA-256 22679533585d62dc8bad322938823d6e89a7b4a92def46aa0ebb9f00f48e56ac,
+  base 0x1E5DCC00000) with every external call substituted at its measured
+  site: entity vfuncs 5/9, entity-list handle lookup, record accessors
+  0x1B7D00/0x1B7D60, config getter 0x10600, validators 0x1B7DD0/0x1B90D0,
+  engine notify byte 0x7E8FA4 and the allocator (bump arena).
+- 21 rows frozen in tests/payload/aim_record_vectors.txt: nothing, sim hit,
+  sim miss -> static, sim miss -> backtrack, sim miss all, blocked sim,
+  blocked static, blocked backtrack, backtrack hit/no cfg/miss, static
+  notify, target/entity/handle failures, ordering rows.
+- Kernel gameplay-next/aim_record.hpp (SelectAimRecord, pure input/output).
+  Test tests/payload/aim_record_test.cpp replays all rows:
+  PASS aim record: 21 original-byte rows (simulation -> static -> backtrack,
+       blocked and validation gates)
+
+Live wiring
+-----------
+- BuildRagePoints (gameplay-next/combat_tick.hpp) now runs the selector per
+  candidate: newest record via NewestBacktrackRecord, oldest via
+  OldestBacktrackRecord (both only inside the configured window), the
+  snapshot's proven head/chest visibility as the static trace, and the
+  selector's kind decides whether the head/chest points come from the
+  record. Simulation is no longer a synthetic velocity lead (the A7
+  PredictPoint heuristic is removed); it is the measured oldest-record pose.
+- Proof line `[combat] p2 kind=1 sim=1 bt=1 static=1 oldest=1 newest=1
+  tick=7113` (one per candidate, 300 ms throttle); a no-record tick shows
+  kind=2 with oldest=0 newest=0, i.e. the static branch.
+- The backtrack proof line (0x1BA350's own consumer path) is unchanged.
+
+Live proof (gm_construct, 2026-12-12)
+-------------------------------------
+- Bot: player.CreateNextBot("Zeta"), spawned 160u ahead, health 73.
+- Config: rage_enable 1, rage_simulation 1, backtrack 1, ticks 12,
+  rage_aim_backtrack 1, rage_bound_optimization 0, esp_player_enable 1.
+- 12:58:59-12:59:01  [combat] p2 kind=1 sim=1 bt=1 static=1 oldest=1
+  newest=1 tick=7113/7134/7155... (simulation wins over static/backtrack)
+- 12:59:00           [combat] p2 kind=2 sim=1 bt=1 static=1 oldest=0
+  newest=0 tick=-1 (empty history tick: static pose selected)
+- 12:58-12:59 rage fired=1 target=2 candidates=8 in the same tick stream.
+- Game stopped after the probe.
+
+Verification
+------------
+- trace_test now links tests/payload/debug_stub.cpp because BuildRagePoints
+  emits the selector proof line; call signature updated to the new arguments.
+- scripts/test_payload_data_plane.sh runs the aim-record oracle + replay:
+  PASS aim record 21 rows; data plane RC=0.
+- .\GATE.ps1 after the fix: see HANDOFF last-green line.
+- original-parity.csv: 0x1BA350 ported (source hits from kernel/test).
+  Overall 246 rows -> 111 ported / 34 aliased / 101 missing
+  (cheat 54 ported / 34 aliased / 9 missing). 0x1BA690 stays missing until
+  its own body lands.
+
+Next
+----
+0x1BA690 (6060 B): the scanner that calls this selector. Measured shape:
+- lock-first branch (target_lock config): validity vfunc chain, six
+  menu-configurable ignore checks, selector, non-hitscan validator 0x1B7560,
+  aimpoint cache store, angle output + return 1; any gate clears the lock and
+  returns 0 without scanning;
+- scan branch: rage_tpt count from current start index, per-candidate
+  enemy/alive/resource/max-distance(ignore-list)/script should_aimbot_target
+  gates, selector + validator, FOV gate (rage_fov), then score by
+  priority(-1) / rage_sort 0=angle 1=distance 2=health 3=random, strict
+  smallest wins; aimpoint cache at 54*index+60/61.

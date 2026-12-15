@@ -1,0 +1,48 @@
+// RVA 0x145700  EA 0x1E5DCD45700  size 454
+// name sub_1E5DCD45700
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+__int64 __fastcall sub_1E5DCD45700(__int64 a1)
+{
+  float v2; // xmm0_4
+  _QWORD v3[4]; // [rsp+50h] [rbp-E8h] BYREF
+  _QWORD v4[4]; // [rsp+70h] [rbp-C8h] BYREF
+  _DWORD v5[14]; // [rsp+90h] [rbp-A8h] BYREF
+  _QWORD v6[4]; // [rsp+C8h] [rbp-70h] BYREF
+  _QWORD v7[7]; // [rsp+E8h] [rbp-50h] BYREF
+  float v8; // [rsp+120h] [rbp-18h]
+
+  sub_1E5DCC52D50(v3, a1, 1u);
+  if ( sub_1E5DCC29960(v3, "default") )
+  {
+    qword_1E5DD3EA598(a1, 0);
+    sub_1E5DCC06530(v3);
+    return 1;
+  }
+  else
+  {
+    if ( sub_1E5DCD3D050(qword_1E5DD769880, v3) )
+    {
+      qword_1E5DD3EA598(a1, 1);
+    }
+    else
+    {
+      sub_1E5DCC52D50(v4, a1, 2u);
+      v2 = qword_1E5DD3EA108(a1, 3);
+      sub_1E5DCD3D3A0((__int64)v5);
+      v5[0] = 9;
+      sub_1E5DCC2A060(v6, v3);
+      sub_1E5DCC2A060(v7, v4);
+      v8 = v2;
+      sub_1E5DCD3CEF0((_DWORD *)qword_1E5DD769880, (__int64)v3, (__int64)v5, 0);
+      byte_1E5DD76C841 = 1;
+      qword_1E5DD3EA598(a1, 1);
+      sub_1E5DCD3D200((__int64)v5);
+      sub_1E5DCC06530(v4);
+    }
+    sub_1E5DCC06530(v3);
+    return 1;
+  }
+}
+

@@ -1,0 +1,10 @@
+// RVA 0x10C3C0  EA 0x1E5DCD0C3C0  size 8
+// name sub_1E5DCD0C3C0
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+void ***sub_1E5DCD0C3C0()
+{
+  return &___R0_AV_lambda_1___1___0CSocket_IOT_Interstellar__QEAA_AEBV__basic_string_DU__char_traits_D_std__V__allocator_D_2__std___Z__8;
+}
+

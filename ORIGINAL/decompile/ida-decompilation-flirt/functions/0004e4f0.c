@@ -1,0 +1,27 @@
+// RVA 0x4E4F0  EA 0x1E5DCC4E4F0  size 162
+// name sub_1E5DCC4E4F0
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+void __fastcall sub_1E5DCC4E4F0(_QWORD *a1)
+{
+  __int64 v2; // rsi
+  __int64 i; // rbx
+  _QWORD *v4; // rcx
+
+  if ( a1[1] )
+  {
+    v2 = a1[4];
+    for ( i = a1[3]; i != v2; i += 16 )
+      sub_1E5DCC454C0((__int64 *)(i + 8), *(_BYTE *)i);
+    v4 = (_QWORD *)a1[1];
+    if ( (unsigned __int64)(16LL * a1[2]) >= 0x1000 )
+    {
+      if ( (unsigned __int64)v4 - *(v4 - 1) - 8 > 0x1F )
+        invoke_watson(nullptr, nullptr, nullptr, 0, 0);
+      v4 = (_QWORD *)*(v4 - 1);
+    }
+    j_j_j__free_base(v4);
+  }
+}
+

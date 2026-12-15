@@ -1,0 +1,19 @@
+// RVA 0x2ECF0  EA 0x1E5DCC2ECF0  size 87
+// name sub_1E5DCC2ECF0
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+__int64 __fastcall sub_1E5DCC2ECF0(__int64 a1, __int64 a2)
+{
+  __int128 v4; // xmm0
+
+  *(_QWORD *)a1 = &std::exception::vtable;
+  *(_OWORD *)(a1 + 8) = 0;
+  sub_1E5DD0BD930(a2 + 8);
+  *(_QWORD *)a1 = &std::_System_error::vtable;
+  v4 = *(_OWORD *)(a2 + 24);
+  *(_QWORD *)a1 = &std::system_error::vtable;
+  *(_OWORD *)(a1 + 24) = v4;
+  return a1;
+}
+

@@ -1,0 +1,247 @@
+original_rva,size,category,class,symbol,needles,status,source_hits,alias
+0x65e0,1629,engine-sdk,,sub_1E5DCC065E0,0x65E0;0x65e0,ported,5,
+0x7100,81,engine-netvar,,sub_1E5DCC07100,0x7100,ported,1,
+0x7160,452,engine-netvar,,sub_1E5DCC07160,0x7160,ported,1,
+0x7370,83,engine-netvar,,m_vecPunchAngle,m_vecPunchAngle;0x7370,ported,8,
+0x73d0,41,engine-netvar,,m_iHealth,0x73D0;0x73d0;m_iHealth,ported,9,
+0x7400,41,engine-netvar,,m_iTeamNum,0x7400;m_iTeamNum,ported,11,
+0x7430,41,engine-netvar,,m_fFlags,0x7430;m_fFlags,ported,21,
+0x7470,130,engine-netvar,,sub_1E5DCC07470,0x7470,ported,2,
+0x77e0,135,engine-netvar,,sub_1E5DCC077E0,0x77E0;0x77e0,ported,3,
+0x8c90,652,cheat,,sub_1E5DCC08C90,0x8c90;0x8C90,ported,5,
+0x8f20,1948,cheat,,sub_1E5DCC08F20,0x8f20;0x8F20,ported,3,
+0x98c0,419,engine-netvar,,sub_1E5DCC098C0,0x98C0;0x98c0,ported,1,
+0x9a70,5318,engine-netvar,,sub_1E5DCC09A70,0x9a70;0x9A70,ported,1,
+0xaf40,6872,cheat,,sub_1E5DCC0AF40,0xaf40;0xAF40,ported,3,
+0xd100,5172,cheat,,sub_1E5DCC0D100,0xD100;0xd100,ported,4,
+0x13080,41,engine-netvar,,m_nTickBase,0x13080;m_nTickBase,ported,14,
+0x130b0,41,engine-netvar,,m_iClip1,m_iClip1;0x130b0;0x130B0,ported,8,
+0x13290,1040,engine-netvar,,sub_1E5DCC13290,0x13290,ported,1,
+0x138b0,3132,cheat,,sub_1E5DCC138B0,0x138b0;0x138B0,ported,4,
+0x163b0,2507,engine-netvar,,sub_1E5DCC163B0,0x163B0;0x163b0,ported,1,
+0x16d80,329,engine-netvar,,sub_1E5DCC16D80,0x16d80;0x16D80,ported,1,
+0x19de0,1736,cheat,,ResolvePlayerColor,ResolvePlayerColor;0x19de0;0x19DE0,ported,7,
+0x1a4b0,12161,engine-netvar,,sub_1E5DCC1A4B0,0x1a4b0;0x1A4B0,ported,2,
+0x1d4b0,805,cheat,,sub_1E5DCC1D4B0,0x1d4b0;0x1D4B0,ported,2,
+0x2b510,891,lua-gmod,,sub_1E5DCC2B510,0x2b510;0x2B510,ported,1,
+0x2f420,726,lua-gmod,,sub_1E5DCC2F420,0x2f420;0x2F420,ported,1,
+0x2f990,83,engine-netvar,,sub_1E5DCC2F990,0x2f990;0x2F990,ported,2,
+0x30e10,16839,engine-netvar,ESP,ESP::vfunc4,0x30e10;0x30E10;ESP;ESP::vfunc4,ported,27,
+0x3ce30,800,cheat,,sub_1E5DCC3CE30,0x3ce30;0x3CE30,ported,4,
+0x57a60,769,lua-gmod,,sub_1E5DCC57A60,0x57a60;0x57A60,ported,1,
+0x59370,1204,lua-gmod,,sub_1E5DCC59370,0x59370,ported,2,
+0x5a0a0,1659,lua-gmod,,sub_1E5DCC5A0A0,0x5a0a0;0x5A0A0,ported,2,
+0x75360,2276,lua-gmod,,sub_1E5DCC75360,0x75360,ported,1,
+0x76800,1756,lua-gmod,,sub_1E5DCC76800,0x76800,ported,1,
+0xca600,71,engine-netvar,,sub_1E5DCCCA600,0xCA600;0xca600,ported,1,
+0xca650,145,engine-netvar,,sub_1E5DCCCA650,0xca650;0xCA650,ported,1,
+0xca6f0,85,engine-netvar,,sub_1E5DCCCA6F0,0xca6f0;0xCA6F0,ported,1,
+0xca750,123,engine-netvar,,sub_1E5DCCCA750,0xCA750;0xca750,ported,1,
+0xca7d0,109,engine-netvar,,sub_1E5DCCCA7D0,0xca7d0;0xCA7D0,ported,1,
+0xca840,110,engine-netvar,,sub_1E5DCCCA840,0xCA840;0xca840,ported,1,
+0xca8b0,110,engine-netvar,,sub_1E5DCCCA8B0,0xCA8B0;0xca8b0,ported,1,
+0xca920,110,engine-netvar,,sub_1E5DCCCA920,0xca920;0xCA920,ported,1,
+0xca990,110,engine-netvar,,sub_1E5DCCCA990,0xCA990;0xca990,ported,1,
+0xcaa00,113,engine-netvar,,sub_1E5DCCCAA00,0xcaa00;0xCAA00,ported,1,
+0xcaa80,113,engine-netvar,,sub_1E5DCCCAA80,0xcaa80;0xCAA80,ported,1,
+0xcab00,113,engine-netvar,,sub_1E5DCCCAB00,0xcab00;0xCAB00,ported,1,
+0xcab80,204,engine-netvar,,sub_1E5DCCCAB80,0xcab80;0xCAB80,ported,1,
+0xcac50,108,engine-netvar,,sub_1E5DCCCAC50,0xCAC50;0xcac50,ported,1,
+0xcacc0,196,engine-netvar,,sub_1E5DCCCACC0,0xcacc0;0xCACC0,ported,1,
+0xcad90,147,engine-netvar,,sub_1E5DCCCAD90,0xCAD90;0xcad90,ported,1,
+0xcae30,111,engine-netvar,,sub_1E5DCCCAE30,0xcae30;0xCAE30,ported,1,
+0xcaea0,111,engine-netvar,,sub_1E5DCCCAEA0,0xCAEA0;0xcaea0,ported,1,
+0xcaf10,113,engine-netvar,,sub_1E5DCCCAF10,0xcaf10;0xCAF10,ported,1,
+0xcaf90,113,engine-netvar,,sub_1E5DCCCAF90,0xcaf90;0xCAF90,ported,1,
+0xcb010,113,engine-netvar,,sub_1E5DCCCB010,0xCB010;0xcb010,ported,1,
+0xcb090,112,engine-netvar,,sub_1E5DCCCB090,0xCB090;0xcb090,ported,1,
+0xcb100,112,engine-netvar,,sub_1E5DCCCB100,0xcb100;0xCB100,ported,1,
+0xcb170,306,engine-netvar,,sub_1E5DCCCB170,0xCB170;0xcb170,ported,1,
+0xcb2b0,110,engine-netvar,,sub_1E5DCCCB2B0,0xCB2B0;0xcb2b0,ported,1,
+0xcb320,252,engine-netvar,,sub_1E5DCCCB320,0xcb320;0xCB320,ported,1,
+0xcb420,111,engine-netvar,,sub_1E5DCCCB420,0xCB420;0xcb420,ported,1,
+0xcb490,113,engine-netvar,,sub_1E5DCCCB490,0xcb490;0xCB490,ported,1,
+0xcb510,3827,engine-netvar,,sub_1E5DCCCB510,0xcb510;0xCB510,ported,1,
+0xcc410,1360,engine-netvar,,sub_1E5DCCCC410,0xCC410;0xcc410,ported,1,
+0xcc960,199,engine-netvar,,sub_1E5DCCCC960,0xcc960;0xCC960,ported,1,
+0xcca30,445,lua-gmod,,sub_1E5DCCCCA30,0xcca30;0xCCA30,ported,1,
+0xd4390,15,lua-gmod,,std::_Func_impl_no_alloc_class__int_Interstellar::Console::add_command(struct_Interstellar::Engine::lua_State__)_::_2_::_lambda_1__void_class_std::basic_string_char_struct_std::char_traits_char__class_std::allocator_char___const_&_::vfunc4,0xD4390;std::_Func_impl_no_alloc_class__int_Interstellar::Console::add_command(struct_Interstellar::Engine::lua_State__)_::_2_::_lambda_1__void_class_std::basic_string_char_struct_std::char_traits_char__class_std::allocator_char___const_&_::vfunc4;0xd4390,aliased,1,MSVC _Func_impl vfunc4 (destroy) of the Interstellar::Console::add_command bound lambda; C closure binding replaces the std::function object
+0xd43f0,8,lua-gmod,,std::_Func_impl_no_alloc_class__int_Interstellar::UI::create_playerlist_button(struct_Interstellar::Engine::lua_State__)_::_2_::_lambda_1__void__::vfunc3,0xd43f0;0xD43F0;std::_Func_impl_no_alloc_class__int_Interstellar::UI::create_playerlist_button(struct_Interstellar::Engine::lua_State__)_::_2_::_lambda_1__void__::vfunc3,aliased,0,MSVC _Func_impl vfunc3 (RTTI descriptor) of the Interstellar::UI::create_playerlist_button bound lambda; C closure binding replaces the std::function object
+0xd4400,9,lua-gmod,,std::_Func_impl_no_alloc_class__int_Interstellar::UI::create_playerlist_button(struct_Interstellar::Engine::lua_State__)_::_2_::_lambda_1__void__::vfunc2,0xd4400;std::_Func_impl_no_alloc_class__int_Interstellar::UI::create_playerlist_button(struct_Interstellar::Engine::lua_State__)_::_2_::_lambda_1__void__::vfunc2;0xD4400,aliased,1,MSVC _Func_impl vfunc2 (target dispatch -> 0x9E9E0) of the Interstellar::UI::create_playerlist_button bound lambda
+0xd4410,22,lua-gmod,,std::_Func_impl_no_alloc_class__int_Interstellar::UI::create_playerlist_button(struct_Interstellar::Engine::lua_State__)_::_2_::_lambda_1__void__::vfunc0,0xd4410;0xD4410;std::_Func_impl_no_alloc_class__int_Interstellar::UI::create_playerlist_button(struct_Interstellar::Engine::lua_State__)_::_2_::_lambda_1__void__::vfunc0,aliased,0,MSVC _Func_impl vfunc0 (clone) of the Interstellar::UI::create_playerlist_button bound lambda
+0xd4430,8,lua-gmod,,std::_Func_impl_no_alloc_class__int_Interstellar::UI::create_button(struct_Interstellar::Engine::lua_State__)_::_2_::_lambda_1__void__::vfunc3,std::_Func_impl_no_alloc_class__int_Interstellar::UI::create_button(struct_Interstellar::Engine::lua_State__)_::_2_::_lambda_1__void__::vfunc3;0xD4430;0xd4430,aliased,1,MSVC _Func_impl vfunc3 (RTTI descriptor) of the Interstellar::UI::create_button bound lambda; C closure binding replaces the std::function object
+0xd4440,9,lua-gmod,,std::_Func_impl_no_alloc_class__int_Interstellar::UI::create_button(struct_Interstellar::Engine::lua_State__)_::_2_::_lambda_1__void__::vfunc2,0xD4440;std::_Func_impl_no_alloc_class__int_Interstellar::UI::create_button(struct_Interstellar::Engine::lua_State__)_::_2_::_lambda_1__void__::vfunc2;0xd4440,aliased,0,MSVC _Func_impl vfunc2 (target dispatch -> 0x9DA60) of the Interstellar::UI::create_button bound lambda
+0xd4450,22,lua-gmod,,std::_Func_impl_no_alloc_class__int_Interstellar::UI::create_button(struct_Interstellar::Engine::lua_State__)_::_2_::_lambda_1__void__::vfunc0,std::_Func_impl_no_alloc_class__int_Interstellar::UI::create_button(struct_Interstellar::Engine::lua_State__)_::_2_::_lambda_1__void__::vfunc0;0xD4450;0xd4450,aliased,0,MSVC _Func_impl vfunc0 (clone) of the Interstellar::UI::create_button bound lambda
+0x17e610,486,lua-gmod,,sub_1E5DCD7E610,0x17e610;0x17E610,ported,1,
+0x1944e0,10846,cheat,,sub_1E5DCD944E0,0x1944e0;0x1944E0,ported,5,
+0x1a2230,308,engine-netvar,,sub_1E5DCDA2230,0x1A2230;0x1a2230,ported,1,
+0x1a2400,4562,cheat,,sub_1E5DCDA2400,0x1a2400;0x1A2400,ported,3,
+0x1a55b0,300,cheat,,ApplyPathfinderMovementQuantization,0x1a55b0;ApplyPathfinderMovementQuantization;0x1A55B0,ported,9,
+0x1a56e0,5862,engine-netvar,,sub_1E5DCDA56E0,0x1a56e0;0x1A56E0,ported,6,
+0x1a6e50,914,cheat,,sub_1E5DCDA6E50,0x1a6e50;0x1A6E50,ported,6,
+0x1b1a10,150,engine-netvar,,sub_1E5DCDB1A10,0x1b1a10;0x1B1A10,aliased,0,"math.randomseed wrapper: settop(0), getfield globals 'math', getfield(-1,'randomseed'), pushnumber(seed), pcall(1,1), return top. Runs in GMod's own state where math.randomseed is that exact binding (lua_runtime opens the engine state)."
+0x1b1b90,162,engine-netvar,,AttackReady,0x1b1b90;AttackReady;0x1B1B90,ported,5,
+0x1b1e60,2089,engine-netvar,,sub_1E5DCDB1E60,0x1B1E60;0x1b1e60,ported,2,
+0x1b2690,973,engine-netvar,,sub_1E5DCDB2690,0x1B2690;0x1b2690,aliased,0,"rage aim-point helper: bone matrix (+24 vt) + m_nHitboxSet netvar offset chain, called only by 0x1B2A60 inside the rage nospread body; our rage pipeline (hitbox selection in combat_tick.hpp + netvar_resolver) owns the equivalent math without the engine bone view."
+0x1b2a60,697,cheat,,sub_1E5DCDB2A60,0x1B2A60;0x1b2a60,ported,5,
+0x1b2f50,391,engine-netvar,,sub_1E5DCDB2F50,0x1b2f50;0x1B2F50,aliased,0,"Entity(entindex):GetDispersion() call bridge: pushglobal 'Entity' (0x64781C), pushentity index, pcall(1,1), getfield 'GetDispersion' (0x66DEE0), pcall(0,1). Same call the script makes natively; used only by the rage seed body 0x1B4120."
+0x1b30e0,1412,engine-netvar,,sub_1E5DCDB30E0,0x1B30E0;0x1b30e0,aliased,0,"rage seed randomizer: custom 8-bit table rolling hash (0x1B1C40) over the seed string, then vstdlib RandomSeed(hash) + RandomFloat(). Our rage_seed.hpp performs the same vstdlib RandomSeed/RandomFloat sequence; the hash only selects the seed and never surfaces to scripts."
+0x1b4120,8764,engine-netvar,,sub_1E5DCDB4120,0x1b4120;0x1B4120,ported,3,
+0x1b6360,4595,cheat,,sub_1E5DCDB6360,0x1b6360;0x1B6360,ported,3,
+0x1b7560,1937,cheat,,sub_1E5DCDB7560,0x1b7560;0x1B7560,ported,2,
+0x1b7dd0,4856,engine-netvar,,sub_1E5DCDB7DD0,0x1b7dd0;0x1B7DD0,ported,3,
+0x1b90d0,4733,engine-netvar,,sub_1E5DCDB90D0,0x1B90D0;0x1b90d0,ported,2,
+0x1ba350,831,cheat,,sub_1E5DCDBA350,0x1BA350;0x1ba350,ported,4,
+0x1ba690,6060,cheat,,sub_1E5DCDBA690,0x1ba690;0x1BA690,ported,2,
+0x1bbe40,2027,engine-netvar,,sub_1E5DCDBBE40,0x1BBE40;0x1bbe40,ported,1,
+0x1bc630,195,engine-netvar,,sub_1E5DCDBC630,0x1bc630;0x1BC630,ported,1,
+0x1bc700,167,engine-netvar,,sub_1E5DCDBC700,0x1BC700;0x1bc700,ported,1,
+0x1bd0c0,8867,cheat,,sub_1E5DCDBD0C0,0x1bd0c0;0x1BD0C0,ported,7,
+0x1c98b0,1369,imgui,,sub_1E5DCDC98B0,0x1C98B0;0x1c98b0,aliased,0,"imgui 1.90 WIP 18995: imgui.cpp:3751 ImGuiWindow::ImGuiWindow (MoveId = GetID(""#MOVE"") at imgui.cpp:3759)"
+0x1ca250,344,imgui,,sub_1E5DCDCA250,0x1ca250;0x1CA250,aliased,0,"imgui 1.90 WIP 18995: imgui.cpp:3868 ImGui::SetActiveID (log ""SetActiveID() old:0x%08X ..."")"
+0x1ca670,487,imgui,,sub_1E5DCDCA670,0x1ca670;0x1CA670,aliased,0,imgui 1.90 WIP 18995: imgui.cpp:4111 ImGui::ItemHoverable (inlined debug GetForegroundDrawList AddRect at imgui.cpp:4169)
+0x1cec80,2971,imgui,,sub_1E5DCDCEC80,0x1cec80;0x1CEC80,aliased,0,imgui 1.90 WIP 18995: imgui.cpp:5852 ImGui::UpdateWindowManualResize (#RESIZE grips/borders)
+0x1d0030,1252,imgui,,sub_1E5DCDD0030,0x1d0030;0x1D0030,aliased,0,imgui 1.90 WIP 18995: imgui.cpp:6120 ImGui::RenderWindowTitleBarContents (#COLLAPSE/#CLOSE)
+0x1d0520,9188,imgui,,sub_1E5DCDD0520,0x1D0520;0x1d0520,aliased,0,imgui 1.90 WIP 18995: imgui.cpp:6268 ImGui::Begin (##scrolling_animation)
+0x1d2b30,1012,imgui,,sub_1E5DCDD2B30,0x1d2b30;0x1D2B30,aliased,0,"imgui 1.90 WIP 18995: imgui.cpp:7096 ImGui::FocusWindow (log ""[focus] FocusWindow(...)""; calls SetNavWindow/ClosePopupsOverWindow)"
+0x1d7b70,414,imgui,,sub_1E5DCDD7B70,0x1d7b70;0x1D7B70,aliased,0,imgui 1.90 WIP 18995: imgui.cpp:10244 ImGui::BeginTooltipEx (##Tooltip_%02d)
+0x1d7e80,93,imgui,,sub_1E5DCDD7E80,0x1D7E80;0x1d7e80,aliased,0,"imgui 1.90 WIP 18995: imgui.cpp:10390 ImGui::OpenPopup(const char*) (log ""[popup] OpenPopup(...)"")"
+0x1d7ee0,671,imgui,,sub_1E5DCDD7EE0,0x1d7ee0;0x1D7EE0,aliased,0,"imgui 1.90 WIP 18995: imgui.cpp:10407 ImGui::OpenPopupEx (log ""[popup] OpenPopupEx(...)"")"
+0x1d8180,256,imgui,,sub_1E5DCDD8180,0x1d8180;0x1D8180,aliased,0,"imgui 1.90 WIP 18995: imgui.cpp:10456 ImGui::ClosePopupsOverWindow (log ""[popup] ClosePopupsOverWindow(...)"")"
+0x1d8280,239,imgui,,sub_1E5DCDD8280,0x1d8280;0x1D8280,aliased,0,"imgui 1.90 WIP 18995: imgui.cpp:10515 ImGui::ClosePopupToLevel (log ""[popup] ClosePopupToLevel(...)"")"
+0x1d8370,208,imgui,,sub_1E5DCDD8370,0x1D8370;0x1d8370,aliased,0,"imgui 1.90 WIP 18995: imgui.cpp:10537 ImGui::CloseCurrentPopup (log ""[popup] CloseCurrentPopup %d -> %d"")"
+0x1d8440,154,imgui,,sub_1E5DCDD8440,0x1d8440;0x1D8440,aliased,0,imgui 1.90 WIP 18995: imgui.cpp:10568 ImGui::BeginPopupEx (##Menu_%02d / ##Popup_%08x)
+0x1d8710,201,imgui,,sub_1E5DCDD8710,0x1D8710;0x1d8710,aliased,0,"imgui 1.90 WIP 18995: imgui.cpp:10706 ImGui::BeginPopupContextWindow (default str_id ""window_context"")"
+0x1d8e50,166,imgui,,sub_1E5DCDD8E50,0x1d8e50;0x1D8E50,aliased,0,"imgui 1.90 WIP 18995: imgui.cpp:10876 ImGui::SetNavWindow (log ""[focus] SetNavWindow(...)"")"
+0x1d9d20,417,imgui,,sub_1E5DCDD9D20,0x1D9D20;0x1d9d20,aliased,0,"imgui 1.90 WIP 18995: imgui.cpp:11399 ImGui::NavInitWindow (log ""[nav] NavInitRequest: from NavInitWindow()..."")"
+0x1dce70,415,imgui,,sub_1E5DCDDCE70,0x1dce70;0x1DCE70,aliased,0,imgui 1.90 WIP 18995: imgui.cpp:12435 ImGui::BeginTooltipHidden (##Tooltip_Hidden)
+0x1de6e0,435,imgui,,sub_1E5DCDDE6E0,0x1DE6E0;0x1de6e0,aliased,0,imgui 1.90 WIP 18995: imgui.cpp:14868 ImGui::DebugLocateItemResolveWithLastItem (green LastItemData rect + mouse line)
+0x209ce0,441,imgui,,sub_1E5DCE09CE0,0x209CE0;0x209ce0,aliased,0,imgui 1.90 WIP 18995: imgui_widgets.cpp:864 ImGui::GetWindowScrollbarID (#SCROLLX/#SCROLLY)
+0x20a810,2396,imgui,,sub_1E5DCE0A810,0x20a810;0x20A810,ported,1,
+0x20bf80,118,imgui,,sub_1E5DCE0BF80,0x20bf80;0x20BF80,aliased,0,imgui 1.90 WIP 18995: imgui_widgets.cpp:5958 ImGui::ColorPickerOptionsPopup (Alpha Bar)
+0x20d0f0,2644,imgui,,sub_1E5DCE0D0F0,0x20D0F0;0x20d0f0,ported,1,
+0x211570,2492,imgui,,sub_1E5DCE11570,0x211570,ported,1,
+0x2150e0,13429,imgui,,sub_1E5DCE150E0,0x2150e0;0x2150E0,ported,1,
+0x218620,4037,lua-gmod,,sub_1E5DCE18620,0x218620,ported,2,
+0x2195f0,10377,imgui,,sub_1E5DCE195F0,0x2195F0;0x2195f0,ported,1,
+0x21be80,2170,lua-gmod,,sub_1E5DCE1BE80,0x21BE80;0x21be80,ported,2,
+0x21c700,800,imgui,,sub_1E5DCE1C700,0x21C700;0x21c700,aliased,0,"imgui 1.90 WIP 18995: imgui_widgets.cpp:5870 ImGui::ColorTooltip (##preview, H: %.3f)"
+0x21ca20,1507,imgui,,sub_1E5DCE1CA20,0x21CA20;0x21ca20,aliased,0,imgui 1.90 WIP 18995: imgui_widgets.cpp:5905 ImGui::ColorEditOptionsPopup (0..255 / 0.00..1.00 / ##Popup_%08x)
+0x24b460,25127,engine-netvar,,sub_1E5DCE4B460,0x24B460;0x24b460,aliased,0,GMod global registrar (25 KB): installs the engine's own Lua globals (math/table/string/task/timer/...) into the payload state. Our runtime executes inside GMod's lua_State where those globals are already registered; nothing to reinstall.
+0x2516b0,18404,lua-gmod,,sub_1E5DCE516B0,0x2516b0;0x2516B0,ported,3,
+0x259770,2836,lua-gmod,,sub_1E5DCE59770,0x259770,ported,1,
+0x25af40,5792,imgui,,sub_1E5DCE5AF40,0x25af40;0x25AF40,ported,1,
+0x281d70,73,imgui,,std::_Func_impl_no_alloc_class__public:_void_UVKLog::ImGuiConsole::display(bool__)_::_25_::_lambda_1__void__::vfunc4,0x281D70;std::_Func_impl_no_alloc_class__public:_void_UVKLog::ImGuiConsole::display(bool__)_::_25_::_lambda_1__void__::vfunc4;0x281d70,aliased,0,MSVC std::_Func_impl_no_alloc vfunc4 (destroy/deallocate) of the ImGuiConsole::display(bool) lambda; compiler-generated std::function scaffolding
+0x281dc0,8,imgui,,std::_Func_impl_no_alloc_class__public:_void_UVKLog::ImGuiConsole::display(bool__)_::_25_::_lambda_1__void__::vfunc3,0x281dc0;std::_Func_impl_no_alloc_class__public:_void_UVKLog::ImGuiConsole::display(bool__)_::_25_::_lambda_1__void__::vfunc3;0x281DC0,aliased,0,MSVC std::_Func_impl_no_alloc vfunc3 (RTTI type descriptor) of the ImGuiConsole::display(bool) lambda; compiler-generated std::function scaffolding
+0x281dd0,37,imgui,,std::_Func_impl_no_alloc_class__public:_void_UVKLog::ImGuiConsole::display(bool__)_::_25_::_lambda_1__void__::vfunc2,0x281DD0;std::_Func_impl_no_alloc_class__public:_void_UVKLog::ImGuiConsole::display(bool__)_::_25_::_lambda_1__void__::vfunc2;0x281dd0,aliased,0,MSVC std::_Func_impl_no_alloc vfunc2 (target dispatch) of the ImGuiConsole::display(bool) lambda; compiler-generated std::function scaffolding
+0x281e00,107,imgui,,std::_Func_impl_no_alloc_class__public:_void_UVKLog::ImGuiConsole::display(bool__)_::_25_::_lambda_1__void__::vfunc0,0x281E00;std::_Func_impl_no_alloc_class__public:_void_UVKLog::ImGuiConsole::display(bool__)_::_25_::_lambda_1__void__::vfunc0;0x281e00,aliased,0,MSVC std::_Func_impl_no_alloc vfunc0 (clone) of the ImGuiConsole::display(bool) lambda; compiler-generated std::function scaffolding
+0x284800,5356,imgui,,sub_1E5DCE84800,0x284800,aliased,0,recovered_menu.cpp Widget/Group dispatch + recovered_menu_data.h rows (data-driven widget table; 26 group-builder callers)
+0x288f50,2399,cheat,,sub_1E5DCE88F50,0x288F50;0x288f50,ported,1,
+0x289950,1192,cheat,,sub_1E5DCE89950,0x289950,ported,2,
+0x28af10,1485,imgui,,sub_1E5DCE8AF10,0x28af10;0x28AF10,ported,2,
+0x28bd90,6114,imgui,,sub_1E5DCE8BD90,0x28bd90;0x28BD90,ported,1,
+0x28d8e0,363,imgui,,sub_1E5DCE8D8E0,0x28D8E0;0x28d8e0,ported,2,
+0x293ed0,5621,imgui,,sub_1E5DCE93ED0,0x293ed0;0x293ED0,ported,1,
+0x2954d0,993,imgui,,sub_1E5DCE954D0,0x2954D0;0x2954d0,ported,1,
+0x2958c0,2378,imgui,,sub_1E5DCE958C0,0x2958C0;0x2958c0,ported,1,
+0x296970,1233,imgui,,sub_1E5DCE96970,0x296970,ported,1,
+0x2a1a00,2578,imgui,,sub_1E5DCEA1A00,0x2A1A00;0x2a1a00,ported,1,
+0x2a5990,622,imgui,,sub_1E5DCEA5990,0x2A5990;0x2a5990,ported,1,
+0x2a6b40,229,cheat,,StepPlayerTag,StepPlayerTag;0x2a6b40;0x2A6B40,ported,3,
+0x2a6c30,5895,cheat,,sub_1E5DCEA6C30,0x2A6C30;0x2a6c30,aliased,0,recovered_menu_data.h kGroups: 50 tab registrations match tools/menu_tab_registration.py 50/50 in order (tab/subtab/column/label)
+0x2a8340,2454,cheat,,sub_1E5DCEA8340,0x2a8340;0x2A8340,ported,1,
+0x2a8ce0,509,cheat,,sub_1E5DCEA8CE0,0x2a8ce0;0x2A8CE0,aliased,0,recovered_menu_data.h legit_bound_optimization 'bound optimization' + legit_tpt 'targets per tick' slider 1..128 ' players'
+0x2a8ee0,428,cheat,,sub_1E5DCEA8EE0,0x2A8EE0;0x2a8ee0,aliased,0,recovered_menu_data.h fov_circle_color_legit 'inner color' + fov_circle_color_legit_border 'border color'
+0x2a9090,1496,cheat,,sub_1E5DCEA9090,0x2a9090;0x2A9090,ported,1,
+0x2a9670,1842,cheat,,sub_1E5DCEA9670,0x2A9670;0x2a9670,ported,1,
+0x2a9db0,1579,cheat,,sub_1E5DCEA9DB0,0x2a9db0;0x2A9DB0,ported,1,
+0x2aa3e0,2092,cheat,,sub_1E5DCEAA3E0,0x2aa3e0;0x2AA3E0,ported,1,
+0x2aac10,559,cheat,,sub_1E5DCEAAC10,0x2AAC10;0x2aac10,aliased,0,recovered_menu_data.h legit_triggerbot_ammo 'ammo check' + legit_triggerbot_canshoot 'can shoot check' (help texts carried in rows)
+0x2ab810,3178,cheat,,sub_1E5DCEAB810,0x2AB810;0x2ab810,ported,1,
+0x2ac480,763,cheat,,sub_1E5DCEAC480,0x2AC480;0x2ac480,aliased,0,recovered_menu_data.h rage_can_fire 'only when weapon can fire' + rage_bound_optimization 'bound optimization' + rage_tpt 'targets per tick' 1..128 ' players'
+0x2ac780,801,cheat,,sub_1E5DCEAC780,0x2ac780;0x2AC780,ported,1,
+0x2acab0,1071,cheat,,sub_1E5DCEACAB0,0x2ACAB0;0x2acab0,aliased,0,"recovered_menu_data.h rage_nospread_standalone 'standalone nospread' + rage_nospread_strength 'strength ##spread' 0..1 '%.2f' + rage_seed_manipulation 'seed manipulation' + rage_nospread_type 'type' combo {engine,automatic}"
+0x2acee0,990,cheat,,sub_1E5DCEACEE0,0x2acee0;0x2ACEE0,aliased,0,recovered_menu_data.h rage_norecoil_standalone 'standalone norecoil' + rage_norecoil_strength 'strength ##recoil' 0..1 '%.2f' + rage_norecoil_absolute 'absolute norecoil' + rage_norecoil_visual 'visual norecoil' (help texts carried; footer 0x208980)
+0x2ad2c0,414,cheat,,sub_1E5DCEAD2C0,0x2AD2C0;0x2ad2c0,aliased,0,recovered_menu_data.h fov_circle_color_rage 'inner color' + fov_circle_color_rage_border 'border color'
+0x2ad460,3470,cheat,,sub_1E5DCEAD460,0x2AD460;0x2ad460,ported,3,
+0x2ae1f0,1812,cheat,,sub_1E5DCEAE1F0,0x2AE1F0;0x2ae1f0,ported,1,
+0x2af2e0,6601,cheat,,sub_1E5DCEAF2E0,0x2AF2E0;0x2af2e0,ported,4,
+0x2b0cb0,1590,cheat,,sub_1E5DCEB0CB0,0x2b0cb0;0x2B0CB0,aliased,0,"recovered_menu_data.h popup_002b0cb0 esp gear: hardcoded bbox size, font, ##font path, apply font, font size (labels verified in-body)"
+0x2b12f0,1058,cheat,,sub_1E5DCEB12F0,0x2B12F0;0x2b12f0,aliased,0,recovered_menu_data.h esp_player_dormant_show_friends 'ignore friends' + _show_priority 'ignore priority' + _show_secret 'ignore secretservice user' + esp_player_dormant_render_distance 'render distance ##dormant' 0..'%d units' / '0 - unlimited'
+0x2b1720,476,cheat,,sub_1E5DCEB1720,0x2b1720;0x2B1720,aliased,0,recovered_menu_data.h esp_player_teambased 'team based box color' + esp_box_style 'style' combo (2D/3D)
+0x2b1900,501,cheat,,sub_1E5DCEB1900,0x2B1900;0x2b1900,aliased,0,recovered_menu_data.h esp_player_name_steam 'display steam name' + esp_player_name_secret 'display secretservice name'
+0x2b1b00,1614,cheat,,sub_1E5DCEB1B00,0x2b1b00;0x2B1B00,aliased,0,recovered_menu_data.h esp_player_hpbar_style 'style ##hp' combo + esp_player_hpbar_display_mod 'display ##hp' combo + esp_override_health 'override health color' + esp_player_hpbar_gradien 'secondary color' + esp_show_health_color 'health text color'
+0x2b2150,1584,cheat,,sub_1E5DCEB2150,0x2B2150;0x2b2150,aliased,0,recovered_menu_data.h esp_player_arbar_style 'style ##ar' combo + esp_player_arbar_display_mod 'display ##ar' combo + esp_override_armor 'override armor color' + esp_player_arbar_gradien 'secondary color' + esp_show_armor_color 'armor text color'
+0x2b2970,948,cheat,,sub_1E5DCEB2970,0x2B2970;0x2b2970,aliased,0,recovered_menu_data.h esp_player_skeleton_teambased 'team based skeleton color' + esp_player_skeleton_visible 'visible color' + esp_player_skeleton_visible_color 'visible color' color
+0x2b2d30,511,cheat,,sub_1E5DCEB2D30,0x2B2D30;0x2b2d30,aliased,0,recovered_menu_data.h esp_player_backtrack_teambased 'team based skeleton color ##bt' + esp_player_backtrack_all 'draw all records'
+0x2b2f30,909,cheat,,sub_1E5DCEB2F30,0x2B2F30;0x2b2f30,aliased,0,recovered_menu_data.h esp_player_oof_distance 'arrow distance' 0..2000 + esp_player_oof_size 'arrow size' 1..32 + esp_player_oof_color 'fill color' + esp_player_oof_color_outline 'outline color'
+0x2b3c90,1567,cheat,,sub_1E5DCEB3C90,0x2b3c90;0x2B3C90,ported,1,
+0x2b42b0,1377,cheat,,sub_1E5DCEB42B0,0x2B42B0;0x2b42b0,aliased,0,"recovered_menu_data.h popup_002b42b0 hit sound gear: type, path, hitsound volume; runtime custom hitsound lives in core.cpp (esp_player_hitsound_name/volume/type)"
+0x2b5b90,5981,cheat,,sub_1E5DCEB5B90,0x2B5B90;0x2b5b90,ported,1,
+0x2b72f0,3022,cheat,,sub_1E5DCEB72F0,0x2B72F0;0x2b72f0,ported,2,
+0x2b7ec0,3420,imgui,,sub_1E5DCEB7EC0,0x2B7EC0;0x2b7ec0,ported,4,
+0x2b9b70,3558,engine-netvar,,sub_1E5DCEB9B70,0x2b9b70;0x2B9B70,ported,1,
+0x2ba960,756,cheat,,sub_1E5DCEBA960,0x2ba960;0x2BA960,aliased,0,recovered_menu_data.h misc_fakelag_ticks 'fakelag ticks' 1..23 ' ticks' + misc_fakelag_variance 0..100 ' %' + misc_fakelag_onshot 'fakelag on-shot'
+0x2bac60,1854,cheat,,sub_1E5DCEBAC60,0x2BAC60;0x2bac60,ported,1,
+0x2bb3a0,492,cheat,,sub_1E5DCEBB3A0,0x2bb3a0;0x2BB3A0,aliased,0,recovered_menu_data.h misc_net_cheat_log 'log hits to console' + misc_net_cheat_notify 'notify ##netcheat'
+0x2bb590,562,cheat,,sub_1E5DCEBB590,0x2BB590;0x2bb590,ported,3,recovered_menu_data.h misc_reduce_latency_amt slider + recovered_menu.cpp cond 'l' live max/no-change
+0x2bdd60,561,cheat,,sub_1E5DCEBDD60,0x2bdd60;0x2BDD60,aliased,0,recovered_menu_data.h backtrack_onshot 'backtrack on-shot' + backtrack_ticks 'backtrack time' slider 0..1 ' ms' ('%.1f - off/second/ms' via recovered_menu.cpp cond 'b')
+0x2beae0,1948,cheat,,sub_1E5DCEBEAE0,0x2BEAE0;0x2beae0,ported,1,
+0x2bf280,2023,cheat,,sub_1E5DCEBF280,0x2BF280;0x2bf280,aliased,0,"recovered_menu_data.h misc_bunnyhop_chance 0..100 ' %' + misc_bunnyhop_skip 'hop skip pattern' + misc_bunnyhop_skip_ticks 'skip every N jumps' + misc_bunnyhop_airheld 'air hold jump' + misc_bunnyhop_airheld_ticks 'air hold ticks' + misc_bunnyhop_mode 'bunnyhop mode' combo {safe,normal}"
+0x2bfa70,2632,cheat,,sub_1E5DCEBFA70,0x2bfa70;0x2BFA70,aliased,0,"recovered_menu_data.h popup_002bfa70 auto strafe gear: air strafe style, avoid collision, strafe smooth, forward/back/left/right keybinds (labels verified in-body)"
+0x2c04c0,2971,cheat,,sub_1E5DCEC04C0,0x2C04C0;0x2c04c0,ported,1,
+0x2c1060,510,cheat,,sub_1E5DCEC1060,0x2C1060;0x2c1060,aliased,0,recovered_menu_data.h misc_mouse_spoofing_server 'spoof server' + misc_mouse_spoofing_client 'spoof client'
+0x2c1260,545,cheat,,sub_1E5DCEC1260,0x2C1260;0x2c1260,aliased,0,recovered_menu_data.h misc_screengrab_log 'log to console' + misc_screengrab_preview 'show capture preview' (help text carried in row)
+0x2c1490,9464,cheat,,sub_1E5DCEC1490,0x2c1490;0x2C1490,ported,2,
+0x2c3b50,2728,cheat,,sub_1E5DCEC3B50,0x2c3b50;0x2C3B50,ported,1,
+0x2c4600,514,cheat,,sub_1E5DCEC4600,0x2C4600;0x2c4600,aliased,0,recovered_menu_data.h misc_fov_changer_deg 'camera' slider 1..80 + misc_fov_viewmodel_deg 'viewmodel' slider 1..100
+0x2c4810,529,cheat,,sub_1E5DCEC4810,0x2C4810;0x2c4810,aliased,0,recovered_menu_data.h misc_thirdperson_dis 'distance' slider 1..10 + misc_thirdperson_height 'height' slider 0..10
+0x2c4a30,3750,cheat,,sub_1E5DCEC4A30,0x2C4A30;0x2c4a30,aliased,0,"recovered_menu_data.h popup_002c4a30 freecam gear: speed, movement keys, forward/back/left/right/up/down, speed boost, spectate toggle/stop (labels verified in-body)"
+0x2c58e0,1595,cheat,,sub_1E5DCEC58E0,0x2C58E0;0x2c58e0,ported,1,
+0x2c5f20,1227,imgui,,sub_1E5DCEC5F20,0x2c5f20;0x2C5F20,ported,2,
+0x2c63f0,2016,cheat,,sub_1E5DCEC63F0,0x2c63f0;0x2C63F0,ported,1,
+0x2c7c20,9940,imgui,,sub_1E5DCEC7C20,0x2c7c20;0x2C7C20,ported,2,
+0x2cb530,6186,imgui,,sub_1E5DCECB530,0x2cb530;0x2CB530,ported,2,
+0x2ccd60,7196,imgui,,sub_1E5DCECCD60,0x2ccd60;0x2CCD60,ported,1,
+0x2ce980,5467,imgui,,sub_1E5DCECE980,0x2CE980;0x2ce980,ported,1,
+0x2cfee0,5964,imgui,,sub_1E5DCECFEE0,0x2cfee0;0x2CFEE0,ported,1,
+0x2d1630,4350,imgui,,sub_1E5DCED1630,0x2D1630;0x2d1630,ported,1,
+0x2d2730,5467,imgui,,sub_1E5DCED2730,0x2D2730;0x2d2730,ported,1,
+0x2d3c90,4979,imgui,,sub_1E5DCED3C90,0x2D3C90;0x2d3c90,ported,2,
+0x2d5010,5415,imgui,,sub_1E5DCED5010,0x2D5010;0x2d5010,ported,1,
+0x2d6540,7969,imgui,,sub_1E5DCED6540,0x2D6540;0x2d6540,ported,1,
+0x2d8470,5528,imgui,,sub_1E5DCED8470,0x2d8470;0x2D8470,ported,1,
+0x2d9a10,6073,imgui,,sub_1E5DCED9A10,0x2D9A10;0x2d9a10,ported,1,
+0x2db1d0,4638,imgui,,sub_1E5DCEDB1D0,0x2db1d0;0x2DB1D0,ported,1,
+0x2dc3f0,6024,imgui,,sub_1E5DCEDC3F0,0x2dc3f0;0x2DC3F0,ported,1,
+0x2ddb80,4918,imgui,,sub_1E5DCEDDB80,0x2ddb80;0x2DDB80,ported,1,
+0x2def30,10316,imgui,,sub_1E5DCEDEF30,0x2def30;0x2DEF30,ported,2,
+0x2e1780,4875,cheat,,sub_1E5DCEE1780,0x2E1780;0x2e1780,ported,2,
+0x2ec7d0,271,cheat,,std::_Func_impl_no_alloc_class__public:__void_ui::initialize_pages(void)_::_8_::_lambda_27_::operator()(void)const_::_3_::_lambda_5__void__::vfunc2,std::_Func_impl_no_alloc_class__public:__void_ui::initialize_pages(void)_::_8_::_lambda_27_::operator()(void)const_::_3_::_lambda_5__void__::vfunc2;0x2ec7d0;0x2EC7D0,aliased,0,recovered_menu_data.h misc_aspect_ratio slider 0.5..2.0 '%.2f%'
+0x2ec960,261,cheat,,std::_Func_impl_no_alloc_class__public:__void_ui::initialize_pages(void)_::_8_::_lambda_27_::operator()(void)const_::_3_::_lambda_2__void__::vfunc2,0x2EC960;std::_Func_impl_no_alloc_class__public:__void_ui::initialize_pages(void)_::_8_::_lambda_27_::operator()(void)const_::_3_::_lambda_2__void__::vfunc2;0x2ec960,aliased,0,recovered_menu_data.h misc_zoom_amount slider 1..40 '%.f%'
+0x2ecb20,281,cheat,,std::_Func_impl_no_alloc_class__public:__void_ui::initialize_pages(void)_::_8_::_lambda_25_::operator()(void)const_::_3_::_lambda_7__void__::vfunc2,0x2ecb20;std::_Func_impl_no_alloc_class__public:__void_ui::initialize_pages(void)_::_8_::_lambda_25_::operator()(void)const_::_3_::_lambda_7__void__::vfunc2;0x2ECB20,aliased,0,recovered_menu_data.h misc_auto_pistol_delay slider 0..0.9 '%.1f ms'
+0x2ecc90,284,cheat,,std::_Func_impl_no_alloc_class__public:__void_ui::initialize_pages(void)_::_8_::_lambda_25_::operator()(void)const_::_3_::_lambda_5__void__::vfunc2,std::_Func_impl_no_alloc_class__public:__void_ui::initialize_pages(void)_::_8_::_lambda_25_::operator()(void)const_::_3_::_lambda_5__void__::vfunc2;0x2ECC90;0x2ecc90,aliased,0,recovered_menu_data.h misc_engine_pred_fix toggle + help 0x2ecd31
+0x2ece00,267,cheat,,std::_Func_impl_no_alloc_class__public:__void_ui::initialize_pages(void)_::_8_::_lambda_25_::operator()(void)const_::_3_::_lambda_3__void__::vfunc2,0x2ECE00;0x2ece00;std::_Func_impl_no_alloc_class__public:__void_ui::initialize_pages(void)_::_8_::_lambda_25_::operator()(void)const_::_3_::_lambda_3__void__::vfunc2,aliased,0,recovered_menu_data.h misc_block_luacmd_log toggle 'log to console ##luacmd'
+0x2ecf30,259,cheat,,std::_Func_impl_no_alloc_class__public:__void_ui::initialize_pages(void)_::_8_::_lambda_25_::operator()(void)const_::_3_::_lambda_2__void__::vfunc2,0x2ecf30;0x2ECF30;std::_Func_impl_no_alloc_class__public:__void_ui::initialize_pages(void)_::_8_::_lambda_25_::operator()(void)const_::_3_::_lambda_2__void__::vfunc2,aliased,0,recovered_menu_data.h misc_anonymous_join_leave_notify toggle
+0x2ed060,257,cheat,,std::_Func_impl_no_alloc_class__public:__void_ui::initialize_pages(void)_::_8_::_lambda_25_::operator()(void)const_::_3_::_lambda_1__void__::vfunc2,std::_Func_impl_no_alloc_class__public:__void_ui::initialize_pages(void)_::_8_::_lambda_25_::operator()(void)const_::_3_::_lambda_1__void__::vfunc2;0x2ed060;0x2ED060,aliased,0,recovered_menu_data.h misc_safe_mode_alert toggle
+0x2ee2c0,270,cheat,,std::_Func_impl_no_alloc_class__public:__void_ui::initialize_pages(void)_::_5_::_lambda_11_::operator()(void)const_::_14_::_lambda_7__void__::vfunc2,0x2ee2c0;std::_Func_impl_no_alloc_class__public:__void_ui::initialize_pages(void)_::_5_::_lambda_11_::operator()(void)const_::_14_::_lambda_7__void__::vfunc2;0x2EE2C0,aliased,0,recovered_menu_data.h esp_player_weapon_class_name toggle
+0x2ee5a0,295,cheat,,std::_Func_impl_no_alloc_class__public:__void_ui::initialize_pages(void)_::_4_::_lambda_8_::operator()(void)const_::_3_::_lambda_1__void__::vfunc2,std::_Func_impl_no_alloc_class__public:__void_ui::initialize_pages(void)_::_4_::_lambda_8_::operator()(void)const_::_3_::_lambda_1__void__::vfunc2;0x2ee5a0;0x2EE5A0,aliased,0,recovered_menu_data.h rage_antiaim_micromove toggle + help 0x2ee64c
+0x2ee7b0,261,cheat,,std::_Func_impl_no_alloc_class__public:__public:__void_ui::initialize_pages(void)_::_4_::_lambda_7_::operator()(void)const_::_3_::_lambda_4_::operator()(void)const_::_2_::_lambda_1__void__::vfunc2,std::_Func_impl_no_alloc_class__public:__public:__void_ui::initialize_pages(void)_::_4_::_lambda_7_::operator()(void)const_::_3_::_lambda_4_::operator()(void)const_::_2_::_lambda_1__void__::vfunc2;0x2EE7B0;0x2ee7b0,aliased,0,recovered_menu_data.h rage_custom_seed slider 1..255 '%d %'
+0x2ee8e0,271,cheat,,std::_Func_impl_no_alloc_class__public:__void_ui::initialize_pages(void)_::_4_::_lambda_7_::operator()(void)const_::_3_::_lambda_3__void__::vfunc2,0x2EE8E0;std::_Func_impl_no_alloc_class__public:__void_ui::initialize_pages(void)_::_4_::_lambda_7_::operator()(void)const_::_3_::_lambda_3__void__::vfunc2;0x2ee8e0,aliased,0,recovered_menu_data.h rage_quantize_movement toggle + help 0x2ee98f
+0x2f4550,1740,engine-netvar,,sub_1E5DCEF4550,0x2f4550;0x2F4550,ported,3,
+0x2f4c20,685,cheat,,sub_1E5DCEF4C20,0x2F4C20;0x2f4c20,ported,5,
+0x2f4ed0,2052,cheat,,sub_1E5DCEF4ED0,0x2F4ED0;0x2f4ed0,ported,6,
+0x2f56e0,2090,cheat,,sub_1E5DCEF56E0,0x2F56E0;0x2f56e0,ported,5,
+0x2f5f10,1346,cheat,,sub_1E5DCEF5F10,0x2F5F10;0x2f5f10,ported,8,
+0x2f6460,2181,cheat,,sub_1E5DCEF6460,0x2f6460;0x2F6460,ported,4,
+0x2f7110,4254,cheat,,sub_1E5DCEF7110,0x2f7110;0x2F7110,ported,3,
+0x2f81b0,3435,cheat,,sub_1E5DCEF81B0,0x2f81b0;0x2F81B0,ported,6,
+0x2f8f20,3646,cheat,,sub_1E5DCEF8F20,0x2f8f20;0x2F8F20,ported,9,
+0x2f9d60,3752,cheat,,sub_1E5DCEF9D60,0x2F9D60;0x2f9d60,ported,4,
+0x2fc560,5808,cheat,,sub_1E5DCEFC560,0x2FC560;0x2fc560,ported,7,
+0x2fdc10,563,cheat,,sub_1E5DCEFDC10,0x2FDC10;0x2fdc10,ported,1,
+0x31bd50,1749,cheat,,sub_1E5DCF1BD50,0x31bd50;0x31BD50,ported,3,
+0x31e550,4963,cheat,,sub_1E5DCF1E550,0x31E550;0x31e550,ported,3,
+0x31fc20,8016,cheat,,sub_1E5DCF1FC20,0x31FC20;0x31fc20,ported,6,
+0x340590,25086,cheat,,sub_1E5DCF40590,0x340590,ported,8,
+0x3496c0,537,engine-netvar,,sub_1E5DCF496C0,0x3496C0;0x3496c0,ported,7,

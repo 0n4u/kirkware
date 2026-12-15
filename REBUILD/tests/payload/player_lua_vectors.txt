@@ -1,0 +1,445 @@
+# Original-byte replay of 0x3CE30 (playerlist Lua row builder).
+# Lua API substituted by a table/push/setfield recorder; local
+# newtable/tostring/pushstring helpers and the tail setfield jmp
+# substituted; team_color and bounds helpers run as original code.
+# result lists the final table key order and values.
+row baseline
+  name alpha
+  usergroup 
+  team Rebels
+  weapon weapon_smg1
+  index 3
+  hp 87.5
+  hp_max 100
+  armor 42.25
+  armor_max 100
+  distance 123.5
+  simulation 456.25
+  alive 1
+  dormant 0
+  visible 1
+  friend 0
+  priority 0
+  team_color 10:20:30:255
+  bounds 1:2:3:4
+result index 3
+result name alpha
+result usergroup 
+result team Rebels
+result weapon weapon_smg1
+result hp 87.5
+result hp_max 100
+result armor 42.25
+result armor_max 100
+result distance 123.5
+result simulation 456.25
+result alive true
+result dormant false
+result visible true
+result friend false
+result priority false
+result team_color.r 10
+result team_color.g 20
+result team_color.b 30
+result team_color.a 255
+result bounds.x 1
+result bounds.y 2
+result bounds.w 3
+result bounds.h 4
+
+row empty_strings
+  name 
+  usergroup 
+  team 
+  weapon 
+  index 3
+  hp 87.5
+  hp_max 100
+  armor 42.25
+  armor_max 100
+  distance 123.5
+  simulation 456.25
+  alive 1
+  dormant 0
+  visible 1
+  friend 0
+  priority 0
+  team_color 10:20:30:255
+  bounds 1:2:3:4
+result index 3
+result name 
+result usergroup 
+result team 
+result weapon 
+result hp 87.5
+result hp_max 100
+result armor 42.25
+result armor_max 100
+result distance 123.5
+result simulation 456.25
+result alive true
+result dormant false
+result visible true
+result friend false
+result priority false
+result team_color.r 10
+result team_color.g 20
+result team_color.b 30
+result team_color.a 255
+result bounds.x 1
+result bounds.y 2
+result bounds.w 3
+result bounds.h 4
+
+row long_names
+  name aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+  usergroup user group name
+  team Team With Spaces
+  weapon weapon_physcannon
+  index 3
+  hp 87.5
+  hp_max 100
+  armor 42.25
+  armor_max 100
+  distance 123.5
+  simulation 456.25
+  alive 1
+  dormant 0
+  visible 1
+  friend 0
+  priority 0
+  team_color 10:20:30:255
+  bounds 1:2:3:4
+result index 3
+result name aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+result usergroup user group name
+result team Team With Spaces
+result weapon weapon_physcannon
+result hp 87.5
+result hp_max 100
+result armor 42.25
+result armor_max 100
+result distance 123.5
+result simulation 456.25
+result alive true
+result dormant false
+result visible true
+result friend false
+result priority false
+result team_color.r 10
+result team_color.g 20
+result team_color.b 30
+result team_color.a 255
+result bounds.x 1
+result bounds.y 2
+result bounds.w 3
+result bounds.h 4
+
+row all_flags
+  name alpha
+  usergroup 
+  team Rebels
+  weapon weapon_smg1
+  index 3
+  hp 87.5
+  hp_max 100
+  armor 42.25
+  armor_max 100
+  distance 123.5
+  simulation 456.25
+  alive 1
+  dormant 1
+  visible 1
+  friend 1
+  priority 1
+  team_color 10:20:30:255
+  bounds 1:2:3:4
+result index 3
+result name alpha
+result usergroup 
+result team Rebels
+result weapon weapon_smg1
+result hp 87.5
+result hp_max 100
+result armor 42.25
+result armor_max 100
+result distance 123.5
+result simulation 456.25
+result alive true
+result dormant true
+result visible true
+result friend true
+result priority true
+result team_color.r 10
+result team_color.g 20
+result team_color.b 30
+result team_color.a 255
+result bounds.x 1
+result bounds.y 2
+result bounds.w 3
+result bounds.h 4
+
+row no_flags
+  name alpha
+  usergroup 
+  team Rebels
+  weapon weapon_smg1
+  index 3
+  hp 87.5
+  hp_max 100
+  armor 42.25
+  armor_max 100
+  distance 123.5
+  simulation 456.25
+  alive 0
+  dormant 0
+  visible 0
+  friend 0
+  priority 0
+  team_color 10:20:30:255
+  bounds 1:2:3:4
+result index 3
+result name alpha
+result usergroup 
+result team Rebels
+result weapon weapon_smg1
+result hp 87.5
+result hp_max 100
+result armor 42.25
+result armor_max 100
+result distance 123.5
+result simulation 456.25
+result alive false
+result dormant false
+result visible false
+result friend false
+result priority false
+result team_color.r 10
+result team_color.g 20
+result team_color.b 30
+result team_color.a 255
+result bounds.x 1
+result bounds.y 2
+result bounds.w 3
+result bounds.h 4
+
+row negative_values
+  name alpha
+  usergroup 
+  team Rebels
+  weapon weapon_smg1
+  index -2
+  hp -1.5
+  hp_max 0
+  armor -0.25
+  armor_max 0
+  distance -9.75
+  simulation -0.5
+  alive 1
+  dormant 0
+  visible 1
+  friend 0
+  priority 0
+  team_color 0:0:0:0
+  bounds -5:-6:-7:-8
+result index -2
+result name alpha
+result usergroup 
+result team Rebels
+result weapon weapon_smg1
+result hp -1.5
+result hp_max 0
+result armor -0.25
+result armor_max 0
+result distance -9.75
+result simulation -0.5
+result alive true
+result dormant false
+result visible true
+result friend false
+result priority false
+result team_color.r 0
+result team_color.g 0
+result team_color.b 0
+result team_color.a 0
+result bounds.x -5
+result bounds.y -6
+result bounds.w -7
+result bounds.h -8
+
+row fractional
+  name alpha
+  usergroup 
+  team Rebels
+  weapon weapon_smg1
+  index 3
+  hp 0.1
+  hp_max 1234.5
+  armor 0.001
+  armor_max 99.99
+  distance 3.5
+  simulation 0.125
+  alive 1
+  dormant 0
+  visible 1
+  friend 0
+  priority 0
+  team_color 10:20:30:255
+  bounds 1:2:3:4
+result index 3
+result name alpha
+result usergroup 
+result team Rebels
+result weapon weapon_smg1
+result hp 0.100000001
+result hp_max 1234.5
+result armor 0.00100000005
+result armor_max 99.9899979
+result distance 3.5
+result simulation 0.125
+result alive true
+result dormant false
+result visible true
+result friend false
+result priority false
+result team_color.r 10
+result team_color.g 20
+result team_color.b 30
+result team_color.a 255
+result bounds.x 1
+result bounds.y 2
+result bounds.w 3
+result bounds.h 4
+
+row high_bits
+  name alpha
+  usergroup 
+  team Rebels
+  weapon weapon_smg1
+  index 3
+  hp 87.5
+  hp_max 100
+  armor 42.25
+  armor_max 100
+  distance 123.5
+  simulation 456.25
+  alive 1
+  dormant 0
+  visible 1
+  friend 0
+  priority 0
+  team_color 255:128:1:200
+  bounds 2147483647:-2147483648:65536:-65536
+result index 3
+result name alpha
+result usergroup 
+result team Rebels
+result weapon weapon_smg1
+result hp 87.5
+result hp_max 100
+result armor 42.25
+result armor_max 100
+result distance 123.5
+result simulation 456.25
+result alive true
+result dormant false
+result visible true
+result friend false
+result priority false
+result team_color.r 255
+result team_color.g 128
+result team_color.b 1
+result team_color.a 200
+result bounds.x 2.14748365e+09
+result bounds.y -2.14748365e+09
+result bounds.w 65536
+result bounds.h -65536
+
+row friend_only
+  name alpha
+  usergroup 
+  team Rebels
+  weapon weapon_smg1
+  index 3
+  hp 87.5
+  hp_max 100
+  armor 42.25
+  armor_max 100
+  distance 123.5
+  simulation 456.25
+  alive 1
+  dormant 0
+  visible 1
+  friend 1
+  priority 0
+  team_color 10:20:30:255
+  bounds 1:2:3:4
+result index 3
+result name alpha
+result usergroup 
+result team Rebels
+result weapon weapon_smg1
+result hp 87.5
+result hp_max 100
+result armor 42.25
+result armor_max 100
+result distance 123.5
+result simulation 456.25
+result alive true
+result dormant false
+result visible true
+result friend true
+result priority false
+result team_color.r 10
+result team_color.g 20
+result team_color.b 30
+result team_color.a 255
+result bounds.x 1
+result bounds.y 2
+result bounds.w 3
+result bounds.h 4
+
+row priority_only
+  name alpha
+  usergroup 
+  team Rebels
+  weapon weapon_smg1
+  index 3
+  hp 87.5
+  hp_max 100
+  armor 42.25
+  armor_max 100
+  distance 123.5
+  simulation 456.25
+  alive 1
+  dormant 0
+  visible 1
+  friend 0
+  priority 1
+  team_color 10:20:30:255
+  bounds 1:2:3:4
+result index 3
+result name alpha
+result usergroup 
+result team Rebels
+result weapon weapon_smg1
+result hp 87.5
+result hp_max 100
+result armor 42.25
+result armor_max 100
+result distance 123.5
+result simulation 456.25
+result alive true
+result dormant false
+result visible true
+result friend false
+result priority true
+result team_color.r 10
+result team_color.g 20
+result team_color.b 30
+result team_color.a 255
+result bounds.x 1
+result bounds.y 2
+result bounds.w 3
+result bounds.h 4
+

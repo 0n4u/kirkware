@@ -1,0 +1,328 @@
+// RVA 0x4BA9B0  EA 0x1E5DD0BA9B0  size 1946
+// name sub_1E5DD0BA9B0
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+__int64 __fastcall sub_1E5DD0BA9B0(__int64 a1, _QWORD *a2, unsigned __int8 a3, __int64 a4)
+{
+  int v5; // r14d
+  __int64 v8; // rbx
+  unsigned __int8 v9; // di
+  _QWORD *v10; // rcx
+  __int64 v11; // rdx
+  unsigned __int64 v12; // r8
+  _QWORD *v13; // rax
+  void *v14; // rcx
+  void *v15; // rcx
+  __int64 v16; // rdx
+  _QWORD *v17; // rcx
+  __int64 v18; // rdx
+  unsigned __int64 v19; // r8
+  _QWORD *v20; // rax
+  void *v21; // rcx
+  _QWORD *v22; // rcx
+  __int64 v23; // rdx
+  unsigned __int64 v24; // r8
+  _QWORD *v25; // rax
+  void *v26; // rcx
+  char v27; // al
+  __int64 v28; // rcx
+  __int64 v29; // r14
+  const char *v30; // rdx
+  _QWORD *v31; // rcx
+  __int64 v32; // rdx
+  unsigned __int64 v33; // r8
+  _QWORD *v34; // rax
+  void *v35; // rcx
+  __int128 v37; // [rsp+38h] [rbp-31h] BYREF
+  __int128 v38; // [rsp+48h] [rbp-21h]
+  _QWORD v39[3]; // [rsp+58h] [rbp-11h] BYREF
+  unsigned __int64 v40; // [rsp+70h] [rbp+7h]
+
+  v5 = a3;
+  sub_1E5DD0BB150(a1);
+  v8 = a1 + 3744;
+  if ( (unsigned int)sub_1E5DD0A02C8(a1 + 3744) )
+    sub_1E5DD0A0268(5);
+  if ( *(_DWORD *)(a1 + 3820) == 0x7FFFFFFF )
+  {
+    *(_DWORD *)(a1 + 3820) = 2147483646;
+    sub_1E5DD0A0268(6);
+  }
+  if ( !(unsigned int)sub_1E5DD0F9A80(
+                        (int)a1 + 1896,
+                        (unsigned int)sub_1E5DD0F8FC0,
+                        (int)a1 + 1064,
+                        (unsigned int)"IXSocketMbedTLS",
+                        15) )
+  {
+    if ( (unsigned int)sub_1E5DD1375A0(a1 + 672, v5 ^ 1u, 0, 0) )
+    {
+      sub_1E5DCC2A700(a4, "Setting config default failed", 29);
+      v9 = 0;
+      goto LABEL_86;
+    }
+    sub_1E5DD137590(a1 + 672, sub_1E5DD0F9770, a1 + 1896);
+    if ( (unsigned __int8)sub_1E5DD0BCA80(a1 + 3824) )
+    {
+      if ( (int)sub_1E5DD160100((LPVOID)(a1 + 2984)) < 0 )
+      {
+        v10 = (_QWORD *)sub_1E5DCC5F910(v39, "Cannot parse cert file '", a1 + 3824);
+        v11 = v10[2];
+        v12 = v10[3];
+        if ( v12 == v11 )
+        {
+          v10 = (_QWORD *)sub_1E5DCF5C720((_DWORD)v10, 1, 0, (unsigned int)"'", 1);
+        }
+        else
+        {
+          v10[2] = v11 + 1;
+          v13 = v10;
+          if ( v12 > 0xF )
+            v13 = (_QWORD *)*v10;
+          *(_WORD *)((char *)v13 + v11) = 39;
+        }
+        v37 = *(_OWORD *)v10;
+        v38 = *((_OWORD *)v10 + 1);
+        v10[2] = 0;
+        v10[3] = 15;
+        *(_BYTE *)v10 = 0;
+        sub_1E5DCC1EB30(a4, &v37);
+        if ( *((_QWORD *)&v38 + 1) > 0xFu )
+        {
+          v14 = (void *)v37;
+          if ( (unsigned __int64)(*((_QWORD *)&v38 + 1) + 1LL) >= 0x1000 )
+          {
+            v14 = *(void **)(v37 - 8);
+            if ( (unsigned __int64)(v37 - (_QWORD)v14 - 8) > 0x1F )
+              sub_1E5DD0C1FF4(v14, *((_QWORD *)&v38 + 1) + 40LL);
+          }
+          sub_1E5DD09C290(v14);
+        }
+        if ( v40 > 0xF )
+        {
+          v15 = (void *)v39[0];
+          if ( v40 + 1 >= 0x1000 )
+          {
+            v15 = *(void **)(v39[0] - 8LL);
+            if ( (unsigned __int64)(v39[0] - (_QWORD)v15 - 8LL) > 0x1F )
+              sub_1E5DD0C1FF4(v15, v40 + 40);
+          }
+LABEL_51:
+          sub_1E5DD09C290(v15);
+          v9 = 0;
+          goto LABEL_86;
+        }
+        goto LABEL_84;
+      }
+      LODWORD(v16) = a1 + 3856;
+      if ( *(_QWORD *)(a1 + 3880) > 0xFu )
+        v16 = *(_QWORD *)(a1 + 3856);
+      if ( (int)sub_1E5DD0FF880(
+                  (int)a1 + 3728,
+                  v16,
+                  (unsigned int)&unk_1E5DD243C45,
+                  (unsigned int)sub_1E5DD0F9770,
+                  a1 + 1896) < 0 )
+      {
+        v17 = (_QWORD *)sub_1E5DCC5F910(v39, "Cannot parse key file '", a1 + 3856);
+        v18 = v17[2];
+        v19 = v17[3];
+        if ( v19 == v18 )
+        {
+          v17 = (_QWORD *)sub_1E5DCF5C720((_DWORD)v17, 1, 0, (unsigned int)"'", 1);
+        }
+        else
+        {
+          v17[2] = v18 + 1;
+          v20 = v17;
+          if ( v19 > 0xF )
+            v20 = (_QWORD *)*v17;
+          *(_WORD *)((char *)v20 + v18) = 39;
+        }
+        v37 = *(_OWORD *)v17;
+        v38 = *((_OWORD *)v17 + 1);
+        v17[2] = 0;
+        v17[3] = 15;
+        *(_BYTE *)v17 = 0;
+        sub_1E5DCC1EB30(a4, &v37);
+        if ( *((_QWORD *)&v38 + 1) > 0xFu )
+        {
+          v21 = (void *)v37;
+          if ( (unsigned __int64)(*((_QWORD *)&v38 + 1) + 1LL) >= 0x1000 )
+          {
+            v21 = *(void **)(v37 - 8);
+            if ( (unsigned __int64)(v37 - (_QWORD)v21 - 8) > 0x1F )
+              sub_1E5DD0C1FF4(v21, *((_QWORD *)&v38 + 1) + 40LL);
+          }
+          sub_1E5DD09C290(v21);
+        }
+        if ( v40 > 0xF )
+        {
+          v15 = (void *)v39[0];
+          if ( v40 + 1 >= 0x1000 )
+          {
+            v15 = *(void **)(v39[0] - 8LL);
+            if ( (unsigned __int64)(v39[0] - (_QWORD)v15 - 8LL) > 0x1F )
+              sub_1E5DD0C1FF4(v15, v40 + 40);
+          }
+          goto LABEL_51;
+        }
+LABEL_84:
+        v9 = 0;
+        goto LABEL_86;
+      }
+      if ( (int)sub_1E5DD137580(a1 + 672, a1 + 2984, a1 + 3728) < 0 )
+      {
+        v22 = (_QWORD *)sub_1E5DCC5F910(v39, "Problem configuring cert '", a1 + 3824);
+        v23 = v22[2];
+        v24 = v22[3];
+        if ( v24 == v23 )
+        {
+          v22 = (_QWORD *)sub_1E5DCF5C720((_DWORD)v22, 1, 0, (unsigned int)"'", 1);
+        }
+        else
+        {
+          v22[2] = v23 + 1;
+          v25 = v22;
+          if ( v24 > 0xF )
+            v25 = (_QWORD *)*v22;
+          *(_WORD *)((char *)v25 + v23) = 39;
+        }
+        v37 = *(_OWORD *)v22;
+        v38 = *((_OWORD *)v22 + 1);
+        v22[2] = 0;
+        v22[3] = 15;
+        *(_BYTE *)v22 = 0;
+        sub_1E5DCC1EB30(a4, &v37);
+        if ( *((_QWORD *)&v38 + 1) > 0xFu )
+        {
+          v26 = (void *)v37;
+          if ( (unsigned __int64)(*((_QWORD *)&v38 + 1) + 1LL) >= 0x1000 )
+          {
+            v26 = *(void **)(v37 - 8);
+            if ( (unsigned __int64)(v37 - (_QWORD)v26 - 8) > 0x1F )
+              sub_1E5DD0C1FF4(v26, *((_QWORD *)&v38 + 1) + 40LL);
+          }
+          sub_1E5DD09C290(v26);
+        }
+        if ( v40 > 0xF )
+        {
+          v15 = (void *)v39[0];
+          if ( v40 + 1 >= 0x1000 )
+          {
+            v15 = *(void **)(v39[0] - 8LL);
+            if ( (unsigned __int64)(v39[0] - (_QWORD)v15 - 8LL) > 0x1F )
+              sub_1E5DD0C1FF4(v15, v40 + 40);
+          }
+          goto LABEL_51;
+        }
+        goto LABEL_84;
+      }
+    }
+    v27 = sub_1E5DD0BCAA0(a1 + 3824);
+    v28 = a1 + 672;
+    if ( v27 )
+    {
+      sub_1E5DD137520(v28, 0);
+    }
+    else
+    {
+      sub_1E5DD137520(v28, 2);
+      if ( (unsigned __int8)sub_1E5DD0BCBD0(a1 + 3824) )
+      {
+        if ( !(unsigned __int8)sub_1E5DD0BB210(a1, a4) )
+          goto LABEL_84;
+        v29 = a1 + 2240;
+      }
+      else if ( (unsigned __int8)sub_1E5DD0BCAF0(a1 + 3824) )
+      {
+        v29 = a1 + 2240;
+        if ( (int)sub_1E5DD15FDE0((LPVOID)(a1 + 2240)) < 0 )
+        {
+          sub_1E5DCC2A700(a4, "Cannot parse CA from memory.", 28);
+          v9 = 0;
+          goto LABEL_86;
+        }
+      }
+      else
+      {
+        v29 = a1 + 2240;
+        if ( (int)sub_1E5DD160100((LPVOID)(a1 + 2240)) < 0 )
+        {
+          v31 = (_QWORD *)sub_1E5DCC5F910(v39, "Cannot parse CA file '", a1 + 3888);
+          v32 = v31[2];
+          v33 = v31[3];
+          if ( v33 == v32 )
+          {
+            v31 = (_QWORD *)sub_1E5DCF5C720((_DWORD)v31, 1, 0, (unsigned int)"'", 1);
+          }
+          else
+          {
+            v31[2] = v32 + 1;
+            v34 = v31;
+            if ( v33 > 0xF )
+              v34 = (_QWORD *)*v31;
+            *(_WORD *)((char *)v34 + v32) = 39;
+          }
+          v37 = *(_OWORD *)v31;
+          v38 = *((_OWORD *)v31 + 1);
+          v31[2] = 0;
+          v31[3] = 15;
+          *(_BYTE *)v31 = 0;
+          sub_1E5DCC1EB30(a4, &v37);
+          if ( *((_QWORD *)&v38 + 1) > 0xFu )
+          {
+            v35 = (void *)v37;
+            if ( (unsigned __int64)(*((_QWORD *)&v38 + 1) + 1LL) >= 0x1000 )
+            {
+              v35 = *(void **)(v37 - 8);
+              if ( (unsigned __int64)(v37 - (_QWORD)v35 - 8) > 0x1F )
+                sub_1E5DD0C1FF4(v35, *((_QWORD *)&v38 + 1) + 40LL);
+            }
+            sub_1E5DD09C290(v35);
+          }
+          if ( v40 > 0xF )
+          {
+            v15 = (void *)v39[0];
+            if ( v40 + 1 >= 0x1000 )
+            {
+              v15 = *(void **)(v39[0] - 8LL);
+              if ( (unsigned __int64)(v39[0] - (_QWORD)v15 - 8LL) > 0x1F )
+                sub_1E5DD0C1FF4(v15, v40 + 40);
+            }
+            goto LABEL_51;
+          }
+          goto LABEL_84;
+        }
+      }
+      sub_1E5DD137530(a1 + 672, v29, 0);
+    }
+    if ( (unsigned int)sub_1E5DD13B360(a1 + 104, a1 + 672) )
+    {
+      v30 = "SSL setup failed";
+    }
+    else
+    {
+      if ( *(_BYTE *)(a1 + 3953) || !a2[2] )
+        goto LABEL_85;
+      if ( a2[3] > 0xFu )
+        a2 = (_QWORD *)*a2;
+      if ( !(unsigned int)sub_1E5DD13B190(a1 + 104, a2) )
+      {
+LABEL_85:
+        v9 = 1;
+        goto LABEL_86;
+      }
+      v30 = "SNI setup failed";
+    }
+    sub_1E5DCC2A700(a4, v30, 16);
+    goto LABEL_84;
+  }
+  sub_1E5DCC2A700(a4, "Setting entropy seed failed", 27);
+  v9 = 0;
+LABEL_86:
+  sub_1E5DD0A02D0(v8);
+  return v9;
+}
+

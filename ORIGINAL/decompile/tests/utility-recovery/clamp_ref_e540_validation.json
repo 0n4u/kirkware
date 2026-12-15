@@ -1,0 +1,16 @@
+{
+  "rva": "0xe540",
+  "vectors": 12167,
+  "green": "PASS",
+  "mutants_killed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "mutants_survived": [],
+  "note": "bounded leaf replay; not a recovered feature or gameplay parity"
+}

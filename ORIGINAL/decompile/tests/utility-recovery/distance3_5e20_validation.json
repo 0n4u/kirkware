@@ -1,0 +1,15 @@
+{
+  "rva": "0x5e20",
+  "vectors": 21405,
+  "green": "PASS",
+  "mutants_killed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "mutants_survived": [],
+  "note": "bounded leaf transition replay; not a recovered feature"
+}

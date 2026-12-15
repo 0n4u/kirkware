@@ -1,0 +1,230 @@
+{
+  "Border": {
+    "disposition": "ui-owned",
+    "reason": "menu theme slot; the theme editor owns it and persists theme.cfg by slot index"
+  },
+  "BorderShadow": {
+    "disposition": "ui-owned",
+    "reason": "menu theme slot; the theme editor owns it and persists theme.cfg by slot index"
+  },
+  "Button": {
+    "disposition": "ui-owned",
+    "reason": "menu theme slot; the theme editor owns it and persists theme.cfg by slot index"
+  },
+  "ButtonActive": {
+    "disposition": "ui-owned",
+    "reason": "menu theme slot; the theme editor owns it and persists theme.cfg by slot index"
+  },
+  "ButtonHovered": {
+    "disposition": "ui-owned",
+    "reason": "menu theme slot; the theme editor owns it and persists theme.cfg by slot index"
+  },
+  "ChildBg": {
+    "disposition": "ui-owned",
+    "reason": "menu theme slot; the theme editor owns it and persists theme.cfg by slot index"
+  },
+  "ChildBg2": {
+    "disposition": "ui-owned",
+    "reason": "menu theme slot; the theme editor owns it and persists theme.cfg by slot index"
+  },
+  "EditorBg": {
+    "disposition": "ui-owned",
+    "reason": "menu theme slot; the theme editor owns it and persists theme.cfg by slot index"
+  },
+  "FrameBg": {
+    "disposition": "ui-owned",
+    "reason": "menu theme slot; the theme editor owns it and persists theme.cfg by slot index"
+  },
+  "FrameBgActive": {
+    "disposition": "ui-owned",
+    "reason": "menu theme slot; the theme editor owns it and persists theme.cfg by slot index"
+  },
+  "FrameBgHovered": {
+    "disposition": "ui-owned",
+    "reason": "menu theme slot; the theme editor owns it and persists theme.cfg by slot index"
+  },
+  "PopupBg": {
+    "disposition": "ui-owned",
+    "reason": "menu theme slot; the theme editor owns it and persists theme.cfg by slot index"
+  },
+  "Scheme": {
+    "disposition": "ui-owned",
+    "reason": "menu theme slot; the theme editor owns it and persists theme.cfg by slot index"
+  },
+  "Text": {
+    "disposition": "ui-owned",
+    "reason": "menu theme slot; the theme editor owns it and persists theme.cfg by slot index"
+  },
+  "TextDisabled": {
+    "disposition": "ui-owned",
+    "reason": "menu theme slot; the theme editor owns it and persists theme.cfg by slot index"
+  },
+  "TextUnsafe": {
+    "disposition": "ui-owned",
+    "reason": "menu theme slot; the theme editor owns it and persists theme.cfg by slot index"
+  },
+  "WindowBg": {
+    "disposition": "ui-owned",
+    "reason": "menu theme slot; the theme editor owns it and persists theme.cfg by slot index"
+  },
+  "backtrack_onshot": {
+    "disposition": "implemented",
+    "reason": "implemented: core.cpp reads backtrack_onshot and combat_tick.hpp gates the on-shot backtrack trigger (backtrack.hpp SelectBestTick with backtrack_onshot); the key is a runtime read, not a dead key."
+  },
+  "chams_backtrack_material_color_override_friend": {
+    "disposition": "blocked",
+    "reason": "engine-limited: RenderBacktrackChams (chams.cpp:454-462) only gates on backtrack_enable and ShouldRenderEntity and returns without a bind or draw, so this override key cannot change in-game pixels; its only live consumer is the menu preview swatch (UpdateAttachedMaterials preview_backtrack). Needs the past-pose draw (record bone matrices + temporary entity/pose swap around DrawModel with the same ForcedMaterialOverride bind). Arm order already frozen by the chams-relation gate."
+  },
+  "chams_backtrack_material_color_override_priority": {
+    "disposition": "blocked",
+    "reason": "engine-limited: RenderBacktrackChams (chams.cpp:454-462) only gates on backtrack_enable and ShouldRenderEntity and returns without a bind or draw, so this override key cannot change in-game pixels; its only live consumer is the menu preview swatch (UpdateAttachedMaterials preview_backtrack). Needs the past-pose draw (record bone matrices + temporary entity/pose swap around DrawModel with the same ForcedMaterialOverride bind). Arm order already frozen by the chams-relation gate."
+  },
+  "chams_backtrack_overlay_color_override_friend": {
+    "disposition": "blocked",
+    "reason": "engine-limited: RenderBacktrackChams (chams.cpp:454-462) only gates on backtrack_enable and ShouldRenderEntity and returns without a bind or draw, so this override key cannot change in-game pixels; its only live consumer is the menu preview swatch (UpdateAttachedMaterials preview_backtrack). Needs the past-pose draw (record bone matrices + temporary entity/pose swap around DrawModel with the same ForcedMaterialOverride bind). Arm order already frozen by the chams-relation gate."
+  },
+  "chams_backtrack_overlay_color_override_priority": {
+    "disposition": "blocked",
+    "reason": "engine-limited: RenderBacktrackChams (chams.cpp:454-462) only gates on backtrack_enable and ShouldRenderEntity and returns without a bind or draw, so this override key cannot change in-game pixels; its only live consumer is the menu preview swatch (UpdateAttachedMaterials preview_backtrack). Needs the past-pose draw (record bone matrices + temporary entity/pose swap around DrawModel with the same ForcedMaterialOverride bind). Arm order already frozen by the chams-relation gate."
+  },
+  "chams_hands_material": {
+    "disposition": "implemented",
+    "reason": "live 2026-12-11: DrawModel hook classifies the arms draw (ClientClass 138, gmod_hands, models/weapons/c_arms_cstrike.mdl) and forces a generated kw/c4_chams VMT around it; IMaterial::IncrementReferenceCount (slot 12) stops the bad-reference-count-0 error bind; arms render solid red, weapon untouched, restore on disable verified by pixels"
+  },
+  "chams_hands_overlay": {
+    "disposition": "implemented",
+    "reason": "live 2026-12-11: overlay combo shifts the hands pass to the overlay color with $ignorez (stasis cyan measured on the arms); key now loaded from chams_hands_overlay"
+  },
+  "chams_overlay_color_override_friend": {
+    "disposition": "implemented",
+    "reason": "live 2026-12-11: nextbot player 'Zeta' added to playerlist_friends in %APPDATA%\\kirkware\\texts.cfg flips the overlay material to esp_player_friend_color (green 75 -> 8,558 px) while the override is armed; toggling the override off returns the picker yellow (4,493 px)"
+  },
+  "chams_overlay_color_override_priority": {
+    "disposition": "implemented",
+    "reason": "live 2026-12-11: 'Zeta' moved from the friends list to playerlist_priority with the priority override armed turns the overlay material esp_player_priority_color red (red 3,275 -> 11,415 px); the status source is the engine player name matched against texts.cfg"
+  },
+  "chams_weapon_material": {
+    "disposition": "implemented",
+    "reason": "live 2026-12-11: the hook classifies the held-weapon draw (ClientClass 117, predicted_viewmodel) and forces the generated kw/c4_chams VMT with a held reference count; SMG renders solid green, hands untouched"
+  },
+  "chams_weapon_overlay": {
+    "disposition": "implemented",
+    "reason": "live 2026-12-11: overlay combo tints the weapon pass with the overlay color under $ignorez (stasis magenta measured on the SMG); key loaded from chams_weapon_overlay"
+  },
+  "console_key_style": {
+    "disposition": "ui-owned",
+    "reason": "keybind style selector stored by the keybind widget; not a gameplay consumer"
+  },
+  "entities_click_manager_key_style": {
+    "disposition": "ui-owned",
+    "reason": "keybind style selector stored by the keybind widget"
+  },
+  "esp_player_priority_color_outline": {
+    "disposition": "blocked",
+    "reason": "priority outline rendering does not exist yet (F4)"
+  },
+  "exploits_freeze_players_key_style": {
+    "disposition": "ui-owned",
+    "reason": "keybind style selector stored by the keybind widget"
+  },
+  "exploits_tickbase_set_uncharge_rate": {
+    "disposition": "implemented",
+    "reason": "tickbase uncharge model is live: the uncharge rate is applied per discharge (combat_tick clamps exploits_tickbase_uncharge_rate to 1..45 when this switch is on)"
+  },
+  "exploits_tickbase_uncharge_rate": {
+    "disposition": "implemented",
+    "reason": "live-verified in the parity ledger: five discharges of shift=2 ticks each"
+  },
+  "legit_bezier_0": {
+    "disposition": "unsupported",
+    "reason": "recovered smoothing uses max-angle-step, not bezier control points"
+  },
+  "legit_bezier_1": {
+    "disposition": "unsupported",
+    "reason": "recovered smoothing uses max-angle-step, not bezier control points"
+  },
+  "legit_bezier_2": {
+    "disposition": "unsupported",
+    "reason": "recovered smoothing uses max-angle-step, not bezier control points"
+  },
+  "legit_bezier_3": {
+    "disposition": "unsupported",
+    "reason": "recovered smoothing uses max-angle-step, not bezier control points"
+  },
+  "menu_key_style": {
+    "disposition": "ui-owned",
+    "reason": "keybind style selector stored by the keybind widget"
+  },
+  "menu_scheme": {
+    "disposition": "ui-owned",
+    "reason": "theme scheme colour; owned by the theme editor's Scheme slot"
+  },
+  "menu_watermark_extras": {
+    "disposition": "implemented",
+    "reason": "implemented: SeedWatermarkExtras (recovered_menu.cpp) honours the saved menu_watermark_extras list across config load and kw set; live-proven (kw set menu_watermark_extras 5 -> list[0,2] mask=5)."
+  },
+  "misc_freecam_back_key_style": {
+    "disposition": "ui-owned",
+    "reason": "keybind style selector stored by the keybind widget"
+  },
+  "misc_freecam_down_key_style": {
+    "disposition": "ui-owned",
+    "reason": "keybind style selector stored by the keybind widget"
+  },
+  "misc_freecam_forward_key_style": {
+    "disposition": "ui-owned",
+    "reason": "keybind style selector stored by the keybind widget"
+  },
+  "misc_freecam_left_key_style": {
+    "disposition": "ui-owned",
+    "reason": "keybind style selector stored by the keybind widget"
+  },
+  "misc_freecam_right_key_style": {
+    "disposition": "ui-owned",
+    "reason": "keybind style selector stored by the keybind widget"
+  },
+  "misc_freecam_spectate_key_style": {
+    "disposition": "ui-owned",
+    "reason": "keybind style selector stored by the keybind widget"
+  },
+  "misc_freecam_speed_key_style": {
+    "disposition": "ui-owned",
+    "reason": "keybind style selector stored by the keybind widget"
+  },
+  "misc_freecam_stop_spectate_key_style": {
+    "disposition": "ui-owned",
+    "reason": "keybind style selector stored by the keybind widget"
+  },
+  "misc_freecam_up_key_style": {
+    "disposition": "ui-owned",
+    "reason": "keybind style selector stored by the keybind widget"
+  },
+  "misc_safe_mode_alert": {
+    "disposition": "implemented",
+    "reason": "implemented: core.cpp reads misc_safe_mode_alert and emits a one-shot KW_WARN per stripped safe-mode rule (alerted[] guard); safe-mode matrix test covers the 30-row table."
+  },
+  "playerlist_highlight_staff": {
+    "disposition": "blocked",
+    "reason": "engine-limited: the row paint in recovered_menu.cpp requires row.have_usergroup, but this GMod client resolves no m_szUserGroup netvar (kw diag players resource_off ug=-1 on 2026-12-11, build 20980) and kw diag resource reports every row ug=\" have=0, so the cfg_on(playerlist_highlight_staff) arm cannot be entered live. The unconditional index==1 host arm paints the staff colour regardless of the key. Needs a userinfo character-data path or a human two-player session on a server that replicates usergroup."
+  },
+  "playerlist_show_steam_name": {
+    "disposition": "blocked",
+    "reason": "engine-limited: the selector picks row.steam_name when non-empty, but CEngineClient::GetPlayerInfo friendsname is empty for every row in this GMod build (kw diag feed 2026-12-11: p1 name=larp steam=\" guid STEAM_0:0:11111111, p2 name=Zeta steam=\" guid BOT), so both settings render the engine name. Needs a real Steam persona source (friendsname) that this engine populates."
+  },
+  "rage_simulation": {
+    "disposition": "implemented",
+    "reason": "implemented: core.cpp reads rage_simulation into settings; combat_tick.hpp applies bounded movement prediction (Ragebot::PredictPoint, 8-tick horizon capped at 96 units) when cfg.rage_simulation && count > 0."
+  },
+  "rage_tpt": {
+    "disposition": "implemented",
+    "reason": "implemented: core.cpp reads rage_tpt (n, default 128) into settings; combat_tick.hpp uses cfg.rage_tpt as the target-perception-tick cadence (tpt_target/tpt_ticks_left) gating target switching."
+  },
+  "misc_engine_pred": {
+    "disposition": "implemented",
+    "reason": "implemented and live-verified on 2026-12-11 (phase2g): CreateMove runs the recovered 0x3496C0 body through VClientPrediction001/GameMovement001 behind misc_engine_pred, after the 0x349A30 fix helper. Live session 23824: attempts=begun=completed=2621 with 0 round-trip failures over 23.3 s, including a moving sample (velocity -200,0,0 saved and restored exactly) and a ducking sample (flags 0x101->0x107); the seed write matched MD5(command_number)&0x7FFFFFFF for all 8 sampled commands and the cell read back -1 outside the tick. Evidence: docs/reconstruction/evidence/phase2g_prediction_live_2026-12-11.txt."
+  },
+  "misc_engine_pred_fix": {
+    "disposition": "implemented",
+    "reason": "implemented and live-verified on 2026-12-11 (phase2g): the 0x349A30 fix helper runs once per real command before SetupMove (fix_calls == completed == 2621 in the measured session) and writes the client-state clock through prediction slot +0x18, matching the recovered scheduler order in 0x2FC560. Evidence: docs/reconstruction/evidence/phase2g_prediction_live_2026-12-11.txt."
+  }
+}

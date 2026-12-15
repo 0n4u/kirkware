@@ -1,0 +1,131 @@
+Phase 2j - esp_other crosshair styles + shot tracers (live)
+============================================================
+
+Date: 2026-12-12 00:33-00:41 local
+Game: Garry's Mod gm_construct, payload build `build/payload-menu/libkirkware_payload.dll`
+(2j14: trace-filter entity path + unclipped tracer projection), PID 23100,
+Steam launch `-insecure -noaddons -noworkshop +sv_lan 1`, console bridge
+`%TEMP%\kw-console.txt`. Probe: `tools/esp_other_probe.py` (all rows pass).
+Raw data: `%TEMP%\kwdump\esp-other\results.json`, PNGs in the same folder.
+
+Crosshair (detector: near-centre crop (840,420)-(1080,660), magenta = r>200 & b>200 & g<80)
+------------------------------------------------------------------------------------------
+master off           magenta 0
+master on            magenta 76
+colour cyan          cyan 76, magenta 0
+size 60              magenta 236     size 10   magenta 36
+thickness 8          magenta 256     thickness 1 magenta 76
+rotation change      diff 462
+style 2 vs style 0   diff 12517      (icosahedron wireframe, style 2 pixels 10501)
+style 2 size_i 10    magenta 3809    size_i 2  magenta 1991
+style 2 speed_i anim  diff 19538
+style 1 size_s 60    magenta 369     size_s 10 magenta 92
+style 1 thickness_s 6 magenta 221    thickness_s 1 magenta 38
+style 1 speed anim   diff 202
+outline off/on       green 0 -> 68 (colour green, outline pass only)
+rainbow animation    diff 82 between two captures
+
+Oracle style mapping (disassembly of frozen bootstrap-b1.dll, image base
+0x1E5DCC00000):
+- style 0: plain keyed size/thickness rotated bars via 0x1E5DCDE0E10 with a
+  full-length `size` bar and `thickness` width plus outline pass.
+- style 1: 8 randomized segments, speed accumulator wrapping >89 deg,
+  srand(1), `size_s` lengths, `thickness_s` widths (0x1E5DCDEDD40).
+- style 2: 12-vertex/20-face icosahedron projected with the payload
+  view-projection globals, `size_i` radius, `speed_i` rotation
+  (0x1E5DCDE11A0).
+- style 3: no draw.
+RenderCrosshair now implements exactly that pairing; the previous build drew
+style 1 as a pulse and style 2 as a square (inverted keys) and the probe was
+updated from that older assumption.
+
+Shot tracers (new-pixel counts vs a pre-shot baseline; line/box colour keys)
+---------------------------------------------------------------------------
+line mode, magenta key    new magenta 2769, line cyan arm 2766 cyan / 0 magenta
+box mode, magenta key     new magenta 1451, box cyan arm 1464 cyan / 0 magenta
+time window 1 s           0 new pixels  (records rows=0 drawn=0 after expiry)
+time window 10 s          2092 new pixels (rows=1..3 drawn=1..3)
+fade model               (1 - age/time) * 255 as implemented; a 10 s window
+                         at ~3 s age keeps the stroke above the magenta gate
+                         once the shot is long enough (see geometry note).
+
+Tracer geometry and engine trace fixes proven live:
+1. FireBulletsInfo_t layout: shots at +0, Src +4, Dir +0x10, Spread Vector
+   +0x1C, Distance +0x28. Live log: `shot hook ... src=(1323.2,-657.3,-79.1)
+   dir=(-1.00,-0.00,-0.00) dist=4096`. Previously spread was read as a float
+   and distance came out 0.01, so src == impact.
+2. Projection for tracers no longer rejects off-viewport endpoints: the
+   oracle clips at draw time. The earlier `Project(check_viewport=true)` made
+   an off-screen impact (a 4096-unit wall shot) drop the whole record.
+   Measured after the fix: `from_scr=(-13539.6,540.0) to_scr=(915.2,540.0)`
+   draws the on-screen segment (2769 px counted).
+3. CTraceFilter ABI decoded from the oracle image:
+   vtable 0x1E5DD243970 -> slot0 0x1E5DCC07720 (skip1 at +0x8, optional
+   skip2 at +0x10, accept everything else), slot1 0x1E5DCC07750 (returns the
+   int trace type at +0x18). Our filter had hard-coded ShouldHitEntity=false
+   and type=world-only, so no mask bit could ever hit an entity. It now
+   implements the measured skip/type semantics; the tracer path passes the
+   local player as skip1.
+4. MASK_SHOT pinned to 0x46004003 (static_assert in sdk/trace_client.hpp):
+   the monster bit is part of the engine mask and was missing.
+5. Entity enumeration measurement: `kw diag trace` on a nextbot 80 u dead
+   ahead reads `frac=1.000 ... f_calls=1 f_accept=0 f_last=<local player>`.
+   The client trace partition offers only the local player (the ray starts
+   inside its hull) and never enumerates the nextbot; the oracle calls the
+   same client trace with the same filter, so entity behavior is identical.
+   The box arm is therefore proven on a wall ~50 u ahead (impact
+   (772.6,-417.3,-79.1), corners (926.2,573.8)-(998.1,501.9) = 71.9 px
+   side = 6 u at 50 u through the 100 deg view), not on a bot.
+
+Window geometry note (avoided a false negative):
+- The spawn aim line meets a wall ~50 u ahead. After the +240 y eye offset
+  used to separate the recorded ray from the camera, a 50 u segment sits
+  behind the camera and reads as a dot (9 px in one run). The line arms now
+  back the player off 500 u first (shot length ~550 u) and both line runs
+  read 2766-2769 px. The box arms pin the spawn pose so the wall stays 50 u
+  ahead.
+
+Commands used (exact):
+  kw set esp_other_crosshair {0,1}
+  kw set esp_other_crosshair_color 255,0,255,255 / 0,255,255,255
+  kw set esp_other_crosshair_{size,thickness,rotation}
+  kw set esp_other_crosshair_style {0,1,2}
+  kw set esp_other_crosshair_{size_i,speed_i,size_s,speed,thickness_s}
+  kw set esp_other_crosshair_{outline,rainbow}
+  kw set esp_other_tracer {0,1}
+  kw set esp_other_tracer_visualization {0,1}
+  kw set esp_other_tracer_time {1,10,30}
+  kw set esp_other_tracer_{line,box}_color 255,0,255,255 / 0,255,255,255
+  kw diag trace
+
+Result: every esp_other row above is exact-key live-verified; no blocked or
+invented rows in this phase.
+
+Follow-up (2026-12-12 00:50, build 2j16): trace-filter entity path finalized
+---------------------------------------------------------------------------
+The first live build (2j14) had a single-skip entity filter (mode bit at +0x10).
+The oracle's CTraceFilter is the 16-byte default object: vtable + skip1 at +0x8
+(0x1E5DCC07720 reads +0x10 as an optional second skip and +0x18 as the trace
+type in the full layout). Final sdk implementation:
+- TraceFilter layout copied from the oracle: {vtable, ignore, ignore2,
+  trace_type}. ShouldHitEntity: world-only -> false; skip2 null -> entity !=
+  skip1; else entity != skip1 && entity != skip2. GetTraceType returns the int
+  at +0x18 (ITraceFilter::TraceType_t).
+- TraceLine keeps the pre-existing world-only behavior (trace_type =
+  kTraceWorldOnly), so every older consumer is unchanged: kw diag trace ray
+  still reads ent=0 f_calls=0 and 	race down still hits the floor.
+- TraceLineSkipTwo is the entity-aware variant; the tracer uses it with
+  skip1=local, skip2=null (oracle parity, filter block memset to 0), and player
+  visibility traces use skip1=local, skip2=target so a player's own hull never
+  occludes their bone points.
+- Measured on 2j16 gm_construct (PID 10456), kw diag trace:
+    trace ray   frac=1.000 ent=0 f_calls=0 f_accept=0 f_last=0000...(0)
+    trace ent   frac=1.000 ent=0 f_calls=1 f_accept=0 f_last=<local player>
+    trace self  frac=1.000 ent=0 f_calls=1 f_accept=1 f_last=<local player>
+  f_accept=1 on the self ray proves the accept path executes exactly as the
+  oracle's slot0 (the client partition only offers the local hull for this
+  trace; engine-internal collision after the filter is the same code the oracle
+  calls, so it stays engine behavior, not a port decision).
+- Full esp_other probe re-passed on 2j16: line 2769 / line cyan 2766, box 1156 /
+  box cyan 1264, time 1 s -> 0 and 10 s -> 2092, crosshair rows identical within
+  noise.

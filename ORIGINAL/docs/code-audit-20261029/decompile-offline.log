@@ -1,0 +1,30 @@
+....................F................................... [ 77%]
+................                                                         [100%]
+================================== FAILURES ===================================
+______________ test_manifest_matches_authoritative_loader_source ______________
+
+    def test_manifest_matches_authoritative_loader_source():
+        actual = module.build_manifest()
+        on_disk = json.loads(module.OUTPUT.read_text(encoding='utf-8'))
+>       assert actual == on_disk
+E       AssertionError: assert {'loader_sour..., ...}], ...}} == {'loader_sour..., ...}], ...}}
+E         
+E         Omitting 3 identical items, use -vv to show
+E         Differing items:
+E         {'loader_source_sha256': '1b5032891bb7dfc98f90aec2b56dcadc95850274841cba67be9b78200e86d119'} != {'loader_source_sha256': 'e30a4e46f06a6b8b65edd1b324e125c75cf08dd5b9b5bf1ede76a633b7847683'}
+E         Use -v to get more diff
+
+tests\test_loader_hook_contracts.py:16: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_loader_hook_contracts.py::test_manifest_matches_authoritative_loader_source
+1 failed, 71 passed, 16 subtests passed in 34.29s
+Traceback (most recent call last):
+  File "decompile\tests\run_offline.py", line 107, in <module>
+    main()
+  File "decompile\tests\run_offline.py", line 57, in main
+    run([sys.executable, "-m", "pytest", "-q", ROOT/"tests"])
+  File "decompile\tests\run_offline.py", line 51, in run
+    result.check_returncode()
+  File "%TEMP%\hermes\hermes-agent\.hermes-runtime\python\cpython-3.11-windows-x86_64-none\Lib\subprocess.py", line 502, in check_returncode
+    raise CalledProcessError(self.returncode, self.args, self.stdout,
+subprocess.CalledProcessError: Command '['%USERPROFILE%\\AppData\\Local\\hermes\\hermes-agent\\venv\\Scripts\\python.exe', '-m', 'pytest', '-q', '%USERPROFILE%\\Desktop\\new\\decompile\\tests']' returned non-zero exit status 1.

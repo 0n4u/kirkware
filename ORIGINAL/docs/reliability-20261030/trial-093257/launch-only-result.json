@@ -1,0 +1,7 @@
+{
+  "start": "2026-10-30T09:33:58.501491-05:00",
+  "exit_code": 0,
+  "stdout": "fixed_steam_dispatch_status=2 win32_or_hresult=0x00000000\n",
+  "stderr": "",
+  "scope": "launch-only: production helper; no injection linked"
+}

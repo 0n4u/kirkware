@@ -1,0 +1,47 @@
+{
+  "owner_rva": "0x1d90",
+  "runtime_vector_rva": "0xb6e4d0",
+  "record_stride": 64,
+  "tabs": [
+    {
+      "index": 0,
+      "label": "legit"
+    },
+    {
+      "index": 1,
+      "label": "rage"
+    },
+    {
+      "index": 2,
+      "label": "players"
+    },
+    {
+      "index": 3,
+      "label": "entities"
+    },
+    {
+      "index": 4,
+      "label": "exploits"
+    },
+    {
+      "index": 5,
+      "label": "misc"
+    },
+    {
+      "index": 6,
+      "label": "lua"
+    },
+    {
+      "index": 7,
+      "label": "logger"
+    },
+    {
+      "index": 8,
+      "label": "playerlist"
+    },
+    {
+      "index": 9,
+      "label": ""
+    }
+  ]
+}

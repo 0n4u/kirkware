@@ -1,0 +1,90 @@
+# Phase 2i — engine-limited rows measured and moved to blocked
+
+Date: 2026-12-11 22:06-22:15 local
+Game: Garry's Mod, PID 20980, gm_construct, rebuilt payload
+(build/payload-menu/libkirkware_payload.dll).
+
+Purpose: settle the six `implemented` matrix rows that had no exact-key live
+proof. Each was tested against the live client; two depend on engine data this
+build does not populate and four depend on a render body that is still a
+gate-only stub. No source behavior was changed; the dispositions and the parity
+ledger now say what the build actually does.
+
+## playerlist_highlight_staff — blocked (no usergroup netvar)
+
+Consumer: `source/payload/menu/recovered_menu.cpp:1800` paints
+`playerlist_highlight_staff_color` only when
+`row.alive && row.have_usergroup && row.usergroup[0] &&
+cfg_on("playerlist_highlight_staff") && strcmp(usergroup,"user") != 0`.
+The same block has an unconditional `row.index == 1` host arm at line 1805,
+which paints the staff colour with the key off.
+
+Measured live:
+
+```
+kw diag players -> [diag] players max=189 info_ready=1 resource_off=(hp=9192
+  ar=9708 ping=6864 team=8544 frags=-1 deaths=7896 alive=9060 stride=4 ug=-1)
+kw diag resource -> [diag] resource p2 team=1001(rt=1001) hp=100 armor=0
+  ping=0 frags=-1 deaths=0 alive=1(stat=1 has_stats=1) name='Zeta' steam=''
+  sid=0 ug=''(have=0)
+```
+
+`ug=-1` means the client receiver table for this GMod build has no
+`m_szUserGroup` prop: the cumulated offset is never found, so
+`row.have_usergroup` stays false for every player and the key-gated arm is
+unreachable. Setting a bot's usergroup server-side cannot change a property the
+client never receives. Result: key off and key on render the identical
+playerlist; only the host row is painted, and it is painted because of the
+index arm, not the key. Blocked until a userinfo/character-data source or a
+server that replicates usergroup exists.
+
+## playerlist_show_steam_name — blocked (no friendsname)
+
+Consumer: `recovered_menu.cpp:1755-1761` uses `row.steam_name` when the key is
+on and the string is non-empty; otherwise the engine name. `row.steam_name` is
+copied from `CEngineClient::GetPlayerInfo(...).friendsname` in
+`core.cpp:5007/5152`.
+
+Measured live (anonymous mode off, friends list cleared):
+
+```
+kw diag feed -> [diag] feed rows=2 local=1 anonymous=0 notify=1
+  [diag] feed p2 name='Zeta' steam='' guid='BOT' id=0 session=1246 ping=0(have=1)
+  [diag] feed p1 name='player' steam='' guid='STEAM_0:0:11111111' id=76561197982487950
+  session=1779 ping=5(have=1)
+```
+
+Both the bot and the local player report an empty friendsname, even though the
+local SteamID64 resolves. With no persona string in the row, key on and key off
+render the same engine name. The SteamPersonaName resolver exists but is not
+what this row consumes. Blocked until friendsname is populated (real Steam
+client persona in the userinfo) or the row is pointed at a measured persona
+source.
+
+## chams_backtrack_* override keys — blocked (render body is a stub)
+
+`RenderBacktrackChams` in `source/payload/chams/chams.cpp:454-462` gates on
+`config.backtrack_enable` and `ShouldRenderEntity` and then returns without
+drawing. It is called from the DrawModel hook at line 618, but no material bind
+or past-pose draw follows, so the four override keys
+(`chams_backtrack_material_color_override_friend/priority`,
+`chams_backtrack_overlay_color_override_friend/priority`) cannot change any
+in-game pixel. Their only exercised consumer is the menu preview path
+(`UpdateAttachedMaterials`, `preview_backtrack`), which is a swatch, not the
+game feature. The arm order they share is already frozen by the chams-relation
+gate (4 mutants); the missing piece is the actual backtrack pose draw.
+
+Needs: record bone matrices for the ghost frame, a temporary entity/pose swap
+(or SetUpBones with the record matrices) around IVModelRender::DrawModel, then
+the same ForcedMaterialOverride bind that the weapon/hands chams path uses.
+
+## Ledger
+
+- `parity/feature_dispositions.json`: highlight_staff, show_steam_name and the
+  four backtrack override keys moved `implemented` -> `blocked` with the
+  measured reasons above. Tally now: 19 implemented, 31 ui-owned, 3 blocked,
+  4 unsupported.
+- `parity/feature-parity.csv`: exact-key `blocked` rows appended with this
+  evidence.
+- Feature matrix regenerated; the four chams rows and two playerlist rows show
+  BLOCKED instead of an unproven OFFLINE.

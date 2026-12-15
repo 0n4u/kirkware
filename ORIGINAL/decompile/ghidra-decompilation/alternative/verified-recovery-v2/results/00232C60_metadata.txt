@@ -1,0 +1,49 @@
+program=bootstrap-b1-oracle.dll
+image_base=1e5dcc00000
+executable_sha256=45f1d09bea088ecf75bb2ab8df0ef56180086f96ba534dcdd51b0e5e0299790b
+language=x86:LE:64:default
+compiler=windows
+function=FUN_1e5dce32c60
+body=[[1e5dce32c60, 1e5dce340da]]
+body_addresses=5243
+variable=[undefined8 local_res18@Stack[0x18]:8] storage=Stack[0x18]:8 source=DEFAULT
+variable=[undefined8 local_res10@Stack[0x10]:8] storage=Stack[0x10]:8 source=DEFAULT
+variable=[undefined8 local_res8@Stack[0x8]:8] storage=Stack[0x8]:8 source=DEFAULT
+variable=[undefined local_38@Stack[-0x38]:1] storage=Stack[-0x38]:1 source=DEFAULT
+variable=[undefined1[16] local_48@Stack[-0x48]:16] storage=Stack[-0x48]:16 source=DEFAULT
+variable=[undefined1[16] local_58@Stack[-0x58]:16] storage=Stack[-0x58]:16 source=DEFAULT
+variable=[undefined1[16] local_68@Stack[-0x68]:16] storage=Stack[-0x68]:16 source=DEFAULT
+variable=[undefined1[16] local_78@Stack[-0x78]:16] storage=Stack[-0x78]:16 source=DEFAULT
+variable=[undefined1[16] local_88@Stack[-0x88]:16] storage=Stack[-0x88]:16 source=DEFAULT
+variable=[undefined1[16] local_98@Stack[-0x98]:16] storage=Stack[-0x98]:16 source=DEFAULT
+variable=[undefined1[16] local_a8@Stack[-0xa8]:16] storage=Stack[-0xa8]:16 source=DEFAULT
+variable=[undefined1[16] local_b8@Stack[-0xb8]:16] storage=Stack[-0xb8]:16 source=DEFAULT
+variable=[undefined1[16] local_c8@Stack[-0xc8]:16] storage=Stack[-0xc8]:16 source=DEFAULT
+variable=[undefined1[16] local_d8@Stack[-0xd8]:16] storage=Stack[-0xd8]:16 source=DEFAULT
+variable=[undefined8 local_10e0@Stack[-0x10e0]:8] storage=Stack[-0x10e0]:8 source=DEFAULT
+variable=[undefined8 local_10e8@Stack[-0x10e8]:8] storage=Stack[-0x10e8]:8 source=DEFAULT
+variable=[undefined4 local_10f0@Stack[-0x10f0]:4] storage=Stack[-0x10f0]:4 source=DEFAULT
+variable=[undefined4 local_10f4@Stack[-0x10f4]:4] storage=Stack[-0x10f4]:4 source=DEFAULT
+variable=[undefined8 local_1100@Stack[-0x1100]:8] storage=Stack[-0x1100]:8 source=DEFAULT
+variable=[undefined local_1108@Stack[-0x1108]:1] storage=Stack[-0x1108]:1 source=DEFAULT
+variable=[undefined8 local_1118@Stack[-0x1118]:8] storage=Stack[-0x1118]:8 source=DEFAULT
+variable=[undefined8 local_1120@Stack[-0x1120]:8] storage=Stack[-0x1120]:8 source=DEFAULT
+variable=[undefined8 local_1138@Stack[-0x1138]:8] storage=Stack[-0x1138]:8 source=DEFAULT
+variable=[undefined8 local_1140@Stack[-0x1140]:8] storage=Stack[-0x1140]:8 source=DEFAULT
+variable=[undefined8 local_1150@Stack[-0x1150]:8] storage=Stack[-0x1150]:8 source=DEFAULT
+variable=[undefined8 local_1158@Stack[-0x1158]:8] storage=Stack[-0x1158]:8 source=DEFAULT
+variable=[undefined8 local_1178@Stack[-0x1178]:8] storage=Stack[-0x1178]:8 source=DEFAULT
+variable=[undefined4 local_1184@Stack[-0x1184]:4] storage=Stack[-0x1184]:4 source=DEFAULT
+variable=[undefined4 local_1188@Stack[-0x1188]:4] storage=Stack[-0x1188]:4 source=DEFAULT
+variable=[undefined4 local_118c@Stack[-0x118c]:4] storage=Stack[-0x118c]:4 source=DEFAULT
+variable=[undefined4 local_1190@Stack[-0x1190]:4] storage=Stack[-0x1190]:4 source=DEFAULT
+variable=[undefined4 local_1194@Stack[-0x1194]:4] storage=Stack[-0x1194]:4 source=DEFAULT
+variable=[undefined4 local_1198@Stack[-0x1198]:4] storage=Stack[-0x1198]:4 source=DEFAULT
+variable=[undefined4 local_119c@Stack[-0x119c]:4] storage=Stack[-0x119c]:4 source=DEFAULT
+variable=[undefined4 local_11a0@Stack[-0x11a0]:4] storage=Stack[-0x11a0]:4 source=DEFAULT
+variable=[undefined8 local_11a8@Stack[-0x11a8]:8] storage=Stack[-0x11a8]:8 source=DEFAULT
+variable=[undefined1[16] local_11b8@Stack[-0x11b8]:16] storage=Stack[-0x11b8]:16 source=DEFAULT
+variable=[undefined1[16] local_11c8@Stack[-0x11c8]:16] storage=Stack[-0x11c8]:16 source=DEFAULT
+variable=[undefined8 local_11d8@Stack[-0x11d8]:8] storage=Stack[-0x11d8]:8 source=DEFAULT
+variable=[undefined8 local_11e0@Stack[-0x11e0]:8] storage=Stack[-0x11e0]:8 source=DEFAULT
+variable=[undefined8 local_11e8@Stack[-0x11e8]:8] storage=Stack[-0x11e8]:8 source=DEFAULT

@@ -1,0 +1,36 @@
+{
+  "oracle_sha256": "0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e",
+  "tools": {
+    "capstone": "5.0.7",
+    "unicorn": "2.1.4",
+    "pefile": "2024.8.26"
+  },
+  "reassembly_build": {
+    "command": [
+      "C:/tools/llvm-mingw/bin/clang++.exe",
+      "-c",
+      "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64url-digit-454ff0-reassembly-glxk1csy\\leaf.s",
+      "-o",
+      "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64url-digit-454ff0-reassembly-glxk1csy\\leaf.o"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "scratch": "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64url-digit-454ff0-reassembly-glxk1csy",
+  "original_code_sha256": "d7f82f63a5050bc6f3f9f01b1a9bc8ab44f60daba53a2d25878a20a8613e3a79",
+  "reassembled_code_sha256": "5e27b4f648836bb5ea528068a2edb27f3588a6e922987c695d535695cf3dbf51",
+  "byte_identical": false,
+  "instruction_pairs_equal": true,
+  "reassembled_oracle_comparisons": 512,
+  "caller_instruction_pins": 10,
+  "unchanged_neighboring_source_hashes": {
+    "b64_digit_454f50.cpp": "5fea9ce98694430c75ccfe778966754e8bde172fc43e18af2a9f48e7c3edc832",
+    "b64_digit_454f50.hpp": "0d6b425d5b81f74f7e450e1ab5c59b69587c1c91aa10ffacbb9b7864f5439f04",
+    "b64_digit_454f50_test.cpp": "162b8a3d3ec85f37d3e276c8e2e93c73f533e2cf71a2ffe7c934a9244edd059d",
+    "b64_digit_454f50_oracle.hpp": "4e134fbec40a61aefdae010f46510873c568038f6365c22e86b5bb95753668ce",
+    "b64_digit_454f50_verify.py": "728587c4c66e1d81c58c91377ca1cb364049f2d7d1d2280f3a7f7a85dba0fbd9"
+  },
+  "sibling_unit_stdout": "PASS 1356 checks; all 256 bytes under both promotions; unsigned domain: 64 valid, 192 invalid; signed high bytes: 63\n",
+  "scope": "Leaf reassembly only; caller instruction pins are static evidence, not a decoder integration test."
+}

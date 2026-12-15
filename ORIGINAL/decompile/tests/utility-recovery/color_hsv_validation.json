@@ -1,0 +1,28 @@
+{
+  "family": "HSV/colour pair",
+  "rvAs": [
+    "0x1c72d0",
+    "0x1d440"
+  ],
+  "vectors": 944,
+  "functions": 2,
+  "green": "PASS",
+  "mutants_killed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "mutants_survived": [],
+  "dependency": "real fmodf 0x567440 executed; slow helpers 0x4E0570/0x4E06D0 guarded; NaN/inf excluded"
+}

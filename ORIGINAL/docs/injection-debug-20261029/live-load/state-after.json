@@ -1,0 +1,21 @@
+{
+  "game_cfg": {
+    "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\GarrysMod\\garrysmod\\cfg",
+    "changed": [
+      "client.vdf",
+      "server.vdf"
+    ]
+  },
+  "root_cfg": {
+    "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\GarrysMod\\cfg",
+    "changed": []
+  },
+  "product": {
+    "path": "C:\\kirkware",
+    "changed": []
+  },
+  "carrier_cache": {
+    "path": "%USERPROFILE%\\AppData\\Local\\kirkware",
+    "changed": []
+  }
+}

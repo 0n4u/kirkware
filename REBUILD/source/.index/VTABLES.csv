@@ -1,0 +1,3 @@
+iface,slot,member,verified,evidence
+IClientNetworkable,3,GetClientClass,yes,"measured stub shape movzx eax,[rcx+X];ret; ClientClass -> m_bDormant chain"
+IVEngineClient,95,GetScreenAspect,yes,"ported aspect override hook, live 1.400 readback (PROGRESS 2026-12-13)"

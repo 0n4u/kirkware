@@ -1,0 +1,21 @@
+{
+  "rva": "0x5db0",
+  "vectors": 4913,
+  "green": "PASS",
+  "true_results": 8,
+  "pinned": [
+    "negative zero counts as zero",
+    "no epsilon: smallest denormal is false",
+    "NaN is false via the parity exit"
+  ],
+  "mutants_killed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "mutants_survived": [],
+  "note": "bounded leaf predicate replay; not a recovered feature"
+}

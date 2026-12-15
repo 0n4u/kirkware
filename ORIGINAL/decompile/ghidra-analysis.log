@@ -1,0 +1,264 @@
+2026-09-20 20:42:17 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Tools/ghidra_12.1.3_PUBLIC/ghidra_12.1.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-09-20 20:42:17 INFO  (LoggingInitialization) Using log file: %USERPROFILE%\Desktop\Secret Service FRESH\analysis\ghidra-analysis.log  
+2026-09-20 20:42:17 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-09-20 20:42:17 INFO  (Preferences) Loading user preferences: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.3_PUBLIC\preferences  
+2026-09-20 20:42:17 INFO  (ClassSearcher) Searching for classes...  
+2026-09-20 20:42:18 INFO  (ClassSearcher) Class search complete (939 ms)  
+2026-09-20 20:42:19 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-09-20 20:42:19 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-09-20 20:42:19 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-09-20 20:42:19 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-09-20 20:42:19 INFO  (FileCacheMaintenanceDaemon) Starting cache cleanup: %USERPROFILE%\AppData\Local\ghidra\fscache2  
+2026-09-20 20:42:19 INFO  (FileCacheMaintenanceDaemon) Finished cache cleanup, estimated storage used: 0  
+2026-09-20 20:42:19 INFO  (AnalyzeHeadless) Headless startup complete (3057 ms)  
+2026-09-20 20:42:19 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
+2026-09-20 20:42:19 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    %USERPROFILE%\Desktop\Secret Service FRESH\analysis\tools
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts  
+2026-09-20 20:42:19 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-09-20 20:42:19 INFO  (HeadlessAnalyzer) Creating project: %USERPROFILE%\Desktop\Secret Service FRESH\analysis\ghidra-project\FreshKirkware  
+2026-09-20 20:42:20 INFO  (DefaultProject) Creating project: %USERPROFILE%\Desktop\Secret Service FRESH\analysis\ghidra-project\FreshKirkware  
+2026-09-20 20:42:20 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
+2026-09-20 20:42:20 INFO  (HeadlessAnalyzer)      project: %USERPROFILE%\Desktop\Secret Service FRESH\analysis\ghidra-project\FreshKirkware  
+2026-09-20 20:42:20 INFO  (HeadlessAnalyzer) IMPORTING: file:///%USERPROFILE%/Desktop/Secret Service FRESH/analysis/working/bootstrap-b1-oracle.dll  
+2026-09-20 20:42:21 INFO  (ProgramLoader) Using Loader: Portable Executable (PE)  
+2026-09-20 20:42:21 INFO  (ProgramLoader) Using Language/Compiler: x86:LE:64:default:windows  
+2026-09-20 20:42:21 INFO  (ProgramLoader) Using Library Search Path: [., C:\WINDOWS\SysWOW64, C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\bin, C:\WINDOWS\Sun\Java\bin, C:\WINDOWS\system32, C:\WINDOWS, %USERPROFILE%\bin, C:\Program Files\Git\mingw64\bin, C:\Program Files\Git\usr\local\bin, C:\Program Files\Git\usr\bin, %TEMP%\hermes\node, %TEMP%\hermes\node\bin, %TEMP%\hermes\hermes-agent\venv\Scripts, C:\Program Files\Eclipse Adoptium\jdk-17.0.20.8-hotspot\bin, C:\WINDOWS\System32\Wbem, C:\WINDOWS\System32\WindowsPowerShell\v1.0, C:\WINDOWS\System32\OpenSSH, C:\Program Files\dotnet, C:\Program Files\Process Lasso, C:\Program Files\nodejs, C:\Program Files (x86)\dotnet, C:\Program Files\Git\cmd, C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common, C:\Program Files\cursor\resources\app\bin, C:\Program Files\GitHub CLI, C:\Program Files\CMake\bin, C:\Program Files\Cloudflare\Cloudflare WARP, C:\Program Files\PowerShell\7, %USERPROFILE%\AppData\Local\imput\Helium\Application, C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR, %TEMP%\hermes\bin, %USERPROFILE%\AppData\Local\Programs\Python\Python314\Scripts, %USERPROFILE%\AppData\Local\Programs\Python\Python314, %USERPROFILE%\AppData\Local\Programs\Python\Python312\Scripts, %USERPROFILE%\AppData\Local\Programs\Python\Python312, %USERPROFILE%\AppData\Local\Programs\Python\Launcher, %USERPROFILE%\AppData\Local\Microsoft\WindowsApps, %USERPROFILE%\AppData\Roaming\npm, %USERPROFILE%\AppData\Local\Programs\Microsoft VS Code\bin, %USERPROFILE%\AppData\Local\Programs\Ollama, %USERPROFILE%\.dotnet\tools, %USERPROFILE%\.local\bin, %USERPROFILE%\AppData\Local\Microsoft\WinGet\Packages\Microsoft.Gaming.GamingServicesRepairTool_Microsoft.Winget.Source_8wekyb3d8bbwe, %USERPROFILE%\AppData\Local\spicetify, %USERPROFILE%\AppData\Local\plannotator, %USERPROFILE%\AppData\Local\Microsoft\WinGet\Packages\BurntSushi.ripgrep.MSVC_Microsoft.Winget.Source_8wekyb3d8bbwe\ripgrep-15.2.0-x86_64-pc-windows-msvc, %USERPROFILE%\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-8.1.2-full_build\bin, %USERPROFILE%\AppData\Local\Microsoft\WinGet\Packages\jqlang.jq_Microsoft.Winget.Source_8wekyb3d8bbwe, %USERPROFILE%\AppData\Local\Microsoft\WinGet\Packages\SQLite.SQLite_Microsoft.Winget.Source_8wekyb3d8bbwe, %USERPROFILE%\AppData\Local\Microsoft\WinGet\Packages\Ookla.Speedtest.CLI_Microsoft.Winget.Source_8wekyb3d8bbwe, C:\Program Files (x86)\Nmap, %USERPROFILE%\AppData\Local\Microsoft\WinGet\Links, %USERPROFILE%\AppData\Local\Programs\Cua\cua-driver\bin, %USERPROFILE%\AppData\Local\Microsoft\WinGet\Packages\DenoLand.Deno_Microsoft.Winget.Source_8wekyb3d8bbwe, %USERPROFILE%\AppData\Local\Programs\codebase-memory-mcp, %USERPROFILE%\AppData\Local\Microsoft\WinGet\Packages\LibreHardwareMonitor.LibreHardwareMonitor_Microsoft.Winget.Source_8wekyb3d8bbwe, C:\Program Files\Git\usr\bin\vendor_perl, C:\Program Files\Git\usr\bin\core_perl]  
+2026-09-20 20:42:22 INFO  (TLSDirectory) TLS callbacks at 1e5dd190340  
+2026-09-20 20:42:27 DEBUG (WEVTResourceDataType) Error processing Provider Element.  
+2026-09-20 20:42:28 INFO  (TLSDirectory) TLS callbacks at 1801479f0  
+2026-09-20 20:42:28 WARN  (ExportDataDirectory) Invalid or missing function at 18015e1e0  
+2026-09-20 20:42:30 INFO  (TLSDirectory) TLS callbacks at 180632c40  
+2026-09-20 20:42:30 WARN  (ExportDataDirectory) Invalid or missing function at 18071975c  
+2026-09-20 20:42:34 INFO  (TLSDirectory) TLS callbacks at 18003ee78  
+2026-09-20 20:42:35 WARN  (ExportDataDirectory) Invalid or missing function at 1800c894c  
+2026-09-20 20:42:35 DEBUG (WEVTResourceDataType) Error processing Provider Element.  
+2026-09-20 20:42:35 DEBUG (WEVTResourceDataType) Error processing Provider Element.  
+2026-09-20 20:42:36 WARN  (ExportDataDirectory) Invalid or missing function at 1800603a4  
+2026-09-20 20:42:36 DEBUG (WEVTResourceDataType) Error processing Provider Element.  
+2026-09-20 20:42:36 INFO  (ProgramLoader) Additional info:
+Loading file:///%USERPROFILE%/Desktop/Secret Service FRESH/analysis/working/bootstrap-b1-oracle.dll?MD5=26c93444791a235391b45db8fdc928c7...
+------------------------------------------------
+
+Searching 49 paths for library ADVAPI32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/advapi32.dll
+Loading file:///C:/Windows/System32/advapi32.dll?MD5=8b341831df1be2e0b83fb26fc9aba2a4...
+Using existing exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.3_PUBLIC\symbols\win64\advapi32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 49 paths for library BCRYPT.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/bcrypt.dll
+Loading file:///C:/Windows/System32/bcrypt.dll?MD5=d6b7fe005405162bc129ebf3ec036da5...
+[bcrypt.dll]: failed to create WEVTResource at 1800284d0: Failed to resolve data length for WEVTResource
+Using existing exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.3_PUBLIC\symbols\win64\bcrypt.exports
+WARNING: Existing exports file may not be an exact match.
+Library not saved to project.
+------------------------------------------------
+
+Searching 49 paths for library CRYPT32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/crypt32.dll
+Loading file:///C:/Windows/System32/crypt32.dll?MD5=e6ec16df801c885cd6ceab58da2a4bf5...
+Using existing exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.3_PUBLIC\symbols\win64\crypt32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 49 paths for library IMM32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/imm32.dll
+Loading file:///C:/Windows/System32/imm32.dll?MD5=304c1e068240b294c589cf8e999b3c61...
+Using existing exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.3_PUBLIC\symbols\win64\imm32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 49 paths for library KERNEL32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/kernel32.dll
+Loading file:///C:/Windows/System32/kernel32.dll?MD5=046e6b86273b9cc2ed367bdcf9c12b44...
+Using existing exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.3_PUBLIC\symbols\win64\kernel32.exports
+WARNING: Existing exports file may not be an exact match.
+Library not saved to project.
+------------------------------------------------
+
+Searching 49 paths for library MSWSOCK.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/mswsock.dll
+Loading file:///C:/Windows/System32/mswsock.dll?MD5=e0cfeec0bc1dd9659b572b8c565715f7...
+Using existing exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.3_PUBLIC\symbols\win64\mswsock.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 49 paths for library SHELL32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/shell32.dll
+Loading file:///C:/Windows/System32/shell32.dll?MD5=aa8575c390922c7a6f00c6ddf4c63538...
+Using existing exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.3_PUBLIC\symbols\win64\shell32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 49 paths for library SHLWAPI.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/shlwapi.dll
+Loading file:///C:/Windows/System32/shlwapi.dll?MD5=66152731699a275bcbd4aa575223dc98...
+Using existing exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.3_PUBLIC\symbols\win64\shlwapi.exports
+WARNING: Existing exports file may not be an exact match.
+Library not saved to project.
+------------------------------------------------
+
+Searching 49 paths for library USER32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/user32.dll
+Loading file:///C:/Windows/System32/user32.dll?MD5=0a96167c4b0625336617aee21c3a7ad1...
+[user32.dll]: failed to create WEVTResource at 1800e7a70: Failed to resolve data length for WEVTResource
+Using existing exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.3_PUBLIC\symbols\win64\user32.exports
+WARNING: Existing exports file may not be an exact match.
+Library not saved to project.
+------------------------------------------------
+
+Searching 49 paths for library WINMM.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/winmm.dll
+Loading file:///C:/Windows/System32/winmm.dll?MD5=6ec996cd475eac679e62cb9ec054d494...
+[winmm.dll]: failed to create WEVTResource at 180030310: Failed to resolve data length for WEVTResource
+Using existing exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.3_PUBLIC\symbols\win64\winmm.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 49 paths for library WS2_32.DLL...
+Skipping library which is the wrong architecture: file:///C:/Windows/SysWOW64/ws2_32.dll
+Loading file:///C:/Windows/System32/ws2_32.dll?MD5=173a92465198d75800463651cfea0ec8...
+[ws2_32.dll]: failed to create WEVTResource at 18006b4b8: Failed to resolve data length for WEVTResource
+Using existing exports file: %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.3_PUBLIC\symbols\win64\ws2_32.exports
+WARNING: Existing exports file may not be an exact match.
+Library not saved to project.
+------------------------------------------------
+
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.3_PUBLIC\symbols\win64\kernel32.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.3_PUBLIC\symbols\win64\user32.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.3_PUBLIC\symbols\win64\shell32.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.3_PUBLIC\symbols\win64\shlwapi.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.3_PUBLIC\symbols\win64\bcrypt.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.3_PUBLIC\symbols\win64\ws2_32.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.3_PUBLIC\symbols\win64\mswsock.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.3_PUBLIC\symbols\win64\crypt32.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.3_PUBLIC\symbols\win64\imm32.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.3_PUBLIC\symbols\win64\winmm.exports
+Applying %USERPROFILE%\AppData\Roaming\ghidra\ghidra_12.1.3_PUBLIC\symbols\win64\advapi32.exports
+Linking the External Programs of 'bootstrap-b1-oracle.dll' to imported libraries...
+  [KERNEL32.DLL] -> not found in project
+  [USER32.DLL] -> not found in project
+  [SHELL32.DLL] -> not found in project
+  [SHLWAPI.DLL] -> not found in project
+  [BCRYPT.DLL] -> not found in project
+  [WS2_32.DLL] -> not found in project
+  [MSWSOCK.DLL] -> not found in project
+  [CRYPT32.DLL] -> not found in project
+  [IMM32.DLL] -> not found in project
+  [WINMM.DLL] -> not found in project
+  [ADVAPI32.DLL] -> not found in project
+------------------------------------------------
+
+  
+2026-09-20 20:42:36 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
+2026-09-20 20:42:36 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: file:///%USERPROFILE%/Desktop/Secret Service FRESH/analysis/working/bootstrap-b1-oracle.dll  
+2026-09-20 20:42:36 WARN  (NoReturnFunctionAnalyzer) Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\Base\data\PEFunctionsThatDoNotReturn  
+2026-09-20 20:42:36 WARN  (NoReturnFunctionAnalyzer) Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\Base\data\PEFunctionsThatDoNotReturn  
+2026-09-20 20:42:36 INFO  (PdbUniversalAnalyzer) Skipping PDB processing: missing PDB information in program metadata  
+2026-09-20 20:42:55 WARN  (AddressMapDB) More than 100 address segments have been created!  
+2026-09-20 20:42:57 DEBUG (CreateThunkFunctionCmd) Created new external location for address 1e624d733a0: <EXTERNAL>::EXT_FUN_1e624d733a0  
+2026-09-20 20:42:57 DEBUG (CreateThunkFunctionCmd) Created new external location for address 1e63f4c34f3: <EXTERNAL>::EXT_FUN_1e63f4c34f3  
+2026-09-20 20:42:57 DEBUG (CreateThunkFunctionCmd) Created new external location for address e4ea7f8c: <EXTERNAL>::EXT_FUN_e4ea7f8c  
+2026-09-20 20:42:58 DEBUG (CreateThunkFunctionCmd) Created new external location for address 1e5f1e27939: <EXTERNAL>::EXT_FUN_1e5f1e27939  
+2026-09-20 20:42:59 DEBUG (CreateThunkFunctionCmd) Created new external location for address 1e5a30f8d6c: <EXTERNAL>::EXT_FUN_1e5a30f8d6c  
+2026-09-20 20:43:00 DEBUG (CreateThunkFunctionCmd) Created new external location for address 1e5cd1df7e9: <EXTERNAL>::EXT_FUN_1e5cd1df7e9  
+2026-09-20 20:43:00 DEBUG (CreateThunkFunctionCmd) Created new external location for address 1e62e710cc6: <EXTERNAL>::EXT_FUN_1e62e710cc6  
+2026-09-20 20:43:01 DEBUG (CreateThunkFunctionCmd) Created new external location for address 1e62a0ff5a4: <EXTERNAL>::EXT_FUN_1e62a0ff5a4  
+2026-09-20 20:43:01 DEBUG (CreateThunkFunctionCmd) Created new external location for address 1e56f99f8f9: <EXTERNAL>::EXT_FUN_1e56f99f8f9  
+2026-09-20 20:43:01 DEBUG (CreateThunkFunctionCmd) Created new external location for address 1e5ab08073c: <EXTERNAL>::EXT_FUN_1e5ab08073c  
+2026-09-20 20:43:03 ERROR (PngDataType) Invalid PNG data at 1e5dd1bf690  
+2026-09-20 20:43:03 ERROR (PngDataType) Invalid PNG data at 1e5dd26a4c8  
+2026-09-20 20:43:18 WARN  (DecompileCallback) Decompiling 1e5dcfe2bb0: Unable to read bytes at ram:1e5df200100  
+2026-09-20 20:43:20 WARN  (DecompileCallback) Decompiling 1e5dcfe4160: Unable to read bytes at ram:1e6583b7b00  
+2026-09-20 20:43:24 WARN  (DecompileCallback) Decompiling 1e5dd12b820: Unable to read bytes at ram:6574726f70707573  
+2026-09-20 20:43:24 WARN  (DecompileCallback) Decompiling 1e5dd12b820: Unable to read bytes at ram:747365757165  
+2026-09-20 20:43:25 WARN  (DecompileCallback) Decompiling 1e5dcdf3bf0: Unable to read bytes at ram:1e5dfc20100  
+2026-09-20 20:43:25 WARN  (DecompileCallback) Decompiling 1e5dcf6a970: Unable to read bytes at ram:1e6a98ccccc  
+2026-09-20 20:43:25 WARN  (DecompileCallback) Decompiling 1e5dcf6a970, pcode error at 1e5ddc10101: Unable to resolve constructor at 1e5ddc10101  
+2026-09-20 20:43:25 WARN  (DecompileCallback) Decompiling 1e5dcf6a970, pcode error at 1e5ddc00107: Unable to resolve constructor at 1e5ddc00107  
+2026-09-20 20:43:25 WARN  (DecompileCallback) Decompiling 1e5dcf6a970, pcode error at 1e5ddc10009: Unable to resolve constructor at 1e5ddc10009  
+2026-09-20 20:43:25 WARN  (DecompileCallback) Decompiling 1e5dcf6a970, pcode error at 1e5ddc10100: Unable to resolve constructor at 1e5ddc10100  
+2026-09-20 20:43:30 WARN  (DecompileCallback) Decompiling 1e5dcc4dbd0: Unable to read bytes at ram:1e5dfc20100  
+2026-09-20 20:43:31 WARN  (DecompileCallback) Decompiling 1e5dd9d5880, pcode error at 1e5dd9d5895: Unable to resolve constructor at 1e5dd9d5895  
+2026-09-20 20:43:32 WARN  (DecompileCallback) Decompiling 1e5dcdf5050: Unable to read bytes at ram:1e5dfc20100  
+2026-09-20 20:43:36 WARN  (DecompileCallback) Decompiling 1e5dcc49cf0: Unable to read bytes at ram:1e6a98ccccc  
+2026-09-20 20:43:38 WARN  (DecompileCallback) Decompiling 1e5dcfb96f0: Unable to read bytes at ram:1e6a98ccccc  
+2026-09-20 20:43:49 WARN  (DecompileCallback) Decompiling 1e5dce05750: Unable to read bytes at ram:1e653360100  
+2026-09-20 20:43:51 WARN  (DecompileCallback) Decompiling 1e5dcfb96f0: Unable to read bytes at ram:1e6a98ccccc  
+2026-09-20 20:47:46 INFO  (PackedDatabaseCache) Packed database cache: %USERPROFILE%\AppData\Local\ghidra\packed-db-cache  
+2026-09-20 20:47:46 DEBUG (PackedDatabaseCache) Using cached packed database: C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\Base\data\typeinfo\win32\windows_vs12_64.gdt  
+2026-09-20 20:47:47 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: windows_vs12_64  
+2026-09-20 20:47:48 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: windows_vs12_64  
+2026-09-20 20:47:48 ERROR (DemangledVariable) Could not create Data at address 1e5dd16e410  
+2026-09-20 20:47:48 ERROR (DemangledVariable) Could not create Data at address 1e5dd184bf0  
+2026-09-20 20:47:48 ERROR (DemangledVariable) Could not create Data at address 1e5dd186860  
+2026-09-20 20:47:48 ERROR (DemangledVariable) Could not create Data at address 1e5dd186cc0  
+2026-09-20 20:50:28 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              1.476 secs
+    Apply Data Archives                        1.055 secs
+    Call Convention ID                         0.138 secs
+    Call-Fixup Installer                       0.207 secs
+    Create Address Tables                      1.275 secs
+    Create Address Tables - One Time           5.662 secs
+    Create Function                            1.307 secs
+    Data Reference                             4.907 secs
+    Decompiler Switch Analysis                58.010 secs
+    Demangler Microsoft                        0.153 secs
+    Disassemble                                0.005 secs
+    Disassemble Entry Points                  26.672 secs
+    Disassemble Entry Points - One Time        0.004 secs
+    Embedded Media                             0.217 secs
+    External Entry References                  0.001 secs
+    Function ID                               51.107 secs
+    Function Start Search                      0.174 secs
+    Non-Returning Functions - Discovered       8.575 secs
+    Non-Returning Functions - Known            0.035 secs
+    PDB Universal                              0.003 secs
+    Reference                                  4.571 secs
+    Scalar Operand References                 75.525 secs
+    Shared Return Calls                        1.942 secs
+    Stack                                    114.857 secs
+    Subroutine References                      6.764 secs
+    Subroutine References - One Time           0.024 secs
+    WindowsResourceReference                   1.175 secs
+    x86 Constant Reference Analyzer          106.270 secs
+-----------------------------------------------------
+     Total Time   472 secs
+-----------------------------------------------------
+  
+2026-09-20 20:50:28 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: file:///%USERPROFILE%/Desktop/Secret Service FRESH/analysis/working/bootstrap-b1-oracle.dll  
+2026-09-20 20:50:28 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportFreshEvidence.java '%USERPROFILE%\Desktop\Secret Service FRESH\analysis\ghidra-export'   
+2026-09-20 20:50:30 INFO  (HeadlessAnalyzer) SCRIPT: %USERPROFILE%\Desktop\Secret Service FRESH\analysis\tools\ExportFreshEvidence.java  
+2026-09-20 20:50:44 INFO  (GhidraScript) ExportFreshEvidence.java> functions=15648
+strings=11483
+seed_exports=7
+cancelled=false
+  
+2026-09-20 20:50:44 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: file:///%USERPROFILE%/Desktop/Secret Service FRESH/analysis/working/bootstrap-b1-oracle.dll  
+2026-09-20 20:50:44 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: file:///%USERPROFILE%/Desktop/Secret Service FRESH/analysis/working/bootstrap-b1-oracle.dll  
+2026-09-20 20:50:44 INFO  (LocalFileSystem) /bootstrap-b1-oracle.dll: file created (user)  
+2026-09-20 20:50:44 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /bootstrap-b1-oracle.dll (FreshKirkware:/bootstrap-b1-oracle.dll)  
+2026-09-20 20:50:44 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  

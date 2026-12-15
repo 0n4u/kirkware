@@ -1,0 +1,51 @@
+order,group_id,group,page_index,window_flag,page,tab,lambda,default_setting
+1,0,legit,0,0,global,legit,1,v162
+2,0,legit,0,0,settings,legit,2,v162
+3,0,legit,0,1,smoothing,,3,v162
+4,0,legit,0,1,humanization,,4,v162
+5,0,legit,0,1,triggerbot,,5,v162
+6,0,legit,0,0,team filter,legit,6,v162
+7,1,rage,0,0,global,rage,7,v162
+8,1,rage,0,0,antiaim,,8,v162
+9,1,rage,0,1,settings,rage,9,v162
+10,1,rage,0,1,team filter,rage,10,v162
+11,2,esp,0,0,esp,,11,v162
+12,2,esp,0,0,team filter,esp,12,v162
+13,2,esp,0,1,other,,13,v162
+14,2,esp,0,1,chams,,14,v162
+15,2,esp,0,1,viewmodel,,15,v162
+16,3,entities,0,0,entities,,16,v162
+17,3,entities,0,1,esp,,17,v162
+18,4,exploits,0,0,movement,,18,v162
+19,4,exploits,0,0,network,,19,v162
+20,4,exploits,0,0,laggers / crashers,,20,v162
+21,4,exploits,0,1,tickbase,,21,v162
+22,4,exploits,0,1,lag compensation,,22,v162
+23,5,misc,0,0,menu,,23,v162
+24,5,misc,0,0,movement,,24,v162
+25,5,misc,0,0,other,,25,v162
+26,5,misc,0,1,config,,26,v162
+27,5,misc,0,1,camera,,27,v162
+28,5,misc,0,1,automation,,28,v162
+29,6,lua,0,0,executor,,29,v162
+30,6,lua,0,1,controls,,30,v162
+31,6,lua,0,1,file,,31,v162
+32,6,lua,1,0,signals,,32,v162
+33,7,cheat detection,0,0,server history,,33,v162
+34,7,cheat detection,1,0,logged data,,34,v162
+35,7,cheat detection,2,0,logged data,,35,v162
+36,7,cheat detection,3,0,logged data,,36,v162
+37,7,cheat detection,4,0,logged data,,37,v1
+38,7,cheat detection,5,0,logged data,,38,v2
+39,7,cheat detection,6,0,logged data,,39,v3
+40,7,cheat detection,7,0,logged data,,40,v4
+41,7,cheat detection,1,1,advanced,,41,v5
+42,7,cheat detection,2,1,advanced,,42,v6
+43,7,cheat detection,3,1,advanced,,43,v7
+44,7,cheat detection,4,1,advanced,,44,v8
+45,7,cheat detection,5,1,advanced,,45,v9
+46,7,cheat detection,6,1,advanced,,46,v10
+47,7,cheat detection,7,1,advanced,,47,v11
+48,8,players,0,0,players,,48,v12
+49,8,players,0,1,advanced,,49,v13
+50,9,settings,0,0,theme,,50,v14

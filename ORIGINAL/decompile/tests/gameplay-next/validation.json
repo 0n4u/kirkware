@@ -1,0 +1,217 @@
+{
+  "build": {
+    "command": [
+      "C:/tools/llvm-mingw/bin/clang++.exe",
+      "-std=c++20",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-static",
+      "-I",
+      "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\gameplay-next",
+      "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-next\\auto_pistol_cadence_test.cpp",
+      "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\gameplay-next\\auto_pistol_cadence.cpp",
+      "-o",
+      "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\gameplay-next-07g49pps\\cadence.exe"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "green": {
+    "command": [
+      "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\gameplay-next-07g49pps\\cadence.exe",
+      "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-next\\oracle_vectors.txt"
+    ],
+    "exit_code": 0,
+    "stdout": "PASS 24336 independent original-byte cadence vectors\n",
+    "stderr": ""
+  },
+  "repeat": {
+    "command": [
+      "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\gameplay-next-07g49pps\\cadence.exe",
+      "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-next\\oracle_vectors.txt"
+    ],
+    "exit_code": 0,
+    "stdout": "PASS 24336 independent original-byte cadence vectors\n",
+    "stderr": ""
+  },
+  "mutants": [
+    {
+      "name": "inclusive threshold",
+      "build_exit": 0,
+      "test": {
+        "command": [
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\gameplay-next-07g49pps\\cadence.exe",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-next\\oracle_vectors.txt"
+        ],
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "mismatch vector 1407\n"
+      }
+    },
+    {
+      "name": "unsigned elapsed",
+      "build_exit": 0,
+      "test": {
+        "command": [
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\gameplay-next-07g49pps\\cadence.exe",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-next\\oracle_vectors.txt"
+        ],
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "mismatch vector 1507\n"
+      }
+    },
+    {
+      "name": "wrong button mask",
+      "build_exit": 0,
+      "test": {
+        "command": [
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\gameplay-next-07g49pps\\cadence.exe",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-next\\oracle_vectors.txt"
+        ],
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "mismatch vector 1827\n"
+      }
+    },
+    {
+      "name": "inactive resets phase",
+      "build_exit": 0,
+      "test": {
+        "command": [
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\gameplay-next-07g49pps\\cadence.exe",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-next\\oracle_vectors.txt"
+        ],
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "mismatch vector 141\n"
+      }
+    },
+    {
+      "name": "timestamp skipped",
+      "build_exit": 0,
+      "test": {
+        "command": [
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\gameplay-next-07g49pps\\cadence.exe",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-next\\oracle_vectors.txt"
+        ],
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "mismatch vector 1287\n"
+      }
+    },
+    {
+      "name": "phase inverted",
+      "build_exit": 0,
+      "test": {
+        "command": [
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\gameplay-next-07g49pps\\cadence.exe",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-next\\oracle_vectors.txt"
+        ],
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "mismatch vector 1267\n"
+      }
+    },
+    {
+      "name": "NaN sentinel",
+      "build_exit": 0,
+      "test": {
+        "command": [
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\gameplay-next-07g49pps\\cadence.exe",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-next\\oracle_vectors.txt"
+        ],
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "mismatch vector 1514\n"
+      }
+    },
+    {
+      "name": "delay multiplier",
+      "build_exit": 0,
+      "test": {
+        "command": [
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\gameplay-next-07g49pps\\cadence.exe",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-next\\oracle_vectors.txt"
+        ],
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "mismatch vector 1410\n"
+      }
+    }
+  ],
+  "pristine": {
+    "command": [
+      "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\gameplay-next-07g49pps\\cadence.exe",
+      "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-next\\oracle_vectors.txt"
+    ],
+    "exit_code": 0,
+    "stdout": "PASS 24336 independent original-byte cadence vectors\n",
+    "stderr": ""
+  },
+  "source_only_mirror_build": {
+    "command": [
+      "C:/tools/llvm-mingw/bin/clang++.exe",
+      "-std=c++20",
+      "-O0",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-static",
+      "-I",
+      "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\gameplay-next-07g49pps\\source-only",
+      "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\gameplay-next-07g49pps\\source-only\\auto_pistol_cadence.cpp",
+      "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\gameplay-next-07g49pps\\source-only\\auto_pistol_cadence_test.cpp",
+      "-o",
+      "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\gameplay-next-07g49pps\\cadence.exe"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "source_only_mirror_test": {
+    "command": [
+      "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\gameplay-next-07g49pps\\cadence.exe",
+      "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\gameplay-next-07g49pps\\source-only\\oracle_vectors.txt"
+    ],
+    "exit_code": 0,
+    "stdout": "PASS 24336 independent original-byte cadence vectors\n",
+    "stderr": ""
+  },
+  "related_build": {
+    "command": [
+      "C:/tools/llvm-mingw/bin/clang++.exe",
+      "-std=c++20",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-static",
+      "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\gameplay-recovery\\bhop_mode0_2f9181.cpp",
+      "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\bhop_mode0_2f9181_test.cpp",
+      "-o",
+      "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\gameplay-next-07g49pps\\cadence.exe"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "related_frozen_test": {
+    "command": [
+      "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\gameplay-next-07g49pps\\cadence.exe",
+      "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\bhop_mode0_2f9181_oracle.txt"
+    ],
+    "exit_code": 0,
+    "stdout": "91210 frozen emulated-fragment vectors PASS\n",
+    "stderr": ""
+  },
+  "oracle_sha256": "0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e",
+  "fixture_sha256": "43753f6b6b60e6ad82f3e511ffee8c932bd1b9b2aa6ebcdb4dc3fd33faa3cfd1",
+  "vectors": 24336,
+  "instruction_coverage": [
+    60,
+    66
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "family": "payload four-point ray initialiser",
+  "rva": "0x1BF6E0",
+  "vectors": 768,
+  "functions": 1,
+  "fragments": 0,
+  "green": "PASS",
+  "mutants_killed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "mutants_survived": [],
+  "boundary": "no NaN mins/maxs because the body negates the centre with mulss by -1; float(1e-6) radius pins the double threshold"
+}

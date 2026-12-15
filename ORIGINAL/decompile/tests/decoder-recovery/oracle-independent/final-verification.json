@@ -1,0 +1,21 @@
+{
+  "manifest_and_result_count": 1795,
+  "protected_files_still_unchanged": true,
+  "replay_hashes_match": true,
+  "negative_oracle_identity_guard_passed": true,
+  "artifact_sha256": {
+    "byte-evidence.json": "44742cd96a2e9757a840d3763d40654883d68f9203861bc555fbc358b971b6d5",
+    "model-input.txt": "848c0f19a1a48e9b8fd45cc39dfd32b75fc635663b74cc4eaac7235baf5ce1c1",
+    "model-output.txt": "d89ce7bdd8d7a1d1e222455bdae44bf222cf4963d7c1b14be916b640c0c0025c",
+    "model_bridge.cpp": "b3b5be33c14b7c1bfa4cdffd61884e0a7f63578fdb441d190bb51a4d0daf914e",
+    "model_bridge.exe": "9ea2b0ff88484d1bf79613c2b5a45f3eb22066597041223115c1bda0586239be",
+    "replay-verification.json": "79d9acfc4f6f66ae399040045538001f24db95a1ffba386e7f1567ef62ffeca4",
+    "replay.py": "1ff9ad5ed3d9241491602a250c3eae0e70a0687c7a95cc4506894f09fcb33df4",
+    "REPORT.md": "526e81c0c0d62116a60d27fe66a9bfcb31c255d54b3daf64c02697d129b07cbe",
+    "requirements.txt": "62362f41d579fd5f4eff693fe591758a50ffdebaeb305dbcf578a4f0f586849e",
+    "results.json": "48d6289744f662cde6d0e2ca3787ea5f834b1ac4fae7703e75578d29d23e9be7",
+    "summary.json": "318787349a185e65350e4685c96e379cd87d63c3e4ead9dc74489557d12ba9fd",
+    "vectors.json": "4080f8a9ede26e35799fb0bfa1048df7ed3b03222afbda8436f92e3e7e1469b0",
+    "verify_oracle.py": "10bb0a1b89dc8161f3bcf94e7992ef19af06ccbb3c5f7ca3258939ef30abeeee"
+  }
+}

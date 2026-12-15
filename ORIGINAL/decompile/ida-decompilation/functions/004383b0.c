@@ -1,0 +1,87 @@
+// RVA 0x4383B0  EA 0x1E5DD0383B0  size 469
+// name sub_1E5DD0383B0
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+__int64 __fastcall sub_1E5DD0383B0(_QWORD *a1, _BYTE *a2, unsigned __int64 a3)
+{
+  unsigned __int64 v3; // rbx
+  _BYTE *v4; // rsi
+  __int64 v6; // rax
+  _BYTE *v7; // rdi
+  __int64 v8; // rbp
+  unsigned __int64 i; // rax
+  __int64 v10; // rbx
+  __int64 v11; // rcx
+  __int64 v12; // rax
+  __int64 v14; // r14
+  _QWORD *v15; // r14
+  unsigned __int64 v16; // r12
+  _QWORD *v17; // rax
+  _QWORD *v18; // rbp
+  _QWORD *v19; // rdi
+  char *v20; // rdi
+  char *v21; // rdi
+
+  v3 = a3;
+  v4 = a2;
+  if ( !a2 || !a3 )
+    return 0;
+  if ( *a2 == 32 || *a2 == 9 )
+  {
+    v14 = a1[1];
+    if ( v14 )
+    {
+      while ( *v4 == 32 || *v4 == 9 )
+      {
+        ++v4;
+        if ( !--v3 )
+          return 43;
+      }
+      if ( v3 )
+      {
+        v15 = *(_QWORD **)(*a1 + 8 * v14 - 8);
+        v16 = v3 + v15[3] + 1LL;
+        v17 = (_QWORD *)off_1E5DD2F6DB8(1);
+        v18 = v17;
+        if ( !v17 )
+          return 27;
+        v19 = v17 + 4;
+        *v17 = v17 + 4;
+        sub_1E5DD16B4D0(v17 + 4, *v15, v15[2]);
+        v18[2] = v15[2];
+        v20 = (char *)v19 + v15[2] + 1;
+        v18[1] = v20;
+        sub_1E5DD16B4D0(v20, v15[1], v15[3]);
+        v21 = &v20[v15[3]];
+        *v21 = 32;
+        sub_1E5DD16B4D0(v21 + 1, v4, v3);
+        v18[3] = v16;
+        *(_QWORD *)(*a1 + 8LL * a1[1] - 8) = v18;
+        off_1E5DD2F6DA0(v15);
+        return 0;
+      }
+    }
+    return 43;
+  }
+  v6 = sub_1E5DD16BB50(a2, 58);
+  if ( !v6 )
+    return 43;
+  v7 = (_BYTE *)(v6 + 1);
+  v8 = v6 - (_QWORD)v4;
+  for ( i = v6 - (_QWORD)v4 + 1; i < v3; ++v7 )
+  {
+    if ( *v7 != 32 && *v7 != 9 )
+      break;
+    ++i;
+  }
+  v10 = v3 - i;
+  v11 = sub_1E5DD16BB50(v7, 13);
+  if ( !v11 )
+    v11 = sub_1E5DD16BB50(v7, 10);
+  v12 = v11 - (_QWORD)v7;
+  if ( !v11 )
+    v12 = v10;
+  return sub_1E5DD038170((__int64)a1, (__int64)v4, v8, (__int64)v7, v12);
+}
+

@@ -1,0 +1,10 @@
+// RVA 0x11F7A0  EA 0x1E5DCD1F7A0  size 8
+// name __local_stdio_printf_options_35
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+unsigned __int64 *__cdecl _local_stdio_printf_options_35()
+{
+  return (unsigned __int64 *)&___R0_AV__executor_binder_V_lambda_3___1__handle_file_write_operation___connection_t_U__traits_t_Vasio_timer_manager_t_restinio__Vnull_logger_t_2_Uautodetect_request_handler_type_details_2_V__strand_Vany_io_executor_asio___asio__V__basic_stream_socket_Vtcp_ip_asio__Vany_io_executor_3__7__restinio___impl_restinio__AEAAXAEAVfile_write_operation_t_write_group_output_ctx_t_45__Z_V__strand_Vany_io_executor_asio___asio___asio___8;
+}
+

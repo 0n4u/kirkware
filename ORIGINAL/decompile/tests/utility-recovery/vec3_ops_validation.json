@@ -1,0 +1,41 @@
+{
+  "family": [
+    "0x5d00 sub",
+    "0x5d70 add",
+    "0x5d40 scale"
+  ],
+  "vectors": {
+    "sub": 4188,
+    "add": 4188,
+    "scale": 4188
+  },
+  "green": "PASS",
+  "native_green": "PASS",
+  "mutants_killed": {
+    "sub": [
+      1,
+      2,
+      3
+    ],
+    "add": [
+      4,
+      5,
+      6
+    ],
+    "scale": [
+      7,
+      8,
+      9
+    ]
+  },
+  "mutants_survived": {
+    "sub": [],
+    "add": [],
+    "scale": []
+  },
+  "oracles": {
+    "unicorn": "bounded domain, two-NaN operand pairs excluded",
+    "host_cpu": "payload instruction forms over two-NaN inputs"
+  },
+  "note": "bounded primitive replay; operand order and aliasing pinned, no feature or gameplay parity implied"
+}

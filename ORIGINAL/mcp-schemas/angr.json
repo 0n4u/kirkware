@@ -1,0 +1,916 @@
+{
+  "command": [
+    "../tools/analysis-venv/Scripts/python.exe",
+    "-m",
+    "angr.mcp"
+  ],
+  "initialize": {
+    "protocolVersion": "2024-11-05",
+    "capabilities": {
+      "logging": {},
+      "prompts": {
+        "listChanged": true
+      },
+      "resources": {
+        "subscribe": false,
+        "listChanged": true
+      },
+      "tools": {
+        "listChanged": true
+      }
+    },
+    "serverInfo": {
+      "name": "angr-mcp",
+      "version": "4.2.7"
+    },
+    "instructions": "Binary analysis server powered by angr"
+  },
+  "tools": [
+    {
+      "_meta": {
+        "fastmcp": {
+          "tags": []
+        }
+      },
+      "description": "Load a binary file as an angr Project for analysis.\n\nThis is typically the first tool to call. It creates a new analysis\nsession and returns a project_id that must be used for subsequent operations.\n\nHeadered ELF, PE, and Mach-O files need no loader options. A universal (fat) Mach-O loads every\nsupported slice unless arch selects one. A headerless raw image needs backend \"blob\" plus arch,\nand usually base_address and entry_point. 16-bit DOS executables are not supported.",
+      "inputSchema": {
+        "properties": {
+          "binary_path": {
+            "type": "string",
+            "description": "Absolute path to the binary file to analyze"
+          },
+          "auto_load_libs": {
+            "default": false,
+            "type": "boolean",
+            "description": "Whether to automatically load shared libraries (default: False)"
+          },
+          "arch": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Architecture identifier (e.g. \"x86_64\", \"aarch64\", \"armel\", \"mips32\"). Selects the\nmatching slice of a universal Mach-O, or overrides the architecture of a headered file."
+          },
+          "backend": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Loader backend override; \"blob\" loads a headerless raw image (requires arch)"
+          },
+          "base_address": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Load address for a raw image, as a hex string (e.g. \"0x8000000\")"
+          },
+          "entry_point": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Entry point for a raw image, as a hex string"
+          }
+        },
+        "required": [
+          "binary_path"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "name": "load_binary",
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true
+      },
+      "title": "Load Binary"
+    },
+    {
+      "_meta": {
+        "fastmcp": {
+          "tags": []
+        }
+      },
+      "description": "Build or retrieve the Control Flow Graph (CFG) for a project.\n\nThe CFG is required for most analysis operations including function\ndiscovery, decompilation, and cross-reference analysis.",
+      "inputSchema": {
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "description": "The project ID returned by load_binary"
+          },
+          "normalize": {
+            "default": true,
+            "type": "boolean",
+            "description": "Whether to normalize the CFG (recommended: True)"
+          },
+          "data_references": {
+            "default": true,
+            "type": "boolean",
+            "description": "Whether to collect data references (for string analysis)"
+          }
+        },
+        "required": [
+          "project_id"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "name": "get_cfg",
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true
+      },
+      "title": "Get Cfg"
+    },
+    {
+      "_meta": {
+        "fastmcp": {
+          "tags": []
+        }
+      },
+      "description": "Recover calling conventions and prototypes for every function in the binary.\n\nRequires CFG to be built first via get_cfg. This improves the quality of decompilation output, especially the\narguments shown at call sites.",
+      "inputSchema": {
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "description": "The project ID"
+          },
+          "workers": {
+            "default": 0,
+            "type": "integer",
+            "description": "Number of worker processes to use (0 = run in-process, the default)"
+          },
+          "force": {
+            "default": false,
+            "type": "boolean",
+            "description": "Re-analyze functions that already have a calling convention or prototype"
+          }
+        },
+        "required": [
+          "project_id"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "name": "recover_calling_conventions",
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true
+      },
+      "title": "Recover Calling Conventions"
+    },
+    {
+      "_meta": {
+        "fastmcp": {
+          "tags": []
+        }
+      },
+      "description": "List all functions discovered in the binary.\n\nRequires CFG to be built first via get_cfg.",
+      "inputSchema": {
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "description": "The project ID"
+          },
+          "filter_plt": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "If True, only show PLT stubs; if False, exclude them"
+          },
+          "filter_syscall": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "If True, only show syscalls; if False, exclude them"
+          },
+          "name_pattern": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter functions by name substring (case-insensitive)"
+          },
+          "limit": {
+            "default": 100,
+            "type": "integer",
+            "description": "Maximum number of functions to return (default: 100)"
+          },
+          "offset": {
+            "default": 0,
+            "type": "integer",
+            "description": "Number of functions to skip (for pagination)"
+          }
+        },
+        "required": [
+          "project_id"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "name": "list_functions",
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true
+      },
+      "title": "List Functions"
+    },
+    {
+      "_meta": {
+        "fastmcp": {
+          "tags": []
+        }
+      },
+      "description": "Get detailed information about a specific function.\n\nSpecify either address (hex string like \"0x401000\") or function name.",
+      "inputSchema": {
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "description": "The project ID"
+          },
+          "address": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Function address as hex string (e.g., \"0x401000\")"
+          },
+          "name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Function name to look up"
+          },
+          "include_blocks": {
+            "default": false,
+            "type": "boolean",
+            "description": "Whether to include list of basic block addresses"
+          }
+        },
+        "required": [
+          "project_id"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "name": "get_function_info",
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true
+      },
+      "title": "Get Function Info"
+    },
+    {
+      "_meta": {
+        "fastmcp": {
+          "tags": []
+        }
+      },
+      "description": "Report the project-wide decompilation flavor and the language angr detected in the binary.\n\nThe flavor selects how decompile_function renders code: \"pseudocode\" (C-like, the default), \"rust\",\nor \"go\". Decompilation caches, prototypes, and edits are kept per flavor. The detected language is a\nhint for choosing a flavor; it does not change the setting.",
+      "inputSchema": {
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "description": "The project ID"
+          }
+        },
+        "required": [
+          "project_id"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "name": "get_decompilation_flavor",
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true
+      },
+      "title": "Get Decompilation Flavor"
+    },
+    {
+      "_meta": {
+        "fastmcp": {
+          "tags": []
+        }
+      },
+      "description": "Set the project-wide decompilation flavor used by decompile_function and the edit tools.",
+      "inputSchema": {
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "description": "The project ID"
+          },
+          "flavor": {
+            "type": "string",
+            "description": "\"pseudocode\", \"rust\", or \"go\""
+          }
+        },
+        "required": [
+          "project_id",
+          "flavor"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "name": "set_decompilation_flavor",
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true
+      },
+      "title": "Set Decompilation Flavor"
+    },
+    {
+      "_meta": {
+        "fastmcp": {
+          "tags": []
+        }
+      },
+      "description": "Decompile a function to C-like pseudocode, or to Rust- or Go-flavored code.\n\nSpecify either address (hex string) or function name.\n\nPathologically large functions (e.g. packer filler that linear disassembly turns into thousands of\nblocks) can keep the decompiler busy indefinitely, so two size limits are checked before the\nexpensive work starts. Exceeding either one fails with an error naming the limit and the measured\nsize, so you can retry with a larger limit or move on to another function.",
+      "inputSchema": {
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "description": "The project ID"
+          },
+          "address": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Function address as hex string (e.g., \"0x401000\")"
+          },
+          "name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Function name to decompile"
+          },
+          "max_function_blocks": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Refuse to decompile a function whose CFG has more basic blocks than this\n(default: 50000; 0 disables the check). get_function_info reports a function's block\ncount as \"num_blocks\" and this default as \"decompilation_block_limit\"."
+          },
+          "max_ail_statements": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Refuse to decompile a function whose AIL graph has more statements than\nthis (default: 1000000; 0 disables the check)"
+          },
+          "flavor": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Decompilation flavor for this call only: \"pseudocode\", \"rust\", or \"go\". Defaults to the\nproject-wide flavor (see get_decompilation_flavor / set_decompilation_flavor)."
+          }
+        },
+        "required": [
+          "project_id"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "name": "decompile_function",
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true
+      },
+      "title": "Decompile Function"
+    },
+    {
+      "_meta": {
+        "fastmcp": {
+          "tags": []
+        }
+      },
+      "description": "Get cross-references to or from a specific address.",
+      "inputSchema": {
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "description": "The project ID"
+          },
+          "address": {
+            "type": "string",
+            "description": "The address to query (hex string, e.g., \"0x401000\")"
+          },
+          "direction": {
+            "default": "to",
+            "type": "string",
+            "description": "\"to\" for references TO this address, \"from\" for references FROM this address"
+          }
+        },
+        "required": [
+          "project_id",
+          "address"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "name": "get_xrefs",
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true
+      },
+      "title": "Get Xrefs"
+    },
+    {
+      "_meta": {
+        "fastmcp": {
+          "tags": []
+        }
+      },
+      "description": "Extract strings from the binary.\n\nRequires CFG with data_references=True.",
+      "inputSchema": {
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "description": "The project ID"
+          },
+          "min_length": {
+            "default": 4,
+            "type": "integer",
+            "description": "Minimum string length to include (default: 4)"
+          },
+          "limit": {
+            "default": 100,
+            "type": "integer",
+            "description": "Maximum number of strings to return (default: 100)"
+          }
+        },
+        "required": [
+          "project_id"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "name": "get_strings",
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true
+      },
+      "title": "Get Strings"
+    },
+    {
+      "_meta": {
+        "fastmcp": {
+          "tags": []
+        }
+      },
+      "description": "List imported symbols (external functions/variables the binary depends on).",
+      "inputSchema": {
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "description": "The project ID"
+          }
+        },
+        "required": [
+          "project_id"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "name": "get_imports",
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true
+      },
+      "title": "Get Imports"
+    },
+    {
+      "_meta": {
+        "fastmcp": {
+          "tags": []
+        }
+      },
+      "description": "List exported symbols (functions/variables this binary provides).",
+      "inputSchema": {
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "description": "The project ID"
+          }
+        },
+        "required": [
+          "project_id"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "name": "get_exports",
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true
+      },
+      "title": "Get Exports"
+    },
+    {
+      "_meta": {
+        "fastmcp": {
+          "tags": []
+        }
+      },
+      "description": "Get all basic blocks for a function.",
+      "inputSchema": {
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "description": "The project ID"
+          },
+          "function_address": {
+            "type": "string",
+            "description": "Function address as hex string"
+          },
+          "include_disasm": {
+            "default": true,
+            "type": "boolean",
+            "description": "Whether to include disassembly for each block"
+          }
+        },
+        "required": [
+          "project_id",
+          "function_address"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "name": "get_basic_blocks",
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true
+      },
+      "title": "Get Basic Blocks"
+    },
+    {
+      "_meta": {
+        "fastmcp": {
+          "tags": []
+        }
+      },
+      "description": "Get the function call graph.",
+      "inputSchema": {
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "description": "The project ID"
+          },
+          "max_depth": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Maximum depth from root (None for full graph)"
+          },
+          "root_address": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Optional starting function address for subgraph"
+          }
+        },
+        "required": [
+          "project_id"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "name": "get_callgraph",
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true
+      },
+      "title": "Get Callgraph"
+    },
+    {
+      "_meta": {
+        "fastmcp": {
+          "tags": []
+        }
+      },
+      "description": "Search for functions by name pattern.",
+      "inputSchema": {
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "description": "The project ID"
+          },
+          "pattern": {
+            "type": "string",
+            "description": "Search pattern (depends on search_type)"
+          },
+          "search_type": {
+            "default": "contains",
+            "type": "string",
+            "description": "\"contains\", \"startswith\", \"endswith\", or \"regex\""
+          }
+        },
+        "required": [
+          "project_id",
+          "pattern"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "name": "find_functions_by_pattern",
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true
+      },
+      "title": "Find Functions By Pattern"
+    },
+    {
+      "_meta": {
+        "fastmcp": {
+          "tags": []
+        }
+      },
+      "description": "List all currently loaded projects/sessions.",
+      "inputSchema": {
+        "properties": {},
+        "type": "object",
+        "additionalProperties": false
+      },
+      "name": "list_projects",
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true
+      },
+      "title": "List Projects"
+    },
+    {
+      "_meta": {
+        "fastmcp": {
+          "tags": []
+        }
+      },
+      "description": "Close a project and free its resources.",
+      "inputSchema": {
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "description": "The project ID to close"
+          }
+        },
+        "required": [
+          "project_id"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "name": "close_project",
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true
+      },
+      "title": "Close Project"
+    },
+    {
+      "_meta": {
+        "fastmcp": {
+          "tags": []
+        }
+      },
+      "description": "Rename functions, decompilation variables, and globals in one call.\n\nEach item needs a \"kind\" and a \"new_name\":\n\n- kind \"function\": identify it with \"name\" or \"address\".\n- kind \"variable\": \"function\" (name or address) plus \"name\", the variable's current name as it\n  appears in the pseudocode. Covers locals, arguments, and stack slots -- angr routes them\n  through one path, so the item does not say which; the result reports the resolved storage.\n- kind \"global\": \"address\", or \"name\" if the global already has a label.\n\nRenames persist across re-decompilation. Renaming a variable requires the function to have been\ndecompiled; with auto_decompile it is decompiled on demand.",
+      "inputSchema": {
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "description": "The project ID"
+          },
+          "items": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "type": "array",
+            "description": "The rename requests"
+          },
+          "dry_run": {
+            "default": false,
+            "type": "boolean",
+            "description": "Resolve and validate without changing anything. Not side-effect free: resolving a\nvariable name may decompile the function."
+          },
+          "stop_on_error": {
+            "default": false,
+            "type": "boolean",
+            "description": "Stop at the first failure and mark the rest skipped. Edits already applied\nare NOT rolled back; use dry_run as a pre-flight."
+          },
+          "allow_overwrite": {
+            "default": false,
+            "type": "boolean",
+            "description": "Permit a name already bound to something else (default: False)"
+          },
+          "auto_decompile": {
+            "default": true,
+            "type": "boolean",
+            "description": "Decompile a function on demand when a variable rename needs it"
+          }
+        },
+        "required": [
+          "project_id",
+          "items"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "name": "rename",
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true
+      },
+      "title": "Rename"
+    },
+    {
+      "_meta": {
+        "fastmcp": {
+          "tags": []
+        }
+      },
+      "description": "Set types on decompilation variables, globals, and function prototypes in one call.\n\nEach item needs a \"kind\" and a \"type\":\n\n- kind \"variable\": \"function\" plus \"name\". Retyping an argument rewrites the function's\n  prototype, which forces that function to be re-decompiled.\n- kind \"function\": identify it with \"function\", \"name\", or \"address\"; \"type\" is a full\n  signature, e.g. ``int parse(char *buf, int len)``. The name inside the signature is ignored --\n  use rename for that. This discards the function's cached decompilation and variables; earlier\n  renames and manual types, including ones set by earlier items in the same batch, are restored\n  afterwards.\n- kind \"return\": same identifiers, replaces only the return type and keeps the arguments.\n- kind \"global\": \"address\" or \"name\", plus \"type\".\n\nTypes are re-inferred through the cached constraints once per affected function rather than per\nitem. That reflow does NOT rebuild the syntax tree, so a retype that should change how an access\nrenders -- a struct field, an array index -- needs redecompile=True.",
+      "inputSchema": {
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "description": "The project ID"
+          },
+          "items": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "type": "array",
+            "description": "The type requests"
+          },
+          "dry_run": {
+            "default": false,
+            "type": "boolean",
+            "description": "Validate and resolve without changing anything"
+          },
+          "stop_on_error": {
+            "default": false,
+            "type": "boolean",
+            "description": "Stop at the first failure; already-applied edits are NOT rolled back"
+          },
+          "redecompile": {
+            "default": false,
+            "type": "boolean",
+            "description": "Fully re-decompile each affected function instead of reflowing types"
+          },
+          "auto_decompile": {
+            "default": true,
+            "type": "boolean",
+            "description": "Decompile a function on demand when an item needs it"
+          }
+        },
+        "required": [
+          "project_id",
+          "items"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "name": "set_type",
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true
+      },
+      "title": "Set Type"
+    },
+    {
+      "_meta": {
+        "fastmcp": {
+          "tags": []
+        }
+      },
+      "description": "Set or clear comments at addresses in one call.\n\nEach item needs a \"kind\" and a \"comment\"; an empty comment clears it.\n\n- kind \"address\": \"address\" is any address in the binary.\n- kind \"function\": identify it with \"function\", \"name\", or \"address\"; comments its header.\n\nA comment is written to the knowledge base -- where the disassembly and the function header read\nit -- and mirrored next to the matching pseudocode statement. Because pseudocode comments are\nkeyed by instruction address, an address that is not a statement boundary is snapped down to the\nnearest one; each result reports \"snapped_from\" and whether the comment actually\nrendered inline (\"rendered_inline\") rather than in the orphaned-comments block.",
+      "inputSchema": {
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "description": "The project ID"
+          },
+          "items": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "type": "array",
+            "description": "The comment requests"
+          },
+          "dry_run": {
+            "default": false,
+            "type": "boolean",
+            "description": "Resolve addresses without changing anything"
+          },
+          "stop_on_error": {
+            "default": false,
+            "type": "boolean",
+            "description": "Stop at the first failure; already-applied edits are NOT rolled back"
+          }
+        },
+        "required": [
+          "project_id",
+          "items"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "name": "set_comments",
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true
+      },
+      "title": "Set Comments"
+    }
+  ]
+}

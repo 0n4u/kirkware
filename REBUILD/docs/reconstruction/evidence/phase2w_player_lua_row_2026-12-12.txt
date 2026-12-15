@@ -1,0 +1,106 @@
+Phase 2w - player Lua row builder 0x3CE30 (2026-12-12)
+=====================================================
+
+Image / measurement
+-------------------
+- Active payload image: kirkware/source/assets/active-image-b1.bin
+  SHA-256 22679533585d62dc8bad322938823d6e89a7b4a92def46aa0ebb9f00f48e56ac
+- Body: research/decompile/ida-decompilation-named/functions/0003ce30.c
+  (800 bytes, RVA 0x3CE30). Annotated disassembly dumped to
+  %TEMP%\kwdump\disasm_3ce30.txt (helpers 0x3CC80 team_color and 0x3CD60
+  bounds dumped as well).
+- Consumer: ESP::vfunc4 0x30E10 builds this table for every player row whose
+  +148 draw byte is set and calls the script's `draw_player_esp` through the
+  script manager 0x76B160 (0x3D150 does the per-state dispatch). The table is
+  the Lua-facing ESP row; the native ESP drawing and the script call share the
+  same per-player iteration.
+
+Measured table (fixed order, 24 fields)
+---------------------------------------
+  index        int -> number (exact)
+  name         std::string -> string
+  usergroup    std::string -> string
+  team         std::string -> string
+  weapon       std::string -> string
+  hp           float -> number
+  hp_max       float -> number
+  armor        float -> number
+  armor_max    float -> number
+  distance     float -> number
+  simulation   double -> number
+  alive        byte -> boolean
+  dormant      byte -> boolean
+  visible      byte -> boolean
+  friend       a3 byte argument -> boolean
+  priority     a4 byte argument -> boolean
+  team_color   nested {r,g,b,a} from the four row bytes
+  bounds       nested {x,y,w,h} from the four row ints
+Numbers go through lua_pushnumber (double); floats widen through one float
+conversion (0.1f prints 0.100000001), ints (index/bounds) stay exact. Lua API
+calls measured: lua_gettop 0x7EA140, lua_pushnumber 0x7EA590,
+lua_pushboolean 0x7EA598, lua_setfield 0x7EA158, plus local helpers
+luaL_newtable 0x55E50, std::string->Lua string 0xF400, pushstring 0x55850.
+The string object is heap-copied by 0xF400 and pushed/freed by 0x55850; the
+oracle routes operator_new 0x108E0 and memmove 0x16B4D0 through a bump
+allocator so the original copy path executes.
+
+Frozen replay
+-------------
+- tools/player_lua_oracle.py runs [0x3CE30, 0x3D14F) from the frozen image
+  with the Lua C API substituted by a table/push/setfield recorder. The
+  colour and bounds helpers run as original code; their indirect API calls
+  are identified by content of the API globals (four sentinels).
+- 10 rows frozen in tests/payload/player_lua_vectors.txt: baseline, empty
+  strings, 31-char/SSO-overflow names, all/no flags, negative values,
+  fractional floats, int extremes (2147483647/-2147483648), friend-only and
+  priority-only. Every row asserts the exact field order and value widening.
+- Port: lua/lua_esp_row.hpp (EmitEspLuaRow over a writer concept matching the
+  measured Lua calls). Test: tests/payload/lua_esp_row_test.cpp replays every
+  frozen row:
+  PASS lua esp row: 10 original-byte rows (24-field order, nested
+       team_color/bounds)
+
+Live wiring
+-----------
+- lua/lua_runtime: bound lua_type; HasPlayerEspHook() raw-gets the global and
+  checks LUA_TFUNCTION on the persistent menu state (executor_isolate=0), and
+  CallPlayerEsp() builds the table through the same createtable/pushnumber/
+  pushboolean/pushstring/setfield sequence with absolute table indices, then
+  lua_pcall(1,0,0), restoring the entry stack top on every path.
+- esp.cpp PublishLuaEspRow (end of RenderPlayerESP, i.e. after the native
+  drawing exactly like the 0x30E10 call site): values come from the same
+  PlayerSnapshot/PlayerFeedRow the native ESP drew - name precedence
+  secret/steam/engine, usergroup only when proven, weapon display, hp,
+  armor when resolved, distance, simulation when resolved, alive/dormant,
+  visible only when the visibility predicate resolved, friend/priority list
+  flags, team_color through the native ResolvePlayerColor order
+  (priority > teammate/friend > box colour), bounds from the drawn rect.
+  hp_max/armor_max are 0 because m_iMaxHealth is not calibrated in this
+  build (no fabricated 100); team is "" because this build has no team-name
+  source; both are honest sentinels, not guessed values.
+- Proof: `[esp] lua_esp p<idx> name=... hp=... team_color=... rect=...`
+  (2 s) plus the script print. Errors are contained by pcall and rate-limited
+  per player to one line per 5 s.
+
+Live proof (gm_construct, 2026-12-12)
+------------------------------------
+- Bot: client Lua player.CreateNextBot("Zeta"), spawned 160u ahead with
+  health 73, MOVETYPE_NONE.
+- Hook: `kw lua run menu function draw_player_esp(t) print(string.format(
+  "KWESP index=%d name=%s hp=%d col=%d,%d,%d,%d rect=%d,%d,%d,%d dist=%.1f
+  alive=%s vis=%s", ...)) end`
+- 11:46:06  [lua] print: KWESP index=2 name=Zeta hp=73 col=0,255,0,255
+            rect=892,574,134,234 dist=160.0 alive=true vis=true
+            (one call per ESP render pass, twice per drawn frame)
+- 11:46:25 / 11:46:30  error hook `error("boom")` contained:
+            `[esp] draw_player_esp error p2: [string "kirkware"]:1: boom`
+            (5 s throttle, no game impact)
+- Cleanup: draw_player_esp=nil, esp_player_enable=0, game stopped.
+
+Verification
+------------
+- Data plane: PASS lua esp row 10 rows; suite RC=0.
+- .\GATE.ps1 after FEATURE_MATRIX regen: all gates green, gui-parity 187
+  passed.
+- original-parity.csv: 0x3CE30 ported with real source hits; 246 rows ->
+  110 ported / 34 aliased / 102 missing (cheat 53/34/10).

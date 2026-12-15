@@ -1,0 +1,6 @@
+test_multiple_registered_lua_realms_and_capacity (test_deferred_event_readiness.DeferredEventReadiness.test_multiple_registered_lua_realms_and_capacity) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.374s
+
+OK

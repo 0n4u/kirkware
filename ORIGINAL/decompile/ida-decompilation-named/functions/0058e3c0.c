@@ -1,0 +1,14 @@
+// RVA 0x58E3C0  EA 0x1E5DD18E3C0  size 84
+// name sub_1E5DD18E3C0
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+__int64 sub_1E5DD18E3C0()
+{
+  *(__int64 *)((char *)&qword_1E5DD3E4F70 + *(int *)(qword_1E5DD3E4F70 + 4)) = (__int64)&std::basic_ostream_char_struct_std::char_traits_char__::vtable;
+  *(_DWORD *)((char *)&qword_1E5DD3E4F70 + *(int *)(qword_1E5DD3E4F70 + 4) - 4) = *(_DWORD *)(qword_1E5DD3E4F70 + 4)
+                                                                                - 16;
+  qword_1E5DD3E4F80 = (__int64)&std::ios_base::vtable;
+  return sub_1E5DD0A07C4((__int64)&qword_1E5DD3E4F80);
+}
+

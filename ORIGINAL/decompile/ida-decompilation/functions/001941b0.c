@@ -1,0 +1,32 @@
+// RVA 0x1941B0  EA 0x1E5DCD941B0  size 92
+// name sub_1E5DCD941B0
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+char sub_1E5DCD941B0()
+{
+  __int64 v0; // rax
+  __int64 v1; // rcx
+
+  if ( byte_1E5DD76967B )
+  {
+    LOBYTE(v0) = qword_1E5DD76B598;
+    if ( qword_1E5DD76B590 != qword_1E5DD76B598 )
+    {
+      v1 = (unsigned int)dword_1E5DD2FA98C;
+      if ( dword_1E5DD2FA98C >= 0 )
+      {
+        v0 = 0x4EC4EC4EC4EC4EC5LL * ((qword_1E5DD76B598 - qword_1E5DD76B590) >> 5);
+        if ( dword_1E5DD2FA98C < (int)v0 )
+        {
+          byte_1E5DD76942B = 1;
+          dword_1E5DD76A2F8 = dword_1E5DD2FA98C;
+          dword_1E5DD2FA98C = -1;
+          LOBYTE(v0) = sub_1E5DCD92C60(v1, 0x4EC4EC4EC4EC4EC5LL);
+        }
+      }
+    }
+  }
+  return v0;
+}
+

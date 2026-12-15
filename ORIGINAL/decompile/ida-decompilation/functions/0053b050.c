@@ -1,0 +1,52 @@
+// RVA 0x53B050  EA 0x1E5DD13B050  size 209
+// name sub_1E5DD13B050
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+__int64 __fastcall sub_1E5DD13B050(__int64 a1, __int64 a2)
+{
+  unsigned __int64 v2; // rbx
+  unsigned __int64 v5; // rdx
+  _BYTE *v7; // rcx
+  __int64 v8; // rax
+
+  v2 = 0;
+  v5 = -1;
+  if ( a2 )
+  {
+    v2 = -1;
+    do
+      ++v2;
+    while ( *(_BYTE *)(a2 + v2) );
+    if ( v2 > 0xFF )
+      return 4294938368LL;
+  }
+  v7 = *(_BYTE **)(a1 + 216);
+  if ( v7 )
+  {
+    do
+      ++v5;
+    while ( v7[v5] );
+    sub_1E5DD1016D0(v7, v5);
+  }
+  if ( a2 )
+  {
+    v8 = sub_1E5DD0C5850(1, v2 + 1);
+    *(_QWORD *)(a1 + 216) = v8;
+    if ( v8 )
+    {
+      sub_1E5DD16B4D0(v8, a2, v2);
+      return 0;
+    }
+    else
+    {
+      return 4294934784LL;
+    }
+  }
+  else
+  {
+    *(_QWORD *)(a1 + 216) = 0;
+    return 0;
+  }
+}
+

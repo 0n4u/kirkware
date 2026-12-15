@@ -1,0 +1,64 @@
+ARTIFACTS %TEMP%\hermes\cache\scratch\carrier-veh-vi7jkbr0
+COMPILE C:\Tools\llvm-mingw\bin\clang++.exe -std=c++20 -Wall -Wextra -Werror -static -O0 -g -DCARRIER_HEADER=\"%TEMP%/hermes/cache/scratch/carrier-veh-vi7jkbr0/header.snapshot.hpp\" REBUILD\tests\carrier_veh_behavior.cpp -o %TEMP%\hermes\cache\scratch\carrier-veh-vi7jkbr0\carrier_veh_behavior.exe
+COMPILE_EXIT 0
+RUN %TEMP%\hermes\cache\scratch\carrier-veh-vi7jkbr0\carrier_veh_behavior.exe
+PASS main GS:[0x48] equals GetCurrentThreadId
+PASS stub prefix fake registration arguments
+PASS stub publishes owner before VEH install
+PASS stub owner at +0xD4
+PASS stub leaves staged-result slot intact
+PASS stub invokes removal for registered handler
+PASS successful removal clears handle
+PASS stub invokes removal for registered handler
+PASS failed removal retains handle
+PASS owner 2147483651 disposition
+PASS owner 2147483651 RBX preserved
+PASS owner 2147483651 exact carrier state (staged result preserved)
+PASS owner 2147483651 exact synthetic CONTEXT
+PASS owner 2147483651 exception inputs unchanged
+PASS other-thread 2147483651 actual distinct thread + GS TID
+PASS other-thread 2147483651 disposition
+PASS other-thread 2147483651 RBX preserved
+PASS other-thread 2147483651 exact carrier state (staged result preserved)
+PASS other-thread 2147483651 exact synthetic CONTEXT
+PASS other-thread 2147483651 exception inputs unchanged
+PASS owner 3221225477 disposition
+PASS owner 3221225477 RBX preserved
+PASS owner 3221225477 exact carrier state (staged result preserved)
+PASS owner 3221225477 exact synthetic CONTEXT
+PASS owner 3221225477 exception inputs unchanged
+PASS other-thread 3221225477 actual distinct thread + GS TID
+PASS other-thread 3221225477 disposition
+PASS other-thread 3221225477 RBX preserved
+PASS other-thread 3221225477 exact carrier state (staged result preserved)
+PASS other-thread 3221225477 exact synthetic CONTEXT
+PASS other-thread 3221225477 exception inputs unchanged
+PASS owner 3221225725 disposition
+PASS owner 3221225725 RBX preserved
+PASS owner 3221225725 exact carrier state (staged result preserved)
+PASS owner 3221225725 exact synthetic CONTEXT
+PASS owner 3221225725 exception inputs unchanged
+PASS other-thread 3221225725 actual distinct thread + GS TID
+PASS other-thread 3221225725 disposition
+PASS other-thread 3221225725 RBX preserved
+PASS other-thread 3221225725 exact carrier state (staged result preserved)
+PASS other-thread 3221225725 exact synthetic CONTEXT
+PASS other-thread 3221225725 exception inputs unchanged
+PASS owner 2147483651 already-faulted disposition
+PASS owner 2147483651 already-faulted RBX preserved
+PASS owner 2147483651 already-faulted exact carrier state (staged result preserved)
+PASS owner 2147483651 already-faulted exact synthetic CONTEXT
+PASS owner 2147483651 already-faulted exception inputs unchanged
+PASS other-thread 2147483651 already-faulted actual distinct thread + GS TID
+PASS other-thread 2147483651 already-faulted disposition
+PASS other-thread 2147483651 already-faulted RBX preserved
+PASS other-thread 2147483651 already-faulted exact carrier state (staged result preserved)
+PASS other-thread 2147483651 already-faulted exact synthetic CONTEXT
+PASS other-thread 2147483651 already-faulted exception inputs unchanged
+PASS owner 2147483651 unowned disposition
+PASS owner 2147483651 unowned RBX preserved
+PASS owner 2147483651 unowned exact carrier state (staged result preserved)
+PASS owner 2147483651 unowned exact synthetic CONTEXT
+PASS owner 2147483651 unowned exception inputs unchanged
+RESULT failures=0 (generated handler and stub prefix executed locally)
+RUN_EXIT 0
