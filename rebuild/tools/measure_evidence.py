@@ -10,7 +10,9 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 EV = os.path.join(ROOT, "Kirkware-GUI-Evidence")
 SHOTS = os.path.join(EV, "01-capture-video-and-screenshots")
 KEYS = os.path.join(EV, "06-handoffs", "v2-full-frame-review-extracted", "evidence", "keyframes")
-OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "_evidence_crops")
+# Generated crops are build output, not source. The historical crops that
+# informed the port are preserved under research/reconstruction/evidence/gui-crops.
+OUT = os.path.join(ROOT, "rebuild", "build", "evidence-crops")
 os.makedirs(OUT, exist_ok=True)
 
 

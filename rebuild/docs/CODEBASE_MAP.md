@@ -1,9 +1,11 @@
 # Kirkware codebase map
 
-Canonical orientation for the reconstruction. Read this before grepping for
-architecture. Payload RVAs below are offsets into the frozen cheat image
-(base `0x1E5DCC00000`). GMod module RVAs (client.dll / engine.dll) are
-separate. The frozen image is `source/assets/active-image-b1.bin` (SHA-256
+Short orientation for the rebuilt tree. The long-form RVA/module map is
+[`../source/docs/CODEBASE_MAP.md`](../source/docs/CODEBASE_MAP.md); the
+annotated folder map is [`../INDEX.md`](../INDEX.md). Payload RVAs below are
+offsets into the frozen cheat image (base `0x1E5DCC00000`). GMod module RVAs
+(client.dll / engine.dll) are separate. The frozen image is
+`source/assets/active-image-b1.bin` (SHA-256
 `22679533585d62dc8bad322938823d6e89a7b4a92def46aa0ebb9f00f48e56ac`).
 
 ## What this project is
@@ -22,6 +24,7 @@ source/
   payload/            our reconstructed payload (the product)
     aimbot/           aim helpers split out of combat
     antiaim/          anti-aim kernels
+    automation/       automation runtime + hooks
     chams/            chams render + relations
     config/           typed ConfigManager, schema, defaults
     config-persistence/ load/save (.ss suffix)
@@ -29,25 +32,29 @@ source/
     decoder-recovery/ payload decode/decrypt recovery
     esp/              ESP render, rows, tracer capture
     external/         external-only utilities
-    gameplay/         older gameplay modules
     gameplay-next/    THE ACTIVE GAMEPLAY SUITE (see below)
+    gameplay-recovery/ isolated recovery modules (for example bhop mode 0)
     hook-dispatch/    hook dispatch tables
     hooks/            Win32/D3D/CreateMove hook installation
     imgui/            payload-side imgui integration
     logger/           event log ring (console rows)
     lua/              LuaJIT host, `secret` API, editor context
-    menu/             recovered menu: recovered_menu.cpp/data, console, toasts
+    menu/             recovered menu: menu.cpp/render, console, toasts
     render/           swapchain/overlay helpers
     sdk/              interfaces, netvars, types
     utility-recovery/ misc recovered utilities
-  core/               loader/Phase-0 harness (not part of the cheat surface)
+  core/               loader/injector (not part of the cheat surface)
+  ui/                 loader UI (D3D9 + Dear ImGui)
   third_party/        vendored Dear ImGui 1.90 WIP (18995), freetype
-assets/               frozen binaries (NEVER MODIFY)
-scripts/              build + parity + evidence tooling
-tools/                live probes, oracles, registry codegen
-tests/                replay/vector tests
-parity/               original-parity.csv, functions.csv
-docs/                 this map, reconstruction PROGRESS/HANDOFF, evidence
+  assets/             frozen binaries (NEVER MODIFY)
+  .index/             FEATURE_MAP, NETVARS, OFFSETS, SYMBOLS, VTABLES
+  docs/               canonical long-form CODEBASE_MAP.md
+scripts/              build + parity + contract tests + gui_parity tooling
+tools/                live probes, original-byte oracles, registry codegen
+tests/                replay/vector tests + gui_parity pytest suite
+parity/               original-parity.csv, functions.csv, coverage, contract
+docs/                 this short map + docs/README.md (long map is in source/docs)
+build/                build output (ignored except parity-evidence)
 ```
 
 ## Active gameplay suite (`source/payload/gameplay-next/`)
@@ -99,8 +106,8 @@ registry table (0x28BD90), autocomplete (0x25AF40). Public surface:
 
 Installation + detours. Console key toggles the payload console
 (`menu::ToggleConsole`), not the engine console. Gameplay hooks run through
-`hook-dispatch/`. Live console bridge for probes: `%TEMP%\kw-console.txt`
-driven by `tools/_kwcmd.py`.
+`hook-dispatch/`. Live console bridge for probes: `tools/kw_bridge.py` (and
+`tools/kw_live.py` for full sessions).
 
 ## Build / test / gate
 
@@ -109,7 +116,7 @@ driven by `tools/_kwcmd.py`.
   `C:\tools\llvm-mingw\bin\clang++.exe -std=c++20 -O1 -static -I source/payload`.
 - Gate: `GATE.ps1 -Rebuild` (build:menu, data-plane, phase2.*, chams-relation,
   gui_parity). Kill `gmod_win64` before rebuilding.
-- Launch for live probes: `%TEMP%\kwdump\ourlaunch.ps1`.
+- Launch for live probes: `scripts/relaunch_and_inject.sh` + `scripts/live_preflight.py`.
 
 ## Parity pipeline
 

@@ -19,7 +19,8 @@ void SetUiWindowsHook(void (*hook)()) noexcept { g_ui_windows_hook = hook; }
 namespace {
 
 // Real API forwarding only. Compile compatibility with launcher headers is not
-// payload-fork equivalence; see menu_original_evidence.md for missing slots.
+// payload-fork equivalence; see research/decompile/recovered-cpp/menu/menu_original_evidence.md
+// for missing slots.
 class ImGuiPresentationSink final : public original::DrawSink {
 public:
     void PushAlpha(float alpha) noexcept override {

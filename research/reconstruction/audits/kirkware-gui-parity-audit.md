@@ -1,8 +1,9 @@
 # Kirkware GUI parity audit
 
-> Historical snapshot (2026-11-02). Hashes, counts, and commands below describe
-> the tree on that date; current status is in the rebuild README and
-> `../../research/reconstruction/HANDOFF.md`.
+> Historical snapshot (2026-11-02), moved here from `rebuild/docs/` during the
+> 2026-12-22 organization pass. Hashes, counts, and commands below describe the
+> tree on that date; current status is in `../HANDOFF.md` and
+> `rebuild/README.md`.
 
 Audit date: 2026-11-02. This records what was verified in the current checkout and distinguishes it from the original live capture.
 

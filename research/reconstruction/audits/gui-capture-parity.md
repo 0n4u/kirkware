@@ -1,8 +1,9 @@
 # GUI capture parity (payload port)
 
-> Historical snapshot (2026-11-19). Test counts and external capture paths
-> below are from that date; current status is in the rebuild README and
-> `../../research/reconstruction/HANDOFF.md`.
+> Historical snapshot (2026-11-19), moved here from `rebuild/docs/` during the
+> 2026-12-22 organization pass. Test counts and external capture paths below
+> are from that date; current status is in `../HANDOFF.md` and
+> `rebuild/README.md`.
 
 Date: 2026-11-19. `source/payload/menu/recovered_menu.cpp` now ports the original payload menu renderer
 from `active-image-b1.bin` (disassembly + Ghidra output); RVAs are cited next to each routine.
