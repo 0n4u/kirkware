@@ -1,0 +1,40 @@
+// RVA 0x3e97b0  size 144 B  kind function
+// class -
+// symbol sub_1E5DCFE97B0  category unclassified
+// body is Hex-Rays output, unmodified: 003e97b0.c
+// RVA 0x3E97B0  EA 0x1E5DCFE97B0  size 144
+// name sub_1E5DCFE97B0
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+__int64 __fastcall sub_1E5DCFE97B0(__int64 a1, _BYTE *a2, __int64 a3)
+{
+  __int64 v5; // rsi
+  __int64 result; // rax
+  unsigned int v7; // [rsp+40h] [rbp+18h] BYREF
+
+  v5 = a3 - 1;
+  if ( a3 == 1 )
+  {
+LABEL_5:
+    *a2 = 0;
+    return 0;
+  }
+  else
+  {
+    while ( 1 )
+    {
+      result = sub_1E5DCFED150(a1, &v7, 4);
+      if ( (_DWORD)result )
+        break;
+      if ( v7 < 0xFFFFFFFC )
+      {
+        *a2++ = aAbcdefghijklmn_1[v7 % 0x3E];
+        if ( !--v5 )
+          goto LABEL_5;
+      }
+    }
+  }
+  return result;
+}
+

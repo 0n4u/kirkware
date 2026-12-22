@@ -1,0 +1,47 @@
+[
+  {
+    "tab": "legit",
+    "screenshot": "%USERPROFILE%\\Desktop\\new\\docs\\injection-debug-20261029\\live-load\\menu-legit.png",
+    "observed": "selected tab and corresponding controls rendered; no feature enable or execution"
+  },
+  {
+    "tab": "rage",
+    "screenshot": "%USERPROFILE%\\Desktop\\new\\docs\\injection-debug-20261029\\live-load\\menu-rage.png",
+    "observed": "selected tab and corresponding controls rendered; no feature enable or execution"
+  },
+  {
+    "tab": "players",
+    "screenshot": "%USERPROFILE%\\Desktop\\new\\docs\\injection-debug-20261029\\live-load\\menu-players.png",
+    "observed": "selected tab and corresponding controls rendered; no feature enable or execution"
+  },
+  {
+    "tab": "entities",
+    "screenshot": "%USERPROFILE%\\Desktop\\new\\docs\\injection-debug-20261029\\live-load\\menu-entities.png",
+    "observed": "selected tab and corresponding controls rendered; no feature enable or execution"
+  },
+  {
+    "tab": "exploits",
+    "screenshot": "%USERPROFILE%\\Desktop\\new\\docs\\injection-debug-20261029\\live-load\\menu-exploits.png",
+    "observed": "selected tab and corresponding controls rendered; no feature enable or execution"
+  },
+  {
+    "tab": "misc",
+    "screenshot": "%USERPROFILE%\\Desktop\\new\\docs\\injection-debug-20261029\\live-load\\menu-misc.png",
+    "observed": "selected tab and corresponding controls rendered; no feature enable or execution"
+  },
+  {
+    "tab": "lua",
+    "screenshot": "%USERPROFILE%\\Desktop\\new\\docs\\injection-debug-20261029\\live-load\\menu-lua.png",
+    "observed": "selected tab and corresponding controls rendered; no feature enable or execution"
+  },
+  {
+    "tab": "logger",
+    "screenshot": "%USERPROFILE%\\Desktop\\new\\docs\\injection-debug-20261029\\live-load\\menu-logger.png",
+    "observed": "selected tab and corresponding controls rendered; no feature enable or execution"
+  },
+  {
+    "tab": "playerlist",
+    "screenshot": "%USERPROFILE%\\Desktop\\new\\docs\\injection-debug-20261029\\live-load\\menu-playerlist.png",
+    "observed": "selected tab and corresponding controls rendered; no feature enable or execution"
+  }
+]

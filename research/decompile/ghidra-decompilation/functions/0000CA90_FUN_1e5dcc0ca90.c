@@ -1,0 +1,41 @@
+/*
+ * Program: bootstrap-b1-oracle.dll
+ * Address: 1e5dcc0ca90
+ * RVA: 0xCA90
+ * Ghidra symbol: FUN_1e5dcc0ca90
+ * Signature: undefined FUN_1e5dcc0ca90(void)
+ */
+
+void FUN_1e5dcc0ca90(longlong *param_1,undefined8 param_2,ulonglong param_3)
+
+{
+  ulonglong uVar1;
+  longlong lVar2;
+  ulonglong uVar3;
+  
+  if (param_3 < 0x8000000000000000) {
+    if (param_3 < 0x10) {
+      param_1[2] = param_3;
+      param_1[3] = 0xf;
+      FUN_1e5dd16b4d0();
+      *(undefined1 *)(param_3 + (longlong)param_1) = 0;
+    }
+    else {
+      uVar1 = param_3 | 0xf;
+      uVar3 = 0x7fffffffffffffff;
+      if ((uVar1 < 0x8000000000000000) && (uVar3 = uVar1, uVar1 < 0x16)) {
+        uVar3 = 0x16;
+      }
+      lVar2 = FUN_1e5dcc108e0(uVar3 + 1);
+      *param_1 = lVar2;
+      param_1[2] = param_3;
+      param_1[3] = uVar3;
+      FUN_1e5dd16b4d0(lVar2,param_2,param_3);
+      *(undefined1 *)(lVar2 + param_3) = 0;
+    }
+    return;
+  }
+                    /* WARNING: Subroutine does not return */
+  FUN_1e5dcc05ce0();
+}
+

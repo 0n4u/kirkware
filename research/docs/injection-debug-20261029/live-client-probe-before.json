@@ -1,0 +1,24 @@
+{
+  "pid": 20636,
+  "client_path": "c:\\program files (x86)\\steam\\steamapps\\common\\garrysmod\\bin\\win64\\client.dll",
+  "client_base": "0x7ffa34640000",
+  "client_disk_sha256": "c994603b24197396d83315eb685ebdda0a5437aa30a3ea3c5091599b4fb66e9c",
+  "disk_prefix_hits": [
+    "0x275ed0"
+  ],
+  "rvas": {
+    "0x2751c0": {
+      "live": "37 00 44 8b 05 ff 74 7b 00 41 3b c0 74 5a 44 8b 0d f7 74 7b 00 41",
+      "disk": "37 00 44 8b 05 ff 74 7b 00 41 3b c0 74 5a 44 8b 0d f7 74 7b 00 41",
+      "same": true,
+      "matches_expected": false
+    },
+    "0x275ed0": {
+      "live": "48 89 5c 24 10 55 56 57 48 81 ec b0 00 00 00 0f b6 81 14 01 00 00",
+      "disk": "48 89 5c 24 10 55 56 57 48 81 ec b0 00 00 00 0f b6 81 14 01 00 00",
+      "same": true,
+      "matches_expected": true
+    }
+  },
+  "note": "Read-only sample; a matching prefix alone cannot authorize a hook."
+}

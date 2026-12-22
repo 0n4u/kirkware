@@ -1,0 +1,83 @@
+rva,body_bytes,family,evidence,body_sha256
+0x35A60,109,string-ctor-cstr,SSO writes plus strlen loop and memcpy 0xCA90,b157a64645d38a67fc8173143a8b12825d4b3d63d070f2de78d5cac1d5064404
+0x5F9F0,103,string-copy-ctor,SSO test [x+0x18] <= 0xF; capacity 0xF reset,e992a5d1edaed1e2f60d5795c663a7f8d563b018986aa46d35ec2a84e5b4c91c
+0x36AE0,83,string-substr,SSO test; out_of_range 0x20E30; memcpy 0xCA90,a11f23322887e44a8552a2c971819f43b1dea21c9e42f45469e20acd77cf58a1
+0x36450,103,string-move,SSO test; capacity reset; _Deallocate tail,3cc07dad864c3a9a72175e680e904e10b10acc4d5071834b8cafba3baa9ebb14
+0x367A0,88,vector-emplace,"SSO copy; add [rcx+8],0x30; grow 0x3A010",26eb10c4e6727070f1f29bd6855da0eca00ce079a33f96c2642e6570aca546f6
+0x36990,42,vector-emplace,"add [rcx+8],0x18; grow 0x3A230",585fa9263e857d90b24ddb75b46ef575743978e6af2c543907aff1a62c9f4cd2
+0x3483C0,75,typed-descriptor-bool,string ctor; literal bool at 0x663B1C; memcpy 4,3b1267c7c39b7f62e0767f0d4ee810e95eb21332c2c11094df3f2642d6561925
+0x348410,75,typed-descriptor-int,string ctor; literal int at 0x663B34; memcpy 3,a7bfc3f992257f24fb83317eae453cbdd0bb7ed4438264920a9e00d3db7bda4f
+0x1E8B0,30,vector-pushback,"add [rcx+8],8; grow 0x20BC0",26751c2941474aaf38a40430b3ab5cbb5cc99a5ae88238537e4cdae247705890
+0x1E9A0,29,unordered-map-find,FNV-1a callee 0x200C0; mapped slot +0x30,484e7dd63205042407a88a81cc99427e45cdec5eeafe6fc9583621bcc76d8842
+0x1E980,29,unordered-map-find,FNV-1a callee 0x1FDA0; mapped slot +0x18,57cad882c52a39d4cd0673976cd31ae2a27703ba25d3d7e75f1aab62658c3e61
+0xCF5D0,29,unordered-map-find,FNV-1a callee 0xD1920; mapped slot +0x30,47c95923ed22455729d05663955f3eec10566312d2e1a17da5d7f29d975bcab2
+0xCF610,29,unordered-map-find,FNV-1a callee 0xD1DF0; mapped slot +0x14,68a4ddd0a227c7babdf6ec06ebb97185a55f6a295b25fde44280da163d6ca8bc
+0x11830,80,deallocate,0x27/0x1F size-class idiom; _invoke_watson,4b263f3df3075fdbce82fe6341138b1849397a6229018e53b65521487b44d168
+0x877E0,113,deallocate,0x27/0x1F size-class idiom; _invoke_watson,c3a490762b197a0c166c555a4385ae2a380fbef0b9b58296e06fd68d6415497c
+0x153F0,87,printf-wrapper,__stdio_common_vsprintf_s,f623c9d3b19c7b3d299e6168d9fa28f8499eb8af30cc7e1e81e6fa5feb2a9cb8
+0x15450,90,printf-wrapper,__stdio_common_vsprintf,c15438a11a999cf0a40edbce641e2bb23a637e9b57141e7470ae0859946c756a
+0x193E0,45,ilt-thunk,prologue then jmp outside body to 0xE7350F,a2de7efc2af6314371b529ba799bf19d78eb04fd1d8206de1d367d1ea2501d0a
+0x3B970,127,string-relocation,MSVC string relocation loop; no calls,209e462f6df2d4ec04d03738357f75dbd94e0483074a2a56de985cde1f29b201
+0x3B9F0,127,string-relocation,MSVC string relocation loop; no calls,e9f2264cb6d755e9d603c5602e503ca42bd6184ed0e8628c834f5b55a920beb8
+0x1B1050,109,string-relocation,MSVC string relocation loop; no calls,b038ac81548da806bd4bf70b8ae5c9b0b2f7abac649e320fa42fec956606b625
+0x368F0,31,vector-bounds-index,"cmp rdx,0x100; stride 0x100; throw 0x15010",af2d153f62b854d0b8ce8bd118ab2763d54c64f550c62189ad123f4c90d3ab3b
+0x36910,33,vector-bounds-index,"cmp rdx,0x100; imul rdx,0x1b0; throw 0x15010",9731ed91734a0da048d8466643f7add1cfa87f424efa725d6e26b21f9a77fbf4
+0x36940,72,destroy-range,loops 0x38-byte elements; dtor 0x10CE0,acb1bee4196c32c671c7f9b221c4e2a493e00222ad77ad55bc055d7805cff23c
+0x36400,74,destroy-range,loops 0x30-byte elements at a global vector; dtor 0x10CE0,fe722cd9fec245760e16f82b180da945fe2bdace27c23225ecacf12a49031c2f
+0x38200,49,destroy-range,loops 0x30-byte elements; dtor 0x10CE0,df731a245d9bb1b542f41c84e19473b2b565f1ce328370bf4ee1ec2cbfc936a6
+0x36A50,73,list-node-teardown,0x20-byte node release; allocator 0x382B0; dtor 0x10CE0,4cccace7ee179aafb45bb17b9ce493a1e3a97fd3615e7e2b48665e1e69351fa0
+0x38240,101,uninitialized-copy,copies 0x30-byte elements; string copy 0x1EB30; qword/dword/byte fields,274534810a7ab5da403a8a0cb8dbe238b73e97b459a956b3571d6f2f2e50a2b0
+0x120E0,71,string-compare,MSVC SSO compare; memcmp 0x56BBF0,325646f460d3eea280c04c1a6aeb20d4feac8ae7454b8628e541b534136781b6
+0x607E0,57,list-init,0x48-byte sentinel via 0x49BEE4; self-links; word 0x101,57f3f531ee42783a18040d1811ed240e8e064fd0b4f07b63635c8d14815bd734
+0x15010,16,throw-stub,lea message; call 0x49D664; _CxxThrowException,6ca057cac9b97f17baecb1cdc381d14083ee132778d0afbfa3bc1fd19b0074c4
+0x153C0,16,throw-stub,lea message; call 0x49D640; _CxxThrowException,9f09edc8a5c8d70c93043cc0cbd417199e79361b7d23ece75339a0b68b5b76be
+0x2F1B0,50,error-code-ctor,copies 16 bytes; calls 0x2EC20; stores vtable; used by 0x2F280,c4b768eff46e5ee3b10b6994191d04d2b806fe5765f62d3cb791fdf27807fb90
+0x96C0,43,copy-ctor,calls 0xF400; copies qword field +0x20,d0ba8f64232f7ba19993a4b5a334189717caaee019744d19f72e9ff6ff1db453
+0x19380,31,destructor,calls 0x10CE0 on +0x28 then tailcalls it on this,e7e7e7c19d0a25c8111edd78f25f2c022267c3088942558d6729858d2cda3c30
+0x193A0,61,copy-ctor,string copy 0x1EB30 twice; dword +0x20; byte +0x48,57560ff4bdda53586ba90675bb9762f3d15488797bb7db678958b349303811d2
+0x1AD980,110,map-clear,0x20-byte tree-node release via 0x12E250; walker 0x1AEA50; sentinel reset,5a5eb51542a416c62b330afc08833b2954913fffab202a760060025dc3367c0f
+0x1AD9F0,110,map-clear,0x28-byte tree-node release via 0x12E250; walker 0x1AEAB0; sentinel reset,10357fa08d79b13d828f2ace9ee52dcabb882af5d7c23d3ee5bcdf2da75b6dd0
+0x1B7D00,88,hash-bucket-lookup,"0x81 buckets, stride 0x28, key & mask, table +0x38, count +0x50, throw 0x15010",019006e4f6a36115704dce7360ee16b2a4b8f6781978c44460671f1994a4be7f
+0x1B7D60,97,hash-bucket-probe,"0x81 buckets, stride 0x28, (start+count-1) & mask, throw 0x15010",d3b517eff1159d5658dee3148243954dc8847da1dc9de61c8f6f0d6e8bed04de
+0x1B02F0,103,uninitialized-copy-n,0x1A0-byte elements; copy 0xD59F0; returns end,5d24049cf44dd172526674c802637dc226216cfc0633da7b61891055a8a003e6
+0x80DA0,116,iostream-dtor,vtable stores; filebuf dtor 0x86680; ios_base dtor 0x4A07C4,e863411319f922f7e2e0e84916dbf56a409bad291cddf67a19f18401db917c48
+0x86680,103,streambuf-dtor,vtable store; detaches buffer; optional 0x87FE0; tail 0x37780,c983f31b93cdc0bc6ac481d6bd43d38a862150daf5ba7a1ca48f257f25776968
+0x7C0C0,90,filesystem-report,make_error_code 0x7A2F0; format 0xCA20/0x7BB00; _CxxThrowException,baa461ed7168e1e6b8e9a131d6925a4c7573cd8b44225d66fdd8731bf0803aa5
+0x7C1B0,101,filesystem-report,make_error_code 0x7A2F0; format 0xCA20/0x7BBB0; _CxxThrowException,db518399170d37d8ec83525d928f57c5ca836806ddb031dafc2154efd73f1a0f
+0x7C220,84,filesystem-report,format 0xCA20/0x7BBB0; _CxxThrowException,2ff8ab0920d6ba6495fef294796fa47f0f67bca4b7e7c71fbea56654950103eb
+0x27CD20,104,format-dispatch,"state dword 0xB6E4C0: 0->0x27DD50, 2->call then 0x27E380, else 0x27E380; buffer 0xB6E380",1961c8e66097dc6b18dac479ee1edbdb53bc55477e95501c63b9e854220a8197
+0x2F280,108,filesystem-report,io_errc mask; make_error_code 0x2E9D0; error_code ctor 0x2F1B0; throw,fe5568a0fa6798ad71b616003c3ab79e229695170145dff9bf2e4b12696cc21a
+0x1AEA50,85,exception-runtime,recursive 0x20-stride catch-object walk; release helper 0x12E250,5bf58f868a3969d7af4434233dfbdf3825651a752c987473f93b34e3e50abbe5
+0x1AEAB0,85,exception-runtime,recursive 0x28-stride catch-object walk; release helper 0x12E250,1efebdcbfe7b421d74c4b2df9b8f3b89248676cf0535e4ca19230e623f18ae86
+0x2A6940,102,exception-runtime,two 0x49F6C0 type compares; calls 0x4D040 with the exception object,c6a97f77f6cfb95b61d15382d7b826b0b68edc8b3f50b1d9a06d7f4fe31c4738
+0x2A6A00,49,exception-compare,calls 0x49F6C0 on two globals; stores setne byte,129a5d58b214a46da085bf194fe70107f396081af48cda5a2096e783a7bcd65e
+0x2A6A40,102,exception-runtime,two 0x49F6C0 type compares; calls 0x4D040 with the exception object,71a7bc0d92cee6b9d8000e5829f08895f8fef9f9ee3306ca3402f3f933085ccf
+0x2A6B00,49,exception-compare,calls 0x49F6C0 on two globals; stores setne byte,ecb3c44a93839a937d612435e968e986f57aceeeca2cd4c366647a3aea9b3c89
+0x153E0,8,printf-options,__local_stdio_printf_options: lea of static options word at 0xB6BC68,fe02b690771a13904e5298bb00077020abfdf5f98368696dbc20c4b4bf22f8c3
+0x10E680,156,vector-uninit-move,"STL vector _Uninitialized_move over 0x40-byte element; per-element SSO reset (capacity 0xF, size 0, first byte 0) at +0x00 and +0x20",9738af26fab0c38ab04e8e8bf2eb1cc9b11de04ee10da2e51578e3b08a005e99
+0x110080,151,vector-tidy,"STL vector _Tidy: dtor loop stride 0x40 then _Deallocate big-allocation idiom (0xFFF threshold, 0x1F back-shift, [p-8] header) plus HeapFree import and _errno store",9a75fb48638549a4f7d8a82e6be04e369f051f183b7e323ce019263bf3fee496
+0x110120,196,vector-change-array,"STL vector buffer-take/_Change_array: dtor loop stride 0x40, same _Deallocate idiom, then first/last/end written from new block",1dd2aa7f9a6664182a06bc04a98fa3daac262942b35ec874f45ff598a2d758f6
+0xEAC0,177,vector-tidy,STL vector _Tidy stride 0x28; element dtor 0x10CE0 is already in classify_closure KNOWN_RUNTIME_RVAS; same _Deallocate big-allocation idiom,854c5aa2de049d2d7fdc07a000eea3ccf9ba685daf3fe414a7ae705edfc077e6
+0x14AD20,185,deallocate,"STL vector buffer-take, stride 0xC; _Deallocate big-allocation idiom then first/last/end from new block",ba391b6b7f15a499c66e4454e66948b0c6cb5bd74c6d4ab22ef9366e254a25c6
+0x36210,156,msvc-runtime,"STL _Tree lower_bound/find: _Isnil byte at node+0x19, left/right at +0x00/+0x10, key at +0x20, comparator re-run to reject _Myhead",cbfaba77e376076b75e263c089a984f9e81a19849ba0ca26be47a3c5b244879e
+0x633E0,121,msvc-runtime,"STL _Tree recursive erase: _Isnil at +0x19, recurse right child, destroy key via known-runtime 0x10CE0, free 0x48-byte node",bc29ad4d383055f6ad432aa633aaf3fce017581786b7eb2e4ce9a3f70759c94f
+0x2F06F0,209,msvc-runtime,"STL _Tree _Copy_nodes: operator new 0x48 per node, copy colour/_Isnil pair as undefined2, recurse both children",5920f5f74d7cf096b4f5f2486ae19061030386d4aa97b49c19feec9d12868fc7
+0x2F3850,446,deallocate,"STL deque _Growmap: power-of-two map growth with _Minimum_map_size 8, 0x3FFFFFFFFFFFFFF and 0x1FFFFFFFFFFFFFFF guards, _Xlength_error/_Xbad_alloc, circular memmove/memset, _Deallocate idiom",003254ec8891135b7782d4b3d293155a3965a6294d02e179028653da7ef18d05
+0x852E0,140,string-internals,"STL basic_string<wchar_t>::resize: element stride 2, SSO capacity threshold 7, fill loop then terminating null at size*2",71874570ae07e1bdb5096b18e885e40db09531a30c071d7be5a264dd3129b630
+0x86DC0,564,streambuf,"STL basic_string built from an istreambuf_iterator pair: SSO 0xF init, 1.5x growth capped at 0x7FFFFFFFFFFFFFFF, _Xlength_error, _Deallocate idiom, streambuf _Gptr/_Gcount peek-and-bump with vtable slots +0x30/+0x38",36b62fcfda3c7b95959b18e68c78c0564afc2315116de3360263bb8aad1f368b
+0x87DC0,128,filebuf,"MSVC basic_filebuf codecvt setup (imbue): virtual query on the facet, _Pcvt at +0x68 nulled when no conversion needed, otherwise basic_streambuf::_Init writing all six indirection pointers back to its own inline _Gfirst/_Gnext/_Gcount fields",b472529c08760b0fafc072bb67e3c3614a64da5871e1133f60566857f91b7434
+0x87F10,206,filebuf,"MSVC basic_filebuf::_Init(FILE*, _Initfl): calls _get_stream_buffer_pointers (0x4CC030, named symbol) and wires _IGfirst/_IGnext/_IGcount and the put trio to the CRT FILE buffer; _Closef = (which == 1) at +0x7C, _Myfile at +0x80",e148870aea1518f5fc3c2337d0e4aa37a3c9005f860c08222e1c9e3d3e8f6774
+0x87FE0,262,filebuf,"MSVC basic_filebuf::close(): tests *_Gfirst == &_Mychar (+0x70) putback case, restores the six indirections to its own fields, _Endwrite then fclose(_Myfile) == 0",975fe062bd23318e7c65d72ce9e6e3f9b3c64f30159e26fd2d2219190031bf28
+0x36CE0,281,streambuf,"MSVC iostream-derived ctor: virtual-base offset table arithmetic, embedded streambuf ctor 0x3B770, then basic_ios::init 0x3B850 (which writes _Fmtfl 0x201 and _Prec 6)",a8254772a7f184d8348341153874b1b359987633b7073f28671945af8e7f62bb
+0x39990,229,vector-tidy,"MSVC basic_stringbuf::_Tidy: _Strmode & _Allocated bit at +0x70, frees via the _Deallocate big-allocation idiom, zeroes all six streambuf indirection targets, clears _Seekhigh at +0x68",691345115cb0c577ebfc0386c6eef546224e675e360ff214b11cd119f6d3cc9b
+0x39A80,167,string-internals,"MSVC basic_stringbuf::str(): returns a string built per _Strmode bits 0x22/0x04, uses _Seekhigh (+0x68) as the high-water mark, SSO 0xF init",03130f9b449ea312db94c6343d8c56ccb00e412b988892667369d776a6e46f99
+0x12200,382,vendored-mt19937,"std::mersenne_twister_engine (mt19937) refill plus temper: 0x9908B0DF twist, 0x270 period, 0x7FFFFFFF lower mask, dual half-buffer refill, tempering shifts 11/7/15/18 with 0x9D2C5680 and 0xEFC60000 folded into the shifted masks",e8716a072efc717cb90633274666073fd54dbd623a0a0364ecaeadfe201f946f
+0x347890,609,sort-internals,"std::sort internal (insertion-sort pass) over the same 0x40-byte two-string element: element moved into a stack temp with SSO reset of both strings, comparator 0x2E140, 0x40 stride",df51c5e4ae7941be467b9d05ff1a905059d78ef7d380fcff5376d17f2d66745d
+0x347B00,631,sort-internals,"std::_Make_heap_unchecked / heap sort: (last-first)>>7 half-count, child index 2*i+2, sign-of-compare used as the index adjustment, element swap via 0x1EB30 on both string halves",942f73262cd3bb80a72e2a7be8bdba5179821867b12403932517b527c3a99890
+0x347D80,497,sort-internals,"std::sort internal (insertion sort / _Sort_unchecked tail): 0x7F size gate, 0x40 stride element hoisted to a stack temp, _Deallocate big-allocation idiom when the moved-from string owned heap",0c496f292d402d72ada7e5226b0dd73740524143a4298fd327998a1f08f580a0
+0x347F80,1075,sort-partition,"std::_Partition_by_median_guess_unchecked: the !comp(a,b) && !comp(b,a) equal-range three-way partition with twin swap loops over 0x40-byte elements",92ac955effeaf21fad00d9c067dcbf4976b879f5ca113809670453220b02b5eb
+0x929A0,2067,vendored-md5,"MD5 block transform: RFC1321 constants 0xD76AA478/0xE8C7B756/0x242070DB/0xC1BDCEEE/0x698098D8, four-round F/G/H/I ladder with rotates 7/12/17/22 over a 16-word block",783b32ed079b106527278c65c20bac8ab6b105f43846fd8d17a99d73680d3673
+0x931C0,255,vendored-md5,"MD5 update: 64-byte buffer at +0x18, 64-bit bit counter at +0x10/+0x14 with carry, drains partial block then loops whole blocks through the transform 0x929A0",2bc20c00cc8768dfaf0f86c0bae188a1cc13a3c46492a7c1d08decdb11bc1393
+0x4A0748,5,eh-helper,"5-byte jmp thunk to 0x4BE340 __uncaught_exceptions, which reads +0x30 of __vcrt_getptd_noinit's per-thread data; both target symbols are named in functions-index",0de74370545fed28e12b8b344d9a88eb927da0124d7e3554923f602e853fffb7
+0x3B770,213,streambuf,"basic_streambuf<char> ctor: vtable 0x591218, operator new(0x10) at 0x49BEE4 then locale::_Init(true) at 0x49FDC8, _Locimp at block+8 installed at +0x60; byte-for-byte the locale creation of 0x3B850",107c2337eef6bf67777caf8ebaff058ebaada20a9ce5e36e41840cc7f372bb22
+0x347180,268,sort-entry,"std::sort entry: its only four direct callees are 0x347890, 0x347B00, 0x347D80 and 0x347F80, each independently triaged as a std::sort internal, and it carries no literal of its own",67278518cd1382511bb960a1d85601938ac361a096fa255ac4c1afb06c4c7b30

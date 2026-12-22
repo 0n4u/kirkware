@@ -1,0 +1,1 @@
+hook_fail stage=client_command_list_guard predicate=fingerprint_unique index=0 address=0x00007FF9E8120000 observed=0x0000000000000000 expected=0x0000000000000001 error=0

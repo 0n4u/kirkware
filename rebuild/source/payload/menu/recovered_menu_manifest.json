@@ -1,0 +1,24 @@
+{
+  "counts": {
+    "widgets": 733,
+    "groups": 50,
+    "popups": 58,
+    "top_tabs": 10
+  },
+  "coverage": {
+    "unique_widget_ids": 733,
+    "group_refs": 552,
+    "popup_refs": 181,
+    "unassigned_widgets": 0,
+    "duplicate_context_refs": 0,
+    "recovered_config_keys": 312,
+    "attached_help_rows": 78,
+    "unknown_config_keys": 0,
+    "unproven_ranges": 0,
+    "unproven_options": 0,
+    "nonconstant_group_geometry": 0,
+    "keybind_mode_records": 32,
+    "supported_palette_slots": 50
+  },
+  "source_contract_sha256": "22679533585d62dc8bad322938823d6e89a7b4a92def46aa0ebb9f00f48e56ac"
+}

@@ -1,0 +1,7 @@
+# Local analysis/test tools. Pin exact versions; runtime product has no Python dependency.
+pytest==9.1.1
+Pillow==12.3.0
+capstone==5.0.9
+pefile==2024.8.26
+unicorn==2.1.4
+ruff==0.16.7

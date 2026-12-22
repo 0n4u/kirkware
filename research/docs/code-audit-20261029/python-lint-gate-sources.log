@@ -1,0 +1,101 @@
+decompile\tests\chams_material_verify.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\chams_material_verify.py:30:9: PLW1510 `subprocess.run` without explicit `check` argument
+decompile\tests\config-persistence\evidence_queries.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\config-persistence\oracle_xor_vectors.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\config-persistence\test_contract.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\config-persistence\test_contract.py:67:17: PLW1510 `subprocess.run` without explicit `check` argument
+decompile\tests\config-persistence\test_contract.py:80:18: PLW1510 `subprocess.run` without explicit `check` argument
+decompile\tests\config-persistence\test_contract.py:110:17: PLW1510 `subprocess.run` without explicit `check` argument
+decompile\tests\decoder-recovery\oracle-independent\replay.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\decoder-recovery\oracle-independent\replay.py:13:14: PLW1510 `subprocess.run` without explicit `check` argument
+decompile\tests\decoder-recovery\oracle-independent\verify_oracle.py:8:1: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\decoder-recovery\oracle-independent\verify_oracle.py:77:20: C408 Unnecessary `dict()` call (rewrite as a literal)
+decompile\tests\decoder-recovery\oracle-independent\verify_oracle.py:202:32: C408 Unnecessary `dict()` call (rewrite as a literal)
+decompile\tests\decoder-recovery\oracle-independent\verify_oracle.py:241:20: C408 Unnecessary `dict()` call (rewrite as a literal)
+decompile\tests\decoder-recovery\oracle-independent\verify_oracle.py:252:16: C408 Unnecessary `dict()` call (rewrite as a literal)
+decompile\tests\decoder-recovery\oracle-independent\verify_oracle.py:268:13: PLW1510 `subprocess.run` without explicit `check` argument
+decompile\tests\decoder-recovery\oracle-independent\verify_oracle.py:275:11: PLW1510 `subprocess.run` without explicit `check` argument
+decompile\tests\decoder-recovery\oracle-independent\verify_oracle.py:283:24: C408 Unnecessary `dict()` call (rewrite as a literal)
+decompile\tests\decoder-recovery\oracle-independent\verify_oracle.py:286:15: PLW1510 `subprocess.run` without explicit `check` argument
+decompile\tests\decoder-recovery\oracle-independent\verify_oracle.py:288:21: C408 Unnecessary `dict()` call (rewrite as a literal)
+decompile\tests\decoder-recovery\oracle-independent\verify_oracle.py:302:24: C408 Unnecessary `dict()` call (rewrite as a literal)
+decompile\tests\decoder-recovery\oracle-independent\verify_oracle.py:305:43: C408 Unnecessary `dict()` call (rewrite as a literal)
+decompile\tests\decoder-recovery\oracle-independent\verify_oracle.py:312:12: C408 Unnecessary `dict()` call (rewrite as a literal)
+decompile\tests\decoder-recovery\oracle-independent\verify_oracle.py:313:38: C408 Unnecessary `dict()` call (rewrite as a literal)
+decompile\tests\decoder-recovery\oracle-independent\verify_oracle.py:316:21: C408 Unnecessary `dict()` call (rewrite as a literal)
+decompile\tests\decoder-recovery\oracle-independent\verify_oracle.py:369:35: C408 Unnecessary `dict()` call (rewrite as a literal)
+decompile\tests\decoder-recovery\oracle-independent\verify_oracle.py:381:24: C408 Unnecessary `dict()` call (rewrite as a literal)
+decompile\tests\decoder-recovery\oracle-independent\verify_oracle.py:387:39: C408 Unnecessary `dict()` call (rewrite as a literal)
+decompile\tests\decoder-recovery\oracle-independent\verify_oracle.py:406:15: C408 Unnecessary `dict()` call (rewrite as a literal)
+decompile\tests\esp_header_verify.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\esp_header_verify.py:18:9: PLW1510 `subprocess.run` without explicit `check` argument
+decompile\tests\esp_projection_verify.py:7:1: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\esp_projection_verify.py:16:8: F401 [*] `shutil` imported but unused
+decompile\tests\esp_projection_verify.py:225:9: PLW1510 `subprocess.run` without explicit `check` argument
+decompile\tests\gameplay-next\verify.py:4:1: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\gameplay-next\verify.py:223:9: PLW1510 `subprocess.run` without explicit `check` argument
+decompile\tests\gameplay-next\verify_fake_duck.py:7:1: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\gameplay-recovery\bhop_mode0_2f9181_verify.py:9:1: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\gameplay-recovery\bhop_mode0_2f9181_verify.py:235:14: PLW1510 `subprocess.run` without explicit `check` argument
+decompile\tests\hook-dispatch\extract_oracle.py:6:1: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\menu_child_evidence.py:6:1: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\run_menu_original_contract.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\run_menu_original_contract.py:15:14: PLW1510 `subprocess.run` without explicit `check` argument
+decompile\tests\run_menu_original_contract.py:43:16: PLW1510 `subprocess.run` without explicit `check` argument
+decompile\tests\run_offline.py:48:14: PLW1510 `subprocess.run` without explicit `check` argument
+decompile\tests\sdk_resolver_evidence.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\test_chams_integration.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\test_chams_integration.py:16:21: PLW1510 `subprocess.run` without explicit `check` argument
+decompile\tests\test_color_defaults.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\test_config_evidence.py:7:8: F401 [*] `re` imported but unused
+decompile\tests\test_decompiler_coverage.py:5:1: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\test_hooks_integration_compile.py:5:1: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\test_hooks_integration_compile.py:24:21: PLW1510 `subprocess.run` without explicit `check` argument
+decompile\tests\test_legacy_menu_render_compile.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\test_legacy_menu_render_compile.py:22:18: PLW1510 `subprocess.run` without explicit `check` argument
+decompile\tests\test_long_color_defaults.py:28:18: PLW1510 `subprocess.run` without explicit `check` argument
+decompile\tests\test_menu_original_contract.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\test_multiselect_defaults.py:1:1: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\test_scalar_defaults.py:54:83: FURB167 [*] Use of regular expression alias `re.I`
+decompile\tests\test_scalar_defaults.py:57:107: FURB167 [*] Use of regular expression alias `re.I`
+decompile\tests\test_schema_crosscheck.py:6:1: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\test_schema_crosscheck.py:19:80: FURB167 [*] Use of regular expression alias `re.S`
+decompile\tests\test_schema_crosscheck.py:38:80: FURB167 [*] Use of regular expression alias `re.S`
+decompile\tests\test_source_independence_gate.py:1:1: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\test_source_independence_gate.py:38:12: PLW1510 `subprocess.run` without explicit `check` argument
+decompile\tests\test_source_independence_gate.py:197:14: PLW1510 `subprocess.run` without explicit `check` argument
+decompile\tests\test_string_defaults.py:1:1: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\utility-recovery\b64_digit_454f50_verify.py:7:1: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\utility-recovery\b64_digit_454f50_verify.py:40:5: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\utility-recovery\b64_digit_454f50_verify.py:123:14: PLW1510 `subprocess.run` without explicit `check` argument
+decompile\tests\utility-recovery\b64url_digit_454ff0_audit.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\utility-recovery\b64url_digit_454ff0_audit.py:26:5: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\utility-recovery\b64url_digit_454ff0_verify.py:7:1: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\utility-recovery\b64url_digit_454ff0_verify.py:40:5: I001 [*] Import block is un-sorted or un-formatted
+decompile\tests\utility-recovery\b64url_digit_454ff0_verify.py:123:14: PLW1510 `subprocess.run` without explicit `check` argument
+decompile\tools\check_integration_compile.py:35:21: PLW1510 `subprocess.run` without explicit `check` argument
+decompile\tools\extract_loader_hook_contracts.py:31:51: FURB167 [*] Use of regular expression alias `re.S`
+decompile\tools\extract_loader_hook_contracts.py:69:88: FURB167 [*] Use of regular expression alias `re.S`
+decompile\tools\source_independence_gate.py:76:18: PLW1510 `subprocess.run` without explicit `check` argument
+decompile\tools\source_independence_gate.py:95:31: PLW1510 `subprocess.run` without explicit `check` argument
+decompile\tools\source_independence_gate.py:127:13: C401 Unnecessary generator (rewrite as a set comprehension)
+decompile\tools\source_independence_gate.py:168:22: PLW1510 `subprocess.run` without explicit `check` argument
+tools\tests\test_marker_inject_local.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+tools\tests\test_marker_live_probe.py:24:18: PLW1510 `subprocess.run` without explicit `check` argument
+tools\tests\test_marker_live_probe.py:31:18: PLW1510 `subprocess.run` without explicit `check` argument
+tools\tests\test_marker_live_probe.py:36:18: PLW1510 `subprocess.run` without explicit `check` argument
+tools\tests\test_marker_live_probe.py:41:18: PLW1510 `subprocess.run` without explicit `check` argument
+tools\tests\test_marker_live_probe.py:47:18: PLW1510 `subprocess.run` without explicit `check` argument
+tools\tests\test_marker_live_probe.py:69:18: PLW1510 `subprocess.run` without explicit `check` argument
+tools\tests\test_pe_exports.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+tools\tests\test_pe_exports.py:235:9: S102 Use of `exec` detected
+tools\tests\test_source_gate_contract.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+tools\tests\test_source_gate_contract.py:33:18: PLW1510 `subprocess.run` without explicit `check` argument
+trial-readiness\tests\test_identity_gate.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+trial-readiness\tests\test_identity_gate.py:14:64: RUF100 [*] Unused `noqa` directive (non-enabled: `E402`)
+trial-readiness\tests\test_identity_gate.py:36:17: FLY002 Consider f-string instead of string join
+trial-readiness\tests\test_identity_gate.py:74:18: PLW1510 `subprocess.run` without explicit `check` argument
+trial-readiness\tests\test_trial_profiles.py:20:14: PLW1510 `subprocess.run` without explicit `check` argument
+trial-readiness\tests\test_trial_profiles.py:148:22: PLW1510 `subprocess.run` without explicit `check` argument
+Found 99 errors.
+[*] 44 fixable with the `--fix` option (17 hidden fixes can be enabled with the `--unsafe-fixes` option).

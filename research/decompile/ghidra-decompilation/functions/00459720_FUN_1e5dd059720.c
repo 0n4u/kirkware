@@ -1,0 +1,161 @@
+/*
+ * Program: bootstrap-b1-oracle.dll
+ * Address: 1e5dd059720
+ * RVA: 0x459720
+ * Ghidra symbol: FUN_1e5dd059720
+ * Signature: undefined FUN_1e5dd059720(void)
+ */
+
+void FUN_1e5dd059720(undefined1 (*param_1) [16],uint *param_2,uint *param_3,uint *param_4)
+
+{
+  undefined1 auVar1 [16];
+  uint uVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  uint uVar6;
+  uint uVar7;
+  uint uVar8;
+  uint uVar9;
+  uint uVar10;
+  uint uVar11;
+  uint uVar12;
+  uint uVar13;
+  uint uVar14;
+  uint uVar15;
+  uint uVar16;
+  uint uVar17;
+  uint uVar18;
+  uint uVar19;
+  uint uVar20;
+  uint uVar21;
+  uint uVar22;
+  uint uVar23;
+  uint uVar24;
+  uint uVar25;
+  uint uVar26;
+  uint uVar27;
+  uint uVar28;
+  undefined1 (*pauVar29) [16];
+  longlong lVar30;
+  undefined1 auVar31 [16];
+  undefined1 auVar32 [16];
+  undefined1 auVar33 [16];
+  undefined1 auVar34 [16];
+  undefined1 auVar35 [16];
+  undefined1 auVar36 [16];
+  undefined1 auVar37 [16];
+  
+  uVar2 = *(uint *)*param_1;
+  uVar3 = *(uint *)(*param_1 + 4);
+  uVar4 = *(uint *)(*param_1 + 8);
+  uVar5 = *(uint *)(*param_1 + 0xc);
+  auVar32._0_4_ = uVar2 ^ *param_4;
+  auVar32._4_4_ = uVar3 ^ param_4[1];
+  auVar32._8_4_ = uVar4 ^ param_4[2];
+  auVar32._12_4_ = uVar5 ^ param_4[3];
+  auVar33._0_4_ = uVar2 ^ param_4[4];
+  auVar33._4_4_ = uVar3 ^ param_4[5];
+  auVar33._8_4_ = uVar4 ^ param_4[6];
+  auVar33._12_4_ = uVar5 ^ param_4[7];
+  auVar34._0_4_ = uVar2 ^ param_4[8];
+  auVar34._4_4_ = uVar3 ^ param_4[9];
+  auVar34._8_4_ = uVar4 ^ param_4[10];
+  auVar34._12_4_ = uVar5 ^ param_4[0xb];
+  auVar35._0_4_ = uVar2 ^ param_4[0xc];
+  auVar35._4_4_ = uVar3 ^ param_4[0xd];
+  auVar35._8_4_ = uVar4 ^ param_4[0xe];
+  auVar35._12_4_ = uVar5 ^ param_4[0xf];
+  lVar30 = 0xd;
+  auVar36._0_4_ = uVar2 ^ param_4[0x10];
+  auVar36._4_4_ = uVar3 ^ param_4[0x11];
+  auVar36._8_4_ = uVar4 ^ param_4[0x12];
+  auVar36._12_4_ = uVar5 ^ param_4[0x13];
+  auVar37._0_4_ = uVar2 ^ param_4[0x14];
+  auVar37._4_4_ = uVar3 ^ param_4[0x15];
+  auVar37._8_4_ = uVar4 ^ param_4[0x16];
+  auVar37._12_4_ = uVar5 ^ param_4[0x17];
+  auVar31._0_4_ = uVar2 ^ param_4[0x18];
+  auVar31._4_4_ = uVar3 ^ param_4[0x19];
+  auVar31._8_4_ = uVar4 ^ param_4[0x1a];
+  auVar31._12_4_ = uVar5 ^ param_4[0x1b];
+  pauVar29 = param_1;
+  do {
+    pauVar29 = pauVar29 + 1;
+    auVar1 = *pauVar29;
+    auVar32 = aesenc(auVar32,auVar1);
+    auVar33 = aesenc(auVar33,auVar1);
+    auVar34 = aesenc(auVar34,auVar1);
+    auVar35 = aesenc(auVar35,auVar1);
+    auVar36 = aesenc(auVar36,auVar1);
+    auVar37 = aesenc(auVar37,auVar1);
+    auVar31 = aesenc(auVar31,auVar1);
+    lVar30 = lVar30 + -1;
+  } while (lVar30 != 0);
+  auVar1 = param_1[0xe];
+  uVar2 = param_3[1];
+  uVar3 = param_3[2];
+  uVar4 = param_3[3];
+  auVar35 = aesenclast(auVar35,auVar1);
+  auVar36 = aesenclast(auVar36,auVar1);
+  auVar37 = aesenclast(auVar37,auVar1);
+  auVar32 = aesenclast(auVar32,auVar1);
+  uVar5 = param_3[4];
+  uVar6 = param_3[5];
+  uVar7 = param_3[6];
+  uVar8 = param_3[7];
+  auVar33 = aesenclast(auVar33,auVar1);
+  uVar9 = param_3[8];
+  uVar10 = param_3[9];
+  uVar11 = param_3[10];
+  uVar12 = param_3[0xb];
+  auVar34 = aesenclast(auVar34,auVar1);
+  uVar13 = param_3[0xc];
+  uVar14 = param_3[0xd];
+  uVar15 = param_3[0xe];
+  uVar16 = param_3[0xf];
+  auVar31 = aesenclast(auVar31,auVar1);
+  uVar17 = param_3[0x10];
+  uVar18 = param_3[0x11];
+  uVar19 = param_3[0x12];
+  uVar20 = param_3[0x13];
+  uVar21 = param_3[0x14];
+  uVar22 = param_3[0x15];
+  uVar23 = param_3[0x16];
+  uVar24 = param_3[0x17];
+  uVar25 = param_3[0x18];
+  uVar26 = param_3[0x19];
+  uVar27 = param_3[0x1a];
+  uVar28 = param_3[0x1b];
+  *param_2 = auVar32._0_4_ ^ *param_3;
+  param_2[1] = auVar32._4_4_ ^ uVar2;
+  param_2[2] = auVar32._8_4_ ^ uVar3;
+  param_2[3] = auVar32._12_4_ ^ uVar4;
+  param_2[4] = auVar33._0_4_ ^ uVar5;
+  param_2[5] = auVar33._4_4_ ^ uVar6;
+  param_2[6] = auVar33._8_4_ ^ uVar7;
+  param_2[7] = auVar33._12_4_ ^ uVar8;
+  param_2[8] = auVar34._0_4_ ^ uVar9;
+  param_2[9] = auVar34._4_4_ ^ uVar10;
+  param_2[10] = auVar34._8_4_ ^ uVar11;
+  param_2[0xb] = auVar34._12_4_ ^ uVar12;
+  param_2[0xc] = auVar35._0_4_ ^ uVar13;
+  param_2[0xd] = auVar35._4_4_ ^ uVar14;
+  param_2[0xe] = auVar35._8_4_ ^ uVar15;
+  param_2[0xf] = auVar35._12_4_ ^ uVar16;
+  param_2[0x10] = auVar36._0_4_ ^ uVar17;
+  param_2[0x11] = auVar36._4_4_ ^ uVar18;
+  param_2[0x12] = auVar36._8_4_ ^ uVar19;
+  param_2[0x13] = auVar36._12_4_ ^ uVar20;
+  param_2[0x14] = auVar37._0_4_ ^ uVar21;
+  param_2[0x15] = auVar37._4_4_ ^ uVar22;
+  param_2[0x16] = auVar37._8_4_ ^ uVar23;
+  param_2[0x17] = auVar37._12_4_ ^ uVar24;
+  param_2[0x18] = auVar31._0_4_ ^ uVar25;
+  param_2[0x19] = auVar31._4_4_ ^ uVar26;
+  param_2[0x1a] = auVar31._8_4_ ^ uVar27;
+  param_2[0x1b] = auVar31._12_4_ ^ uVar28;
+  return;
+}
+

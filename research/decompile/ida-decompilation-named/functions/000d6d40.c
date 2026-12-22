@@ -1,0 +1,13 @@
+// RVA 0xD6D40  EA 0x1E5DCCD6D40  size 43
+// name asio::detail::timer_queue_base::vfunc0
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+_QWORD *__fastcall asio::detail::timer_queue_base::vfunc0(_QWORD *a1, char a2)
+{
+  *a1 = &asio::detail::timer_queue_base::vtable;
+  if ( (a2 & 1) != 0 )
+    operator_delete(a1);
+  return a1;
+}
+

@@ -1,0 +1,792 @@
+RVA 0x24B460 glua-compatible script surface table (measured)
+image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+guard dword_1E5DD76ED60 (TLS one-shot), output qword_1E5DD76ED70
+literals in body order: 785 (704 unique)
+caller: 0x25A350 API-path resolver (falls through to this table when the
+root name is not one of the Interstellar registry roots)
+
+  0 Alive
+  1 Armor
+  2 GetActiveWeapon
+  3 GetAimVector
+  4 ctor
+  5 GetBonePosition
+  6 GetCreationID
+  7 GetCreationTime
+  8 GetHitBoxBone
+  9 GetHitBoxBounds
+ 10 GetHitBoxGroupCount
+ 11 GetHitBoxHitGroup
+ 12 GetHitBoxSet
+ 13 GetModelBounds
+ 14 GetModelRadius
+ 15 GetNW2Entity
+ 16 GetNW2Int
+ 17 GetNW2String
+ 18 GetNW2Var
+ 19 GetNW2Vector
+ 20 GetNWAngle
+ 21 GetNWBool
+ 22 GetNWEntity
+ 23 GetNWFloat
+ 24 GetNWInt
+ 25 GetNWVar
+ 26 GetNWVector
+ 27 GetOwner
+ 28 GetParent
+ 29 GetPos
+ 30 GetRight
+ 31 GetSolid
+ 32 GetUp
+ 33 GetVelocity
+ 34 GetWeapons
+ 35 Health
+ 36 IsDormant
+ 37 IsNPC
+ 38 IsPlayer
+ 39 IsValid
+ 40 IsWeapon
+ 41 IsWorld
+ 42 KeyDown
+ 43 LookupBone
+ 44 LookupSequence
+ 45 Nick
+ 46 SetAngles
+ 47 SetColor
+ 48 SetHealth
+ 49 SetMaterial
+ 50 SetModel
+ 51 SetMoveType
+ 52 SetNoDraw
+ 53 SetNotSolid
+ 54 SetOwner
+ 55 SetParent
+ 56 SetPos
+ 57 SetRenderMode
+ 58 SetSolid
+ 59 SetVelocity
+ 60 SteamID
+ 61 SteamID64
+ 62 Team
+ 63 UserID
+ 64 WorldSpaceCenter
+ 65 EmitSound
+ 66 Fire
+ 67 FireBullets
+ 68 Remove
+ 69 Kill
+ 70 SetEyeAngles
+ 71 Create
+ 72 FindByClass
+ 73 FindByModel
+ 74 FindByName
+ 75 FindInBox
+ 76 FindInCone
+ 77 FindInSphere
+ 78 GetAll
+ 79 GetByIndex
+ 80 GetMapCreatedEntity
+ 81 ents
+ 82 GetAll
+ 83 GetByID
+ 84 GetBySteamID
+ 85 GetBySteamID64
+ 86 GetByUniqueID
+ 87 GetCount
+ 88 GetHumans
+ 89 player
+ 90 Add
+ 91 Remove
+ 92 Run
+ 93 GetTable
+ 94 hook
+ 95 Create
+ 96 Remove
+ 97 Simple
+ 98 Adjust
+ 99 Pause
+100 UnPause
+101 Start
+102 Stop
+103 TimeLeft
+104 Reconcile
+105 timer
+106 AddNetworkString
+107 Base64Decode
+108 Base64Encode
+109 Compress
+110 Decompress
+111 JSONToTable
+112 TableToJSON
+113 TraceLine
+114 TraceHull
+115 PointContents
+116 GetPlayerTrace
+117 IsValidModel
+118 PrecacheModel
+119 NetworkIDToString
+120 NetworkStringToID
+121 ScreenToVector
+122 VectorToScreen
+123 SharedRandom
+124 SHA1
+125 QuickTrace
+126 util
+127 Start
+128 Send
+129 SendToServer
+130 SendPVS
+131 SendPAS
+132 SendOmit
+133 Broadcast
+134 WriteUInt
+135 WriteInt
+136 WriteFloat
+137 WriteDouble
+138 WriteString
+139 WriteData
+140 WriteVector
+141 WriteAngle
+142 WriteEntity
+143 WriteTable
+144 WriteBool
+145 WriteBit
+146 ReadUInt
+147 ReadInt
+148 ReadFloat
+149 ReadDouble
+150 ReadString
+151 ReadData
+152 ReadVector
+153 ReadAngle
+154 ReadEntity
+155 ReadTable
+156 ReadBool
+157 ReadHeader
+158 Incoming
+159 Receive
+160 net
+161 Capture
+162 CapturePixels
+163 Clear
+164 DrawBeam
+165 DrawBox
+166 DrawLine
+167 DrawSphere
+168 DrawWireframeBox
+169 DrawWireframeSphere
+170 GetRenderTarget
+171 MaterialOverride
+172 Model
+173 ModelMaterialOverride
+174 OverrideDepthEnable
+175 RenderView
+176 SetBlend
+177 SetColorMaterial
+178 SetColorModulation
+179 SetLightingMode
+180 SetMaterial
+181 SetRenderTarget
+182 SetScissorRect
+183 SetViewPort
+184 SuppressEngineLighting
+185 UpdateScreenEffectTexture
+186 UpdateRefractTexture
+187 render
+188 abs
+189 acos
+190 asin
+191 atan
+192 atan2
+193 ceil
+194 cos
+195 deg
+196 exp
+197 floor
+198 fmod
+199 log
+200 log10
+201 max
+202 min
+203 rad
+204 random
+205 randomseed
+206 sin
+207 sqrt
+208 tan
+209 Clamp
+210 Approach
+211 ApproachAngle
+212 NormalizeAngle
+213 AngleDifference
+214 Round
+215 Truncate
+216 math
+217 byte
+218 char
+219 dump
+220 find
+221 format
+222 gmatch
+223 gsub
+224 len
+225 lower
+226 match
+227 rep
+228 reverse
+229 sub
+230 upper
+231 Comma
+232 Explode
+233 GetExtension
+234 Implode
+235 Split
+236 StartsWith
+237 EndsWith
+238 Trim
+239 ToColor
+240 FromColor
+241 string
+242 concat
+243 insert
+244 remove
+245 sort
+246 Add
+247 Clear
+248 Copy
+249 Count
+250 Empty
+251 HasValue
+252 Inherit
+253 KeyFromValue
+254 Merge
+255 Random
+256 Cross
+257 Distance
+258 Dot
+259 GetNormalized
+260 Length
+261 Length2D
+262 LengthSqr
+263 Normalize
+264 Random
+265 ToScreen
+266 Unpack
+267 Forward
+268 Right
+269 Up
+270 Normalize
+271 Random
+272 RotateAroundAxis
+273 Unpack
+274 ToHSL
+275 ToHSV
+276 ToVector
+277 Color
+278 Append
+279 Find
+280 Open
+281 Read
+282 Size
+283 Time
+284 Write
+285 file
+286 GetMap
+287 GetWorld
+288 IsDedicated
+289 MaxPlayers
+290 SinglePlayer
+291 StartSpot
+292 GetIPAddress
+293 GetTime
+294 GetVideoModes
+295 MountGMA
+296 CleanUpMap
+297 game
+298 CloseServer
+299 GetLastTimestamp
+300 GetPlayerNames
+301 GetUserGroups
+302 LightStyle
+303 ServerFrameTime
+304 TickCount
+305 TickInterval
+306 TraceLine
+307 WriteLargeFile
+308 GetViewAngles
+309 SetViewAngles
+310 engine
+311 CreateFont
+312 DrawCircle
+313 DrawLine
+314 DrawOutlinedRect
+315 DrawPoly
+316 DrawRect
+317 DrawText
+318 DrawTexturedRect
+319 GetTextSize
+320 PlaySound
+321 SetAlphaMultiplier
+322 SetDrawColor
+323 SetFont
+324 SetMaterial
+325 SetTextColor
+326 SetTextPos
+327 surface
+328 Create
+329 EnableScreenClicker
+330 HideGameUI
+331 IsConsoleVisible
+332 IsGameUIVisible
+333 MousePos
+334 MouseX
+335 MouseY
+336 OpenURL
+337 ScreenToVector
+338 SetMousePos
+339 gui
+340 GetCursorPos
+341 IsKeyDown
+342 IsMouseDown
+343 LookupBinding
+344 LookupKeyBinding
+345 SetCursorPos
+346 TranslateAlias
+347 WasKeyPressed
+348 WasKeyReleased
+349 WasKeyTyped
+350 WasMouseDoublePressed
+351 WasMousePressed
+352 WasMouseReleased
+353 input
+354 Add
+355 AutoComplete
+356 GetCommand
+357 Remove
+358 Run
+359 concommand
+360 AddChangeCallback
+361 Bool
+362 GetConVarCallbacks
+363 Number
+364 OnConVarChanged
+365 RemoveChangeCallback
+366 String
+367 cvars
+368 Get
+369 GetList
+370 GetStored
+371 IsBasedOn
+372 Register
+373 weapons
+374 GetAllTeams
+375 GetClass
+376 GetColor
+377 GetName
+378 GetPlayers
+379 GetScore
+380 GetSpawnPoint
+381 GetSpawnPoints
+382 NumPlayers
+383 SetScore
+384 TotalDeaths
+385 TotalFrags
+386 team
+387 Create
+388 Do_Undo
+389 GetTable
+390 MakeUIDirty
+391 ReplaceEntity
+392 SetCustomUndoText
+393 SetPlayerUndoLimit
+394 undo
+395 Play
+396 PlayFile
+397 PlayURL
+398 sound
+399 Fetch
+400 Post
+401 http
+402 Add
+403 language
+404 Add
+405 Contains
+406 Get
+407 GetForEdit
+408 GetTable
+409 Remove
+410 Set
+411 list
+412 Add
+413 List
+414 properties
+415 AddLegacy
+416 AddProgress
+417 Kill
+418 notification
+419 Get
+420 GetList
+421 GetStored
+422 IsBasedOn
+423 OnLoaded
+424 Register
+425 Create
+426 Register
+427 effects
+428 AddConstraintTable
+429 AddConstraintTableNoDelete
+430 AdvBallsocket
+431 Axis
+432 Ballsocket
+433 Elastic
+434 Find
+435 GetAllConstrainedEntities
+436 HasConstraints
+437 Keepupright
+438 Motor
+439 NoCollide
+440 Pulley
+441 RemoveAll
+442 RemoveConstraints
+443 Rope
+444 Slider
+445 Weld
+446 Winch
+447 constraint
+448 ClearEntityModifier
+449 Copy
+450 CopyEnts
+451 CopyEntTable
+452 DoBoneManipulator
+453 DoFlex
+454 DoGeneric
+455 DoGenericPhysics
+456 DoPlayer
+457 Paste
+458 RegisterEntityClass
+459 RegisterEntityModifier
+460 RemoveEntityModifier
+461 SetLocalPos
+462 StoreEntityModifier
+463 duplicator
+464 Add
+465 Get
+466 GetList
+467 Register
+468 ReplaceEntity
+469 UpdateUI
+470 cleanup
+471 ActivateTool
+472 ActivateToolTab
+473 AddCreationTab
+474 AddPropCategory
+475 AddToolCategory
+476 AddToolMenuOption
+477 AddToolTab
+478 ClearPropCategories
+479 DoSearch
+480 GetContentType
+481 GetCreationTab
+482 GetPropCategory
+483 GetToolMenu
+484 PopulateFromEngineTextFiles
+485 PopulateFromTextFiles
+486 SetActiveControlPanel
+487 SwitchCreationTab
+488 SwitchToolTab
+489 spawnmenu
+490 DrawText
+491 GetFontHeight
+492 NoTexture
+493 RoundedBox
+494 SimpleText
+495 SimpleTextOutlined
+496 Text
+497 TextShadow
+498 TexturedQuad
+499 WordBox
+500 draw
+501 ApplyShake
+502 End
+503 End2D
+504 End3D
+505 End3D2D
+506 EndOrthoView
+507 GetModelMatrix
+508 GetViewMatrix
+509 IgnoreZ
+510 PopModelMatrix
+511 PopViewMatrix
+512 Start
+513 Start2D
+514 Start3D
+515 Start3D2D
+516 StartOrthoView
+517 cam
+518 Add
+519 Render
+520 RenderEntity
+521 halo
+522 Color
+523 ColorAlpha
+524 Parse
+525 markup
+526 AddText
+527 GetChatBoxPos
+528 GetChatBoxSize
+529 Open
+530 PlaySound
+531 chat
+532 Get
+533 GetNumber
+534 GetString
+535 Set
+536 cookie
+537 ApplyAddons
+538 Download
+539 FileInfo
+540 GetList
+541 GetPlayerName
+542 IsSubscribed
+543 OpenWorkshop
+544 RequestPlayerInfo
+545 SetFileCompleted
+546 SetShouldMountAddon
+547 Vote
+548 VoteInfo
+549 AddFile
+550 AddSingleFile
+551 AddWorkshop
+552 resource
+553 AddRestoreHook
+554 AddSaveHook
+555 LoadEntity
+556 LoadGlobal
+557 PreRestore
+558 PreSave
+559 ReadTable
+560 ReadVar
+561 SaveEntity
+562 SaveGlobal
+563 SetRestorePhase
+564 WritableKeysInTable
+565 WriteTable
+566 WriteVar
+567 GetGamemode
+568 GetGamemodes
+569 gmod
+570 Call
+571 Get
+572 Register
+573 gamemode
+574 Get
+575 Set
+576 baseclass
+577 Axis
+578 Box
+579 Cross
+580 EntityTextAtPosition
+581 Grid
+582 Line
+583 ScreenText
+584 Sphere
+585 SweptBox
+586 Text
+587 Triangle
+588 debugoverlay
+589 AddSurfaceData
+590 GetAirDensity
+591 GetGravity
+592 GetLastSimulationTime
+593 GetPerformanceSettings
+594 GetPhysicsPaused
+595 SetAirDensity
+596 SetGravity
+597 SetPerformanceSettings
+598 SetPhysicsPaused
+599 physenv
+600 Activate
+601 Deactivator
+602 FromButton
+603 OnDown
+604 OnUp
+605 Register
+606 Remove
+607 Toggle
+608 numpad
+609 AddProvider
+610 GetResults
+611 GetResultsTable
+612 GetText
+613 Open
+614 Providers
+615 search
+616 AppTime
+617 BatteryPower
+618 FlashWindow
+619 GetCountry
+620 HasFocus
+621 IsLinux
+622 IsOSX
+623 IsWindows
+624 SteamTime
+625 UpTime
+626 system
+627 Record
+628 video
+629 PlayerTick
+630 widgets
+631 RecordFrame
+632 menu
+633 Init
+634 ParentTo
+635 menubar
+636 Add
+637 Call
+638 Init
+639 TranslateTexture
+640 matproxy
+641 BuildSkeleton
+642 ChooseBuilderFromEntity
+643 GetColourMaterial
+644 GetSkeleton
+645 IsAvailable
+646 IsActive
+647 Start
+648 Stop
+649 motionsensor
+650 Add
+651 CreateNavArea
+652 Find
+653 GetAllNavAreas
+654 GetBlockedAreas
+655 GetEditCursorPosition
+656 GetNavArea
+657 GetNavAreaByID
+658 GetNavAreaCount
+659 GetNavLadderByID
+660 GetPlayerSpawnName
+661 IsLoaded
+662 Load
+663 Save
+664 SetMarkedArea
+665 SetPlayerSpawnName
+666 navmesh
+667 Add
+668 PingServer
+669 PlayerList
+670 Players
+671 Remove
+672 serverlist
+673 Connect
+674 IndexColumns
+675 LastError
+676 SQLStr
+677 TableExists
+678 sql
+679 BalloonPopped
+680 Count
+681 EatBall
+682 GetCount
+683 GetDesc
+684 GetGoal
+685 GetName
+686 IncBaddies
+687 IncBecs
+688 IncGoodies
+689 IsAchieved
+690 SpawnedNPC
+691 SpawnedProp
+692 SpawnedRagdoll
+693 SpawnedVehicle
+694 ReachedMaxAmmo
+695 ReachedMaxEntities
+696 ReachedMaxProps
+697 ReachedMaxRagdolls
+698 ReachedMaxVehicles
+699 achievements
+700 GetScheduleID
+701 GetSquadLeader
+702 GetSquadMemberCount
+703 GetSquadMembers
+704 GetTaskID
+705 ai
+706 arshift
+707 band
+708 bnot
+709 bor
+710 bswap
+711 bxor
+712 lrotate
+713 lshift
+714 rol
+715 ror
+716 rrotate
+717 rshift
+718 tobit
+719 tohex
+720 bit
+721 create
+722 isyieldable
+723 resume
+724 running
+725 status
+726 wrap
+727 yield
+728 coroutine
+729 debug
+730 getfenv
+731 gethook
+732 getinfo
+733 getlocal
+734 getmetatable
+735 getregistry
+736 getupvalue
+737 setfenv
+738 sethook
+739 setlocal
+740 setmetatable
+741 setupvalue
+742 traceback
+743 upvalueid
+744 upvaluejoin
+745 debug
+746 close
+747 flush
+748 input
+749 lines
+750 open
+751 output
+752 popen
+753 read
+754 tmpfile
+755 type
+756 write
+757 clock
+758 date
+759 difftime
+760 execute
+761 exit
+762 getenv
+763 remove
+764 rename
+765 setlocale
+766 time
+767 tmpname
+768 os
+769 config
+770 cpath
+771 loaded
+772 loadlib
+773 path
+774 preload
+775 searchers
+776 searchpath
+777 seeall
+778 char
+779 charpattern
+780 codepoint
+781 codes
+782 len
+783 offset
+784 utf8

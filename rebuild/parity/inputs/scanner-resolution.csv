@@ -1,0 +1,16 @@
+caller_rva,pattern_rva,length,detected_module,best_module,best_rva,match_count,status,note
+0x5A8A6,0x661E78,10,,vgui2,0x11C60,1,OK,engine:6 client:11 server:12 lua_shared:0 vgui2:1
+0x5A9BB,0x661E88,7,,lua_shared,0x1D400,1,OK,engine:2 client:6 server:9 lua_shared:1
+0x63C43,0x6622D8,15,,lua_shared,0x3AD10,1,OK,engine:0 client:0 server:0 lua_shared:1
+0x63D19,0x6622C0,10,,lua_shared,0x35E5F,1,OK,engine:0 client:0 server:0 lua_shared:1
+0x6BA59,0x662A88,10,,client,0xD5C11,1,OK,engine:3 client:1
+0x9369A,0x663B98,10,client,client,0xB125F,1,OK,client:1
+0x937BA,0x663BF0,11,client,,,0,MISSING,client:0 engine:0 server:0 lua_shared:0 vgui2:0
+0x9CE0F,0x663F48,14,client,,,0,MISSING,client:0 engine:0 server:0 lua_shared:0 vgui2:0
+0x9CF3F,0x663F98,25,,client,0x9ACAA,1,OK,engine:0 client:1
+0x9D081,0x663FB8,11,,client,0x1B787B,1,OK,engine:0 client:1
+0x9D1C3,0x663F68,19,,client,0x20635C,1,OK,engine:0 client:1
+0x9D305,0x663F80,19,,client,0x997E0,1,OK,engine:0 client:1
+0x9D430,0x663FD0,10,,,,0,MISSING,engine:0 client:0 server:0 lua_shared:0 vgui2:0
+0x9D572,0x663FE0,14,,client,0x12BC85,1,OK,engine:0 client:1
+0x1880C9,0x66C680,31,engine,engine,0x1FE9C0,1,OK,engine:1

@@ -1,0 +1,50 @@
+Attempting to load Chromium...
+Mounted 0 of 2 workshop addons!
+x86-64: gmod_mcore_test=1
+'valve.rc' not present; not executing.
+Addons have changes - remounting
+Mounted 2 of 2 workshop addons!
+Attempting to load Chromium...
+Game is ran with -noaddons, not loading legacy/folder addons!
+Mounted 0 of 0 workshop addons!
+x86-64: gmod_mcore_test=1
+'valve.rc' not present; not executing.
+'skill_manifest.cfg' not present; not executing.
+Map cycle file 'cfg/mapcycle.txt' was not found.
+'listenserver.cfg' not present; not executing.
+'skill_manifest.cfg' not present; not executing.
+'skill2.cfg' not present; not executing.
+
+My Garry's Mod Server
+Gamemode: [L] Sandbox (sandbox)
+Map: gm_construct
+Players: Singleplayer
+Build: 2026.10.26 (10215)
+Server Number: 1
+76561197982487950
+
+Warning: WorldTwoTextureBlend found on a non-displacement surface (material: gm_construct/flatgrass). This wastes perf for no benefit.
+Clientside Lua startup!
+JOY_AXIS_X:  mapped to Turn (absolute)
+JOY_AXIS_Y:  mapped to Look (absolute)
+JOY_AXIS_Z:  unmapped
+JOY_AXIS_R:  mapped to Forward (absolute)
+JOY_AXIS_U:  mapped to Side (absolute)
+JOY_AXIS_V:  unmapped
+Advanced Joystick settings initialized
+Redownloading all lightmaps
+"sv_lan" = "1" ( def. "0" )
+ - Server is a lan server. ( no authentication, no non-class C addresses ) Use 'hide_server' cvar to hide the server from the server browser.
+"maxplayers" is "1"
+hostname: My Garry's Mod Server
+version : 2026.04.29/24 10215 insecure
+map     : gm_construct at: 951 x, -799 y, -79 z
+uptime  : 1m 24s map, 24m 38s server
+players : 1 humans, 0 bots (1 max)
+# userid name                uniqueid            connected ping loss state  adr
+#      2 "Player One"       STEAM_0:0:11111111 03:39       49    0 active loopback
+Restoring render target to backbuffer, from __render_target_0
+Dropped Player One (76561197982487950) from server (Disconnect by user.)
+Host_WriteConfiguration: Wrote cfg/config.cfg
+Cleaning temporary files...
+InstallChangeCallback called with NULL callback, ignoring!!!

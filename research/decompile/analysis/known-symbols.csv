@@ -1,0 +1,44 @@
+rva,proposed_name,kind,subsystem,confidence,evidence_id
+0x5ce0,std::_Xlength_error,function,crt-stl,CONFIRMED,hexrays:body-read
+0x5e70,NormalizeVector3,function,,CONFIRMED,unit:normalize3
+0x6530,std::string::~string,function,crt-stl,CONFIRMED,hexrays:body-read
+0x6cb0,LookupNetvarOffset,function,,CONFIRMED,unit:p2_6cb0
+0x7370,m_vecPunchAngle,function,,CONFIRMED,unit:netvar_access
+0x73d0,m_iHealth,function,,CONFIRMED,unit:netvar_access
+0x7400,m_iTeamNum,function,,CONFIRMED,unit:netvar_access
+0x7430,m_fFlags,function,,CONFIRMED,unit:netvar_access
+0x7930,WorldToScreen,function,cheat,CONFIRMED,hexrays:body-read
+0xca90,std::string::string,function,crt-stl,CONFIRMED,hexrays:body-read
+0xe540,clamp_ref_e540,function,unknown,HIGH_CONFIDENCE,triage:recovered
+0xe5d0,std::unordered_map::emplace,function,crt-stl,CONFIRMED,hexrays:body-read
+0x108e0,operator new,function,crt-stl,CONFIRMED,hexrays:body-read
+0x10ce0,std::string::_Tidy_deallocate,function,crt-stl,CONFIRMED,hexrays:body-read
+0x13080,m_nTickBase,function,,CONFIRMED,unit:netvar_access
+0x130b0,m_iClip1,function,,CONFIRMED,unit:netvar_access
+0x15570,AppendBitField,function,,CONFIRMED,unit:bitbuf_append
+0x19de0,ResolvePlayerColor,function,,CONFIRMED,unit:p2_19de0
+0x1d440,HueToRgba,function,,CONFIRMED,unit:color_hsv
+0x3b850,InitStream,function,,CONFIRMED,unit:p2_3b850
+0x4d040,std::vector<unsigned __int64>::push_back,function,crt-stl,CONFIRMED,hexrays:body-read
+0x56f80,LookupStringKeyedValue,function,,CONFIRMED,unit:p2_56f80
+0x192ab0,AdvancePathCursor,function,,CONFIRMED,unit:p2_192ab0
+0x194150,SelectRequestedTarget,function,,CONFIRMED,unit:target_select
+0x1a4d20,ClearGlobalState,function,,CONFIRMED,unit:global_reset
+0x1a5520,QuantizePathfinderCoordinate,function,,CONFIRMED,unit:path_quantize
+0x1a55b0,ApplyPathfinderMovementQuantization,function,,CONFIRMED,unit:p2_1a55b0
+0x1a6dd0,ResetGlobalState,function,,CONFIRMED,unit:global_reset
+0x1b1800,NormalizeVector3Div,function,,CONFIRMED,unit:normalize3_div
+0x1b18a0,BuildAngleBasis,function,,CONFIRMED,unit:p2_1b18a0
+0x1b1b90,AttackReady,function,,CONFIRMED,unit:p2_1b1b90
+0x1bf6e0,InitRay,function,,CONFIRMED,unit:ray_init
+0x1c72d0,HsvToRgb,function,,CONFIRMED,unit:color_hsv
+0x2a6940,StepPlayerTag_AppendToFriends,function,cheat,CONFIRMED,hexrays:body-read
+0x2a6a40,StepPlayerTag_AppendToPriority,function,cheat,CONFIRMED,hexrays:body-read
+0x2a6b40,StepPlayerTag,function,,CONFIRMED,unit:p2_2a6b40
+0x348fe0,ResolveNetvarOffset,function,cheat,CONFIRMED,hexrays:body-read
+0x49c290,operator delete,function,crt-stl,CONFIRMED,hexrays:body-read
+0x49f6c0,__std_find_trivial_8,function,crt-stl,CONFIRMED,hexrays:body-read
+0x4c2024,_invalid_parameter_noinfo_noreturn,function,crt-stl,CONFIRMED,hexrays:body-read
+0x56b110,memset,function,crt-stl,CONFIRMED,hexrays:body-read
+0x56b4d0,memmove,function,crt-stl,CONFIRMED,hexrays:body-read
+0x56bbf0,memcmp,function,crt-stl,CONFIRMED,hexrays:body-read

@@ -1,0 +1,56 @@
+patched-build\scripts\ssorig_hook_offline.py:5:1: I001 [*] Import block is un-sorted or un-formatted
+patched-build\scripts\ssorig_hook_offline.py:9:8: F401 [*] `re` imported but unused
+patched-build\scripts\ssorig_hook_offline.py:44:33: C401 Unnecessary generator (rewrite as a set comprehension)
+patched-build\scripts\test_bridge_start_contract.py:7:1: I001 [*] Import block is un-sorted or un-formatted
+patched-build\scripts\test_carrier_contract.py:6:1: I001 [*] Import block is un-sorted or un-formatted
+patched-build\scripts\test_carrier_failure_telemetry.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+patched-build\scripts\test_carrier_failure_telemetry.py:3:8: F401 [*] `re` imported but unused
+patched-build\scripts\test_carrier_fault_capture.py:7:1: I001 [*] Import block is un-sorted or un-formatted
+patched-build\scripts\test_carrier_result_classification.py:11:1: I001 [*] Import block is un-sorted or un-formatted
+patched-build\scripts\test_carrier_result_classification.py:12:8: F401 [*] `re` imported but unused
+patched-build\scripts\test_carrier_safe_preflight.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+patched-build\scripts\test_cleanup_mapper_dead_code.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+patched-build\scripts\test_cleanup_no_destructive_code.py:6:1: I001 [*] Import block is un-sorted or un-formatted
+patched-build\scripts\test_config_io_contract.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+patched-build\scripts\test_current_build_invariants.py:6:1: I001 [*] Import block is un-sorted or un-formatted
+patched-build\scripts\test_current_build_invariants.py:8:8: F401 [*] `struct` imported but unused
+patched-build\scripts\test_hook_timeout_contract.py:6:1: I001 [*] Import block is un-sorted or un-formatted
+patched-build\scripts\test_lua_runstring_rtti.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+patched-build\scripts\test_mouse_binding_preflight.py:5:1: I001 [*] Import block is un-sorted or un-formatted
+patched-build\scripts\test_mouse_retarget.py:5:1: I001 [*] Import block is un-sorted or un-formatted
+patched-build\scripts\test_ssorig_build_identity.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+patched-build\scripts\test_ssorig_build_identity.py:20:13: PLW1510 `subprocess.run` without explicit `check` argument
+patched-build\scripts\test_ssorig_build_identity.py:57:20: PLW1510 `subprocess.run` without explicit `check` argument
+patched-build\scripts\test_ssorig_config_behavior.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+patched-build\scripts\test_ssorig_config_behavior.py:22:18: PLW1510 `subprocess.run` without explicit `check` argument
+patched-build\scripts\test_ssorig_config_behavior.py:26:82: FURB167 [*] Use of regular expression alias `re.M`
+patched-build\scripts\test_ssorig_config_behavior.py:33:18: PLW1510 `subprocess.run` without explicit `check` argument
+patched-build\scripts\test_ssorig_config_behavior.py:38:18: PLW1510 `subprocess.run` without explicit `check` argument
+patched-build\scripts\test_ssorig_config_behavior.py:45:22: PLW1510 `subprocess.run` without explicit `check` argument
+patched-build\scripts\test_ssorig_envelope_cleanup.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+patched-build\scripts\test_ssorig_envelope_cleanup.py:67:11: PLW1510 `subprocess.run` without explicit `check` argument
+patched-build\scripts\test_ssorig_envelope_cleanup.py:74:19: PLW1510 `subprocess.run` without explicit `check` argument
+patched-build\scripts\test_ssorig_hook_fail_closed.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+patched-build\scripts\test_ssorig_hook_fail_closed.py:31:18: PLW1510 `subprocess.run` without explicit `check` argument
+patched-build\scripts\test_ssorig_hook_fail_closed.py:37:18: PLW1510 `subprocess.run` without explicit `check` argument
+patched-build\scripts\test_ssorig_hook_offline.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+patched-build\scripts\test_ssorig_render_fonts.py:7:1: I001 [*] Import block is un-sorted or un-formatted
+patched-build\scripts\test_ssorig_render_fonts.py:34:18: PLW1510 `subprocess.run` without explicit `check` argument
+patched-build\scripts\test_ssorig_render_fonts.py:39:18: PLW1510 `subprocess.run` without explicit `check` argument
+patched-build\scripts\test_ssorig_startup_bridge.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+patched-build\scripts\test_ssorig_startup_bridge.py:100:18: PLW1510 `subprocess.run` without explicit `check` argument
+patched-build\scripts\test_ssorig_startup_bridge.py:109:18: PLW1510 `subprocess.run` without explicit `check` argument
+patched-build\scripts\test_ssorig_startup_preflight.py:6:1: I001 [*] Import block is un-sorted or un-formatted
+patched-build\scripts\test_ssorig_startup_preflight.py:155:20: PLW1510 `subprocess.run` without explicit `check` argument
+patched-build\scripts\test_ssorig_startup_preflight.py:164:18: PLW1510 `subprocess.run` without explicit `check` argument
+patched-build\scripts\test_ui_duplicate_guard.py:6:1: I001 [*] Import block is un-sorted or un-formatted
+patched-build\scripts\test_watcher_paths.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+patched-build\scripts\watch_loader_errors.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+patched-build\tests\check_carrier_veh_mutations.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+patched-build\tests\check_carrier_veh_mutations.py:56:18: PLW1510 `subprocess.run` without explicit `check` argument
+patched-build\tests\check_carrier_veh_mutations.py:62:25: C408 Unnecessary `dict()` call (rewrite as a literal)
+patched-build\tests\run_carrier_veh_behavior.py:6:1: I001 [*] Import block is un-sorted or un-formatted
+patched-build\tests\run_carrier_veh_behavior.py:42:16: PLW1510 `subprocess.run` without explicit `check` argument
+patched-build\tests\run_carrier_veh_behavior.py:50:15: PLW1510 `subprocess.run` without explicit `check` argument
+Found 54 errors.
+[*] 33 fixable with the `--fix` option (2 hidden fixes can be enabled with the `--unsafe-fixes` option).

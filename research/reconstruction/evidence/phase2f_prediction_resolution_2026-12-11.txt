@@ -1,0 +1,21 @@
+Live payload resolution of VClientPrediction001 — 2026-12-11 20:58
+Game PID 13816 (relaunched 20:57 with build/payload-menu/libkirkware_payload.dll
+containing the new sdk_interfaces.cpp resolver).
+
+kw diag interfaces output (kw-debug.log):
+  [diag] interfaces panel=00007FFFA80506B0 surface=00007FFFA03C2BB0
+  input=00007FFFBB20E000 model_render=00007FFF97808080 model_info=00007FFF97825400
+  debug_overlay=00007FFF97807870 material=00007FFF926F5BE0
+  events=00007FFF97823C30 prediction=00007FFF81E26520
+
+Cross-check against tools/prediction_vtable_dump.py (independent remote
+CreateInterface call, earlier session PID 15600): prediction object was
+0x7FFF81E26520 = client.dll+0x8F6520 on the same client.dll base 0x7FFF81530000.
+This session's client.dll base: 0x7FFF81530000 (from the loader diag), and
+0x7FFF81E26520 - 0x7FFF81530000 = 0x8F6520. Identical object and slot.
+
+Vtable slots measured by the probe:
+  +0x18 -> client.dll+0x2BA380  Update
+  +0x90 -> client.dll+0x66D00   SetupMove
+  +0x98 -> client.dll+0x66F40   FinishMove (thunk to +0x2B8300)
+  +0x70/+0x78 -> return object +0xC/+0xD bytes (the in-prediction pair)

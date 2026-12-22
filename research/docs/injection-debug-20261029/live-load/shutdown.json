@@ -1,0 +1,9 @@
+{
+  "pid": 20636,
+  "time": "2026-10-29T03:04:24.529202-05:00",
+  "wait": 0,
+  "exit_code_query_ok": true,
+  "exit_code": 0,
+  "normal_exit_zero": true,
+  "termination_requested_by_monitor": false
+}

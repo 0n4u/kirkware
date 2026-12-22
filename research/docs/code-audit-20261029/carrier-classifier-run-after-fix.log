@@ -1,0 +1,13 @@
+PASS crashed carrier thread is NOT recovered (was 21 in the failed run) actual=23 expected=23
+PASS genuinely recovered fault on a live target actual=21 expected=21
+PASS recovery status but wrong thread exit is NOT recovered actual=23 expected=23
+PASS recovery status but dead target is NOT recovered actual=23 expected=23
+PASS unreadable context is NOT recovered actual=1 expected=1
+PASS stack overflow is unrecoverable even with matching status actual=22 expected=22
+PASS timeout takes precedence actual=18 expected=18
+PASS normal carrier completion on a live target actual=0 expected=0
+PASS completed call with a registered handler is not success actual=25 expected=25
+PASS normal carrier completion but the target had exited actual=24 expected=24
+PASS carrier never entered the stub actual=19 expected=19
+PASS static TLS block absent actual=12 expected=12
+RESULT failures=0

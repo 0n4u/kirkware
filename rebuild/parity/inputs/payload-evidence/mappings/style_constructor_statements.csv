@@ -1,0 +1,201 @@
+line,offset,type,expression,resolved_literal_or_copy
+15,0xe4,undefined4,0x3f2dadae,aead2d3f
+16,0xe8,undefined4,0x3f1a9a9b,9b9a1a3f
+17,0xec,undefined4,0x3f20a0a1,a1a0203f
+18,0xf0,undefined4,0x3f800000,0000803f
+19,0xf4,undefined4,0x3f800000,0000803f
+20,0xf8,undefined4,0x3f800000,0000803f
+21,0xfc,undefined4,0x3f800000,0000803f
+22,0x100,undefined4,0x3f800000,0000803f
+23,0x104,undefined4,0x3f0a8a8b,8b8a0a3f
+24,0x108,undefined4,0x3f0a8a8b,8b8a0a3f
+25,0x10c,undefined4,0x3f0a8a8b,8b8a0a3f
+26,0x110,undefined4,0x3f800000,0000803f
+27,0x114,undefined4,0x3f800000,0000803f
+28,0x118,undefined8,0x3f800000,0000803f00000000
+29,0x120,undefined4,0x3f800000,0000803f
+30,0x124,undefined4,0x3dc8c8ca,cac8c83d
+31,0x128,undefined4,0x3dc0c0c2,c2c0c03d
+32,0x12c,undefined4,0x3dc8c8ca,cac8c83d
+33,0x130,undefined4,0x3f800000,0000803f
+34,0x134,undefined4,0x3d888889,8988883d
+35,0x138,undefined4,0x3d888889,8988883d
+36,0x13c,undefined4,0x3d888889,8988883d
+37,0x140,undefined4,0x3f800000,0000803f
+38,0x144,undefined4,0x3dd8d8da,dad8d83d
+39,0x148,undefined4,0x3dd8d8da,dad8d83d
+40,0x14c,undefined4,0x3dd8d8da,dad8d83d
+41,0x150,undefined4,0x3f800000,0000803f
+42,0x154,undefined4,0x3d808081,8180803d
+43,0x158,undefined4,0x3d808081,8180803d
+44,0x15c,undefined4,0x3d808081,8180803d
+45,0x160,undefined4,0x3f800000,0000803f
+46,0x164,undefined4,0x3da3d70a,0ad7a33d
+47,0x168,undefined4,0x3da3d70a,0ad7a33d
+48,0x16c,undefined4,0x3da3d70a,0ad7a33d
+49,0x170,undefined4,0x3f70a3d7,d7a3703f
+50,0x174,undefined4,0x3f800000,0000803f
+51,0x178,undefined4,0x3f800000,0000803f
+52,0x17c,undefined4,0x3f800000,0000803f
+53,0x180,undefined8,0x3d8f5c29,295c8f3d00000000
+54,0x188,undefined8,0,0000000000000000
+55,0x190,undefined4,0x3e19999a,9a99193e
+56,0x194,undefined4,0x3da8a8a9,a9a8a83d
+57,0x198,undefined4,0x3da8a8a9,a9a8a83d
+58,0x19c,undefined4,0x3da8a8a9,a9a8a83d
+59,0x1a0,undefined4,0x3f800000,0000803f
+60,0x1a4,undefined4,0x3de0e0e2,e2e0e03d
+61,0x1a8,undefined4,0x3de0e0e2,e2e0e03d
+62,0x1ac,undefined4,0x3de0e0e2,e2e0e03d
+63,0x1b0,undefined4,0x3f800000,0000803f
+64,0x1b4,undefined4,0x3e0c8c8d,8d8c0c3e
+65,0x1b8,undefined4,0x3e0c8c8d,8d8c0c3e
+66,0x1bc,undefined4,0x3e0c8c8d,8d8c0c3e
+67,0x1c0,undefined4,0x3f800000,0000803f
+68,0x1c4,undefined4,0x3d23d70a,0ad7233d
+69,0x1c8,undefined4,0x3d23d70a,0ad7233d
+70,0x1cc,undefined4,0x3d23d70a,0ad7233d
+71,0x1d0,undefined4,0x3f800000,0000803f
+72,0x1d4,undefined4,0x3e23d70a,0ad7233e
+73,0x1d8,undefined4,0x3e947ae1,e17a943e
+74,0x1dc,undefined4,0x3ef5c28f,8fc2f53e
+75,0x1e0,undefined8,0x3f800000,0000803f00000000
+76,0x1e8,undefined8,0,0000000000000000
+77,0x1f0,undefined4,0x3f028f5c,5c8f023f
+78,0x1f4,undefined4,0x3e0f5c29,295c0f3e
+79,0x1f8,undefined4,0x3e0f5c29,295c0f3e
+80,0x1fc,undefined4,0x3e0f5c29,295c0f3e
+81,0x200,undefined4,0x3f800000,0000803f
+82,0x204,undefined4,0x3ca3d70a,0ad7a33c
+83,0x208,undefined4,0x3ca3d70a,0ad7a33c
+84,0x20c,undefined8,0x3ca3d70a,0ad7a33c00000000
+85,0x214,undefined4,0x3f2dadae,aead2d3f
+86,0x218,undefined4,0x3f1a9a9b,9b9a1a3f
+87,0x21c,undefined4,0x3f20a0a1,a1a0203f
+88,0x220,undefined4,0x3f800000,0000803f
+89,0x224,undefined4,0x3f37b7b8,b8b7373f
+90,0x228,undefined4,0x3f24a4a5,a5a4243f
+91,0x22c,undefined4,0x3f2aaaab,abaa2a3f
+92,0x230,undefined4,0x3f800000,0000803f
+93,0x234,undefined4,0x3f41c1c3,c3c1413f
+94,0x238,undefined4,0x3f2eaeaf,afae2e3f
+95,0x23c,undefined4,0x3f34b4b5,b5b4343f
+96,0x240,undefined4,0x3f800000,0000803f
+97,0x244,undefined4,0x3e851eb8,b81e853e
+98,0x248,undefined4,0x3f170a3d,3d0a173f
+99,0x24c,undefined4,0x3f7ae148,48e17a3f
+100,0x250,undefined4,0x3f800000,0000803f
+101,0x254,undefined4,0x3e75c28f,8fc2753e
+102,0x258,undefined4,0x3f051eb8,b81e053f
+103,0x25c,undefined4,0x3f6147ae,ae47613f
+104,0x260,undefined4,0x3f800000,0000803f
+105,0x264,undefined4,0x3e851eb8,b81e853e
+106,0x268,undefined4,0x3f170a3d,3d0a173f
+107,0x26c,undefined4,0x3f7ae148,48e17a3f
+108,0x270,undefined4,0x3f800000,0000803f
+109,0x274,undefined8,*(undefined8 *)(param_1 + 0x194),a9a8a83da9a8a83d
+110,0x27c,undefined8,*(undefined8 *)(param_1 + 0x19c),a9a8a83d0000803f
+111,0x284,undefined8,*(undefined8 *)(param_1 + 0x1a4),e2e0e03de2e0e03d
+112,0x28c,undefined8,*(undefined8 *)(param_1 + 0x1ac),e2e0e03d0000803f
+113,0x294,undefined8,*(undefined8 *)(param_1 + 0x1b4),8d8c0c3e8d8c0c3e
+114,0x29c,undefined8,*(undefined8 *)(param_1 + 0x1bc),8d8c0c3e0000803f
+115,0x2a4,undefined4,0x3e851eb8,b81e853e
+116,0x2a8,undefined4,0x3f170a3d,3d0a173f
+117,0x2ac,undefined4,0x3f7ae148,48e17a3f
+118,0x2b0,undefined4,0x3e9eb852,52b89e3e
+119,0x2b4,undefined4,0x3e851eb8,b81e853e
+120,0x2b8,undefined4,0x3f170a3d,3d0a173f
+121,0x2bc,undefined4,0x3f7ae148,48e17a3f
+122,0x2c0,undefined4,0x3f4ccccd,cdcc4c3f
+123,0x2c4,undefined4,0x3e851eb8,b81e853e
+124,0x2c8,undefined4,0x3f170a3d,3d0a173f
+125,0x2cc,undefined4,0x3f7ae148,48e17a3f
+126,0x2d0,undefined4,0x3f800000,0000803f
+127,0x2d4,undefined8,*(undefined8 *)(param_1 + 0x174),0000803f0000803f
+128,0x2dc,undefined8,*(undefined8 *)(param_1 + 0x17c),0000803f295c8f3d
+129,0x2e4,undefined4,0x3dcccccd,cdcccc3d
+130,0x2e8,undefined4,0x3ecccccd,cdcccc3e
+131,0x2ec,undefined4,0x3f400000,0000403f
+132,0x2f0,undefined4,0x3f47ae14,14ae473f
+133,0x2f4,undefined4,0x3dcccccd,cdcccc3d
+134,0x2f8,undefined4,0x3ecccccd,cdcccc3e
+135,0x2fc,undefined4,0x3f400000,0000403f
+136,0x300,undefined4,0x3f800000,0000803f
+137,0x304,undefined4,0x3e851eb8,b81e853e
+138,0x308,undefined4,0x3f170a3d,3d0a173f
+139,0x30c,undefined8,0x3f7ae148,48e17a3f00000000
+140,0x314,undefined4,0x3e851eb8,b81e853e
+141,0x318,undefined4,0x3f170a3d,3d0a173f
+142,0x31c,undefined8,0x3f7ae148,48e17a3f00000000
+143,0x324,undefined4,0x3e851eb8,b81e853e
+144,0x328,undefined4,0x3f170a3d,3d0a173f
+145,0x32c,undefined8,0x3f7ae148,48e17a3f00000000
+146,0x334,float,(*(float *)(param_1 + 0x1d4) - *(float *)(param_1 + 0x2a4)) * 0.8 + *(float *)(param_1 + 0x2a4),
+149,0x338,float,(*(float *)(param_1 + 0x1d8) - *(float *)(param_1 + 0x2a8)) * 0.8 + *(float *)(param_1 + 0x2a8),
+152,0x33c,float,(*(float *)(param_1 + 0x1dc) - *(float *)(param_1 + 0x2ac)) * 0.8 + *(float *)(param_1 + 0x2ac),
+155,0x340,float,(*(float *)(param_1 + 0x1e0) - *(float *)(param_1 + 0x2b0)) * 0.8 + *(float *)(param_1 + 0x2b0),
+158,0x344,undefined8,*(undefined8 *)(param_1 + 0x2b4),b81e853e3d0a173f
+159,0x34c,undefined8,*(undefined8 *)(param_1 + 700),48e17a3fcdcc4c3f
+160,0x354,float,(*(float *)(param_1 + 0x1d4) - *(float *)(param_1 + 0x2c4)) * 0.6 + *(float *)(param_1 + 0x2c4),
+163,0x358,float,(*(float *)(param_1 + 0x1d8) - *(float *)(param_1 + 0x2c8)) * 0.6 + *(float *)(param_1 + 0x2c8),
+166,0x35c,float,(*(float *)(param_1 + 0x1dc) - *(float *)(param_1 + 0x2cc)) * 0.6 + *(float *)(param_1 + 0x2cc),
+169,0x360,float,(*(float *)(param_1 + 0x1e0) - *(float *)(param_1 + 0x2d0)) * 0.6 + *(float *)(param_1 + 0x2d0),
+172,0x364,float,(*(float *)(param_1 + 0x1c4) - *(float *)(param_1 + 0x334)) * 0.8 + *(float *)(param_1 + 0x334),
+175,0x368,float,(*(float *)(param_1 + 0x1c8) - *(float *)(param_1 + 0x338)) * 0.8 + *(float *)(param_1 + 0x338),
+178,0x36c,float,(*(float *)(param_1 + 0x1cc) - *(float *)(param_1 + 0x33c)) * 0.8 + *(float *)(param_1 + 0x33c),
+181,0x370,float,(*(float *)(param_1 + 0x1d0) - *(float *)(param_1 + 0x340)) * 0.8 + *(float *)(param_1 + 0x340),
+184,0x374,float,(*(float *)(param_1 + 0x1c4) - *(float *)(param_1 + 0x354)) * 0.4 + *(float *)(param_1 + 0x354),
+187,0x378,float,(*(float *)(param_1 + 0x1c8) - *(float *)(param_1 + 0x358)) * 0.4 + *(float *)(param_1 + 0x358),
+190,0x37c,float,(*(float *)(param_1 + 0x1cc) - *(float *)(param_1 + 0x35c)) * 0.4 + *(float *)(param_1 + 0x35c),
+193,0x380,float,(*(float *)(param_1 + 0x1d0) - *(float *)(param_1 + 0x360)) * 0.4 + *(float *)(param_1 + 0x360),
+196,0x384,undefined4,0x3f1c28f6,f6281c3f
+197,0x388,undefined4,0x3f1c28f6,f6281c3f
+198,0x38c,undefined4,0x3f1c28f6,f6281c3f
+199,0x390,undefined4,0x3f800000,0000803f
+200,0x394,undefined4,0x3f800000,0000803f
+201,0x398,undefined4,0x3edc28f6,f628dc3e
+202,0x39c,undefined4,0x3eb33333,3333b33e
+203,0x3a0,undefined4,0x3f800000,0000803f
+204,0x3a4,undefined4,0x3f666666,6666663f
+205,0x3a8,undefined8,0x3f333333,3333333f00000000
+206,0x3b0,undefined4,0x3f800000,0000803f
+207,0x3b4,undefined4,0x3f800000,0000803f
+208,0x3b8,undefined8,0x3f19999a,9a99193f00000000
+209,0x3c0,undefined4,0x3f800000,0000803f
+210,0x3c4,undefined4,0x3e428f5c,5c8f423e
+211,0x3c8,undefined4,0x3e428f5c,5c8f423e
+212,0x3cc,undefined4,0x3e4ccccd,cdcc4c3e
+213,0x3d0,undefined4,0x3f800000,0000803f
+214,0x3d4,undefined4,0x3e9eb852,52b89e3e
+215,0x3d8,undefined4,0x3e9eb852,52b89e3e
+216,0x3dc,undefined4,0x3eb33333,3333b33e
+217,0x3e0,undefined4,0x3f800000,0000803f
+218,0x3e4,undefined4,0x3e6b851f,1f856b3e
+219,0x3e8,undefined4,0x3e6b851f,1f856b3e
+220,0x3ec,undefined4,0x3e800000,0000803e
+221,0x3f0,undefined8,0x3f800000,0000803f00000000
+222,0x3f8,undefined8,0,0000000000000000
+223,0x400,undefined4,0,00000000
+224,0x404,undefined4,0x3f800000,0000803f
+225,0x408,undefined4,0x3f800000,0000803f
+226,0x40c,undefined4,0x3f800000,0000803f
+227,0x410,undefined4,0x3d75c28f,8fc2753d
+228,0x414,undefined8,*(undefined8 *)(param_1 + 0xe4),aead2d3f9b9a1a3f
+229,0x41c,undefined8,*(undefined8 *)(param_1 + 0xec),a1a0203f0000803f
+230,0x424,undefined4,0x3f800000,0000803f
+231,0x428,undefined8,0x3f800000,0000803f00000000
+232,0x430,undefined4,0x3f666666,6666663f
+233,0x434,undefined4,0x3e851eb8,b81e853e
+234,0x438,undefined4,0x3f170a3d,3d0a173f
+235,0x43c,undefined4,0x3f7ae148,48e17a3f
+236,0x440,undefined4,0x3f800000,0000803f
+237,0x444,undefined4,0x3f800000,0000803f
+238,0x448,undefined4,0x3f800000,0000803f
+239,0x44c,undefined4,0x3f800000,0000803f
+240,0x450,undefined4,0x3f333333,3333333f
+241,0x454,undefined4,0x3f4ccccd,cdcc4c3f
+242,0x458,undefined4,0x3f4ccccd,cdcc4c3f
+243,0x45c,undefined4,0x3f4ccccd,cdcc4c3f
+244,0x460,undefined8,0x3e4ccccd,cdcc4c3e00000000
+245,0x468,undefined8,0,0000000000000000
+246,0x470,undefined4,0x3f2fafb0,b0af2f3f

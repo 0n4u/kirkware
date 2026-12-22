@@ -1,0 +1,77 @@
+Phase 2k - FOV-circle gate (0x8C90 / 0x1B2A60) + renderer radius correction
+======================================================================
+
+Date: 2026-12-12 01:30-02:05 local
+Game: Garry's Mod gm_construct, payload build `build/payload-menu/libkirkware_payload.dll`
+(2k4: live gate binding + diag), PID 21444, steam launch `-insecure -noaddons
+-noworkshop +sv_lan 1`, console bridge `%TEMP%\kw-console.txt`.
+Probes: `tools/esp_fov_probe.py` (renderer rows, 2k1), `tools/esp_bound_probe.py`
+(candidate gate rows, 2k4). Raw data: `%TEMP%\kwdump\esp-fov\results.json`,
+`%TEMP%\kwdump\esp-bound\results.json` + PNGs; border capture
+`%TEMP%\kwdump\esp-bound\rage-border.png`.
+
+Offline checkpoint (GATE phase2k, tools/verify_fov_circle.py)
+-------------------------------------------------------------
+Oracle: `research/Kirkware_Executable_Audit/bootstrap-b1-oracle.dll`
+sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e,
+whole-body replay at RVA 0x8C90 with every call substituted at its call site
+(config getter 0xFC90, tanf x2, box provider 0x7EB0, pow x3).
+- 19 frozen rows reproduced bit-exactly (accept bit + radius float bits).
+- 8 mutants killed: SKIP_EX, SKIP_EY, SWAP_WH, PROVIDER_FAIL_ACCEPT, NAN_ACCEPT,
+  STRICT_CORNER, CENTER_DISTANCE, SKIP_CORNER.
+Constants measured in the image: 0x1E5DD28317C = deg2rad float
+(0.01745329238474369), 0x1E5DD283220 = 0.5f, 0x1E5DD283368 = 2.0 (pow exponent).
+Radius expression, instruction order:
+    radius = tanf(fov*deg2rad) / tanf(view_fov*deg2rad*0.5) * (screen_h*0.5)
+- no aspect term, numerator is the FULL fov (0x8D4C call, then 0x8D6D).
+Gate tails 0x8D8F..0x8F02:
+- `comiss` 0 >= radius accepts radius <= 0 and NaN... measured: radius == 0 and
+  radius < 0 accept; NaN falls through to the box path and is rejected by the
+  corner test (NaN compare). Oracle rows radius_zero/negative keep=1,
+  radius_nan_corner keep=0.
+- box provider failure -> return false (row box_missing keep=0).
+- integer-halved w/h, float gap compares, double squares (pow x3) only on the
+  both-axes corner path.
+Both tails instruction-identical (0x1B2A60 checked against 0x8C90). Call sites:
+0xAF40 legit (`legit_bound_optimization && !passes -> drop`), 0x1B7DD0/0x1B90D0
+rage (same, skipped at rage_fov == 180).
+
+Renderer radius (live, tools/esp_fov_probe.py)
+----------------------------------------------
+View fov measured in game = 116 (hfov of fov_desired 100 at 16:9), screen 1920x1080.
+The engine value is published by Core::UpdateProjectionFrame; the model uses it
+exactly, so the width ratio between two fov settings is view-independent:
+- legit fov 30: magenta ring width 392 px (radius 196.2 = tan30/tan58*540)
+- legit fov 45: width 676 px, ratio 45/30 = 1.7245 vs sqrt(3) = 1.73205
+  (the half-angle variant would give 3.0)
+- legit fov 60: 0 px -> `fov < 90 && 540 > radius` gate (radius 588)
+- back to fov 30: 392 px again
+- border key green over magenta fill: ring 636 px / bbox 390, same geometry
+- rage fov 30: 392 px, same formula; rage fov 45: magenta 676 / green border
+  1208 px bbox 674 (rage-border.png)
+- circle off: 0 px
+
+Candidate gate (live, tools/esp_bound_probe.py)
+-----------------------------------------------
+Setup: nextbot parked 160 units ahead; eye angles from ShootPos at the bot.
+Proof lines from %TEMP%\kw-debug.log ([\combat] proof.*):
+  legit gate off, centred       candidates=1
+  legit gate on,  centred       candidates=1
+  legit gate on,  away 30 deg   candidates=0   box (1217,445,201,291)
+  legit gate off, away 30 deg   candidates=1
+  rage  gate on,  centred       candidates=8
+  rage  gate on,  away 30 deg   candidates=0
+  rage  gate on,  fov 180 away  candidates=8   (oracle skips at 180)
+Box diag ([\combat] bound idx=0) at fov 5 / view 116 / 1920x1080:
+  centred  box=(888,478,142,236) radius=29.52 pass=1
+  away 30  box=(1217,445,201,291) radius=29.52 pass=0
+radius 29.52 = tan5/tan58*540, confirming the shared expression.
+The away rows keep the target visible to the candidate builder (gate off keeps
+it), so the drop is the circle test, not the visibility trace.
+
+Cleanup after the session: the fabricated cone-skip in player_snapshot.hpp
+(OutsideAimCone + SetBoundOptimization) and the invented smoothing scale in
+legit_smoothing.hpp were removed; the only measured consumer of
+legit/rage_bound_optimization is the 0xAF40 / 0x1B7DD0 circle gate. The live
+gate reads the projection frame published by the draw thread (seqlock copy;
+the oracle box provider reads the renderer's view-matrix globals at tick time).

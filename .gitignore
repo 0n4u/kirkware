@@ -1,0 +1,14 @@
+# Python / tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.uv-cache/
+
+# Local environments
+.venv/
+
+# Build output (loader exe, payload DLL/objects, test binaries);
+# tracked parity evidence stays.
+/rebuild/build/*
+!/rebuild/build/parity-evidence/

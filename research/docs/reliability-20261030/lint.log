@@ -1,0 +1,61 @@
+PLW1510 `subprocess.run` without explicit `check` argument
+   --> patched-build\scripts\test_clone_reader_lifetime.py:151:26
+    |
+149 |         cls.exe = Path(cls.temp.name) / "harness.exe"
+150 |         source_path.write_text(harness, encoding="utf-8")
+151 |         compile_result = subprocess.run(
+    |                          ^^^^^^^^^^^^^^
+152 |             [str(COMPILER), "-std=c++20", "-static", "-Wall", "-Wextra", "-Werror", str(source_path), "-o", str(cls.exe)],
+153 |             capture_output=True, text=True, timeout=90,
+    |
+help: Add explicit `check=False`
+
+PLW1510 `subprocess.run` without explicit `check` argument
+   --> patched-build\scripts\test_clone_reader_lifetime.py:159:18
+    |
+158 |     def run_case(self, case):
+159 |         result = subprocess.run([str(self.exe), case], capture_output=True, text=True, timeout=15)
+    |                  ^^^^^^^^^^^^^^
+160 |         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+    |
+help: Add explicit `check=False`
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> patched-build\scripts\test_steam_game_launch.py:8:1
+   |
+ 6 |   and widened import exceptions. Build outputs live only in Hermes scratch.
+ 7 |   """
+ 8 | / import os
+ 9 | | from pathlib import Path
+10 | |
+11 | | import shutil
+12 | | import subprocess
+13 | | import tempfile
+14 | | import unittest
+   | |_______________^
+15 |
+16 |   ROOT = Path(__file__).resolve().parents[1]
+   |
+help: Organize imports
+   |
+8  | import os
+   - from pathlib import Path
+   -
+9  | import shutil
+10 | import subprocess
+11 | import tempfile
+12 | import unittest
+13 + from pathlib import Path
+14 |
+   |
+
+PLW1510 `subprocess.run` without explicit `check` argument
+   --> patched-build\scripts\test_steam_game_launch.py:155:12
+    |
+154 | def run(command):
+155 |     return subprocess.run(command, text=True, capture_output=True, timeout=90)
+    |            ^^^^^^^^^^^^^^
+help: Add explicit `check=False`
+
+Found 4 errors.
+[*] 1 fixable with the `--fix` option.

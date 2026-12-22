@@ -1,0 +1,19 @@
+{
+  "command": [
+    "C:/tools/llvm-mingw/bin/clang++.exe",
+    "-std=c++20",
+    "-O2",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-static",
+    "-I",
+    "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\gameplay-next",
+    "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-next\\auto_pistol_cadence_test.cpp",
+    "-o",
+    "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\gameplay-next-dd5fn0by\\cadence.exe"
+  ],
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "ld.lld: error: undefined symbol: gameplay_next::auto_pistol_cadence(unsigned int, bool, gameplay_next::CadenceState, unsigned int, unsigned int)\n>>> referenced by %TEMP%/hermes/cache/scratch/gameplay-next-dd5fn0by/auto_pistol_cadence_test-133e7e.o:(main)\nclang-23: error: linker command failed with exit code 1 (use -v to see invocation)\n"
+}

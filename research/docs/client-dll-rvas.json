@@ -1,0 +1,22 @@
+{
+  "binary": "C:/Program Files (x86)/Steam/steamapps/common/GarrysMod/bin/win64/client.dll",
+  "sha256": "c994603b24197396d83315eb685ebdda0a5437aa30a3ea3c5091599b4fb66e9c",
+  "image_base": "0x180000000",
+  "size_of_image": "0x00B7A000",
+  "verified": {
+    "mouse_target_rva": "0x275ED0",
+    "mouse_target_prefix_occurrences": 1,
+    "mouse_target_prologue": "48 89 5C 24 10 55 56 57 48 81 EC B0 00 00 00 0F B6 81 14 01 00 00",
+    "create_move_rva": "0x211C90",
+    "client_mode_vtable_rva": "0x63D228",
+    "client_mode_create_move_slot": 21,
+    "create_interface_rva": "0x51A710"
+  },
+  "interfaces_present": ["VClient017","VClientEntityList003","VEngineClient015","VEngineCvar007","VEngineEffects001","VEngineRenderView014","VGUI_Panel009","VMaterialSystem080","VModelInfoClient006","VPhysics031","VClientPrediction001","VDebugOverlay003"],
+  "payload_not_client_rvas": ["0x31FC20","0x31E550","0x31F8C0","0x2F3EC0","0x2FDE50","0x349AA0"],
+  "vgui2_module": {"panel_vtable_rva": "0x66D50", "paint_traverse_slot": 41, "paint_traverse_rva": "0x1C9D0", "sha256": "ca985947a578dce86e974356ba5b63ff4025b848018545198eeb8ee477025967"},
+  "current_failure": {"code": 47, "stage": "client_command_list_guard", "predicate": "fingerprint_unique", "cause": "obsolete secondary callee fingerprint"},
+  "client_guard": {"wrapper_rva": "0x2ADFA0", "callee_rva": "0x2AC0E0", "target_rva": "0x2ADFD0", "resume_rva": "0x2ADFD6", "epilogue_rva": "0x2ADFF0", "cookie_target_rva": "0x8C9EE8", "callee_size": 37, "cookie_operand_offset": "0x17", "cookie_instruction_end": "0x1B"},
+  "live_readonly_preflight": {"pid": 20636, "before_fix_exit": 1, "after_fix_exit": 0},
+  "note": "Payload detours, client targets and vgui2 tables are separate address spaces. Read-only preflight success is not proof of full injection or gameplay stability."
+}

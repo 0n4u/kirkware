@@ -1,0 +1,10 @@
+{
+  "functions": 17789,
+  "bytes": 5882158,
+  "classes": 374,
+  "first_party_classes": 68,
+  "symbols": 43,
+  "written": 17789,
+  "missing_bodies": 17,
+  "source_image_sha256": "22679533585d62dc8bad322938823d6e89a7b4a92def46aa0ebb9f00f48e56ac"
+}

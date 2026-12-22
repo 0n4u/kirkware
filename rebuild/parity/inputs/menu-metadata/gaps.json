@@ -1,0 +1,17 @@
+{
+ "unjoined_calls": [],
+ "inferred_config_bindings": [],
+ "unknown_control_config_bindings": [],
+ "nonconstant_group_geometry": [],
+ "unproven_ranges": [],
+ "unproven_options": [],
+ "limitations": [
+  "Static C order is not unconditional visibility. Branches, popup scopes and local state are not executed.",
+  "Gear relationships retain their own recovered/inferred status; popup context names are extractor annotations, not display captions.",
+  "No surviving sample .ss profile was found under supplied tree or LocalAppData/kirkware; tests decode specimen C config-key words, not a fabricated saved profile.",
+  "Factory defaults only where explicit original initializer writes are validated; no omitted value is treated as zero.",
+  "Total runtime row pitch/font metrics and screenshot pixel parity remain unverified; widget_layout.json preserves exact reservation expressions.",
+  "Runtime-backed control bindings: four 'filter'/'method filter' combos and one theme colour row are not config nodes. The combos index module dwords (RVA 0xB6C394, 0xB6C218, 0xB6C1A0, 0xB6C220) and receive their option array as a pointer plus count built during execution; the theme row is written inside a loop over the runtime theme registry behind RVA 0x7CE860. No static key or option array exists for them, so they stay unproven rather than inferred.",
+  "Help-row joins: the eight help/text rows are attached to their parent checkbox by gear-callback containment. Six are additionally confirmed by a std::_Func_impl_no_alloc thunk whose body calls the help builder (RVAs 0x2EEAD0, 0x2EE750, 0x2EE020, 0x2ED880, 0x2ECC60, 0x2EC900); rows 002ee5a0_0042 and 002ecc90_0042 have no separate thunk in the named decompilation and rest on the recorded popup containment alone."
+ ]
+}

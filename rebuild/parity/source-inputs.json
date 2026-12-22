@@ -1,0 +1,116 @@
+{
+  "inputs": [
+    {
+      "id": "menu_catalog",
+      "origin": "%USERPROFILE%/ORIGINAL/gui-recovery/menu-metadata/menu_catalog.json",
+      "path": "parity/inputs/menu-metadata/menu_catalog.json",
+      "sha256": "53f6979ce5934aebc4c6724ff62cb7005f79a1370dd6e7641adcf5dd311e2696",
+      "size_bytes": 1663088
+    },
+    {
+      "id": "groups",
+      "origin": "%USERPROFILE%/ORIGINAL/gui-recovery/menu-metadata/groups.json",
+      "path": "parity/inputs/menu-metadata/groups.json",
+      "sha256": "b67698157ae863c01c9702d0c9e5d44418c2b1260983346503b88a2c51f9b1f6",
+      "size_bytes": 98601
+    },
+    {
+      "id": "popup_contexts",
+      "origin": "%USERPROFILE%/ORIGINAL/gui-recovery/menu-metadata/popup_contexts.json",
+      "path": "parity/inputs/menu-metadata/popup_contexts.json",
+      "sha256": "a3e5a45c558a80ff4b83e13f764e6ce0fc43ed4e713a1e9120765f7c7ef55242",
+      "size_bytes": 28252
+    },
+    {
+      "id": "widget_layout",
+      "origin": "%USERPROFILE%/ORIGINAL/gui-recovery/menu-metadata/widget_layout.json",
+      "path": "parity/inputs/menu-metadata/widget_layout.json",
+      "sha256": "a8b2d20367a82aa67b4c9bb51dc6b6e5e8c0507dbf3596b7766cac8e30cc654d",
+      "size_bytes": 4877
+    },
+    {
+      "id": "gaps",
+      "origin": "%USERPROFILE%/ORIGINAL/gui-recovery/menu-metadata/gaps.json",
+      "path": "parity/inputs/menu-metadata/gaps.json",
+      "sha256": "2fb4fbd4b0a3890a04e795cdc293df453ab7d04f0fde1e27cd90ccd9607ad779",
+      "size_bytes": 1785
+    },
+    {
+      "id": "top_tabs",
+      "origin": "%USERPROFILE%/ORIGINAL/gui-recovery/payload-evidence/mappings/top_tabs.json",
+      "path": "parity/inputs/payload-evidence/mappings/top_tabs.json",
+      "sha256": "ddad88cd555413bbaf9b45d18dd9edf032d7560553e295f1d962617fdc2585d0",
+      "size_bytes": 651
+    },
+    {
+      "id": "group_registrations",
+      "origin": "%USERPROFILE%/ORIGINAL/gui-recovery/payload-evidence/mappings/group_registrations.csv",
+      "path": "parity/inputs/payload-evidence/mappings/group_registrations.csv",
+      "sha256": "8617729dc52574bb734fb110fc13df10eeff930c1ce52f5935ba14066726d74d",
+      "size_bytes": 11510
+    },
+    {
+      "id": "application_surfaces",
+      "origin": "%USERPROFILE%/ORIGINAL/gui-recovery/payload-evidence/mappings/application_surfaces.csv",
+      "path": "parity/inputs/payload-evidence/mappings/application_surfaces.csv",
+      "sha256": "d59525a9f66c2cba5b52d2add2446191c3a27434b8a1f44f160d659362b5dd09",
+      "size_bytes": 634
+    },
+    {
+      "id": "all_begin_classification",
+      "origin": "%USERPROFILE%/ORIGINAL/gui-recovery/payload-evidence/mappings/all_begin_classification.csv",
+      "path": "parity/inputs/payload-evidence/mappings/all_begin_classification.csv",
+      "sha256": "4c9b4f90b62c6cb3ba8adeead114c8cd20b9e4c373a83d76b7e8a0b7e709f28b",
+      "size_bytes": 3125
+    },
+    {
+      "id": "style_enum_evidence",
+      "origin": "%USERPROFILE%/ORIGINAL/gui-recovery/payload-evidence/mappings/style_enum_evidence.csv",
+      "path": "parity/inputs/payload-evidence/mappings/style_enum_evidence.csv",
+      "sha256": "78ceb6a4d86de09abc1b65823eb95249ae694c5e97e53b0732421fdaa9730ede",
+      "size_bytes": 2066
+    },
+    {
+      "id": "style_palette",
+      "origin": "%USERPROFILE%/ORIGINAL/gui-recovery/payload-evidence/mappings/style_palette.csv",
+      "path": "parity/inputs/payload-evidence/mappings/style_palette.csv",
+      "sha256": "b783d5d699777f67be0f064cc7bdee841fc1baf54d175225000aa741d3c3d45e",
+      "size_bytes": 8135
+    },
+    {
+      "id": "style_constructor_statements",
+      "origin": "%USERPROFILE%/ORIGINAL/gui-recovery/payload-evidence/mappings/style_constructor_statements.csv",
+      "path": "parity/inputs/payload-evidence/mappings/style_constructor_statements.csv",
+      "sha256": "58d1955a8760e1f72b1de4c48145375e973cfc4230af42b7781a9cff17f2e01e",
+      "size_bytes": 9953
+    },
+    {
+      "id": "extracted_functions",
+      "origin": "%USERPROFILE%/ORIGINAL/gui-recovery/payload-evidence/mappings/extracted_functions.csv",
+      "path": "parity/inputs/payload-evidence/mappings/extracted_functions.csv",
+      "sha256": "cc7f9e68fc4fb0b7fc7ec28d944d38da0765edffbca1c614f1dceece85aff6cb",
+      "size_bytes": 136832
+    },
+    {
+      "id": "assets_manifest",
+      "origin": "%USERPROFILE%/ORIGINAL/gui-recovery/payload-evidence/assets/manifest.json",
+      "path": "parity/inputs/payload-evidence/assets/manifest.json",
+      "sha256": "a15dc71fbc11fa5315b943db54a5e37185673595874550adee0848362a448a36",
+      "size_bytes": 5899
+    },
+    {
+      "id": "specimen",
+      "origin": "%USERPROFILE%/ORIGINAL/gui-recovery/payload-evidence/specimen.json",
+      "path": "parity/inputs/payload-evidence/specimen.json",
+      "sha256": "8277ddbb692c17e1fba33084fb6a5bc36e386c5082a83ced921a463cac45ac22",
+      "size_bytes": 4218
+    }
+  ],
+  "policy": {
+    "authority": "Original-byte copies of static GUI metadata; confidence belongs to each field, never the containing record.",
+    "literal_population": "437 registered-group literal-first rows, excluding supplemental help 0x2a1a00, text 0x1d7d20 and labeled-color 0x2954d0 wrappers; independently reconciled against research widget_literals.csv before import (that CSV is not a generator dependency).",
+    "origins": "Corroboration/provenance only. The generator must never open origin or embedded research paths.",
+    "scope": "JSON/CSV metadata only; no executable, original function blobs, fonts or image payloads."
+  },
+  "schema_version": 1
+}

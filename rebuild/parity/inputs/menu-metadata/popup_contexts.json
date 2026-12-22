@@ -1,0 +1,1227 @@
+[
+  {
+    "tab": "legit",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "global ##legit / enable gear",
+    "builder_rva": "0x2a8ce0",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002a8340_0042",
+    "parent_group_id": "group_002a8340",
+    "id": "popup_002a8ce0",
+    "widgets": [
+      "002a8ce0_0035",
+      "002a8ce0_0047",
+      "002a8ce0_0057"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "legit",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "global ##legit / FOV circle gear",
+    "builder_rva": "0x2a8ee0",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002a8340_0213",
+    "parent_group_id": "group_002a8340",
+    "id": "popup_002a8ee0",
+    "widgets": [
+      "002a8ee0_0028",
+      "002a8ee0_0047"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "legit",
+    "subtab_index": "0",
+    "column": "1",
+    "label": "triggerbot / enable ##triggerbot gear",
+    "builder_rva": "0x2aac10",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002aa3e0_0064",
+    "parent_group_id": "group_002aa3e0",
+    "id": "popup_002aac10",
+    "widgets": [
+      "002aac10_0031",
+      "002aac10_0042",
+      "002aac10_0053",
+      "002aac10_0064"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "rage",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "global ##rage / enable gear",
+    "builder_rva": "0x2ac480",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002ab810_0042",
+    "parent_group_id": "group_002ab810",
+    "id": "popup_002ac480",
+    "widgets": [
+      "002ac480_0032",
+      "002ac480_0044",
+      "002ac480_0058",
+      "002ac480_0070",
+      "002ac480_0080"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "rage",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "global ##rage / auto fire gear",
+    "builder_rva": "0x2ac780",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002ab810_0104",
+    "parent_group_id": "group_002ab810",
+    "id": "popup_002ac780",
+    "widgets": [
+      "002ac780_0036",
+      "002ac780_0047",
+      "002ac780_0060",
+      "002ac780_0072",
+      "002ac780_0086"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "rage",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "global ##rage / movement fix gear",
+    "builder_rva": "0x2ee8e0",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002ab810_0171",
+    "parent_group_id": "group_002ab810",
+    "id": "popup_002ee8e0",
+    "widgets": [
+      "002ee8e0_0031"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "rage",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "global ##rage / no spread gear",
+    "builder_rva": "0x2acab0",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002ab810_0190",
+    "parent_group_id": "group_002ab810",
+    "id": "popup_002acab0",
+    "widgets": [
+      "002acab0_0044",
+      "002acab0_0066",
+      "002acab0_0088",
+      "002acab0_0118"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "rage",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "global ##rage / no recoil gear",
+    "builder_rva": "0x2acee0",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002ab810_0207",
+    "parent_group_id": "group_002ab810",
+    "id": "popup_002acee0",
+    "widgets": [
+      "002acee0_0036",
+      "002acee0_0059",
+      "002acee0_0081",
+      "002acee0_0103",
+      "002acee0_0114"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "rage",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "global ##rage / FOV circle gear",
+    "builder_rva": "0x2ad2c0",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002ab810_0249",
+    "parent_group_id": "group_002ab810",
+    "id": "popup_002ad2c0",
+    "widgets": [
+      "002ad2c0_0028",
+      "002ad2c0_0047"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "rage",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "antiaim / fake angle gear",
+    "builder_rva": "0x2ee5a0",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002ad460_0371",
+    "parent_group_id": "group_002ad460",
+    "id": "popup_002ee5a0",
+    "widgets": [
+      "002ee5a0_0031",
+      "002ee5a0_0042"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "players",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "esp / enable gear",
+    "builder_rva": "0x2b0cb0",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002af2e0_0058",
+    "parent_group_id": "group_002af2e0",
+    "id": "popup_002b0cb0",
+    "widgets": [
+      "002b0cb0_0048",
+      "002b0cb0_0059",
+      "002b0cb0_0070",
+      "002b0cb0_0125",
+      "002b0cb0_0150",
+      "002b0cb0_0165"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "players",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "esp / dormant gear",
+    "builder_rva": "0x2b12f0",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002af2e0_0102",
+    "parent_group_id": "group_002af2e0",
+    "id": "popup_002b12f0",
+    "widgets": [
+      "002b12f0_0038",
+      "002b12f0_0060",
+      "002b12f0_0081",
+      "002b12f0_0120"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "players",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "esp / box gear",
+    "builder_rva": "0x2b1720",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002af2e0_0118",
+    "parent_group_id": "group_002af2e0",
+    "id": "popup_002b1720",
+    "widgets": [
+      "002b1720_0031",
+      "002b1720_0046"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "players",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "esp / name gear",
+    "builder_rva": "0x2b1900",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002af2e0_0153",
+    "parent_group_id": "group_002af2e0",
+    "id": "popup_002b1900",
+    "widgets": [
+      "002b1900_0031",
+      "002b1900_0051"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "players",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "esp / health gear",
+    "builder_rva": "0x2b1b00",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002af2e0_0234",
+    "parent_group_id": "group_002af2e0",
+    "id": "popup_002b1b00",
+    "widgets": [
+      "002b1b00_0045",
+      "002b1b00_0050",
+      "002b1b00_0056",
+      "002b1b00_0101",
+      "002b1b00_0120"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "players",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "esp / armor gear",
+    "builder_rva": "0x2b2150",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002af2e0_0267",
+    "parent_group_id": "group_002af2e0",
+    "id": "popup_002b2150",
+    "widgets": [
+      "002b2150_0045",
+      "002b2150_0050",
+      "002b2150_0056",
+      "002b2150_0101",
+      "002b2150_0120"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "players",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "esp / weapon gear",
+    "builder_rva": "0x2ee2c0",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002af2e0_0296",
+    "parent_group_id": "group_002af2e0",
+    "id": "popup_002ee2c0",
+    "widgets": [
+      "002ee2c0_0031"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "players",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "esp / team name gear",
+    "builder_rva": "0x2b2780",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002af2e0_0325",
+    "parent_group_id": "group_002af2e0",
+    "id": "popup_002b2780",
+    "widgets": [
+      "002b2780_0031",
+      "002b2780_0051"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "players",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "esp / skeleton gear",
+    "builder_rva": "0x2b2970",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002af2e0_0518",
+    "parent_group_id": "group_002af2e0",
+    "id": "popup_002b2970",
+    "widgets": [
+      "002b2970_0032",
+      "002b2970_0052",
+      "002b2970_0091"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "players",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "esp / backtrack skeleton gear",
+    "builder_rva": "0x2b2d30",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002af2e0_0541",
+    "parent_group_id": "group_002af2e0",
+    "id": "popup_002b2d30",
+    "widgets": [
+      "002b2d30_0031",
+      "002b2d30_0051"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "players",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "esp / offscreen arrows gear",
+    "builder_rva": "0x2b2f30",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002af2e0_0553",
+    "parent_group_id": "group_002af2e0",
+    "id": "popup_002b2f30",
+    "widgets": [
+      "002b2f30_0033",
+      "002b2f30_0054",
+      "002b2f30_0073",
+      "002b2f30_0092"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "players",
+    "subtab_index": "0",
+    "column": "1",
+    "label": "other / hit sound gear",
+    "builder_rva": "0x2b42b0",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002b3c90_0103",
+    "parent_group_id": "group_002b3c90",
+    "id": "popup_002b42b0",
+    "widgets": [
+      "002b42b0_0043",
+      "002b42b0_0111",
+      "002b42b0_0150"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "players",
+    "subtab_index": "0",
+    "column": "1",
+    "label": "other / bullet tracers gear",
+    "builder_rva": "0x2b4820",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002b3c90_0126",
+    "parent_group_id": "group_002b3c90",
+    "id": "popup_002b4820",
+    "widgets": [
+      "002b4820_0038",
+      "002b4820_0082",
+      "002b4820_0123",
+      "002b4820_0165"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "players",
+    "subtab_index": "0",
+    "column": "1",
+    "label": "other / custom crosshair gear",
+    "builder_rva": "0x2b4e60",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002b3c90_0150",
+    "parent_group_id": "group_002b3c90",
+    "id": "popup_002b4e60",
+    "widgets": [
+      "002b4e60_0043",
+      "002b4e60_0061",
+      "002b4e60_0082",
+      "002b4e60_0103",
+      "002b4e60_0145",
+      "002b4e60_0165",
+      "002b4e60_0185",
+      "002b4e60_0206",
+      "002b4e60_0230",
+      "002b4e60_0250",
+      "002b4e60_0271",
+      "002b4e60_0288",
+      "002b4e60_0304"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "entities",
+    "subtab_index": "0",
+    "column": "1",
+    "label": "esp / enable gear",
+    "builder_rva": "0x2b9930",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002b8c20_0053",
+    "parent_group_id": "group_002b8c20",
+    "id": "popup_002b9930",
+    "widgets": [
+      "002b9930_0031",
+      "002b9930_0042",
+      "002b9930_0055",
+      "002b9930_0066"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "entities",
+    "subtab_index": "0",
+    "column": "1",
+    "label": "esp / box gear",
+    "builder_rva": "0x2edf00",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002b8c20_0096",
+    "parent_group_id": "group_002b8c20",
+    "id": "popup_002edf00",
+    "widgets": [
+      "002edf00_0028"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "exploits",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "movement / slow motion gear",
+    "builder_rva": "0x2edd80",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002b9b70_0047",
+    "parent_group_id": "group_002b9b70",
+    "id": "popup_002edd80",
+    "widgets": [
+      "002edd80_0032"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "exploits",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "movement / fake duck gear",
+    "builder_rva": "0x2edc30",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002b9b70_0118",
+    "parent_group_id": "group_002b9b70",
+    "id": "popup_002edc30",
+    "widgets": [
+      "002edc30_0032"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "exploits",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "movement / sequence freezing gear",
+    "builder_rva": "0x2edae0",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002b9b70_0189",
+    "parent_group_id": "group_002b9b70",
+    "id": "popup_002edae0",
+    "widgets": [
+      "002edae0_0032"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "exploits",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "movement / fakelag gear",
+    "builder_rva": "0x2ba960",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002b9b70_0256",
+    "parent_group_id": "group_002b9b70",
+    "id": "popup_002ba960",
+    "widgets": [
+      "002ba960_0036",
+      "002ba960_0058",
+      "002ba960_0079"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "exploits",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "network / remote net heuristics gear",
+    "builder_rva": "0x2bb3a0",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002bac60_0049",
+    "parent_group_id": "group_002bac60",
+    "id": "popup_002bb3a0",
+    "widgets": [
+      "002bb3a0_0031",
+      "002bb3a0_0051"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "exploits",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "network / reduce latency gear",
+    "builder_rva": "0x2bb590",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002bac60_0070",
+    "parent_group_id": "group_002bac60",
+    "id": "popup_002bb590",
+    "widgets": [
+      "002bb590_0085"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "exploits",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "network / fake latency gear",
+    "builder_rva": "0x2ed8e0",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002bac60_0093",
+    "parent_group_id": "group_002bac60",
+    "id": "popup_002ed8e0",
+    "widgets": [
+      "002ed8e0_0032"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "exploits",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "laggers / crashers / net freeze gear",
+    "builder_rva": "0x2bbd20",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002bb7d0_0048",
+    "parent_group_id": "group_002bb7d0",
+    "id": "popup_002bbd20",
+    "widgets": [
+      "002bbd20_0036",
+      "002bbd20_0058",
+      "002bbd20_0079",
+      "002bbd20_0089"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "exploits",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "laggers / crashers / server crasher gear",
+    "builder_rva": "0x2bc050",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002bb7d0_0123",
+    "parent_group_id": "group_002bb7d0",
+    "id": "popup_002bc050",
+    "widgets": [
+      "002bc050_0031",
+      "002bc050_0052"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "exploits",
+    "subtab_index": "0",
+    "column": "1",
+    "label": "tickbase / rapidfire gear",
+    "builder_rva": "0x2ed6e0",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002bc2a0_0054",
+    "parent_group_id": "group_002bc2a0",
+    "id": "popup_002ed6e0",
+    "widgets": [
+      "002ed6e0_0032"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "exploits",
+    "subtab_index": "0",
+    "column": "1",
+    "label": "tickbase / tickbase shift gear",
+    "builder_rva": "0x2bcdc0",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002bc2a0_0136",
+    "parent_group_id": "group_002bc2a0",
+    "id": "popup_002bcdc0",
+    "widgets": [
+      "002bcdc0_0027",
+      "002bcdc0_0033"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "exploits",
+    "subtab_index": "0",
+    "column": "1",
+    "label": "lag compensation / break lagcomp gear",
+    "builder_rva": "0x2ed510",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002bd580_0122",
+    "parent_group_id": "group_002bd580",
+    "id": "popup_002ed510",
+    "widgets": [
+      "002ed510_0032"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "exploits",
+    "subtab_index": "0",
+    "column": "1",
+    "label": "lag compensation / backtrack gear",
+    "builder_rva": "0x2bdd60",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002bd580_0190",
+    "parent_group_id": "group_002bd580",
+    "id": "popup_002bdd60",
+    "widgets": [
+      "002bdd60_0038",
+      "002bdd60_0077"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "misc",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "menu / watermark gear",
+    "builder_rva": "0x2ed380",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002bdfa0_0203",
+    "parent_group_id": "group_002bdfa0",
+    "id": "popup_002ed380",
+    "widgets": [
+      "002ed380_0036"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "misc",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "menu / exploits list gear",
+    "builder_rva": "0x2ed250",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002bdfa0_0252",
+    "parent_group_id": "group_002bdfa0",
+    "id": "popup_002ed250",
+    "widgets": [
+      "002ed250_0034"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "misc",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "movement / bunnyhop gear",
+    "builder_rva": "0x2bf280",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002beae0_0041",
+    "parent_group_id": "group_002beae0",
+    "id": "popup_002bf280",
+    "widgets": [
+      "002bf280_0057",
+      "002bf280_0078",
+      "002bf280_0118",
+      "002bf280_0140",
+      "002bf280_0180",
+      "002bf280_0200"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "misc",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "movement / auto strafe gear",
+    "builder_rva": "0x2bfa70",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002beae0_0113",
+    "parent_group_id": "group_002beae0",
+    "id": "popup_002bfa70",
+    "widgets": [
+      "002bfa70_0048",
+      "002bfa70_0089",
+      "002bfa70_0111",
+      "002bfa70_0139",
+      "002bfa70_0162",
+      "002bfa70_0181",
+      "002bfa70_0204",
+      "002bfa70_0223",
+      "002bfa70_0246",
+      "002bfa70_0266",
+      "002bfa70_0277"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "misc",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "other / safe mode gear",
+    "builder_rva": "0x2ed060",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002c04c0_0048",
+    "parent_group_id": "group_002c04c0",
+    "id": "popup_002ed060",
+    "widgets": [
+      "002ed060_0031"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "misc",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "other / anonymous mode gear",
+    "builder_rva": "0x2ecf30",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002c04c0_0072",
+    "parent_group_id": "group_002c04c0",
+    "id": "popup_002ecf30",
+    "widgets": [
+      "002ecf30_0031"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "misc",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "other / block luacmd calls gear",
+    "builder_rva": "0x2ece00",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002c04c0_0095",
+    "parent_group_id": "group_002c04c0",
+    "id": "popup_002ece00",
+    "widgets": [
+      "002ece00_0031"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "misc",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "other / mouse spoofing gear",
+    "builder_rva": "0x2c1060",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002c04c0_0145",
+    "parent_group_id": "group_002c04c0",
+    "id": "popup_002c1060",
+    "widgets": [
+      "002c1060_0031",
+      "002c1060_0051"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "misc",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "other / engine prediction gear",
+    "builder_rva": "0x2ecc90",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002c04c0_0194",
+    "parent_group_id": "group_002c04c0",
+    "id": "popup_002ecc90",
+    "widgets": [
+      "002ecc90_0031",
+      "002ecc90_0042"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "misc",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "other / screengrab notify gear",
+    "builder_rva": "0x2c1260",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002c04c0_0218",
+    "parent_group_id": "group_002c04c0",
+    "id": "popup_002c1260",
+    "widgets": [
+      "002c1260_0031",
+      "002c1260_0051",
+      "002c1260_0062"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "misc",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "other / auto pistol gear",
+    "builder_rva": "0x2ecb20",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002c04c0_0261",
+    "parent_group_id": "group_002c04c0",
+    "id": "popup_002ecb20",
+    "widgets": [
+      "002ecb20_0032"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "misc",
+    "subtab_index": "0",
+    "column": "1",
+    "label": "camera / FOV changer gear",
+    "builder_rva": "0x2c4600",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002c3b50_0044",
+    "parent_group_id": "group_002c3b50",
+    "id": "popup_002c4600",
+    "widgets": [
+      "002c4600_0033",
+      "002c4600_0054"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "misc",
+    "subtab_index": "0",
+    "column": "1",
+    "label": "camera / zoom gear",
+    "builder_rva": "0x2ec960",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002c3b50_0061",
+    "parent_group_id": "group_002c3b50",
+    "id": "popup_002ec960",
+    "widgets": [
+      "002ec960_0032"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "misc",
+    "subtab_index": "0",
+    "column": "1",
+    "label": "camera / thirdperson gear",
+    "builder_rva": "0x2c4810",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002c3b50_0127",
+    "parent_group_id": "group_002c3b50",
+    "id": "popup_002c4810",
+    "widgets": [
+      "002c4810_0033",
+      "002c4810_0054"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "misc",
+    "subtab_index": "0",
+    "column": "1",
+    "label": "camera / freecam gear",
+    "builder_rva": "0x2c4a30",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002c3b50_0193",
+    "parent_group_id": "group_002c3b50",
+    "id": "popup_002c4a30",
+    "widgets": [
+      "002c4a30_0039",
+      "002c4a30_0049",
+      "002c4a30_0068",
+      "002c4a30_0091",
+      "002c4a30_0110",
+      "002c4a30_0133",
+      "002c4a30_0152",
+      "002c4a30_0175",
+      "002c4a30_0194",
+      "002c4a30_0217",
+      "002c4a30_0236",
+      "002c4a30_0259",
+      "002c4a30_0279",
+      "002c4a30_0290",
+      "002c4a30_0310",
+      "002c4a30_0321",
+      "002c4a30_0341",
+      "002c4a30_0352",
+      "002c4a30_0372",
+      "002c4a30_0383"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "misc",
+    "subtab_index": "0",
+    "column": "1",
+    "label": "camera / aspect ratio gear",
+    "builder_rva": "0x2ec7d0",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002c3b50_0264",
+    "parent_group_id": "group_002c3b50",
+    "id": "popup_002ec7d0",
+    "widgets": [
+      "002ec7d0_0032"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "lua",
+    "subtab_index": "0",
+    "column": "1",
+    "label": "controls / static source gear",
+    "builder_rva": "0x2c6be0",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002c63f0_0199",
+    "parent_group_id": "group_002c63f0",
+    "id": "popup_002c6be0",
+    "widgets": [
+      "002c6be0_0063"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "lua",
+    "subtab_index": "0",
+    "column": "1",
+    "label": "controls / dump scripts gear",
+    "builder_rva": "0x2c6ea0",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002c63f0_0222",
+    "parent_group_id": "group_002c63f0",
+    "id": "popup_002c6ea0",
+    "widgets": [
+      "002c6ea0_0074",
+      "002c6ea0_0100",
+      "002c6ea0_0114",
+      "002c6ea0_0181",
+      "002c6ea0_0198",
+      "002c6ea0_0210",
+      "002c6ea0_0303"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  },
+  {
+    "tab": "rage",
+    "subtab_index": "0",
+    "column": "0",
+    "label": "global ##rage / no spread gear / seed manipulation gear",
+    "builder_rva": "0x2ee7b0",
+    "context_kind": "gear_callback",
+    "parent_widget_id": "002acab0_0088",
+    "parent_group_id": "popup_002acab0",
+    "id": "popup_002ee7b0",
+    "widgets": [
+      "002ee7b0_0032"
+    ],
+    "geometry": {
+      "status": "unknown",
+      "value": null,
+      "expression": null
+    }
+  }
+]

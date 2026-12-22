@@ -1,0 +1,1236 @@
+# Original-byte replay of 0x1A2400 (pathfinder reachability kernel).
+# Trace outcomes are scripted; every other callee runs as original
+# code or is substituted at its measured site. status -1 = null
+# entity, 0 = blocked, 1 = walk, 2 = jump, 3 = crouch, 4 = fall death.
+# fall damage ints (binary-searched original flip points): deep=78, shallow=11
+row walk_clear
+gate 1
+valid 1
+from 100 200 300
+to 140 240 250
+health 100
+mins -16 -16 0
+maxs 16 16 72
+field 0
+prev 100 200 200
+jump 0
+crouch 0
+traces 15
+trace 0 0.134615391 1 1 100 200 200
+trace 1 0.142857149 1 1 100 200 200
+trace 2 1 1 0 0 0 0
+trace 3 1 1 0 0 0 0
+trace 4 1 1 0 0 0 0
+trace 5 1 1 0 0 0 0
+trace 6 1 1 0 0 0 0
+trace 7 1 1 0 0 0 0
+trace 8 1 1 0 0 0 0
+trace 9 1 1 0 0 0 0
+trace 10 1 1 0 0 0 0
+trace 11 1 1 0 0 0 0
+trace 12 1 1 0 0 0 0
+trace 13 1 1 0 0 0 0
+trace 14 1 1 0 0 0 0
+ray 0 0x200400b 100 200 340 0 0 -1040
+ray 1 0x201400b 100 200 205 0 0 -35
+ray 2 0x201400b 116 200 200 -32 0 0
+ray 3 0x201400b 100 216 200 0 -32 0
+ray 4 0x201400b 116 216 200 -32 -32 0
+ray 5 0x201400b 116 184 200 -32 32 0
+ray 6 0x201400b 116 200 218 -32 0 0
+ray 7 0x201400b 100 216 218 0 -32 0
+ray 8 0x201400b 116 216 218 -32 -32 0
+ray 9 0x201400b 116 184 218 -32 32 0
+ray 10 0x201400b 116 200 254 -32 0 0
+ray 11 0x201400b 100 216 254 0 -32 0
+ray 12 0x201400b 116 216 254 -32 -32 0
+ray 13 0x201400b 116 184 254 -32 32 0
+ray 14 0x201400b 100 200 200 40 40 50
+status 1
+start 100 200 200
+hit 100 200 200
+flag 0
+
+row fall_death
+gate 1
+valid 1
+from 100 200 300
+to 140 240 250
+health 30
+mins -16 -16 0
+maxs 16 16 72
+field 0
+prev 100 200 -300
+jump 0
+crouch 0
+traces 15
+trace 0 0.134615391 1 1 100 200 -300
+trace 1 0.142857149 1 1 100 200 -300
+trace 2 1 1 0 0 0 0
+trace 3 1 1 0 0 0 0
+trace 4 1 1 0 0 0 0
+trace 5 1 1 0 0 0 0
+trace 6 1 1 0 0 0 0
+trace 7 1 1 0 0 0 0
+trace 8 1 1 0 0 0 0
+trace 9 1 1 0 0 0 0
+trace 10 1 1 0 0 0 0
+trace 11 1 1 0 0 0 0
+trace 12 1 1 0 0 0 0
+trace 13 1 1 0 0 0 0
+trace 14 1 1 0 0 0 0
+ray 0 0x200400b 100 200 340 0 0 -1040
+status 4
+start 0 0 0
+hit 100 200 -300
+flag 0
+
+row fall_ok
+gate 1
+valid 1
+from 100 200 300
+to 140 240 250
+health 100
+mins -16 -16 0
+maxs 16 16 72
+field 0
+prev 100 200 -300
+jump 0
+crouch 0
+traces 15
+trace 0 0.134615391 1 1 100 200 -300
+trace 1 0.142857149 1 1 100 200 -300
+trace 2 1 1 0 0 0 0
+trace 3 1 1 0 0 0 0
+trace 4 1 1 0 0 0 0
+trace 5 1 1 0 0 0 0
+trace 6 1 1 0 0 0 0
+trace 7 1 1 0 0 0 0
+trace 8 1 1 0 0 0 0
+trace 9 1 1 0 0 0 0
+trace 10 1 1 0 0 0 0
+trace 11 1 1 0 0 0 0
+trace 12 1 1 0 0 0 0
+trace 13 1 1 0 0 0 0
+trace 14 1 1 0 0 0 0
+ray 0 0x200400b 100 200 340 0 0 -1040
+ray 1 0x201400b 100 200 -295 0 0 -35
+ray 2 0x201400b 116 200 -300 -32 0 0
+ray 3 0x201400b 100 216 -300 0 -32 0
+ray 4 0x201400b 116 216 -300 -32 -32 0
+ray 5 0x201400b 116 184 -300 -32 32 0
+ray 6 0x201400b 116 200 -282 -32 0 0
+ray 7 0x201400b 100 216 -282 0 -32 0
+ray 8 0x201400b 116 216 -282 -32 -32 0
+ray 9 0x201400b 116 184 -282 -32 32 0
+ray 10 0x201400b 116 200 -246 -32 0 0
+ray 11 0x201400b 100 216 -246 0 -32 0
+ray 12 0x201400b 116 216 -246 -32 -32 0
+ray 13 0x201400b 116 184 -246 -32 32 0
+ray 14 0x201400b 100 200 -300 40 40 550
+status 1
+start 100 200 -300
+hit 100 200 -300
+flag 0
+
+row deep_slope
+gate 1
+valid 1
+from 100 200 300
+to 140 240 250
+health 100
+mins -16 -16 0
+maxs 16 16 72
+field 0
+prev 100 200 200
+jump 0
+crouch 0
+traces 15
+trace 0 0.134615391 1 1 100 200 200
+trace 1 0.5 0.5 1 100 200 200
+trace 2 1 1 0 0 0 0
+trace 3 1 1 0 0 0 0
+trace 4 1 1 0 0 0 0
+trace 5 1 1 0 0 0 0
+trace 6 1 1 0 0 0 0
+trace 7 1 1 0 0 0 0
+trace 8 1 1 0 0 0 0
+trace 9 1 1 0 0 0 0
+trace 10 1 1 0 0 0 0
+trace 11 1 1 0 0 0 0
+trace 12 1 1 0 0 0 0
+trace 13 1 1 0 0 0 0
+trace 14 1 1 0 0 0 0
+ray 0 0x200400b 100 200 340 0 0 -1040
+ray 1 0x201400b 100 200 205 0 0 -35
+status 0
+start 0 0 0
+hit 100 200 200
+flag 0
+
+row deep_flat
+gate 1
+valid 1
+from 100 200 300
+to 140 240 250
+health 100
+mins -16 -16 0
+maxs 16 16 72
+field 0
+prev 100 200 200
+jump 0
+crouch 0
+traces 15
+trace 0 0.134615391 1 1 100 200 200
+trace 1 0.5 0.899999976 1 100 200 200
+trace 2 1 1 0 0 0 0
+trace 3 1 1 0 0 0 0
+trace 4 1 1 0 0 0 0
+trace 5 1 1 0 0 0 0
+trace 6 1 1 0 0 0 0
+trace 7 1 1 0 0 0 0
+trace 8 1 1 0 0 0 0
+trace 9 1 1 0 0 0 0
+trace 10 1 1 0 0 0 0
+trace 11 1 1 0 0 0 0
+trace 12 1 1 0 0 0 0
+trace 13 1 1 0 0 0 0
+trace 14 1 1 0 0 0 0
+ray 0 0x200400b 100 200 340 0 0 -1040
+ray 1 0x201400b 100 200 205 0 0 -35
+ray 2 0x201400b 116 200 200 -32 0 0
+ray 3 0x201400b 100 216 200 0 -32 0
+ray 4 0x201400b 116 216 200 -32 -32 0
+ray 5 0x201400b 116 184 200 -32 32 0
+ray 6 0x201400b 116 200 218 -32 0 0
+ray 7 0x201400b 100 216 218 0 -32 0
+ray 8 0x201400b 116 216 218 -32 -32 0
+ray 9 0x201400b 116 184 218 -32 32 0
+ray 10 0x201400b 116 200 254 -32 0 0
+ray 11 0x201400b 100 216 254 0 -32 0
+ray 12 0x201400b 116 216 254 -32 -32 0
+ray 13 0x201400b 116 184 254 -32 32 0
+ray 14 0x201400b 100 200 200 40 40 50
+status 1
+start 100 200 200
+hit 100 200 200
+flag 0
+
+row normal_boundary_above
+gate 1
+valid 1
+from 100 200 300
+to 140 240 250
+health 100
+mins -16 -16 0
+maxs 16 16 72
+field 0
+prev 100 200 200
+jump 0
+crouch 0
+traces 15
+trace 0 0.134615391 1 1 100 200 200
+trace 1 0.5 0.701099992 1 100 200 200
+trace 2 1 1 0 0 0 0
+trace 3 1 1 0 0 0 0
+trace 4 1 1 0 0 0 0
+trace 5 1 1 0 0 0 0
+trace 6 1 1 0 0 0 0
+trace 7 1 1 0 0 0 0
+trace 8 1 1 0 0 0 0
+trace 9 1 1 0 0 0 0
+trace 10 1 1 0 0 0 0
+trace 11 1 1 0 0 0 0
+trace 12 1 1 0 0 0 0
+trace 13 1 1 0 0 0 0
+trace 14 1 1 0 0 0 0
+ray 0 0x200400b 100 200 340 0 0 -1040
+ray 1 0x201400b 100 200 205 0 0 -35
+ray 2 0x201400b 116 200 200 -32 0 0
+ray 3 0x201400b 100 216 200 0 -32 0
+ray 4 0x201400b 116 216 200 -32 -32 0
+ray 5 0x201400b 116 184 200 -32 32 0
+ray 6 0x201400b 116 200 218 -32 0 0
+ray 7 0x201400b 100 216 218 0 -32 0
+ray 8 0x201400b 116 216 218 -32 -32 0
+ray 9 0x201400b 116 184 218 -32 32 0
+ray 10 0x201400b 116 200 254 -32 0 0
+ray 11 0x201400b 100 216 254 0 -32 0
+ray 12 0x201400b 116 216 254 -32 -32 0
+ray 13 0x201400b 116 184 254 -32 32 0
+ray 14 0x201400b 100 200 200 40 40 50
+status 1
+start 100 200 200
+hit 100 200 200
+flag 0
+
+row normal_boundary_below
+gate 1
+valid 1
+from 100 200 300
+to 140 240 250
+health 100
+mins -16 -16 0
+maxs 16 16 72
+field 0
+prev 100 200 200
+jump 0
+crouch 0
+traces 15
+trace 0 0.134615391 1 1 100 200 200
+trace 1 0.5 0.700900018 1 100 200 200
+trace 2 1 1 0 0 0 0
+trace 3 1 1 0 0 0 0
+trace 4 1 1 0 0 0 0
+trace 5 1 1 0 0 0 0
+trace 6 1 1 0 0 0 0
+trace 7 1 1 0 0 0 0
+trace 8 1 1 0 0 0 0
+trace 9 1 1 0 0 0 0
+trace 10 1 1 0 0 0 0
+trace 11 1 1 0 0 0 0
+trace 12 1 1 0 0 0 0
+trace 13 1 1 0 0 0 0
+trace 14 1 1 0 0 0 0
+ray 0 0x200400b 100 200 340 0 0 -1040
+ray 1 0x201400b 100 200 205 0 0 -35
+status 0
+start 0 0 0
+hit 100 200 200
+flag 0
+
+row fraction_boundary_hit
+gate 1
+valid 1
+from 100 200 300
+to 140 240 250
+health 100
+mins -16 -16 0
+maxs 16 16 72
+field 0
+prev 100 200 200
+jump 0
+crouch 0
+traces 15
+trace 0 0.134615391 1 1 100 200 200
+trace 1 0.999899983 0.5 1 100 200 200
+trace 2 1 1 0 0 0 0
+trace 3 1 1 0 0 0 0
+trace 4 1 1 0 0 0 0
+trace 5 1 1 0 0 0 0
+trace 6 1 1 0 0 0 0
+trace 7 1 1 0 0 0 0
+trace 8 1 1 0 0 0 0
+trace 9 1 1 0 0 0 0
+trace 10 1 1 0 0 0 0
+trace 11 1 1 0 0 0 0
+trace 12 1 1 0 0 0 0
+trace 13 1 1 0 0 0 0
+trace 14 1 1 0 0 0 0
+ray 0 0x200400b 100 200 340 0 0 -1040
+ray 1 0x201400b 100 200 205 0 0 -35
+status 0
+start 0 0 0
+hit 100 200 200
+flag 0
+
+row deep_miss
+gate 1
+valid 1
+from 100 200 300
+to 140 240 250
+health 100
+mins -16 -16 0
+maxs 16 16 72
+field 0
+prev 100 200 200
+jump 0
+crouch 0
+traces 15
+trace 0 0.134615391 1 1 100 200 200
+trace 1 1 0 0 0 0 0
+trace 2 1 1 0 0 0 0
+trace 3 1 1 0 0 0 0
+trace 4 1 1 0 0 0 0
+trace 5 1 1 0 0 0 0
+trace 6 1 1 0 0 0 0
+trace 7 1 1 0 0 0 0
+trace 8 1 1 0 0 0 0
+trace 9 1 1 0 0 0 0
+trace 10 1 1 0 0 0 0
+trace 11 1 1 0 0 0 0
+trace 12 1 1 0 0 0 0
+trace 13 1 1 0 0 0 0
+trace 14 1 1 0 0 0 0
+ray 0 0x200400b 100 200 340 0 0 -1040
+ray 1 0x201400b 100 200 205 0 0 -35
+ray 2 0x201400b 116 200 200 -32 0 0
+ray 3 0x201400b 100 216 200 0 -32 0
+ray 4 0x201400b 116 216 200 -32 -32 0
+ray 5 0x201400b 116 184 200 -32 32 0
+ray 6 0x201400b 116 200 218 -32 0 0
+ray 7 0x201400b 100 216 218 0 -32 0
+ray 8 0x201400b 116 216 218 -32 -32 0
+ray 9 0x201400b 116 184 218 -32 32 0
+ray 10 0x201400b 116 200 254 -32 0 0
+ray 11 0x201400b 100 216 254 0 -32 0
+ray 12 0x201400b 116 216 254 -32 -32 0
+ray 13 0x201400b 116 184 254 -32 32 0
+ray 14 0x201400b 100 200 200 40 40 50
+status 1
+start 100 200 200
+hit 100 200 200
+flag 0
+
+row jump_off
+gate 1
+valid 1
+from 100 200 300
+to 140 240 150
+health 100
+mins -16 -16 0
+maxs 16 16 72
+field 0
+prev 100 200 200
+jump 0
+crouch 0
+traces 15
+trace 0 0.134615391 1 1 100 200 200
+trace 1 0.142857149 1 1 100 200 200
+trace 2 1 1 0 0 0 0
+trace 3 1 1 0 0 0 0
+trace 4 1 1 0 0 0 0
+trace 5 1 1 0 0 0 0
+trace 6 1 1 0 0 0 0
+trace 7 1 1 0 0 0 0
+trace 8 1 1 0 0 0 0
+trace 9 1 1 0 0 0 0
+trace 10 1 1 0 0 0 0
+trace 11 1 1 0 0 0 0
+trace 12 1 1 0 0 0 0
+trace 13 1 1 0 0 0 0
+trace 14 1 1 0 0 0 0
+ray 0 0x200400b 100 200 340 0 0 -1040
+ray 1 0x201400b 100 200 205 0 0 -35
+ray 2 0x201400b 116 200 200 -32 0 0
+ray 3 0x201400b 100 216 200 0 -32 0
+ray 4 0x201400b 116 216 200 -32 -32 0
+ray 5 0x201400b 116 184 200 -32 32 0
+ray 6 0x201400b 116 200 218 -32 0 0
+ray 7 0x201400b 100 216 218 0 -32 0
+ray 8 0x201400b 116 216 218 -32 -32 0
+ray 9 0x201400b 116 184 218 -32 32 0
+ray 10 0x201400b 116 200 254 -32 0 0
+ray 11 0x201400b 100 216 254 0 -32 0
+ray 12 0x201400b 116 216 254 -32 -32 0
+ray 13 0x201400b 116 184 254 -32 32 0
+ray 14 0x201400b 100 200 200 40 40 -50
+status 0
+start 100 200 200
+hit 100 200 200
+flag 0
+
+row jump_on
+gate 1
+valid 1
+from 100 200 300
+to 140 240 150
+health 100
+mins -16 -16 0
+maxs 16 16 72
+field 0
+prev 100 200 200
+jump 1
+crouch 0
+traces 15
+trace 0 0.134615391 1 1 100 200 200
+trace 1 0.142857149 1 1 100 200 200
+trace 2 1 1 0 0 0 0
+trace 3 1 1 0 0 0 0
+trace 4 1 1 0 0 0 0
+trace 5 1 1 0 0 0 0
+trace 6 1 1 0 0 0 0
+trace 7 1 1 0 0 0 0
+trace 8 1 1 0 0 0 0
+trace 9 1 1 0 0 0 0
+trace 10 1 1 0 0 0 0
+trace 11 1 1 0 0 0 0
+trace 12 1 1 0 0 0 0
+trace 13 1 1 0 0 0 0
+trace 14 1 1 0 0 0 0
+ray 0 0x200400b 100 200 340 0 0 -1040
+ray 1 0x201400b 100 200 205 0 0 -35
+ray 2 0x201400b 116 200 200 -32 0 0
+ray 3 0x201400b 100 216 200 0 -32 0
+ray 4 0x201400b 116 216 200 -32 -32 0
+ray 5 0x201400b 116 184 200 -32 32 0
+ray 6 0x201400b 116 200 218 -32 0 0
+ray 7 0x201400b 100 216 218 0 -32 0
+ray 8 0x201400b 116 216 218 -32 -32 0
+ray 9 0x201400b 116 184 218 -32 32 0
+ray 10 0x201400b 116 200 254 -32 0 0
+ray 11 0x201400b 100 216 254 0 -32 0
+ray 12 0x201400b 116 216 254 -32 -32 0
+ray 13 0x201400b 116 184 254 -32 32 0
+ray 14 0x201400b 100 200 200 40 40 -50
+status 2
+start 100 200 200
+hit 100 200 200
+flag 0
+
+row crouch_blocked
+gate 1
+valid 1
+from 100 200 300
+to 140 240 250
+health 100
+mins -16 -16 0
+maxs 16 16 72
+field 0
+prev 100 200 200
+jump 0
+crouch 0
+traces 15
+trace 0 0.134615391 1 1 100 200 200
+trace 1 0.142857149 1 1 100 200 200
+trace 2 1 1 0 0 0 0
+trace 3 1 1 0 0 0 0
+trace 4 1 1 0 0 0 0
+trace 5 1 1 0 0 0 0
+trace 6 1 1 0 0 0 0
+trace 7 1 1 0 0 0 0
+trace 8 1 1 0 0 0 0
+trace 9 1 1 0 0 0 0
+trace 10 0.400000006 0.5 1 100 184 254
+trace 11 1 1 0 0 0 0
+trace 12 1 1 0 0 0 0
+trace 13 1 1 0 0 0 0
+trace 14 1 1 0 0 0 0
+ray 0 0x200400b 100 200 340 0 0 -1040
+ray 1 0x201400b 100 200 205 0 0 -35
+ray 2 0x201400b 116 200 200 -32 0 0
+ray 3 0x201400b 100 216 200 0 -32 0
+ray 4 0x201400b 116 216 200 -32 -32 0
+ray 5 0x201400b 116 184 200 -32 32 0
+ray 6 0x201400b 116 200 218 -32 0 0
+ray 7 0x201400b 100 216 218 0 -32 0
+ray 8 0x201400b 116 216 218 -32 -32 0
+ray 9 0x201400b 116 184 218 -32 32 0
+ray 10 0x201400b 116 200 254 -32 0 0
+ray 11 0x201400b 100 216 254 0 -32 0
+ray 12 0x201400b 116 216 254 -32 -32 0
+ray 13 0x201400b 116 184 254 -32 32 0
+ray 14 0x201400b 100 200 200 40 40 50
+status 0
+start 100 200 200
+hit 100 200 200
+flag 0
+
+row crouch_on
+gate 1
+valid 1
+from 100 200 300
+to 140 240 250
+health 100
+mins -16 -16 0
+maxs 16 16 72
+field 0
+prev 100 200 200
+jump 0
+crouch 1
+traces 15
+trace 0 0.134615391 1 1 100 200 200
+trace 1 0.142857149 1 1 100 200 200
+trace 2 1 1 0 0 0 0
+trace 3 1 1 0 0 0 0
+trace 4 1 1 0 0 0 0
+trace 5 1 1 0 0 0 0
+trace 6 1 1 0 0 0 0
+trace 7 1 1 0 0 0 0
+trace 8 1 1 0 0 0 0
+trace 9 1 1 0 0 0 0
+trace 10 0.400000006 0.5 1 100 184 254
+trace 11 1 1 0 0 0 0
+trace 12 1 1 0 0 0 0
+trace 13 1 1 0 0 0 0
+trace 14 1 1 0 0 0 0
+ray 0 0x200400b 100 200 340 0 0 -1040
+ray 1 0x201400b 100 200 205 0 0 -35
+ray 2 0x201400b 116 200 200 -32 0 0
+ray 3 0x201400b 100 216 200 0 -32 0
+ray 4 0x201400b 116 216 200 -32 -32 0
+ray 5 0x201400b 116 184 200 -32 32 0
+ray 6 0x201400b 116 200 218 -32 0 0
+ray 7 0x201400b 100 216 218 0 -32 0
+ray 8 0x201400b 116 216 218 -32 -32 0
+ray 9 0x201400b 116 184 218 -32 32 0
+ray 10 0x201400b 116 200 254 -32 0 0
+ray 11 0x201400b 100 216 254 0 -32 0
+ray 12 0x201400b 116 216 254 -32 -32 0
+ray 13 0x201400b 116 184 254 -32 32 0
+ray 14 0x201400b 100 200 200 40 40 50
+status 3
+start 100 200 200
+hit 100 200 200
+flag 0
+
+row ground_blocked
+gate 1
+valid 1
+from 100 200 300
+to 140 240 250
+health 100
+mins -16 -16 0
+maxs 16 16 72
+field 0
+prev 100 200 200
+jump 0
+crouch 1
+traces 16
+trace 0 0.134615391 1 1 100 200 200
+trace 1 0.142857149 1 1 100 200 200
+trace 2 0.300000012 0.200000003 1 110 200 200
+trace 3 1 1 0 0 0 0
+trace 4 1 1 0 0 0 0
+trace 5 1 1 0 0 0 0
+trace 6 1 1 0 0 0 0
+trace 7 1 1 0 0 0 0
+trace 8 1 1 0 0 0 0
+trace 9 1 1 0 0 0 0
+trace 10 1 1 0 0 0 0
+trace 11 1 1 0 0 0 0
+trace 12 1 1 0 0 0 0
+trace 13 1 1 0 0 0 0
+trace 14 1 1 0 0 0 0
+trace 15 1 1 0 0 0 0
+ray 0 0x200400b 100 200 340 0 0 -1040
+ray 1 0x201400b 100 200 205 0 0 -35
+ray 2 0x201400b 116 200 200 -32 0 0
+ray 3 0x201400b 100 216 200 0 -32 0
+ray 4 0x201400b 116 216 200 -32 -32 0
+ray 5 0x201400b 116 184 200 -32 32 0
+ray 6 0x201400b 116 200 218 -32 0 0
+ray 7 0x201400b 100 216 218 0 -32 0
+ray 8 0x201400b 116 216 218 -32 -32 0
+ray 9 0x201400b 116 184 218 -32 32 0
+ray 10 0x201400b 116 200 254 -32 0 0
+ray 11 0x201400b 100 216 254 0 -32 0
+ray 12 0x201400b 116 216 254 -32 -32 0
+ray 13 0x201400b 116 184 254 -32 32 0
+ray 14 0x201400b 100 200 200 40 40 50
+status 0
+start 100 200 200
+hit 100 200 200
+flag 0
+
+row jump_above_blocked
+gate 1
+valid 1
+from 100 200 300
+to 140 240 150
+health 100
+mins -16 -16 0
+maxs 16 16 72
+field 0
+prev 100 200 200
+jump 1
+crouch 0
+traces 16
+trace 0 0.134615391 1 1 100 200 200
+trace 1 0.142857149 1 1 100 200 200
+trace 2 1 1 0 0 0 0
+trace 3 1 1 0 0 0 0
+trace 4 1 1 0 0 0 0
+trace 5 1 1 0 0 0 0
+trace 6 1 1 0 0 0 0
+trace 7 1 1 0 0 0 0
+trace 8 1 1 0 0 0 0
+trace 9 1 1 0 0 0 0
+trace 10 1 1 0 0 0 0
+trace 11 1 1 0 0 0 0
+trace 12 0.5 0.100000001 1 100 184 254
+trace 13 1 1 0 0 0 0
+trace 14 1 1 0 0 0 0
+trace 15 1 1 0 0 0 0
+ray 0 0x200400b 100 200 340 0 0 -1040
+ray 1 0x201400b 100 200 205 0 0 -35
+ray 2 0x201400b 116 200 200 -32 0 0
+ray 3 0x201400b 100 216 200 0 -32 0
+ray 4 0x201400b 116 216 200 -32 -32 0
+ray 5 0x201400b 116 184 200 -32 32 0
+ray 6 0x201400b 116 200 218 -32 0 0
+ray 7 0x201400b 100 216 218 0 -32 0
+ray 8 0x201400b 116 216 218 -32 -32 0
+ray 9 0x201400b 116 184 218 -32 32 0
+ray 10 0x201400b 116 200 254 -32 0 0
+ray 11 0x201400b 100 216 254 0 -32 0
+ray 12 0x201400b 116 216 254 -32 -32 0
+ray 13 0x201400b 116 184 254 -32 32 0
+ray 14 0x201400b 100 200 200 40 40 -50
+status 0
+start 100 200 200
+hit 100 200 200
+flag 0
+
+row gate_false
+gate 0
+valid 1
+from 100 200 300
+to 140 240 250
+health 100
+mins -16 -16 0
+maxs 16 16 72
+field 0
+prev 100 200 200
+jump 0
+crouch 0
+traces 14
+trace 0 0.142857149 1 1 100 200 200
+trace 1 1 1 0 0 0 0
+trace 2 1 1 0 0 0 0
+trace 3 1 1 0 0 0 0
+trace 4 1 1 0 0 0 0
+trace 5 1 1 0 0 0 0
+trace 6 1 1 0 0 0 0
+trace 7 1 1 0 0 0 0
+trace 8 1 1 0 0 0 0
+trace 9 1 1 0 0 0 0
+trace 10 1 1 0 0 0 0
+trace 11 1 1 0 0 0 0
+trace 12 1 1 0 0 0 0
+trace 13 1 1 0 0 0 0
+ray 0 0x201400b 100 200 205 0 0 -35
+ray 1 0x201400b 116 200 200 -32 0 0
+ray 2 0x201400b 100 216 200 0 -32 0
+ray 3 0x201400b 116 216 200 -32 -32 0
+ray 4 0x201400b 116 184 200 -32 32 0
+ray 5 0x201400b 116 200 218 -32 0 0
+ray 6 0x201400b 100 216 218 0 -32 0
+ray 7 0x201400b 116 216 218 -32 -32 0
+ray 8 0x201400b 116 184 218 -32 32 0
+ray 9 0x201400b 116 200 254 -32 0 0
+ray 10 0x201400b 100 216 254 0 -32 0
+ray 11 0x201400b 116 216 254 -32 -32 0
+ray 12 0x201400b 116 184 254 -32 32 0
+ray 13 0x201400b 100 200 200 40 40 50
+status 1
+start 100 200 200
+hit 100 200 200
+flag 0
+
+row gate_false_prev
+gate 0
+valid 1
+from 100 200 300
+to 140 240 250
+health 100
+mins -16 -16 0
+maxs 16 16 72
+field 20
+prev 100 200 -50
+jump 0
+crouch 0
+traces 14
+trace 0 0.142857149 1 1 100 200 -30
+trace 1 1 1 0 0 0 0
+trace 2 1 1 0 0 0 0
+trace 3 1 1 0 0 0 0
+trace 4 1 1 0 0 0 0
+trace 5 1 1 0 0 0 0
+trace 6 1 1 0 0 0 0
+trace 7 1 1 0 0 0 0
+trace 8 1 1 0 0 0 0
+trace 9 1 1 0 0 0 0
+trace 10 1 1 0 0 0 0
+trace 11 1 1 0 0 0 0
+trace 12 1 1 0 0 0 0
+trace 13 1 1 0 0 0 0
+ray 0 0x201400b 100 200 -25 0 0 -35
+ray 1 0x201400b 116 200 -30 -32 0 0
+ray 2 0x201400b 100 216 -30 0 -32 0
+ray 3 0x201400b 116 216 -30 -32 -32 0
+ray 4 0x201400b 116 184 -30 -32 32 0
+ray 5 0x201400b 116 200 -12 -32 0 0
+ray 6 0x201400b 100 216 -12 0 -32 0
+ray 7 0x201400b 116 216 -12 -32 -32 0
+ray 8 0x201400b 116 184 -12 -32 32 0
+ray 9 0x201400b 116 200 24 -32 0 0
+ray 10 0x201400b 100 216 24 0 -32 0
+ray 11 0x201400b 116 216 24 -32 -32 0
+ray 12 0x201400b 116 184 24 -32 32 0
+ray 13 0x201400b 100 200 -30 40 40 280
+status 1
+start 100 200 -30
+hit 100 200 -50
+flag 0
+
+row clamp_extents
+gate 1
+valid 1
+from 100 200 300
+to 140 240 250
+health 100
+mins -100 -100 0
+maxs 100 100 72
+field 0
+prev 100 200 200
+jump 0
+crouch 0
+traces 15
+trace 0 0.134615391 1 1 100 200 200
+trace 1 0.142857149 1 1 100 200 200
+trace 2 1 1 0 0 0 0
+trace 3 1 1 0 0 0 0
+trace 4 1 1 0 0 0 0
+trace 5 1 1 0 0 0 0
+trace 6 1 1 0 0 0 0
+trace 7 1 1 0 0 0 0
+trace 8 1 1 0 0 0 0
+trace 9 1 1 0 0 0 0
+trace 10 1 1 0 0 0 0
+trace 11 1 1 0 0 0 0
+trace 12 1 1 0 0 0 0
+trace 13 1 1 0 0 0 0
+trace 14 1 1 0 0 0 0
+ray 0 0x200400b 100 200 340 0 0 -1040
+ray 1 0x201400b 100 200 205 0 0 -35
+ray 2 0x201400b 116.5 200 200 -33 0 0
+ray 3 0x201400b 100 216.5 200 0 -33 0
+ray 4 0x201400b 116.5 216.5 200 -33 -33 0
+ray 5 0x201400b 116.5 183.5 200 -33 33 0
+ray 6 0x201400b 116.5 200 218 -33 0 0
+ray 7 0x201400b 100 216.5 218 0 -33 0
+ray 8 0x201400b 116.5 216.5 218 -33 -33 0
+ray 9 0x201400b 116.5 183.5 218 -33 33 0
+ray 10 0x201400b 116.5 200 254 -33 0 0
+ray 11 0x201400b 100 216.5 254 0 -33 0
+ray 12 0x201400b 116.5 216.5 254 -33 -33 0
+ray 13 0x201400b 116.5 183.5 254 -33 33 0
+ray 14 0x201400b 100 200 200 40 40 50
+status 1
+start 100 200 200
+hit 100 200 200
+flag 0
+
+row field_18
+gate 1
+valid 1
+from 100 200 300
+to 140 240 250
+health 100
+mins -16 -16 0
+maxs 16 16 72
+field 18
+prev 100 200 200
+jump 0
+crouch 0
+traces 15
+trace 0 0.134615391 1 1 100 200 200
+trace 1 0.142857149 1 1 100 200 218
+trace 2 1 1 0 0 0 0
+trace 3 1 1 0 0 0 0
+trace 4 1 1 0 0 0 0
+trace 5 1 1 0 0 0 0
+trace 6 1 1 0 0 0 0
+trace 7 1 1 0 0 0 0
+trace 8 1 1 0 0 0 0
+trace 9 1 1 0 0 0 0
+trace 10 1 1 0 0 0 0
+trace 11 1 1 0 0 0 0
+trace 12 1 1 0 0 0 0
+trace 13 1 1 0 0 0 0
+trace 14 1 1 0 0 0 0
+ray 0 0x200400b 100 200 340 0 0 -1040
+ray 1 0x201400b 100 200 223 0 0 -35
+ray 2 0x201400b 116 200 218 -32 0 0
+ray 3 0x201400b 100 216 218 0 -32 0
+ray 4 0x201400b 116 216 218 -32 -32 0
+ray 5 0x201400b 116 184 218 -32 32 0
+ray 6 0x201400b 116 200 236 -32 0 0
+ray 7 0x201400b 100 216 236 0 -32 0
+ray 8 0x201400b 116 216 236 -32 -32 0
+ray 9 0x201400b 116 184 236 -32 32 0
+ray 10 0x201400b 116 200 272 -32 0 0
+ray 11 0x201400b 100 216 272 0 -32 0
+ray 12 0x201400b 116 216 272 -32 -32 0
+ray 13 0x201400b 116 184 272 -32 32 0
+ray 14 0x201400b 100 200 218 40 40 32
+status 1
+start 100 200 218
+hit 100 200 200
+flag 0
+
+row target_boundary_walk
+gate 1
+valid 1
+from 100 200 300
+to 140 240 164
+health 100
+mins -16 -16 0
+maxs 16 16 72
+field 0
+prev 100 200 200
+jump 0
+crouch 0
+traces 15
+trace 0 0.134615391 1 1 100 200 200
+trace 1 0.142857149 1 1 100 200 200
+trace 2 1 1 0 0 0 0
+trace 3 1 1 0 0 0 0
+trace 4 1 1 0 0 0 0
+trace 5 1 1 0 0 0 0
+trace 6 1 1 0 0 0 0
+trace 7 1 1 0 0 0 0
+trace 8 1 1 0 0 0 0
+trace 9 1 1 0 0 0 0
+trace 10 1 1 0 0 0 0
+trace 11 1 1 0 0 0 0
+trace 12 1 1 0 0 0 0
+trace 13 1 1 0 0 0 0
+trace 14 1 1 0 0 0 0
+ray 0 0x200400b 100 200 340 0 0 -1040
+ray 1 0x201400b 100 200 205 0 0 -35
+ray 2 0x201400b 116 200 200 -32 0 0
+ray 3 0x201400b 100 216 200 0 -32 0
+ray 4 0x201400b 116 216 200 -32 -32 0
+ray 5 0x201400b 116 184 200 -32 32 0
+ray 6 0x201400b 116 200 218 -32 0 0
+ray 7 0x201400b 100 216 218 0 -32 0
+ray 8 0x201400b 116 216 218 -32 -32 0
+ray 9 0x201400b 116 184 218 -32 32 0
+ray 10 0x201400b 116 200 254 -32 0 0
+ray 11 0x201400b 100 216 254 0 -32 0
+ray 12 0x201400b 116 216 254 -32 -32 0
+ray 13 0x201400b 116 184 254 -32 32 0
+ray 14 0x201400b 100 200 200 40 40 -36
+status 1
+start 100 200 200
+hit 100 200 200
+flag 0
+
+row target_boundary_jump
+gate 1
+valid 1
+from 100 200 300
+to 140 240 163.899994
+health 100
+mins -16 -16 0
+maxs 16 16 72
+field 0
+prev 100 200 200
+jump 1
+crouch 0
+traces 15
+trace 0 0.134615391 1 1 100 200 200
+trace 1 0.142857149 1 1 100 200 200
+trace 2 1 1 0 0 0 0
+trace 3 1 1 0 0 0 0
+trace 4 1 1 0 0 0 0
+trace 5 1 1 0 0 0 0
+trace 6 1 1 0 0 0 0
+trace 7 1 1 0 0 0 0
+trace 8 1 1 0 0 0 0
+trace 9 1 1 0 0 0 0
+trace 10 1 1 0 0 0 0
+trace 11 1 1 0 0 0 0
+trace 12 1 1 0 0 0 0
+trace 13 1 1 0 0 0 0
+trace 14 1 1 0 0 0 0
+ray 0 0x200400b 100 200 340 0 0 -1040
+ray 1 0x201400b 100 200 205 0 0 -35
+ray 2 0x201400b 116 200 200 -32 0 0
+ray 3 0x201400b 100 216 200 0 -32 0
+ray 4 0x201400b 116 216 200 -32 -32 0
+ray 5 0x201400b 116 184 200 -32 32 0
+ray 6 0x201400b 116 200 218 -32 0 0
+ray 7 0x201400b 100 216 218 0 -32 0
+ray 8 0x201400b 116 216 218 -32 -32 0
+ray 9 0x201400b 116 184 218 -32 32 0
+ray 10 0x201400b 116 200 254 -32 0 0
+ray 11 0x201400b 100 216 254 0 -32 0
+ray 12 0x201400b 116 216 254 -32 -32 0
+ray 13 0x201400b 116 184 254 -32 32 0
+ray 14 0x201400b 100 200 200 40 40 -36.1000061
+status 2
+start 100 200 200
+hit 100 200 200
+flag 0
+
+row flag_hit
+gate 1
+valid 1
+from 100 200 300
+to 140 240 250
+health 100
+mins -16 -16 0
+maxs 16 16 72
+field 0
+prev 100 200 200
+jump 0
+crouch 0
+traces 15
+trace 0 0.134615391 1 1 100 200 200
+trace 1 0.142857149 1 1 100 200 200
+trace 2 1 1 0 0 0 0
+trace 3 1 1 0 0 0 0
+trace 4 1 1 0 0 0 0
+trace 5 1 1 0 0 0 0
+trace 6 1 1 0 0 0 0
+trace 7 1 1 0 0 0 0
+trace 8 1 1 0 0 0 0
+trace 9 1 1 0 0 0 0
+trace 10 1 1 0 0 0 0
+trace 11 1 1 0 0 0 0
+trace 12 1 1 0 0 0 0
+trace 13 1 1 0 0 0 0
+trace 14 1 0 1 140 240 250
+ray 0 0x200400b 100 200 340 0 0 -1040
+ray 1 0x201400b 100 200 205 0 0 -35
+ray 2 0x201400b 116 200 200 -32 0 0
+ray 3 0x201400b 100 216 200 0 -32 0
+ray 4 0x201400b 116 216 200 -32 -32 0
+ray 5 0x201400b 116 184 200 -32 32 0
+ray 6 0x201400b 116 200 218 -32 0 0
+ray 7 0x201400b 100 216 218 0 -32 0
+ray 8 0x201400b 116 216 218 -32 -32 0
+ray 9 0x201400b 116 184 218 -32 32 0
+ray 10 0x201400b 116 200 254 -32 0 0
+ray 11 0x201400b 100 216 254 0 -32 0
+ray 12 0x201400b 116 216 254 -32 -32 0
+ray 13 0x201400b 116 184 254 -32 32 0
+ray 14 0x201400b 100 200 200 40 40 50
+status 1
+start 100 200 200
+hit 100 200 200
+flag 1
+
+row asymmetric_extents
+gate 1
+valid 1
+from 100 200 300
+to 140 240 250
+health 100
+mins -8 -24 0
+maxs 40 16 72
+field 0
+prev 100 200 200
+jump 0
+crouch 0
+traces 15
+trace 0 0.134615391 1 1 100 200 200
+trace 1 0.142857149 1 1 100 200 200
+trace 2 1 1 0 0 0 0
+trace 3 1 1 0 0 0 0
+trace 4 1 1 0 0 0 0
+trace 5 1 1 0 0 0 0
+trace 6 1 1 0 0 0 0
+trace 7 1 1 0 0 0 0
+trace 8 1 1 0 0 0 0
+trace 9 1 1 0 0 0 0
+trace 10 1 1 0 0 0 0
+trace 11 1 1 0 0 0 0
+trace 12 1 1 0 0 0 0
+trace 13 1 1 0 0 0 0
+trace 14 1 1 0 0 0 0
+ray 0 0x200400b 100 200 340 0 0 -1040
+ray 1 0x201400b 100 200 205 0 0 -35
+ray 2 0x201400b 116.5 200 200 -33 0 0
+ray 3 0x201400b 100 216.5 200 0 -33 0
+ray 4 0x201400b 116.5 216.5 200 -33 -33 0
+ray 5 0x201400b 116.5 183.5 200 -33 33 0
+ray 6 0x201400b 116.5 200 218 -33 0 0
+ray 7 0x201400b 100 216.5 218 0 -33 0
+ray 8 0x201400b 116.5 216.5 218 -33 -33 0
+ray 9 0x201400b 116.5 183.5 218 -33 33 0
+ray 10 0x201400b 116.5 200 254 -33 0 0
+ray 11 0x201400b 100 216.5 254 0 -33 0
+ray 12 0x201400b 116.5 216.5 254 -33 -33 0
+ray 13 0x201400b 116.5 183.5 254 -33 33 0
+ray 14 0x201400b 100 200 200 40 40 50
+status 1
+start 100 200 200
+hit 100 200 200
+flag 0
+
+row entity_null
+gate 0
+valid 0
+from 100 200 300
+to 140 240 250
+health 100
+mins -16 -16 0
+maxs 16 16 72
+field 0
+prev 100 200 200
+jump 0
+crouch 0
+traces 0
+status -1
+start 0 0 0
+hit 100 200 200
+flag 0
+
+row fall_deep_below
+gate 1
+valid 1
+from 100 200 300
+to 140 240 250
+health 77
+mins -16 -16 0
+maxs 16 16 72
+field 0
+prev 100 200 -300
+jump 0
+crouch 0
+traces 15
+trace 0 0.134615391 1 1 100 200 -300
+trace 1 0.142857149 1 1 100 200 -300
+trace 2 1 1 0 0 0 0
+trace 3 1 1 0 0 0 0
+trace 4 1 1 0 0 0 0
+trace 5 1 1 0 0 0 0
+trace 6 1 1 0 0 0 0
+trace 7 1 1 0 0 0 0
+trace 8 1 1 0 0 0 0
+trace 9 1 1 0 0 0 0
+trace 10 1 1 0 0 0 0
+trace 11 1 1 0 0 0 0
+trace 12 1 1 0 0 0 0
+trace 13 1 1 0 0 0 0
+trace 14 1 1 0 0 0 0
+ray 0 0x200400b 100 200 340 0 0 -1040
+status 4
+start 0 0 0
+hit 100 200 -300
+flag 0
+
+row fall_deep_equal
+gate 1
+valid 1
+from 100 200 300
+to 140 240 250
+health 78
+mins -16 -16 0
+maxs 16 16 72
+field 0
+prev 100 200 -300
+jump 0
+crouch 0
+traces 15
+trace 0 0.134615391 1 1 100 200 -300
+trace 1 0.142857149 1 1 100 200 -300
+trace 2 1 1 0 0 0 0
+trace 3 1 1 0 0 0 0
+trace 4 1 1 0 0 0 0
+trace 5 1 1 0 0 0 0
+trace 6 1 1 0 0 0 0
+trace 7 1 1 0 0 0 0
+trace 8 1 1 0 0 0 0
+trace 9 1 1 0 0 0 0
+trace 10 1 1 0 0 0 0
+trace 11 1 1 0 0 0 0
+trace 12 1 1 0 0 0 0
+trace 13 1 1 0 0 0 0
+trace 14 1 1 0 0 0 0
+ray 0 0x200400b 100 200 340 0 0 -1040
+ray 1 0x201400b 100 200 -295 0 0 -35
+ray 2 0x201400b 116 200 -300 -32 0 0
+ray 3 0x201400b 100 216 -300 0 -32 0
+ray 4 0x201400b 116 216 -300 -32 -32 0
+ray 5 0x201400b 116 184 -300 -32 32 0
+ray 6 0x201400b 116 200 -282 -32 0 0
+ray 7 0x201400b 100 216 -282 0 -32 0
+ray 8 0x201400b 116 216 -282 -32 -32 0
+ray 9 0x201400b 116 184 -282 -32 32 0
+ray 10 0x201400b 116 200 -246 -32 0 0
+ray 11 0x201400b 100 216 -246 0 -32 0
+ray 12 0x201400b 116 216 -246 -32 -32 0
+ray 13 0x201400b 116 184 -246 -32 32 0
+ray 14 0x201400b 100 200 -300 40 40 550
+status 1
+start 100 200 -300
+hit 100 200 -300
+flag 0
+
+row fall_shallow_below
+gate 1
+valid 1
+from 100 200 300
+to 140 240 250
+health 10
+mins -16 -16 0
+maxs 16 16 72
+field 0
+prev 100 200 -300
+jump 0
+crouch 0
+traces 15
+trace 0 0.134615391 1 1 100 200 0
+trace 1 0.600000024 1 1 100 200 0
+trace 2 1 1 0 0 0 0
+trace 3 1 1 0 0 0 0
+trace 4 1 1 0 0 0 0
+trace 5 1 1 0 0 0 0
+trace 6 1 1 0 0 0 0
+trace 7 1 1 0 0 0 0
+trace 8 1 1 0 0 0 0
+trace 9 1 1 0 0 0 0
+trace 10 1 1 0 0 0 0
+trace 11 1 1 0 0 0 0
+trace 12 1 1 0 0 0 0
+trace 13 1 1 0 0 0 0
+trace 14 1 1 0 0 0 0
+ray 0 0x200400b 100 200 340 0 0 -1040
+status 4
+start 0 0 0
+hit 100 200 0
+flag 0
+
+row fall_shallow_equal
+gate 1
+valid 1
+from 100 200 300
+to 140 240 250
+health 11
+mins -16 -16 0
+maxs 16 16 72
+field 0
+prev 100 200 -300
+jump 0
+crouch 0
+traces 15
+trace 0 0.134615391 1 1 100 200 0
+trace 1 0.600000024 1 1 100 200 0
+trace 2 1 1 0 0 0 0
+trace 3 1 1 0 0 0 0
+trace 4 1 1 0 0 0 0
+trace 5 1 1 0 0 0 0
+trace 6 1 1 0 0 0 0
+trace 7 1 1 0 0 0 0
+trace 8 1 1 0 0 0 0
+trace 9 1 1 0 0 0 0
+trace 10 1 1 0 0 0 0
+trace 11 1 1 0 0 0 0
+trace 12 1 1 0 0 0 0
+trace 13 1 1 0 0 0 0
+trace 14 1 1 0 0 0 0
+ray 0 0x200400b 100 200 340 0 0 -1040
+ray 1 0x201400b 100 200 5 0 0 -35
+ray 2 0x201400b 116 200 0 -32 0 0
+ray 3 0x201400b 100 216 0 0 -32 0
+ray 4 0x201400b 116 216 0 -32 -32 0
+ray 5 0x201400b 116 184 0 -32 32 0
+ray 6 0x201400b 116 200 18 -32 0 0
+ray 7 0x201400b 100 216 18 0 -32 0
+ray 8 0x201400b 116 216 18 -32 -32 0
+ray 9 0x201400b 116 184 18 -32 32 0
+ray 10 0x201400b 116 200 54 -32 0 0
+ray 11 0x201400b 100 216 54 0 -32 0
+ray 12 0x201400b 116 216 54 -32 -32 0
+ray 13 0x201400b 116 184 54 -32 32 0
+ray 14 0x201400b 100 200 0 40 40 250
+status 1
+start 100 200 0
+hit 100 200 0
+flag 0
+

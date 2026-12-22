@@ -1,0 +1,14 @@
+{
+  "identical_observations_on_two_complete_runs": true,
+  "vectors_per_run": 1795,
+  "returning_vectors_per_run": 1780,
+  "invalid_mode_stops_per_run": 15,
+  "artifact_sha256": {
+    "vectors.json": "4080f8a9ede26e35799fb0bfa1048df7ed3b03222afbda8436f92e3e7e1469b0",
+    "results.json": "b7641bd8fea6a8f5b88fd99b044015a9b7df53401ab5b7d7488e217d767b8100",
+    "model-input.txt": "848c0f19a1a48e9b8fd45cc39dfd32b75fc635663b74cc4eaac7235baf5ce1c1",
+    "model-output.txt": "9ec976fc01b1ab75c7fe00f81be5ac6eb53d4f5d97563224dfdd8c410dcdf284"
+  },
+  "verifier_sha256": "39f715f7ec94dce6c5b7741a6502c9ad9cea21e984b409fd41de325c6045e9b7",
+  "bridge_sha256": "b3b5be33c14b7c1bfa4cdffd61884e0a7f63578fdb441d190bb51a4d0daf914e"
+}

@@ -1,0 +1,53 @@
+; RVA 0x4E1C34  EA 0x1E5DD0E1C34  size 163
+; name sub_1E5DD0E1C34
+; hexrays refused (frame build raised TypeError); listing exported
+
+000001E5DD0E1C34  push    rbx
+000001E5DD0E1C36  sub     rsp, 20h
+000001E5DD0E1C3A  test    r8, r8
+000001E5DD0E1C3D  lea     rbx, unk_1E5DD3E5CB0
+000001E5DD0E1C44  mov     eax, 2400h
+000001E5DD0E1C49  mov     r10, rcx
+000001E5DD0E1C4C  cmovnz  rbx, r8
+000001E5DD0E1C50  mov     ecx, 3FFh
+000001E5DD0E1C55  add     eax, edx
+000001E5DD0E1C57  cmp     dword ptr [rbx], 0
+000001E5DD0E1C5A  jnz     short loc_1E5DD0E1CA3
+000001E5DD0E1C5C  cmp     ax, cx
+000001E5DD0E1C5F  ja      short loc_1E5DD0E1C6E
+000001E5DD0E1C61  mov     rdx, r9
+000001E5DD0E1C64  mov     rcx, rbx
+000001E5DD0E1C67  call    sub_1E5DD0EE878
+000001E5DD0E1C6C  jmp     short loc_1E5DD0E1CD1
+000001E5DD0E1C6E  mov     eax, 2800h
+000001E5DD0E1C73  add     eax, edx
+000001E5DD0E1C75  cmp     ax, cx
+000001E5DD0E1C78  ja      short loc_1E5DD0E1C90
+000001E5DD0E1C7A  movzx   eax, dx
+000001E5DD0E1C7D  shl     eax, 0Ah
+000001E5DD0E1C80  and     eax, 0FC9FFC00h
+000001E5DD0E1C85  add     eax, 10000h
+000001E5DD0E1C8A  mov     [rbx], eax
+000001E5DD0E1C8C  xor     eax, eax
+000001E5DD0E1C8E  jmp     short loc_1E5DD0E1CD1
+000001E5DD0E1C90  movzx   edx, dx
+000001E5DD0E1C93  mov     r8, rbx
+000001E5DD0E1C96  mov     rcx, r10
+000001E5DD0E1C99  add     rsp, 20h
+000001E5DD0E1C9D  pop     rbx
+000001E5DD0E1C9E  jmp     sub_1E5DD0EE7CC
+000001E5DD0E1CA3  cmp     ax, cx
+000001E5DD0E1CA6  ja      short loc_1E5DD0E1C61
+000001E5DD0E1CA8  and     [rsp+28h+arg_10], 0
+000001E5DD0E1CAE  lea     r8, [rsp+28h+arg_10]
+000001E5DD0E1CB3  movzx   edx, dx
+000001E5DD0E1CB6  mov     rcx, r10
+000001E5DD0E1CB9  and     edx, 0FFFF23FFh
+000001E5DD0E1CBF  add     edx, [rbx]
+000001E5DD0E1CC1  call    sub_1E5DD0EE7CC
+000001E5DD0E1CC6  mov     rdx, rbx
+000001E5DD0E1CC9  mov     rcx, rax
+000001E5DD0E1CCC  call    sub_1E5DD0EE870
+000001E5DD0E1CD1  add     rsp, 20h
+000001E5DD0E1CD5  pop     rbx
+000001E5DD0E1CD6  retn

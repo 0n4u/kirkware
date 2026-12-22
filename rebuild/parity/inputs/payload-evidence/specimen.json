@@ -1,0 +1,103 @@
+{
+  "image": "ORIGINAL\\decompile\\payload\\active-image-b1.bin",
+  "image_sha256": "22679533585d62dc8bad322938823d6e89a7b4a92def46aa0ebb9f00f48e56ac",
+  "image_length": 18227200,
+  "active_header_imagebase": 0,
+  "oracle": "ORIGINAL\\Kirkware_Executable_Audit\\bootstrap-b1-oracle.dll",
+  "oracle_sha256": "0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e",
+  "oracle_imagebase": "0x1e5dcc00000",
+  "base_evidence": "Oracle PE optional header, exact .text/.rdata/.pdata equality, embedded absolute callback pointers and RVA-resolved instruction references",
+  "sections": [
+    {
+      "name": ".text",
+      "rva": "0x1000",
+      "raw_size": 5824000,
+      "virtual_size": 5823631,
+      "oracle_sha256": "d006422da4faabfd57068108cf6ea00e6b80693033a7d0995452d2dc0848861b",
+      "active_sha256": "d006422da4faabfd57068108cf6ea00e6b80693033a7d0995452d2dc0848861b",
+      "equal": true
+    },
+    {
+      "name": ".rdata",
+      "rva": "0x58f000",
+      "raw_size": 1467392,
+      "virtual_size": 1467390,
+      "oracle_sha256": "43f39b1486ab8ce9a81621a0995ac9a108cad62b7399f0d6b23de8a5b45f8df6",
+      "active_sha256": "43f39b1486ab8ce9a81621a0995ac9a108cad62b7399f0d6b23de8a5b45f8df6",
+      "equal": true
+    },
+    {
+      "name": ".data",
+      "rva": "0x6f6000",
+      "raw_size": 974336,
+      "virtual_size": 4765016,
+      "oracle_sha256": "90f410088d4d3d55dbe7c0fa9fe4b1430c3c8ff46e483156224a0a2d30164908",
+      "active_sha256": "61a0931454e56f765e344abc1e944df4d3895108d38ab35d9dcfc5e63f7d64f8",
+      "equal": false
+    },
+    {
+      "name": ".pdata",
+      "rva": "0xb82000",
+      "raw_size": 219136,
+      "virtual_size": 218640,
+      "oracle_sha256": "84778d2a1145550994d02be7dbe898e701ef5e96395365afa528ee56e23076b9",
+      "active_sha256": "84778d2a1145550994d02be7dbe898e701ef5e96395365afa528ee56e23076b9",
+      "equal": true
+    },
+    {
+      "name": ".fptable",
+      "rva": "0xbb8000",
+      "raw_size": 512,
+      "virtual_size": 256,
+      "oracle_sha256": "f15606e75918152ad845a2e7c4834d4e8962930f4104fa679d8fea59aa836168",
+      "active_sha256": "f15606e75918152ad845a2e7c4834d4e8962930f4104fa679d8fea59aa836168",
+      "equal": true
+    },
+    {
+      "name": ".rsrc",
+      "rva": "0xbb9000",
+      "raw_size": 512,
+      "virtual_size": 480,
+      "oracle_sha256": "379cc67cb4c777f0c9a19d36f434e296bf2c4d1951894d911a46b656f3f98234",
+      "active_sha256": "379cc67cb4c777f0c9a19d36f434e296bf2c4d1951894d911a46b656f3f98234",
+      "equal": true
+    },
+    {
+      "name": ".reloc",
+      "rva": "0xbba000",
+      "raw_size": 20480,
+      "virtual_size": 20320,
+      "oracle_sha256": "144868c47d45500989bf55c3557bc0e7bda4b08bacd8456dfdac5b946ccfc754",
+      "active_sha256": "87b3abb99a63a41747d156ff1d183a4cc9cadc50597b50df0bae91aa9eb3ee39",
+      "equal": false
+    },
+    {
+      "name": ".vmp",
+      "rva": "0xbbf000",
+      "raw_size": 5909504,
+      "virtual_size": 5909312,
+      "oracle_sha256": "348ea7be9797a7a92a33b72ba1af51aa63947ed7e06be1a321d421dd8b791e63",
+      "active_sha256": "348ea7be9797a7a92a33b72ba1af51aa63947ed7e06be1a321d421dd8b791e63",
+      "equal": true
+    },
+    {
+      "name": ".boot",
+      "rva": "0x1162000",
+      "raw_size": 512,
+      "virtual_size": 6,
+      "oracle_sha256": "912a22360fc2547fb8b933a475d77bead9395e2ac21c0fe04ab9b34fbfd445b2",
+      "active_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "equal": false
+    }
+  ],
+  "decode_instruction_count": 1511617,
+  "exports": 392,
+  "registrations": 50,
+  "surface_callsites": 284,
+  "original_hashes": {
+    "ORIGINAL\\decompile\\payload\\active-image-b1.bin": "22679533585d62dc8bad322938823d6e89a7b4a92def46aa0ebb9f00f48e56ac",
+    "ORIGINAL\\Kirkware_Executable_Audit\\bootstrap-b1-oracle.dll": "0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e",
+    "ORIGINAL\\decompile\\ghidra-export\\string-xrefs.csv": "7a903d0b3f871edde8bb10ab9a85f7f3ea5f18210c0d43657f23ed268f12a6c5",
+    "ORIGINAL\\decompile\\ghidra-decompilation\\functions.csv": "49d4a8573ebbd9366dba52aafc15c9e94497710882314ed82c2ad157491735ee"
+  }
+}

@@ -1,0 +1,368 @@
+INFO  Using log config file: jar:file:/C:/Tools/ghidra_12.1.3_PUBLIC/ghidra_12.1.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: decompile\ghidra-decompilation\alternative\individual-rules\headless.log (LoggingInitialization)  
+INFO  Loading user preferences: decompile\ghidra-decompilation\alternative\individual-rules\settings\user-ghidra\ghidra_12.1.3_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1092 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Starting cache cleanup: decompile\ghidra-decompilation\alternative\individual-rules\cache\user-ghidra\fscache2 (FileCacheMaintenanceDaemon)  
+INFO  Finished cache cleanup, estimated storage used: 0 (FileCacheMaintenanceDaemon)  
+INFO  Headless startup complete (3550 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    decompile\ghidra-decompilation\alternative
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: decompile\ghidra-decompilation\alternative\individual-rules\project\FreshKirkware (HeadlessAnalyzer)  
+INFO  Opening project: decompile\ghidra-decompilation\alternative\individual-rules\project\FreshKirkware (HeadlessProject)  
+INFO  REPORT: Processing read-only project file: /bootstrap-b1-oracle.dll (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: AlternativeDecompile.java 'decompile\ghidra-decompilation\alternative\individual-rules\results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: decompile\ghidra-decompilation\alternative\AlternativeDecompile.java (HeadlessAnalyzer)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 groups_off_analysis+dynamic decompile completed=false c=false ms=469 
+Recoverable Error: Unable to find unique hash for varnode (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 groups_off_deadcode+dynamic decompile completed=false c=false ms=427 
+Recoverable Error: Unable to find unique hash for varnode (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 groups_off_analysis+dynamic+subvar+nodejoin+doubleprecis decompile completed=false c=false ms=416 
+Recoverable Error: Unable to find unique hash for varnode (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 groups_off_deadcode+analysis+dynamic decompile completed=false c=false ms=377 
+Recoverable Error: Unable to find unique hash for varnode (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_earlyremoval decompile completed=true c=true ms=387  (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_termorder decompile completed=false c=false ms=293 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_selectcse decompile completed=false c=false ms=304 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_collect_terms decompile completed=false c=false ms=305 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_pullsub_multi decompile completed=false c=false ms=286 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_pullsub_indirect decompile completed=false c=false ms=286 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_push_multi decompile completed=false c=false ms=286 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_sborrow decompile completed=false c=false ms=279 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_scarry decompile completed=false c=false ms=283 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_intlessequal decompile completed=false c=false ms=286 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_trivialarith decompile completed=false c=false ms=291 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_trivialbool decompile completed=false c=false ms=285 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_trivialshift decompile completed=false c=false ms=281 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_signshift decompile completed=false c=false ms=317 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_testsign decompile completed=false c=false ms=547 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_identityel decompile completed=false c=false ms=370 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_ormask decompile completed=false c=false ms=330 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_andmask decompile completed=false c=false ms=329 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_orconsume decompile completed=false c=false ms=339 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_orcollapse decompile completed=false c=false ms=300 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_andorlump decompile completed=false c=false ms=294 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_shiftbitops decompile completed=false c=false ms=285 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_rightshiftand decompile completed=false c=false ms=298 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_notdistribute decompile completed=false c=false ms=287 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_highorderand decompile completed=false c=false ms=301 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_anddistribute decompile completed=false c=false ms=298 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_andcommute decompile completed=false c=false ms=296 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_andpiece decompile completed=false c=false ms=294 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_andzext decompile completed=false c=false ms=327 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_andcompare decompile completed=false c=false ms=343 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_doublesub decompile completed=true c=true ms=343  (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_doubleshift decompile completed=false c=false ms=313 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_doublearithshift decompile completed=false c=false ms=291 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_concatshift decompile completed=false c=false ms=298 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_leftright decompile completed=false c=false ms=309 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_shiftcompare decompile completed=false c=false ms=302 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_shift2mult decompile completed=false c=false ms=300 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_shiftpiece decompile completed=false c=false ms=293 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_multicollapse decompile completed=false c=false ms=310 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_indirectcollapse decompile completed=false c=false ms=317 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_2comp2mult decompile completed=false c=false ms=302 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_sub2add decompile completed=false c=false ms=319 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_carryelim decompile completed=false c=false ms=319 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_bxor2notequal decompile completed=false c=false ms=308 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_less2zero decompile completed=false c=false ms=344 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_lessequal2zero decompile completed=false c=false ms=334 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_sless2zero decompile completed=false c=false ms=345 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_equal2zero decompile completed=false c=false ms=346 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_equal2constant decompile completed=false c=false ms=293 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_threewaycomp decompile completed=false c=false ms=282 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_xorcollapse decompile completed=false c=false ms=289 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_addmultcollapse decompile completed=false c=false ms=335 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_collapseconstants decompile completed=false c=false ms=295 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_transformcpool decompile completed=false c=false ms=290 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_propagatecopy decompile completed=true c=true ms=376  (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_zexteliminate decompile completed=false c=false ms=292 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_slesstoless decompile completed=false c=false ms=291 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_zextsless decompile completed=false c=false ms=294 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_bitundistribute decompile completed=false c=false ms=323 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_booleanundistribute decompile completed=false c=false ms=292 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_booleandedup decompile completed=false c=false ms=306 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_boolzext decompile completed=false c=false ms=290 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_booleannegate decompile completed=false c=false ms=288 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_logic2bool decompile completed=false c=false ms=296 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_subextcomm decompile completed=false c=false ms=292 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_subcommute decompile completed=false c=false ms=292 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_concatcommute decompile completed=false c=false ms=287 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_concatzext decompile completed=false c=false ms=301 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_zextcommute decompile completed=false c=false ms=294 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_zextshiftzext decompile completed=false c=false ms=299 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_shiftand decompile completed=false c=false ms=313 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_concatzero decompile completed=false c=false ms=328 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_concatleftshift decompile completed=false c=false ms=314 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_subzext decompile completed=false c=false ms=333 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_subcancel decompile completed=false c=false ms=312 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_shiftsub decompile completed=false c=false ms=316 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_humptydumpty decompile completed=false c=false ms=309 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_dumptyhump decompile completed=false c=false ms=338 
+Recoverable Error: Unable to find unique hash for varnode (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_humptyor decompile completed=false c=false ms=311 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_negateidentity decompile completed=false c=false ms=338 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_subnormal decompile completed=false c=false ms=311 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_positivediv decompile completed=false c=false ms=291 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_divtermadd decompile completed=false c=false ms=288 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_divtermadd2 decompile completed=false c=false ms=301 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_divopt decompile completed=false c=false ms=354 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_signform decompile completed=false c=false ms=297 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_signform2 decompile completed=false c=false ms=277 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_signdiv2 decompile completed=false c=false ms=290 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_divchain decompile completed=false c=false ms=281 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_signnearmult decompile completed=false c=false ms=284 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_modopt decompile completed=false c=false ms=291 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_signmod2nopt decompile completed=false c=false ms=294 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_signmod2nopt2 decompile completed=false c=false ms=335 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_signmod2opt decompile completed=false c=false ms=307 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_switchsingle decompile completed=false c=false ms=351 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_condnegate decompile completed=false c=false ms=323 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_boolnegate decompile completed=false c=false ms=321 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_lessequal decompile completed=false c=false ms=301 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_lessnotequal decompile completed=false c=false ms=322 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_lessone decompile completed=false c=false ms=309 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_rangemeld decompile completed=false c=false ms=300 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_floatrange decompile completed=false c=false ms=316 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_piece2zext decompile completed=false c=false ms=308 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_piece2sext decompile completed=false c=false ms=353 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_popcountboolxor decompile completed=false c=false ms=357 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_xorswap decompile completed=false c=false ms=301 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_lzcountshiftbool decompile completed=false c=false ms=287 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_floatsign decompile completed=false c=false ms=305 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_orcompare decompile completed=false c=false ms=310 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_subvar_and decompile completed=false c=false ms=292 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_subvar_subpiece decompile completed=false c=false ms=306 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_splitflow decompile completed=false c=false ms=317 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_subvar_compzero decompile completed=false c=false ms=299 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_subvar_shift decompile completed=false c=false ms=297 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_subvar_zext decompile completed=false c=false ms=296 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_subvar_sext decompile completed=false c=false ms=290 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_negatenegate decompile completed=false c=false ms=312 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_conditionalmove decompile completed=false c=false ms=315 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_orpredicate decompile completed=false c=false ms=311 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_funcptrencoding decompile completed=false c=false ms=308 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_subfloat_convert decompile completed=false c=false ms=306 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_floatcast decompile completed=false c=false ms=316 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_ignorenan decompile completed=false c=false ms=305 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_unsigned2float decompile completed=false c=false ms=309 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_int2floatcollapse decompile completed=false c=false ms=310 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_ptraddundo decompile completed=false c=false ms=303 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_ptrsubundo decompile completed=false c=false ms=283 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_segment decompile completed=false c=false ms=280 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_piecepathology decompile completed=false c=false ms=283 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_doubleload decompile completed=false c=false ms=275 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_doublestore decompile completed=false c=false ms=275 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_doublein decompile completed=false c=false ms=279 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_doubleout decompile completed=false c=false ms=322 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_pushptr decompile completed=false c=false ms=306 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_structoffset0 decompile completed=false c=false ms=307 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_ptrarith decompile completed=false c=false ms=312 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_indirectconcat decompile completed=false c=false ms=312 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_loadvarnode decompile completed=false c=false ms=333 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_storevarnode decompile completed=false c=false ms=367 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_multnegone decompile completed=false c=false ms=331 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_addunsigned decompile completed=false c=false ms=310 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_2comp2sub decompile completed=false c=false ms=328 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_dumptyhumplate decompile completed=false c=false ms=340 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_subright decompile completed=false c=false ms=325 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_floatsigncleanup decompile completed=false c=false ms=335 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_expandload decompile completed=false c=false ms=428 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_ptrsubcharconstant decompile completed=false c=false ms=333 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_extensionpush decompile completed=false c=false ms=309 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_piecestructure decompile completed=false c=false ms=303 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_splitcopy decompile completed=false c=false ms=310 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_splitload decompile completed=false c=false ms=303 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_splitstore decompile completed=false c=false ms=288 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_stringcopy decompile completed=false c=false ms=300 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_stringstore decompile completed=false c=false ms=309 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_bitfield_store decompile completed=false c=false ms=298 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_bitfield_out decompile completed=false c=false ms=323 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_bitfield_load decompile completed=false c=false ms=353 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_bitfield_in decompile completed=false c=false ms=348 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_pull_absorb decompile completed=false c=false ms=318 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+ (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_insert_absorb decompile completed=false c=false ms=346 
+Low-level Error: Free varnode has multiple descendants (GhidraScript)  

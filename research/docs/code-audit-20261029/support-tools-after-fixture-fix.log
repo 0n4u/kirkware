@@ -1,0 +1,22 @@
+
+=================================== ERRORS ====================================
+__________ ERROR collecting tools/tests/test_marker_inject_local.py ___________
+tools\tests\test_marker_inject_local.py:23: in <module>
+    module.inject(child.pid, born)
+tools\marker_inject_once.py:160: in inject
+    if alive.value != 259 or unique_marker_module(pid):
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+tools\marker_inject_once.py:138: in unique_marker_module
+    hits = [m for m in modules(pid) if m[1] == target]
+                       ^^^^^^^^^^^^
+tools\marker_inject_once.py:84: in modules
+    fail("Module32FirstW")
+tools\marker_inject_once.py:67: in fail
+    raise ProbeError(f"{api} failed Win32={code} hex=0x{code:08X}: {ctypes.FormatError(code)}")
+E   marker_inject_once.ProbeError: Module32FirstW failed Win32=18 hex=0x00000012: There are no more files.
+------------------------------- Captured stdout -------------------------------
+DISPOSABLE_HOST pid=13556 created=134377821888267740
+=========================== short test summary info ===========================
+ERROR tools/tests/test_marker_inject_local.py - marker_inject_once.ProbeError...
+!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.24s

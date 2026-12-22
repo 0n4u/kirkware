@@ -1,0 +1,30 @@
+// RVA 0x794B0  EA 0x1E5DCC794B0  size 100
+// name sub_1E5DCC794B0
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+__int64 __fastcall sub_1E5DCC794B0(_QWORD *a1, unsigned __int8 a2, unsigned __int64 a3)
+{
+  _QWORD *v3; // rdi
+  unsigned __int64 v4; // rax
+  char *v6; // rbx
+  __int64 traits; // rax
+  __int64 v8; // rdx
+
+  v3 = a1;
+  v4 = a1[2];
+  if ( a1[3] > 0xFu )
+    v3 = (_QWORD *)*a1;
+  if ( a3 >= v4 )
+    return -1;
+  v6 = (char *)v3 + v4;
+  traits = `anonymous namespace'::__std_find_trivial_impl<`anonymous namespace'::_Find_traits_1,unsigned char>(
+             (char *)v3 + a3,
+             (char *)v3 + v4,
+             a2);
+  v8 = -1;
+  if ( (char *)traits != v6 )
+    return traits - (_QWORD)v3;
+  return v8;
+}
+

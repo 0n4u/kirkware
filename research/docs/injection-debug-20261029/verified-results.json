@@ -1,0 +1,43 @@
+{
+  "verified_at": "2026-10-29T03:07:00.192518-05:00",
+  "executable": "%USERPROFILE%\\Desktop\\new\\build\\kirkware-client-guard-fixed.exe",
+  "sha256": "5e0dac86d21914747f714d93bef6d79c958332f1c597a71cb4265e15b6a7b1af",
+  "build_id": "571055C66CC28CE2E36AE3EE769E748B90FF30CC3A2381F822BE25E13ECAFE1E",
+  "source_files_verified": 92,
+  "regression_tests": 87,
+  "regression_failures": 0,
+  "live_game_pid": 20636,
+  "injection_attempts": 1,
+  "menu_tabs_verified": 9,
+  "carrier_calls": 43,
+  "carrier_faults": 0,
+  "soak_samples": 25,
+  "soak_seconds": 120.75,
+  "soak_failures": 0,
+  "error_log_bytes": {
+    "kirkware-hook-failures.log": 0,
+    "kirkware-injection-errors.log": 0
+  },
+  "advisory_indices": [
+    16,
+    17,
+    26,
+    28,
+    61
+  ],
+  "normal_game_exit_code": 0,
+  "config_rollback": [
+    {
+      "file": "client.vdf",
+      "action": "archive_and_remove_test_created_file"
+    },
+    {
+      "file": "server.vdf",
+      "action": "archive_and_remove_test_created_file"
+    }
+  ],
+  "cfg_hashes_match_baseline": true,
+  "game_binaries_unchanged": 8,
+  "target_left_running": false,
+  "limits": "One local/private run, no feature-by-feature gameplay correctness or explicit in-process payload unload qualification. Nonblocking advisory/game warnings remain."
+}

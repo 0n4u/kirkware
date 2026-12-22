@@ -1,0 +1,20 @@
+{
+  "rva": "0x19040",
+  "vectors": 4096,
+  "green": "PASS",
+  "slot_mapping": {
+    "dest[0]": "arg2",
+    "dest[1]": "arg3",
+    "dest[2]": "arg4",
+    "dest[3]": "arg5"
+  },
+  "mutants_killed": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "mutants_survived": [],
+  "note": "bounded leaf replay; slot mapping only, no meaning claimed"
+}

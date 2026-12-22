@@ -1,0 +1,10 @@
+{
+  "image_sha256": "22679533585d62dc8bad322938823d6e89a7b4a92def46aa0ebb9f00f48e56ac",
+  "pattern_file": "combined.pat",
+  "pattern_sha256": "ba956ff7307382ed8fc839a642eeb52d9c8c0b73fc993a83f3e60a8c4ef60723",
+  "patterns": 15055,
+  "functions_tested": 15647,
+  "matches": 1816,
+  "matches_in_closure": 602,
+  "note": "a FLIRT match is evidence of vendored code; a miss is evidence of nothing"
+}

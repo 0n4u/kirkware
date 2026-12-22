@@ -1,0 +1,49 @@
+2026-10-26 16:05:28 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Tools/ghidra_12.1.3_PUBLIC/ghidra_12.1.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-10-26 16:05:28 INFO  (LoggingInitialization) Using log file: decompile\ghidra-decompilation\alternative\refine-stackvars\headless.log  
+2026-10-26 16:05:28 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-10-26 16:05:28 INFO  (Preferences) Loading user preferences: decompile\ghidra-decompilation\alternative\refine-stackvars\settings\user-ghidra\ghidra_12.1.3_PUBLIC\preferences  
+2026-10-26 16:05:28 INFO  (ClassSearcher) Searching for classes...  
+2026-10-26 16:05:30 INFO  (ClassSearcher) Class search complete (1612 ms)  
+2026-10-26 16:05:30 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-10-26 16:05:30 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-10-26 16:05:30 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-10-26 16:05:30 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-10-26 16:05:30 INFO  (FileCacheMaintenanceDaemon) Starting cache cleanup: decompile\ghidra-decompilation\alternative\refine-stackvars\cache\user-ghidra\fscache2  
+2026-10-26 16:05:30 INFO  (FileCacheMaintenanceDaemon) Finished cache cleanup, estimated storage used: 0  
+2026-10-26 16:05:31 INFO  (AnalyzeHeadless) Headless startup complete (4603 ms)  
+2026-10-26 16:05:31 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
+2026-10-26 16:05:32 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    decompile\ghidra-decompilation\alternative\refine-stackvars\scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts  
+2026-10-26 16:05:32 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-10-26 16:05:32 INFO  (HeadlessAnalyzer) Opening existing project: decompile\ghidra-decompilation\alternative\refine-stackvars\project\FreshKirkware  
+2026-10-26 16:05:32 DEBUG (DefaultProjectManager) No tools found; Installing default tools  
+2026-10-26 16:05:32 DEBUG (DefaultProjectManager) 	no recent project directories found  
+2026-10-26 16:05:32 INFO  (HeadlessProject) Opening project: decompile\ghidra-decompilation\alternative\refine-stackvars\project\FreshKirkware  
+2026-10-26 16:05:37 INFO  (HeadlessAnalyzer) REPORT: Processing read-only project file: /bootstrap-b1-oracle.dll  
+2026-10-26 16:05:37 INFO  (HeadlessAnalyzer) REPORT: Execute script: AlternativeDecompile.java 'decompile\ghidra-decompilation\alternative\refine-stackvars\results'   
+2026-10-26 16:05:40 INFO  (HeadlessAnalyzer) SCRIPT: decompile\ghidra-decompilation\alternative\refine-stackvars\scripts\AlternativeDecompile.java  
+2026-10-26 16:05:42 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x232C60 rule_off_loadvarnode decompile completed=false c=false ms=1420 
+Low-level Error: Forced merge caused intersection  
+2026-10-26 16:05:45 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x232C60 rule_off_storevarnode decompile completed=true c=true ms=2387   

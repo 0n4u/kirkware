@@ -1,0 +1,55 @@
+test_changed_callee_opcode_is_rejected (test_client_command_list_guard.ClientCommandGuard.test_changed_callee_opcode_is_rejected) ... ok
+test_cookie_load_outside_module_is_rejected (test_client_command_list_guard.ClientCommandGuard.test_cookie_load_outside_module_is_rejected) ... ok
+test_corrupt_epilogue_is_rejected (test_client_command_list_guard.ClientCommandGuard.test_corrupt_epilogue_is_rejected) ... ok
+test_corrupt_patch_site_is_rejected (test_client_command_list_guard.ClientCommandGuard.test_corrupt_patch_site_is_rejected) ... FAIL
+test_installed_client_guard_preflight_resolves_without_writes (test_client_command_list_guard.ClientCommandGuard.test_installed_client_guard_preflight_resolves_without_writes) ... FAIL
+test_matching_callee_in_data_is_rejected (test_client_command_list_guard.ClientCommandGuard.test_matching_callee_in_data_is_rejected) ... ok
+test_obsolete_callee_is_not_silently_accepted (test_client_command_list_guard.ClientCommandGuard.test_obsolete_callee_is_not_silently_accepted) ... FAIL
+test_two_valid_wrappers_are_rejected_as_ambiguous (test_client_command_list_guard.ClientCommandGuard.test_two_valid_wrappers_are_rejected_as_ambiguous) ... FAIL
+test_unequal_wrapper_call_targets_are_rejected (test_client_command_list_guard.ClientCommandGuard.test_unequal_wrapper_call_targets_are_rejected) ... ok
+
+======================================================================
+FAIL: test_corrupt_patch_site_is_rejected (test_client_command_list_guard.ClientCommandGuard.test_corrupt_patch_site_is_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "REBUILD\scripts\test_client_command_list_guard.py", line 232, in test_corrupt_patch_site_is_rejected
+    self.assert_rejected(image, 'target_known_state')
+  File "REBUILD\scripts\test_client_command_list_guard.py", line 196, in assert_rejected
+    self.assertEqual(predicate, result['predicate'])
+AssertionError: 'target_known_state' != 'fingerprint_unique'
+- target_known_state
++ fingerprint_unique
+
+
+======================================================================
+FAIL: test_installed_client_guard_preflight_resolves_without_writes (test_client_command_list_guard.ClientCommandGuard.test_installed_client_guard_preflight_resolves_without_writes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "REBUILD\scripts\test_client_command_list_guard.py", line 187, in test_installed_client_guard_preflight_resolves_without_writes
+    self.assertTrue(result['ok'], result)
+AssertionError: False is not true : {'ok': False, 'stage': 'client_command_list_guard', 'predicate': 'fingerprint_unique', 'matches': 0, 'target_rva': 0, 'resume_rva': 0, 'epilogue_rva': 0}
+
+======================================================================
+FAIL: test_obsolete_callee_is_not_silently_accepted (test_client_command_list_guard.ClientCommandGuard.test_obsolete_callee_is_not_silently_accepted)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "REBUILD\scripts\test_client_command_list_guard.py", line 204, in test_obsolete_callee_is_not_silently_accepted
+    self.assert_rejected(image)
+  File "REBUILD\scripts\test_client_command_list_guard.py", line 194, in assert_rejected
+    self.assertFalse(result['ok'], result)
+AssertionError: True is not false : {'ok': True, 'stage': 'none', 'predicate': 'none', 'matches': 0, 'target_rva': 2809808, 'resume_rva': 2809814, 'epilogue_rva': 2809840}
+
+======================================================================
+FAIL: test_two_valid_wrappers_are_rejected_as_ambiguous (test_client_command_list_guard.ClientCommandGuard.test_two_valid_wrappers_are_rejected_as_ambiguous)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "REBUILD\scripts\test_client_command_list_guard.py", line 245, in test_two_valid_wrappers_are_rejected_as_ambiguous
+    self.assert_rejected(image, matches=2)
+  File "REBUILD\scripts\test_client_command_list_guard.py", line 197, in assert_rejected
+    self.assertEqual(matches, result['matches'])
+AssertionError: 2 != 0
+
+----------------------------------------------------------------------
+Ran 9 tests in 4.473s
+
+FAILED (failures=4)

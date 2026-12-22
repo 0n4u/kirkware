@@ -1,0 +1,217 @@
+feature_id,title,files,tests,subagent_hint
+legit_aim,ComputeLegitSmoothing + Legitbot::SelectTarget,gameplay-next/legit_smoothing.hpp;legitbot.hpp;gameplay-next/combat_tick.hpp,,gate_runner
+rage_aim,Ragebot::Run,gameplay-next/ragebot.hpp;gameplay-next/combat_tick.hpp,,gate_runner
+rage_norecoil,ComputeNoRecoil,gameplay-next/no_recoil.hpp;gameplay-next/combat_tick.hpp,,gate_runner
+rage_nospread,ComputeRageSpread,gameplay-next/rage_spread.hpp;gameplay-next/combat_tick.hpp,,gate_runner
+anti_aim,ComputeAntiAim,"gameplay-next/combat_tick.hpp;gameplay-next/anti_aim.hpp;sdk/sdk_types.hpp;core.cpp (PostCreateMove view pin, core.cpp:3586)",,gate_runner
+fake_duck,RunFakeDuckFull,gameplay-next/fake_duck.hpp;gameplay-next/combat_tick.hpp,,gate_runner
+backtrack,ComputeBacktrack + HistoryBuffer,gameplay-next/backtrack.hpp;history.hpp;gameplay-next/combat_tick.hpp,,gate_runner
+bunnyhop,Movement::RunBunnyhop,gameplay-next/movement.hpp;gameplay-next/combat_tick.hpp,,gate_runner
+auto_strafe,Movement::RunAutoStrafe,gameplay-next/movement.hpp;gameplay-next/combat_tick.hpp,,gate_runner
+auto_pistol,auto_pistol_cadence,gameplay-next/auto_pistol_cadence.cpp;gameplay-next/combat_tick.hpp,,gate_runner
+triggerbot,ComputeTriggerbot,gameplay-next/triggerbot.hpp;gameplay-next/combat_tick.hpp,,gate_runner
+rapidfire,ComputeRapidfire,gameplay-next/rapidfire.hpp;gameplay-next/combat_tick.hpp,,gate_runner
+fakelag,choke window,gameplay-next/combat_tick.hpp;gameplay-next/combat_tick.hpp,,gate_runner
+tickbase,ComputeTickbase,gameplay-next/tickbase.hpp;gameplay-next/combat_tick.hpp,,gate_runner
+desync,ComputeFakeYaw,gameplay-next/anti_aim.hpp;gameplay-next/combat_tick.hpp,,gate_runner
+movement_fix,Ragebot::CorrectMovement,gameplay-next/ragebot.hpp;gameplay-next/combat_tick.hpp,,gate_runner
+esp,esp::RenderESP,esp/esp.cpp;core.cpp (OnPaintTraverse),,gate_runner
+chams,chams::OnDrawModelExecute,chams/chams.cpp;core.cpp (OnDrawModelExecute),,gate_runner
+lua_surface,ScriptStore + ApiRegistry,lua/lua_surface.hpp;lua/lua_surface.hpp,,gate_runner
+esp_font,esp::InitializeFonts,esp/esp.cpp;core.cpp (RunVisualSystems),,gate_runner
+esp_player_render_distance,RenderPlayerESP distance gate,esp/esp.cpp;esp/esp.cpp (RenderPlayerESP),,gate_runner
+esp_player_ignore,PlayerSnapshot list flags,gameplay-next/player_snapshot.hpp;menu/player_lists.hpp;core.cpp (RefreshWorld) + esp/esp.cpp,,gate_runner
+tool_kw_diag,Core::DumpDiagnostics,core.cpp;core.cpp (console bridge),,gate_runner
+tool_proof_convention,KW_PROOF,debug/kw_log.hpp;debug/kw_log.hpp,,gate_runner
+esp_player_skeleton,RenderPlayerESP skeleton edges,esp/esp.cpp;gameplay-next/bones.hpp;esp/esp.cpp (RenderPlayerESP),,gate_runner
+rage_hitboxes_bones,DeriveHitboxes bone override,gameplay-next/combat_tick.hpp;combat_tick.hpp (DeriveHitboxes),,gate_runner
+tool_no_panic_unload,hkWndProc panic key removed,hooks/hooks.cpp;hooks/hooks.cpp (hkWndProc),,gate_runner
+config_profiles,config profiles/share/import/repair,config/config_manager.hpp;config/native_schema.hpp;config_manager.cpp + menu/config_persistence.hpp,,gate_runner
+tool_kw_profile,console kw profile/config,core.cpp (PollConsoleBridge);core.cpp,,gate_runner
+engine_trace_interface,IEngineTrace EngineTraceClient003,sdk/trace_client.hpp;sdk_interfaces.hpp;sdk/trace_client.cpp,,gate_runner
+player_visibility,VisibilityPredicate8F20 (0x8F20 replay),gameplay-next/player_snapshot.hpp;gameplay-next/vischeck_8f20.hpp;player_snapshot.hpp (Capture F2 pass),,gate_runner
+combat_visibility_gate,VisibilityAllowsHitbox + VisibilityPredicate8F20,gameplay-next/combat_tick.hpp;gameplay-next/player_snapshot.hpp;combat_tick.hpp (VisibilityAllowsHitbox),,gate_runner
+esp_visual_batch,E3/E4/E6/E7/E12 + crosshair/tracers/offscreen,esp/esp.cpp;esp/esp.cpp (RenderPlayerESP),,gate_runner
+f4_player_identity,full player_info_t name/userid/guid/SteamID64/Steam friends,gameplay-next/player_info.hpp;sdk/sdk_types.hpp;sdk_types.hpp + player_snapshot.hpp (Capture),,gate_runner
+f4_player_resource,DT_PlayerResource ping/team/frags/deaths/alive,gameplay-next/netvar_resolver.cpp;player_snapshot.hpp (Capture),,gate_runner
+f4_usergroup,usergroup from receive tables,gameplay-next/netvar_resolver.cpp;player_snapshot.hpp (ReadString),,gate_runner
+f3_weapon_script,WeaponInfoForClass + KeyValues parser,gameplay-next/weapon_data.hpp;weapon_data.cpp;gameplay-next/player_snapshot.hpp;core.cpp,,gate_runner
+f3_can_fire,m_flNextPrimaryAttack double @ weapon+0x1BF8,gameplay-next/player_snapshot.hpp;gameplay-next/netvar_resolver.cpp;gameplay-next/combat_tick.hpp;core.cpp,,gate_runner
+engine_globals,gpGlobals via client.dll rip-relative slot,sdk_interfaces.cpp;sdk_interfaces.hpp;sdk_interfaces.cpp + core.cpp (CreateMove fallback),,gate_runner
+overlay_watermark,SeedWatermarkExtras + WatermarkExtraValue,menu/recovered_menu.cpp;menu/recovered_menu.cpp (DrawWatermark),,gate_runner
+overlay_watermark_ping,WatermarkExtraValue(ping),menu/recovered_menu.cpp;gameplay-next/player_snapshot.hpp;core.cpp;menu/recovered_menu.cpp (DrawWatermark),,gate_runner
+overlay_spectator_list,BuildSpectatorRows,menu/overlay_surfaces.hpp;menu/recovered_menu.cpp (DrawSpectatorList);core.cpp (overlay telemetry),,gate_runner
+overlay_hotkey_list,BuildHotkeyRows,menu/overlay_surfaces.hpp;menu/recovered_menu.cpp (DrawKeybindList),,gate_runner
+f11_history_bones,HistoryRecord + UpdateHistory bone copy,gameplay-next/history.hpp;bones.hpp;combat_tick.hpp (UpdateHistory);core.cpp (kw diag history),,gate_runner
+f11_history_ghosts,HistoryGhostStore,gameplay-next/history_ghosts.hpp;(reserved: backtrack ESP/chams),,gate_runner
+f12_registry_audit,sdk/registry.hpp RegistryDump,sdk/registry.hpp;core.cpp (kw diag interfaces),,gate_runner
+esp_player_backtrack,RenderBacktrack + OldestBacktrackRecord,esp/esp.cpp;gameplay-next/history.hpp;esp/esp.cpp (RenderESP),,gate_runner
+esp_player_hit_notify,HitNotifyFeed + HandlePlayerHurt + NoteObservedDamage,esp/hit_notify.hpp;logger/event_bridge.hpp;esp/esp.cpp;esp/esp.cpp (RenderHitNotify via RenderESP);core.cpp (player feed poll),,gate_runner
+game_event_player_hurt,RawFireGameEvent + HandlePlayerHurt,logger/event_bridge.hpp;logger incoming rows; hit notify,,gate_runner
+esp_player_oof,RenderOffscreenArrows + PlaceArrow,esp/esp.cpp;esp/offscreen_arrows.hpp;esp/esp.cpp (RenderESP),,gate_runner
+misc_event_listeners,RecordGameEvent + NoteObservedDeath + EventFeed,logger/event_bridge.hpp;esp/event_feed.hpp;esp/esp.cpp;esp/esp.cpp (RenderEventListeners),,gate_runner
+rage_aim_backtrack,BuildRagePoints history gate + backtrack_onshot recording,gameplay-next/combat_tick.hpp;core.cpp (settings load);gameplay-next/combat_tick.hpp (RunCombatTick),,gate_runner
+chams_backtrack,RenderBacktrackChams (blocked),chams/chams.cpp;gameplay-next/history_ghosts.hpp;none,,gate_runner
+chams_friend_priority,IsFriend/IsPriority from texts.cfg lists,chams/chams.cpp;menu/player_lists.hpp;chams/chams.cpp (PlayerDrawColor),,gate_runner
+chams_weapon,UpdateAttachedMaterials (weapon pass),chams/chams.cpp;chams/chams.cpp (per-entity Lua material),,gate_runner
+chams_hands,UpdateAttachedMaterials (hands pass),chams/chams.cpp;chams/chams.cpp (viewmodel Lua material),,gate_runner
+rage_target_selection,Ragebot::SelectTarget sort/fov/distance/lock,gameplay-next/ragebot.hpp;gameplay-next/combat_tick.hpp;core.cpp;gameplay-next/combat_tick.hpp (RunCombatTick),,gate_runner
+rage_simulation,Ragebot::PredictPoint + RunCombatTick lead,gameplay-next/ragebot.hpp;gameplay-next/combat_tick.hpp;gameplay-next/combat_tick.hpp,,gate_runner
+rage_quantize_movement,RunCombatTick move quantization,gameplay-next/combat_tick.hpp;gameplay-next/combat_tick.hpp,,gate_runner
+rage_tpt,CombatState tpt cadence + pool rotation,gameplay-next/combat_tick.hpp;gameplay-next/combat_tick.hpp,,gate_runner
+rage_visualization,RenderRageVisualization marker+label,esp/esp.cpp;gameplay-next/combat_tick.hpp;esp/esp.cpp,,gate_runner
+rage_seed_manipulation,PickNeutralSeed -> cmd.random_seed,gameplay-next/rage_seed.hpp;gameplay-next/ragebot.hpp;core.cpp;gameplay-next/ragebot.hpp,,gate_runner
+rage_norecoil_visual,camera punch zero after engine CreateMove,core.cpp (PostCreateMove);gameplay-next/netvar_resolver.cpp;core.cpp,,gate_runner
+rage_ignore,IgnoredByPlayerList masks,gameplay-next/combat_tick.hpp;core.cpp;menu/player_lists.hpp;gameplay-next/combat_tick.hpp,,gate_runner
+legit_bezier_0_3,BezierCurveStep control points,gameplay-next/legit_bezier.hpp;gameplay-next/legitbot.hpp;gameplay-next/combat_tick.hpp;gameplay-next/combat_tick.hpp,,gate_runner
+legit_smoothing_speed,smoothing step speed scale,gameplay-next/legit_smoothing.hpp;core.cpp;gameplay-next/legit_smoothing.hpp,,gate_runner
+legit_smoothing_normalization,close-angle slowdown,gameplay-next/legit_smoothing.hpp;core.cpp;gameplay-next/legit_smoothing.hpp,,gate_runner
+legit_aimingat_check,skip target already under the crosshair,gameplay-next/legitbot.hpp;gameplay-next/legitbot.hpp,,gate_runner
+legit_aim_skip_chance,deterministic per-tick skip,gameplay-next/combat_tick.hpp;core.cpp;gameplay-next/combat_tick.hpp,,gate_runner
+legit_sort,crosshair/distance/health/random sort,gameplay-next/legitbot.hpp;gameplay-next/combat_tick.hpp;gameplay-next/legitbot.hpp,,gate_runner
+legit_triggerbot_trace,F2 ray capped hitchance,gameplay-next/player_snapshot.hpp;gameplay-next/combat_tick.hpp;gameplay-next/combat_tick.hpp,,gate_runner
+rage_fix_movement,CorrectMovement strafe rotation,gameplay-next/ragebot.hpp;gameplay-next/ragebot.hpp,,gate_runner
+chams_material,player material 0..4 VMT variants,chams/chams.cpp;core.cpp;chams/chams.cpp,,gate_runner
+chams_overlay,overlay 0..4 distinct VMTs,chams/chams.cpp;core.cpp;chams/chams.cpp,,gate_runner
+chams_selection,model vs backtrack layer preview,chams/chams.cpp;chams/chams.cpp,,gate_runner
+misc_screengrab_notify,ClientCmd detour + screenshot-folder poll + engine flag,screengrab.hpp;chams/chams.cpp;hooks/hooks.cpp;chams.cpp (IsTakingScreenshot/NoteScreengrabCommand/PollScreengrabFolder),,gate_runner
+chams_clean,kw chams clean removes generated VMTs,chams/chams.cpp;core.cpp;core.cpp,,gate_runner
+antiaim_pitch_modes,ComputeAntiAimPitch,gameplay-next/anti_aim.hpp;gameplay-next/combat_tick.hpp,,gate_runner
+antiaim_direction_modes,ComputeAntiAimDirection,gameplay-next/anti_aim.hpp;gameplay-next/combat_tick.hpp,,gate_runner
+antiaim_yaw_modes,ComputeAntiAimYaw,gameplay-next/anti_aim.hpp;gameplay-next/combat_tick.hpp,,gate_runner
+antiaim_micromove,RunCombatTick AA block,gameplay-next/combat_tick.hpp;gameplay-next/combat_tick.hpp,,gate_runner
+desync_states,Core::PostCreateMove desync,core.cpp;core.cpp (PostCreateMove),,gate_runner
+fakeduck,RunFakeDuckFull,gameplay-next/fake_duck.hpp;gameplay-next/combat_tick.hpp,,gate_runner
+break_lc,RunCombatTick break-LC burst,gameplay-next/combat_tick.hpp;gameplay-next/combat_tick.hpp,,gate_runner
+safe_mode_set,LoadCombatSettings safe-mode set,core.cpp;gameplay-next/combat_tick.hpp;core.cpp (LoadCombatSettings),,gate_runner
+lby_breaker,FindFirstOf(kLowerBodyNames),gameplay-next/netvar_resolver.cpp;core.cpp (kw diag offsets),,gate_runner
+faststop,RunCombatTick counter-strafe,gameplay-next/combat_tick.hpp;gameplay-next/combat_tick.hpp,,gate_runner
+fov_changer,RunUtilitySystems fov exec,core.cpp;core.cpp (RunUtilitySystems),,gate_runner
+zoom,RunUtilitySystems zoom exec,core.cpp;core.cpp (RunUtilitySystems),,gate_runner
+aspect_ratio,RunUtilitySystems aspect->fov,core.cpp;core.cpp (RunUtilitySystems),,gate_runner
+thirdperson,RunUtilitySystems thirdperson exec,core.cpp;core.cpp (RunUtilitySystems),,gate_runner
+freecam,freecam::Update,freecam.hpp;core.cpp (OnCreateMove),,gate_runner
+use_spam,RunCombatTick IN_USE pulse,gameplay-next/combat_tick.hpp;gameplay-next/combat_tick.hpp,,gate_runner
+misc_engine_pred,0x3496C0 predicted tick,gameplay-next/engine_prediction_live.hpp;live_bindings.hpp;md5_seed.hpp;payload/core.cpp (RunLivePredictionBegin),,gate_runner
+misc_engine_pred_fix,0x349A30 fix helper,gameplay-next/engine_prediction_live.hpp;payload/core.cpp (RunLivePredictionBegin),,gate_runner
+mouse_spoof,RunCombatTick server deltas,gameplay-next/combat_tick.hpp;gameplay-next/createmove_orchestration.hpp;tests/payload/combat_tick_test.cpp;combat_tick.hpp section 6.9 (RunCombatTick),,gate_runner
+reduce_latency,RunUtilitySystems cl_cmdrate,core.cpp;core.cpp (RunUtilitySystems M11),,gate_runner
+misc_screengrab_preview,capture preview surface (render.Capture),render/capture_preview.hpp;render/capture_preview.cpp;render/d3d9_hook.cpp;chams/chams.cpp;CMakeLists.txt;render/d3d9_hook.cpp (RenderFrame -> capture_preview::Render),,gate_runner
+misc_anonymous_mode,player-feed identity mask + local row build,"privacy.hpp;core.cpp;logger/event_bridge.hpp;core.cpp (RunVisualSystems feed), logger/event_bridge.hpp",,gate_runner
+misc_anonymous_join_leave_notify,join/leave row filter,privacy.hpp;logger/event_bridge.hpp;logger/event_bridge.hpp (RecordGameEvent),,gate_runner
+misc_block_luacmd,ClientCmd @LuaCmd filter,blocking.hpp;hooks/hooks.cpp;hooks.cpp (hkClientCmd),,gate_runner
+misc_block_steamworks_ugc,Lua binding replacement (DownloadUGC/MountGMA),core.cpp (RunUtilitySystems);core.cpp + client Lua state,,gate_runner
+misc_block_lua_errors,engine SendNetMsg type 0x12,hooks/hooks.cpp;--,,gate_runner
+misc_safe_mode_alert,RunCombatSystems stripped-feature alert,core.cpp;core.cpp (safe mode strip block),,gate_runner
+console_key,WndProc console key -> toggleconsole,hooks/hooks.cpp;hooks/hooks.cpp (WndProc),,gate_runner
+misc_pathfinder,recorder/playback + aim/crouch/jump/run/quantize/routine,pathfinder.hpp;core.cpp;pathfinder.hpp Update/Draw + kw path,,gate_runner
+menu_dpi_scaling,UpdateDpiScale font/style/window rescale,menu/recovered_menu.cpp;render/d3d9_hook.cpp,,gate_runner
+menu_effects,DrawEffects snow/rain/ash,menu/recovered_menu.cpp;recovered_menu.cpp DrawEffects,,gate_runner
+theme_editor,theme rows reload/save,menu/recovered_menu.cpp;%APPDATA%\kirkware\theme.cfg,,gate_runner
+overlay_positions,menu_exploits/hotkeys/spectators x/y persistence,menu/recovered_menu.cpp;menu/config_persistence.hpp,,gate_runner
+exploits_airstuck,AirstuckTick + Core::PostCreateMove hold,gameplay-next/combat_tick.hpp;core.cpp;hooks/hooks.cpp,,gate_runner
+exploits_script_dump,ScriptDumper::Run (lua tree walk) + Core::RunScriptDumpNow,gameplay-next/script_dump.hpp;core.cpp;core.cpp RunUtilitySystems + kw dump,,gate_runner
+exploits_net_delimiter,RunUtilitySystems net delimiter convars,core.cpp;core.cpp RunUtilitySystems,,gate_runner
+exploits_cusercmd_override,Core::PostCreateMove angle re-assert,core.cpp PostCreateMove;hooks/hooks.cpp hkClientModeCreateMove,,gate_runner
+exploits_cusercmd_restoration,Core::PostCreateMove move/buttons re-assert,core.cpp PostCreateMove;hooks/hooks.cpp hkClientModeCreateMove,,gate_runner
+exploits_freeze_players,Core::PostCreateMove latched command-number replay storm,core.cpp PostCreateMove;core.cpp RunCombatSystems settings + PostCreateMove,,gate_runner
+exploits_server_crasher,Core::PostCreateMove crasher perturbation,core.cpp PostCreateMove;core.cpp RunCombatSystems settings,,gate_runner
+exploits_tickbase_uncharge_rate,ComputeTickbase partial discharge + set_uncharge_rate gate,gameplay-next/tickbase.hpp;combat_tick.hpp;core.cpp RunCombatSystems,,gate_runner
+exploits_tickbase_shift_fakecommands,none (unconsumed),gameplay-next/tickbase.hpp comment;-,,gate_runner
+exploits_seq_freeze,Core::PostCreateMove command-number latch,core.cpp PostCreateMove;core.cpp RunCombatSystems settings,,gate_runner
+exploits_rapidfire,ComputeRapidfire pulse train,gameplay-next/rapidfire.hpp;combat_tick.hpp;core.cpp RunCombatSystems,,gate_runner
+exploits_fake_latency,Combat fake-latency choke cadence,gameplay-next/combat_tick.hpp;core.cpp RunCombatSystems,,gate_runner
+exploits_slowmotion,Core slowmotion host_timescale,core.cpp RunUtilitySystems;core.cpp RunUtilitySystems,,gate_runner
+safe_mode_policy,gameplay::kSafeModeRules table + Core strip loop,gameplay-next/safe_mode.hpp;core.cpp;core.cpp RunCombatSystems + kw diag safemode,,gate_runner
+logger_block_rules,Per-source logger block rules,logger/event_log.hpp;logger/shapes.hpp;menu/recovered_menu.cpp;core.cpp kw log block; LoggerPanel right-click,,gate_runner
+logger_filters,Per-source persisted display filters,logger/event_log.hpp;logger/shapes.hpp;core.cpp kw log filter; LoggerPanel filter box,,gate_runner
+logger_advanced_panels,Logger row shapes and details panel,logger/shapes.hpp;menu/recovered_menu.cpp;LoggerPanel details; core.cpp kw log details|last,,gate_runner
+logger_forge_replay,Forge/replay outgoing net messages,-;-,,gate_runner
+server_history,Server history add/update/prune with timestamps,menu/recovered_menu.cpp;core.cpp WatchServerHistory;ServerHistoryTable; %APPDATA%\kirkware\server_history.cfg,,gate_runner
+logger_cvar_details,Cvar details via engine find output,logger/console_tail.hpp;logger/event_log.hpp;logger/shapes.hpp;LoggerPanel query; core.cpp kw log cvar,,gate_runner
+logger_verbose_sources,Verbose source mirrors KW_* logs,debug/kw_log.cpp;logger/event_log.hpp;loader.cpp;LoggerPanel verbose; core.cpp kw log last verbose,,gate_runner
+logger_export,Timestamped logger export / clear all,logger/event_log.hpp;menu/recovered_menu.cpp;core.cpp kw log export|clear,,gate_runner
+logger_outgoing_capture,Outgoing net-message capture,hooks/hooks.cpp;logger/event_log.hpp;hkClientCmd; LoggerPanel outgoing,,gate_runner
+lua_client_state,Client-state Lua execution through the game's state,lua/lua_runtime.cpp;menu/recovered_menu.cpp;ExecuteLua(true); core.cpp kw lua run client,,gate_runner
+lua_interstellar_members,13 recovered Interstellar members callable,lua/lua_runtime.cpp;lua/lua_surface.hpp;kw lua members; Interstellar table,,gate_runner
+lua_state_distinction,Client vs menu executor states are separate,lua/lua_runtime.cpp;menu/recovered_menu.cpp;ExecuteLua(true/false); kw lua run client|menu,,gate_runner
+lua_executor_options,executor_api / isolate / static_source / source_name,lua/lua_runtime.cpp;lua/lua_runtime.hpp;core.cpp;kw lua options|run [isolate]; ExecuteLua,,gate_runner
+lua_script_store,Script store round-trip with delete,lua/lua_surface.hpp;menu/recovered_menu.cpp;core.cpp;kw lua save|create|delete|load|list|file,,gate_runner
+lua_signals,"Live hooks, timers and bindings",lua/lua_runtime.cpp;logger/event_log.hpp;menu/recovered_menu.cpp;LuaSignalsPanel; kw lua signals [read],,gate_runner
+lua_automation_bridge,Executor drives the kw bridge / pathfinder,lua/lua_runtime.cpp;core.cpp;core.hpp;Lua console('kw ...'); QueueConsoleCommand,,gate_runner
+menu_gameui,I3 gameui on menu open,hooks/hooks.cpp;menu/recovered_menu.cpp;hkWndProc menu toggle; menu_gameui,,gate_runner
+menu_hotkeys,I1 hotkey list overlay gate,menu/recovered_menu.cpp;ConfigValue(menu_hotkeys) overlay alpha,,gate_runner
+menu_spectators,I2 spectator list overlay gate,menu/recovered_menu.cpp;ConfigValue(menu_spectators) overlay alpha,,gate_runner
+menu_tooltips_help,I8 help markers attached to controls,menu/recovered_menu.cpp;menu/recovered_widget_args.h;Help()/TrailingHelp/GearPopup,,gate_runner
+menu_key_capture,I9 keybind capture,menu/recovered_menu.cpp;hooks/hooks.cpp;Keybind(); IsKeyCaptureActive(),,gate_runner
+playerlist_search,I10 playerlist filter,menu/recovered_menu.cpp;##playerlist_filter; strstr on name/id,,gate_runner
+f4_playerlist,I11 playerlist panel,menu/recovered_menu.cpp;menu/player_feed.hpp;core.cpp;EmptyPlayerList + PlayerDetailsPanel + GetPlayerFeed,,gate_runner
+playerlist_spectate,I11 spectate action,freecam.hpp;core.cpp;menu/recovered_menu.cpp;QueuePlayerAction(kSpectate); DrainPlayerActions; ForceSpectate,,gate_runner
+playerlist_open_profile,I11 open profile action,core.cpp;QueuePlayerAction(kOpenProfile); ShellExecuteA(steam://url/SteamIDPage/<id>),,gate_runner
+playerlist_steal_name,I11 steal name action,"core.cpp;QueuePlayerAction(kStealName); name ""<row>""",,gate_runner
+playerlist_mz,I11 MZ action,core.cpp;QueuePlayerAction(kMz),,gate_runner
+distribution_layout,N2 distribution layout,scripts/test_distribution_layout.py;scripts/BUILD.ps1;powershell_executable() fallback; build/obj stays inside the project,,gate_runner
+crash_dump_scripts,N3 crash dumps,scripts/enable_gmod_crash_dumps.ps1;scripts/disable_gmod_crash_dumps.ps1;HKLM WER LocalDumps\gmod_win64.exe; DumpFolder=repo evidence; DumpCount=4; DumpType=1,,gate_runner
+crash_veh_log,N3 VEH reporter,source/payload/hooks/hooks.cpp;source/payload/core.cpp;VEH handler + 'kw diag veh' fault-injection self-test,,gate_runner
+loader_watch_errors,N3 telemetry watcher,scripts/watch_loader_errors.py;tempfile.gettempdir() + kw-hook-crash/telemetry/unload logs,,gate_runner
+loader_remote_unload,N4 unload,source/payload/loader.cpp;source/payload/hooks/hooks.cpp;source/payload/render/d3d9_hook.cpp;source/payload/core.cpp;Local\kirkware_unload_<pid> + 'kw unload' + Kirkware_RequestUnload; FreeLibraryAndExitThread,,gate_runner
+loader_build_fingerprint,N1 build mismatch,scripts/ssorig_hook_offline.py;fingerprint census on installed client.dll,,gate_runner
+payload_replay_coverage,H1 replay coverage,"tests/payload/*;scripts/test_payload_data_plane.sh;38 offline binaries, 63 PASS",,gate_runner
+live_proof_bundle,H2 live proof,tools/live_proof.py;relaunch_and_inject -> gm_construct -> console sweep -> shots/logs -> unload,,gate_runner
+perf_frame_budget,H3 performance,source/payload/perf.hpp;debug/kw_log.cpp;hooks/hooks.cpp;render/d3d9_hook.cpp;QPC Scope around ESP draw and CreateMove orchestrator; kw diag perf,,gate_runner
+safe_mode_matrix,H6 safe-mode matrix,source/payload/gameplay-next/safe_mode.hpp;core.cpp;tests/payload/safe_mode_test.cpp;30-row policy table (stripped/kept/gate) + kw diag features per-row requested/effective,,gate_runner
+parity_ledger_integrity,H5 ledger integrity,"scripts/test_parity_ledger.py;parity/feature-parity.csv;7-column schema, unique keys, status/evidence checks",,gate_runner
+crash_safety_soak,H4 crash safety,source/payload/hooks/hooks.cpp;render/d3d9_hook.cpp;core.cpp;try/catch detour boundaries + kw diag veh + 30-minute soak,,gate_runner
+crash_fail_closed_self_test,H4 fail-closed proof,source/payload/core.cpp;hooks/hooks.cpp;kw diag throw -> std::runtime_error on next CreateMove,,gate_runner
+dead_key_audit,tools/read_shapes.py read-shape detector + tools/dead_key_audit.py,tools/read_shapes.py;tools/feature_matrix.py,,gate_runner
+chams_hands_material,Chams::FirstPersonPass + hkDrawModel,source/payload/chams/chams.cpp;source/payload/hooks/hooks.cpp;source/payload/hooks/hooks.cpp (hkDrawModel first-person),,gate_runner
+chams_hands_overlay,Chams::FirstPersonPass overlay combo + hkDrawModel,source/payload/chams/chams.cpp;source/payload/hooks/hooks.cpp;source/payload/hooks/hooks.cpp (hkDrawModel first-person),,gate_runner
+chams_weapon_material,Chams::FirstPersonPass + hkDrawModel,source/payload/chams/chams.cpp;source/payload/hooks/hooks.cpp;source/payload/hooks/hooks.cpp (hkDrawModel first-person),,gate_runner
+chams_weapon_overlay,Chams::FirstPersonPass overlay combo + hkDrawModel,source/payload/chams/chams.cpp;source/payload/hooks/hooks.cpp;source/payload/hooks/hooks.cpp (hkDrawModel first-person),,gate_runner
+chams_overlay_color_override_friend,chams::UpdateAttachedMaterials overlay arm + ResolveRelationColor,"source/payload/chams/chams.cpp;source/payload/menu/player_lists.hpp;core.cpp (LoadChamsConfig), chams.cpp (ResolveRelation)",,gate_runner
+chams_overlay_color_override_priority,chams::UpdateAttachedMaterials overlay arm + ResolveRelationColor,"source/payload/chams/chams.cpp;source/payload/menu/player_lists.hpp;core.cpp (LoadChamsConfig), chams.cpp (ResolveRelation)",,gate_runner
+esp_player_box,RenderPlayerESP box,esp/esp.cpp;esp/esp.cpp (RenderPlayerESP),,gate_runner
+esp_player_name,RenderPlayerESP name,esp/esp.cpp;esp/esp.cpp (RenderPlayerESP),,gate_runner
+esp_player_hpbar,DrawPlayerBars health,esp/esp.cpp;esp/esp.cpp (RenderPlayerESP -> DrawPlayerBars),,gate_runner
+esp_player_arbar,DrawPlayerBars armor,esp/esp.cpp;esp/esp.cpp (RenderPlayerESP -> DrawPlayerBars),,gate_runner
+esp_player_weapon,RenderPlayerESP weapon,esp/esp.cpp;esp/esp.cpp (RenderPlayerESP),,gate_runner
+esp_player_distance,RenderPlayerESP distance,esp/esp.cpp;esp/esp.cpp (RenderPlayerESP),,gate_runner
+esp_player_team,RenderPlayerESP team flag,esp/esp.cpp;esp/esp.cpp (RenderPlayerESP),,gate_runner
+esp_player_velocity,RenderPlayerESP velocity,esp/esp.cpp;esp/esp.cpp (RenderPlayerESP),,gate_runner
+esp_player_simulation,RenderPlayerESP simulation,esp/esp.cpp;esp/esp.cpp (RenderPlayerESP),,gate_runner
+esp_player_flag_noclip,RenderPlayerESP NOCLIP flag,esp/esp.cpp;esp/esp.cpp (RenderPlayerESP),,gate_runner
+backtrack_onshot,on-shot recording gate,gameplay-next/combat_tick.hpp;gameplay-next/combat_tick.hpp (RunCombatTick),,gate_runner
+exploits_tickbase_set_uncharge_rate,ComputeTickbase partial discharge rate gate,gameplay-next/tickbase.hpp;payload/core.cpp RunCombatSystems,,gate_runner
+menu_watermark_extras,watermark extras mask,menu/recovered_menu.cpp (DrawWatermark);menu/recovered_menu.cpp,,gate_runner
+playerlist_highlight_staff,staff row paint (recovered 0x2DEF30 group),menu/recovered_menu.cpp:1799-1812;menu/recovered_menu.cpp (playerlist rows),,gate_runner
+playerlist_show_steam_name,Steam persona name selector,"menu/recovered_menu.cpp:1753-1761;core.cpp:5007,5152;menu/recovered_menu.cpp (playerlist rows)",,gate_runner
+chams_backtrack_material_color_override_friend,backtrack chams colour override,"chams/chams.cpp:454-462,5292-5300;gameplay-next/chams_color.hpp;payload/chams/chams.cpp (RenderBacktrackChams)",,gate_runner
+chams_backtrack_material_color_override_priority,backtrack chams colour override,"chams/chams.cpp:454-462,5292-5300;gameplay-next/chams_color.hpp;payload/chams/chams.cpp (RenderBacktrackChams)",,gate_runner
+chams_backtrack_overlay_color_override_friend,backtrack chams colour override,"chams/chams.cpp:454-462,5292-5300;gameplay-next/chams_color.hpp;payload/chams/chams.cpp (RenderBacktrackChams)",,gate_runner
+chams_backtrack_overlay_color_override_priority,backtrack chams colour override,"chams/chams.cpp:454-462,5292-5300;gameplay-next/chams_color.hpp;payload/chams/chams.cpp (RenderBacktrackChams)",,gate_runner
+esp_other_crosshair,RenderCrosshair master gate,source/payload/esp/esp.cpp (RenderCrosshair);source/payload/esp/esp.cpp,,gate_runner
+esp_other_crosshair_color,RenderCrosshair colour key,source/payload/esp/esp.cpp (RenderCrosshair PackColor);source/payload/esp/esp.cpp,,gate_runner
+esp_other_crosshair_size,RenderCrosshair size (style 0 bar length),source/payload/esp/esp.cpp (RenderCrosshair style 0);source/payload/esp/esp.cpp,,gate_runner
+esp_other_crosshair_thickness,RenderCrosshair thickness (style 0 bar width),source/payload/esp/esp.cpp (RenderCrosshair style 0);source/payload/esp/esp.cpp,,gate_runner
+esp_other_crosshair_rotation,RenderCrosshair rotation (style 0),source/payload/esp/esp.cpp (RenderCrosshair style 0);source/payload/esp/esp.cpp,,gate_runner
+esp_other_crosshair_style,RenderCrosshair style selector,source/payload/esp/esp.cpp (RenderCrosshair switch);source/payload/esp/esp.cpp,,gate_runner
+esp_other_crosshair_size_i,RenderCrosshair size_i (style 2 icosahedron radius),source/payload/esp/esp.cpp (RenderCrosshair style 2);source/payload/esp/esp.cpp,,gate_runner
+esp_other_crosshair_speed_i,RenderCrosshair speed_i (style 2 rotation),source/payload/esp/esp.cpp (RenderCrosshair style 2);source/payload/esp/esp.cpp,,gate_runner
+esp_other_crosshair_size_s,RenderCrosshair size_s (style 1 segment length),source/payload/esp/esp.cpp (RenderCrosshair style 1);source/payload/esp/esp.cpp,,gate_runner
+esp_other_crosshair_speed,RenderCrosshair speed (style 1 angle accumulator),source/payload/esp/esp.cpp (RenderCrosshair style 1);source/payload/esp/esp.cpp,,gate_runner
+esp_other_crosshair_thickness_s,RenderCrosshair thickness_s (style 1 line width),source/payload/esp/esp.cpp (RenderCrosshair style 1);source/payload/esp/esp.cpp,,gate_runner
+esp_other_crosshair_outline,RenderCrosshair outline pass,source/payload/esp/esp.cpp (RenderCrosshair outline bars/lines);source/payload/esp/esp.cpp,,gate_runner
+esp_other_crosshair_rainbow,RainbowCrosshairColor animation,source/payload/esp/esp.cpp (RainbowCrosshairColor);source/payload/esp/esp.cpp,,gate_runner
+esp_other_tracer,TracerCapture (slot-16 hook) + RenderTracers,source/payload/esp/tracer_capture.hpp;source/payload/esp/esp.cpp (RenderTracers);source/payload/esp/tracer_capture.hpp,,gate_runner
+esp_other_tracer_visualization,RenderTracers line/box selector,source/payload/esp/esp.cpp (RenderTracers box/line branches);source/payload/esp/esp.cpp,,gate_runner
+esp_other_tracer_line_color,RenderTracers line colour key,source/payload/esp/esp.cpp (RenderTracers line branch PackColor);source/payload/esp/esp.cpp,,gate_runner
+esp_other_tracer_box_color,RenderTracers box colour key,source/payload/esp/esp.cpp (RenderTracers box branch PackColor);source/payload/esp/esp.cpp,,gate_runner
+esp_other_tracer_time,TracerCapture::CopyRecent age window,source/payload/esp/tracer_capture.hpp (CopyRecent/ResolvePending);source/payload/esp/tracer_capture.hpp,,gate_runner
+legit_fov_circle,fov-circle renderer legit,source/payload/esp/esp.cpp (FovRadiusPixels + FovCircleVisible);source/payload/esp/esp.cpp,,gate_runner
+rage_fov_circle,fov-circle renderer rage,source/payload/esp/esp.cpp (RenderFOVCircles rage arm);source/payload/esp/esp.cpp,,gate_runner
+fov_circle_color_legit,fov-circle legit inner colour,source/payload/esp/esp.cpp (RenderFOVCircles AddCircle colour);source/payload/esp/esp.cpp,,gate_runner
+fov_circle_color_legit_border,fov-circle legit border colour,source/payload/esp/esp.cpp (RenderFOVCircles border arm);source/payload/esp/esp.cpp,,gate_runner
+fov_circle_color_rage,fov-circle rage inner colour,source/payload/esp/esp.cpp (RenderFOVCircles rage AddCircle colour);source/payload/esp/esp.cpp,,gate_runner
+fov_circle_color_rage_border,fov-circle rage border colour,source/payload/esp/esp.cpp (RenderFOVCircles rage border arm);source/payload/esp/esp.cpp,,gate_runner
+legit_bound_optimization,bound optimization legit candidate gate,gameplay-next/fov_circle_8c90.hpp (FovCircleAllowsPlayer);gameplay-next/combat_tick.hpp (BuildLegitCandidates),,gate_runner
+rage_bound_optimization,bound optimization rage candidate gate,gameplay-next/fov_circle_8c90.hpp (FovCircleAllowsPlayer);gameplay-next/combat_tick.hpp (BuildRagePoints),,gate_runner

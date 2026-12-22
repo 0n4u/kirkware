@@ -1,0 +1,39 @@
+{
+  "phase": "red",
+  "oracle_sha256": "0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e",
+  "rva": "0x7930",
+  "code_sha256": "1c72b4b30c971314d9b10c607704992f37b5bdb805b91963ae9d0b77e86163eb",
+  "original_vectors": 2110,
+  "fixture_sha256": "4540a4156bec48d34a1f235ebda5c31ec7f557d8d1b846e33b446c49ae545657",
+  "comparison": "exact float bits except NaNs compared by classification",
+  "tools": {
+    "python": "3.11.16 (main, Aug 14 2026, 15:34:35) [MSC v.1944 64 bit (AMD64)]",
+    "capstone": "5.0.7",
+    "unicorn": "2.1.4",
+    "pefile": "2024.8.26"
+  },
+  "checks": [
+    {
+      "command": [
+        "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+        "-std=c++20",
+        "-O0",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-static",
+        "-ffp-contract=off",
+        "-fno-fast-math",
+        "-I",
+        "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\esp",
+        "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\esp_projection_test.cpp",
+        "%USERPROFILE%\\AppData\\Local\\Temp\\esp-projection-7930\\red_decl_only.cpp",
+        "-o",
+        "%USERPROFILE%\\AppData\\Local\\Temp\\esp-projection-7930\\red.exe"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "ld.lld: error: undefined symbol: kirkware::esp::recovered::ProjectWorldToScreen7930(kirkware::esp::recovered::ProjectionVector3, kirkware::esp::recovered::ProjectionVector3&, kirkware::esp::recovered::ProjectionMatrix4x4 const&, kirkware::esp::recovered::ProjectionViewport, bool)\n>>> referenced by %USERPROFILE%/AppData/Local/Temp/esp_projection_test-595179.o:(main)\nclang-23: error: linker command failed with exit code 1 (use -v to see invocation)\n"
+    }
+  ]
+}

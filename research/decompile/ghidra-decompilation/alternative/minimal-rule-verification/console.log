@@ -1,0 +1,58 @@
+INFO  Using log config file: jar:file:/C:/Tools/ghidra_12.1.3_PUBLIC/ghidra_12.1.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: decompile\ghidra-decompilation\alternative\minimal-rule-verification\headless.log (LoggingInitialization)  
+INFO  Loading user preferences: decompile\ghidra-decompilation\alternative\minimal-rule-verification\settings\user-ghidra\ghidra_12.1.3_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1475 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Starting cache cleanup: decompile\ghidra-decompilation\alternative\minimal-rule-verification\cache\user-ghidra\fscache2 (FileCacheMaintenanceDaemon)  
+INFO  Finished cache cleanup, estimated storage used: 0 (FileCacheMaintenanceDaemon)  
+INFO  Headless startup complete (4537 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    decompile\ghidra-decompilation\alternative\minimal-rule-verification\scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: decompile\ghidra-decompilation\alternative\minimal-rule-verification\project\FreshKirkware (HeadlessAnalyzer)  
+INFO  Opening project: decompile\ghidra-decompilation\alternative\minimal-rule-verification\project\FreshKirkware (HeadlessProject)  
+INFO  REPORT: Processing read-only project file: /bootstrap-b1-oracle.dll (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: AlternativeDecompile.java 'decompile\ghidra-decompilation\alternative\minimal-rule-verification\results'  (HeadlessAnalyzer)  
+INFO  SCRIPT: decompile\ghidra-decompilation\alternative\minimal-rule-verification\scripts\AlternativeDecompile.java (HeadlessAnalyzer)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_earlyremoval decompile completed=true c=true ms=715  (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_doublesub decompile completed=true c=true ms=481  (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_earlyremoval decompile completed=true c=true ms=433  (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_doublesub decompile completed=true c=true ms=476  (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_earlyremoval decompile completed=true c=true ms=509  (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_doublesub decompile completed=true c=true ms=435  (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x232C60 groups_off_stackvars decompile completed=true c=true ms=1568  (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x232C60 groups_off_protorecovery_a decompile completed=true c=true ms=1883  (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x232C60 rule_off_storevarnode decompile completed=true c=true ms=1876  (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x232C60 groups_off_stackvars decompile completed=true c=true ms=1107  (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x232C60 groups_off_protorecovery_a decompile completed=true c=true ms=1117  (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x232C60 rule_off_storevarnode decompile completed=true c=true ms=1869  (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x232C60 groups_off_stackvars decompile completed=true c=true ms=1184  (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x232C60 groups_off_protorecovery_a decompile completed=true c=true ms=1590  (GhidraScript)  
+INFO  AlternativeDecompile.java> ALT 0x232C60 rule_off_storevarnode decompile completed=true c=true ms=2058  (GhidraScript)  

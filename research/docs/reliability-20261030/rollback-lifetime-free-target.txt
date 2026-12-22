@@ -1,0 +1,21 @@
+4E06E0: test rcx, rcx
+4E06E3: je 0x4e071b
+4E06E5: push rbx
+4E06E6: sub rsp, 0x20
+4E06EA: mov r8, rcx
+4E06ED: xor edx, edx
+4E06EF: mov rcx, qword ptr [rip + 0x305c1a]
+4E06F6: call qword ptr [rip + 0xaeb1c]
+4E06FC: test eax, eax
+4E06FE: jne 0x4e0716
+4E0700: call qword ptr [rip + 0xaebea]
+4E0706: mov ecx, eax
+4E0708: call 0x4c5b30
+4E070D: mov ebx, eax
+4E070F: call 0x4c5c70
+4E0714: mov dword ptr [rax], ebx
+4E0716: add rsp, 0x20
+4E071A: pop rbx
+4E071B: ret 
+IAT 58F218: b'HeapFree'
+IAT 58F2F0: b'GetLastError'

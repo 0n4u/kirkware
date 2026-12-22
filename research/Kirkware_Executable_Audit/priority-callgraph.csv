@@ -1,0 +1,566 @@
+caller_rva,caller_annotation,callee_rva,callee_annotation,observed_direct_call_count
+0x340590,In-game ImGui menu settings initialization,0x10ce0,Config object destructor,475
+0x340590,In-game ImGui menu settings initialization,0xca20,Config object constructor,474
+0x340590,In-game ImGui menu settings initialization,0x1e9a0,,182
+0x340590,In-game ImGui menu settings initialization,0xf340,Boolean config accessor,164
+0x340590,In-game ImGui menu settings initialization,0xf280,Integer config accessor,83
+0x340590,In-game ImGui menu settings initialization,0xf120,Float config accessor,37
+0x340590,In-game ImGui menu settings initialization,0x200c0,,10
+0x340590,In-game ImGui menu settings initialization,0x108e0,,9
+0x340590,In-game ImGui menu settings initialization,0x11830,,9
+0x340590,In-game ImGui menu settings initialization,0xef00,,5
+0x340590,In-game ImGui menu settings initialization,0xcf610,,5
+0x340590,In-game ImGui menu settings initialization,0xf400,,4
+0x340590,In-game ImGui menu settings initialization,0xcf5d0,,3
+0x340590,In-game ImGui menu settings initialization,0x2d530,,3
+0x340590,In-game ImGui menu settings initialization,0x347590,,3
+0x340590,In-game ImGui menu settings initialization,0x37980,,2
+0x340590,In-game ImGui menu settings initialization,0xca80,,1
+0x340590,In-game ImGui menu settings initialization,0xca90,,1
+0x340590,In-game ImGui menu settings initialization,0x87a20,,1
+0x340590,In-game ImGui menu settings initialization,0x3483c0,,1
+0x340590,In-game ImGui menu settings initialization,0x347290,,1
+0x340590,In-game ImGui menu settings initialization,0x348410,,1
+0x340590,In-game ImGui menu settings initialization,0x347410,,1
+0x340590,In-game ImGui menu settings initialization,0x347710,,1
+0x340590,In-game ImGui menu settings initialization,0x347180,,1
+0x340590,In-game ImGui menu settings initialization,0x35af0,,1
+0x340590,In-game ImGui menu settings initialization,0x39d20,,1
+0x340590,In-game ImGui menu settings initialization,0xd2c80,,1
+0x340590,In-game ImGui menu settings initialization,0x39b30,,1
+0x340590,In-game ImGui menu settings initialization,0x857e0,,1
+0x340590,In-game ImGui menu settings initialization,0x101a70,,1
+0x340590,In-game ImGui menu settings initialization,0x86680,,1
+0x340590,In-game ImGui menu settings initialization,0x4a07c4,,1
+0x2af2e0,ESP menu,0x108e0,,20
+0x2af2e0,ESP menu,0x20a810,,19
+0x2af2e0,ESP menu,0x11830,,17
+0x2af2e0,ESP menu,0x1d6870,,16
+0x2af2e0,ESP menu,0x218620,,16
+0x2af2e0,ESP menu,0x10600,,14
+0x2af2e0,ESP menu,0x200c0,,11
+0x2af2e0,ESP menu,0xca20,Config object constructor,11
+0x2af2e0,ESP menu,0x10ce0,Config object destructor,10
+0x2af2e0,ESP menu,0x49c290,,9
+0x2af2e0,ESP menu,0x4c2024,,8
+0x2af2e0,ESP menu,0x1e9a0,,5
+0x2af2e0,ESP menu,0xf340,Boolean config accessor,5
+0x2af2e0,ESP menu,0x293ed0,,1
+0x2af2e0,ESP menu,0xf9e0,,1
+0x2af2e0,ESP menu,0x20fa30,,1
+0x2af2e0,ESP menu,0xcb70,,1
+0x2af2e0,ESP menu,0x284800,,1
+0x2af2e0,ESP menu,0x1c7b50,,1
+0x2af2e0,ESP menu,0x1cdc50,,1
+0x2fc560,CreateMove gameplay orchestration,0x108e0,,20
+0x2fc560,CreateMove gameplay orchestration,0x10600,,15
+0x2fc560,CreateMove gameplay orchestration,0x49c290,,10
+0x2fc560,CreateMove gameplay orchestration,0x11830,,9
+0x2fc560,CreateMove gameplay orchestration,0x4c2024,,9
+0x2fc560,CreateMove gameplay orchestration,0x10150,,5
+0x2fc560,CreateMove gameplay orchestration,0x65e0,,4
+0x2fc560,CreateMove gameplay orchestration,0x1c1a00,,3
+0x2fc560,CreateMove gameplay orchestration,0x49be68,,2
+0x2fc560,CreateMove gameplay orchestration,0x49bdfc,,2
+0x2fc560,CreateMove gameplay orchestration,0x10ce0,Config object destructor,2
+0x2fc560,CreateMove gameplay orchestration,0x2f3560,,2
+0x2fc560,CreateMove gameplay orchestration,0xca90,,2
+0x2fc560,CreateMove gameplay orchestration,0x1a5520,,2
+0x2fc560,CreateMove gameplay orchestration,0x2f4450,,2
+0x2fc560,CreateMove gameplay orchestration,0x349a30,,1
+0x2fc560,CreateMove gameplay orchestration,0x138b0,Backtrack consumer,1
+0x2fc560,CreateMove gameplay orchestration,0x189780,,1
+0x2fc560,CreateMove gameplay orchestration,0x525a0,,1
+0x2fc560,CreateMove gameplay orchestration,0x510a0,,1
+0x2fc560,CreateMove gameplay orchestration,0x2f8f20,Movement helper (bhop/strafe),1
+0x2fc560,CreateMove gameplay orchestration,0x3496c0,,1
+0x2fc560,CreateMove gameplay orchestration,0x57020,,1
+0x2fc560,CreateMove gameplay orchestration,0xf400,,1
+0x2fc560,CreateMove gameplay orchestration,0x14cb00,,1
+0x2fc560,CreateMove gameplay orchestration,0xcca30,,1
+0x2fc560,CreateMove gameplay orchestration,0x14ce20,,1
+0x2fc560,CreateMove gameplay orchestration,0xd100,Legitbot entry,1
+0x2fc560,CreateMove gameplay orchestration,0x1bd0c0,Ragebot entry,1
+0x2fc560,CreateMove gameplay orchestration,0x2f7110,Anti-aim entry,1
+0x2fc560,CreateMove gameplay orchestration,0x3498e0,,1
+0x2fc560,CreateMove gameplay orchestration,0x2f4550,,1
+0x2fc560,CreateMove gameplay orchestration,0x2f990,,1
+0x2fc560,CreateMove gameplay orchestration,0x5de0,,1
+0x2fc560,CreateMove gameplay orchestration,0x2fdc10,,1
+0x2fc560,CreateMove gameplay orchestration,0x2f6d40,Fake-duck,1
+0x2fc560,CreateMove gameplay orchestration,0xeac0,,1
+0x2fde50,ClientMode CreateMove hook,0xca90,,1
+0x2fde50,ClientMode CreateMove hook,0x1eb30,,1
+0x2fde50,ClientMode CreateMove hook,0x10ce0,Config object destructor,1
+0xd100,Legitbot entry,0x49c290,,10
+0xd100,Legitbot entry,0x108e0,,10
+0xd100,Legitbot entry,0xfc90,,9
+0xd100,Legitbot entry,0x4c2024,,9
+0xd100,Legitbot entry,0xcc90,,5
+0xd100,Legitbot entry,0x5695e0,,4
+0xd100,Legitbot entry,0x10600,,3
+0xd100,Legitbot entry,0x49be68,,2
+0xd100,Legitbot entry,0x49bdfc,,2
+0xd100,Legitbot entry,0x568060,Legit numeric loop,2
+0xd100,Legitbot entry,0xcc40,,2
+0xd100,Legitbot entry,0x11830,,2
+0xd100,Legitbot entry,0x4c2070,,2
+0xd100,Legitbot entry,0xcb90,,2
+0xd100,Legitbot entry,0x65e0,,1
+0xd100,Legitbot entry,0xaf40,,1
+0xd100,Legitbot entry,0x6cb0,,1
+0xd100,Legitbot entry,0x98c0,,1
+0xd100,Legitbot entry,0x5c50,,1
+0x1bd0c0,Ragebot entry,0x108e0,,17
+0x1bd0c0,Ragebot entry,0x11830,,16
+0x1bd0c0,Ragebot entry,0x10600,,15
+0x1bd0c0,Ragebot entry,0x10ce0,Config object destructor,15
+0x1bd0c0,Ragebot entry,0x56b4d0,,10
+0x1bd0c0,Ragebot entry,0xca20,Config object constructor,8
+0x1bd0c0,Ragebot entry,0x49c290,,6
+0x1bd0c0,Ragebot entry,0xf340,Boolean config accessor,5
+0x1bd0c0,Ragebot entry,0x5ce0,,4
+0x1bd0c0,Ragebot entry,0xca90,,3
+0x1bd0c0,Ragebot entry,0x1b1b90,,3
+0x1bd0c0,Ragebot entry,0xf280,Integer config accessor,3
+0x1bd0c0,Ragebot entry,0x4c2024,,3
+0x1bd0c0,Ragebot entry,0x1b4120,Rage spread and seed,2
+0x1bd0c0,Ragebot entry,0x1b6360,Rage recoil,2
+0x1bd0c0,Ragebot entry,0x4c2070,,2
+0x1bd0c0,Ragebot entry,0xe540,,2
+0x1bd0c0,Ragebot entry,0x16d80,,2
+0x1bd0c0,Ragebot entry,0xf400,,2
+0x1bd0c0,Ragebot entry,0x14cb00,,2
+0x1bd0c0,Ragebot entry,0x14d410,,2
+0x1bd0c0,Ragebot entry,0x55c00,,2
+0x1bd0c0,Ragebot entry,0x52dc0,,2
+0x1bd0c0,Ragebot entry,0x55e80,,2
+0x1bd0c0,Ragebot entry,0x56bbf0,,1
+0x1bd0c0,Ragebot entry,0x65e0,,1
+0x1bd0c0,Ragebot entry,0x1ba690,,1
+0x1bd0c0,Ragebot entry,0x13740,,1
+0x1bd0c0,Ragebot entry,0x1bc630,,1
+0x1bd0c0,Ragebot entry,0x1bbe40,,1
+0x1bd0c0,Ragebot entry,0x5db0,,1
+0x1bd0c0,Ragebot entry,0x7470,,1
+0x1bd0c0,Ragebot entry,0x5d00,,1
+0x1bd0c0,Ragebot entry,0x6330,,1
+0x1bd0c0,Ragebot entry,0x57020,,1
+0x1bd0c0,Ragebot entry,0x10150,,1
+0x1bd0c0,Ragebot entry,0x5f00,,1
+0x1bd0c0,Ragebot entry,0x5e70,,1
+0x1bd0c0,Ragebot entry,0x130b0,,1
+0x1bd0c0,Ragebot entry,0xfc90,,1
+0x1bd0c0,Ragebot entry,0xeac0,,1
+0x2f7110,Anti-aim entry,0x108e0,,17
+0x2f7110,Anti-aim entry,0x49c290,,10
+0x2f7110,Anti-aim entry,0x10600,,9
+0x2f7110,Anti-aim entry,0x4c2024,,9
+0x2f7110,Anti-aim entry,0x10150,,7
+0x2f7110,Anti-aim entry,0x11830,,6
+0x2f7110,Anti-aim entry,0x65e0,,2
+0x2f7110,Anti-aim entry,0x2f6cf0,,2
+0x2f7110,Anti-aim entry,0x7430,,1
+0x2f7110,Anti-aim entry,0x567180,,1
+0x2f7110,Anti-aim entry,0x6cb0,,1
+0x2f7110,Anti-aim entry,0x5695e0,,1
+0x2f7110,Anti-aim entry,0x4c2070,,1
+0x1a4b0,Chams draw body,0x10ce0,Config object destructor,37
+0x1a4b0,Chams draw body,0xca20,Config object constructor,28
+0x1a4b0,Chams draw body,0x108e0,,26
+0x1a4b0,Chams draw body,0xf280,Integer config accessor,15
+0x1a4b0,Chams draw body,0x11830,,12
+0x1a4b0,Chams draw body,0x10600,,11
+0x1a4b0,Chams draw body,0x200c0,,11
+0x1a4b0,Chams draw body,0x19040,,9
+0x1a4b0,Chams draw body,0x49c290,,9
+0x1a4b0,Chams draw body,0x1e9a0,,9
+0x1a4b0,Chams draw body,0x4c2024,,8
+0x1a4b0,Chams draw body,0x7330,,6
+0x1a4b0,Chams draw body,0xecd0,,6
+0x1a4b0,Chams draw body,0xef20,,6
+0x1a4b0,Chams draw body,0xf340,Boolean config accessor,5
+0x1a4b0,Chams draw body,0x19010,,4
+0x1a4b0,Chams draw body,0x1d440,,4
+0x1a4b0,Chams draw body,0x19de0,,4
+0x1a4b0,Chams draw body,0x10150,,4
+0x1a4b0,Chams draw body,0x70f0,,3
+0x1a4b0,Chams draw body,0x1e820,,3
+0x1a4b0,Chams draw body,0x19080,,3
+0x1a4b0,Chams draw body,0x20360,,3
+0x1a4b0,Chams draw body,0x7630,,2
+0x1a4b0,Chams draw body,0x7790,,2
+0x1a4b0,Chams draw body,0x19060,,2
+0x1a4b0,Chams draw body,0x190a0,,2
+0x1a4b0,Chams draw body,0x7360,,2
+0x1a4b0,Chams draw body,0x190e0,,2
+0x1a4b0,Chams draw body,0x193e0,,1
+0x1a4b0,Chams draw body,0x130e0,,1
+0x1a4b0,Chams draw body,0x7650,,1
+0x1a4b0,Chams draw body,0x5e20,,1
+0x1a4b0,Chams draw body,0xef00,,1
+0x1a4b0,Chams draw body,0x7430,,1
+0x1a4b0,Chams draw body,0x7100,,1
+0x1a4b0,Chams draw body,0x77e0,,1
+0x1a4b0,Chams draw body,0xe830,,1
+0x1a4b0,Chams draw body,0x6c80,,1
+0x1a4b0,Chams draw body,0x1e8b0,,1
+0x1a4b0,Chams draw body,0x190c0,,1
+0x1a4b0,Chams draw body,0x7400,,1
+0x1a4b0,Chams draw body,0x18ff0,,1
+0x1a4b0,Chams draw body,0x6cb0,,1
+0x1a4b0,Chams draw body,0x15010,,1
+0x1a4b0,Chams draw body,0x21f50,,1
+0x31e550,VGUI PaintTraverse hook,0x49c290,,8
+0x31e550,VGUI PaintTraverse hook,0x10ce0,Config object destructor,6
+0x31e550,VGUI PaintTraverse hook,0x56f80,,5
+0x31e550,VGUI PaintTraverse hook,0x108e0,,5
+0x31e550,VGUI PaintTraverse hook,0x49bee4,,5
+0x31e550,VGUI PaintTraverse hook,0x4bdd7c,,4
+0x31e550,VGUI PaintTraverse hook,0x2a700,,4
+0x31e550,VGUI PaintTraverse hook,0x284350,,4
+0x31e550,VGUI PaintTraverse hook,0x633e0,,4
+0x31e550,VGUI PaintTraverse hook,0x4c2024,,4
+0x31e550,VGUI PaintTraverse hook,0x56bee0,,3
+0x31e550,VGUI PaintTraverse hook,0x10600,,3
+0x31e550,VGUI PaintTraverse hook,0xca20,Config object constructor,3
+0x31e550,VGUI PaintTraverse hook,0x59370,,3
+0x31e550,VGUI PaintTraverse hook,0x31cd70,ESP per-frame draw,2
+0x31e550,VGUI PaintTraverse hook,0xeac0,,2
+0x31e550,VGUI PaintTraverse hook,0x323d90,,2
+0x31e550,VGUI PaintTraverse hook,0xca90,,2
+0x31e550,VGUI PaintTraverse hook,0x4d3494,,2
+0x31e550,VGUI PaintTraverse hook,0x33d7a0,,2
+0x31e550,VGUI PaintTraverse hook,0x27cd20,,2
+0x31e550,VGUI PaintTraverse hook,0x2826e0,,2
+0x31e550,VGUI PaintTraverse hook,0x2e3f00,,2
+0x31e550,VGUI PaintTraverse hook,0x1d4b0,,2
+0x31e550,VGUI PaintTraverse hook,0x57020,,1
+0x31e550,VGUI PaintTraverse hook,0xf400,,1
+0x31e550,VGUI PaintTraverse hook,0x14ce20,,1
+0x31e550,VGUI PaintTraverse hook,0x290b0,,1
+0x31e550,VGUI PaintTraverse hook,0x607e0,,1
+0x31cd70,ESP per-frame draw,0x49c290,,8
+0x31cd70,ESP per-frame draw,0x11830,,7
+0x31cd70,ESP per-frame draw,0x10ce0,Config object destructor,7
+0x31cd70,ESP per-frame draw,0x4c2024,,7
+0x31cd70,ESP per-frame draw,0x2a7f0,,6
+0x31cd70,ESP per-frame draw,0x877e0,,5
+0x31cd70,ESP per-frame draw,0x7aca0,,3
+0x31cd70,ESP per-frame draw,0x7aa90,,3
+0x31cd70,ESP per-frame draw,0x62cc0,,3
+0x31cd70,ESP per-frame draw,0x7c1b0,,3
+0x31cd70,ESP per-frame draw,0x881c0,,2
+0x31cd70,ESP per-frame draw,0x7c280,,2
+0x31cd70,ESP per-frame draw,0x5f9f0,,2
+0x31cd70,ESP per-frame draw,0x2826e0,,2
+0x31cd70,ESP per-frame draw,0x7cfb0,,1
+0x31cd70,ESP per-frame draw,0xf400,,1
+0x31cd70,ESP per-frame draw,0x56f80,,1
+0x31cd70,ESP per-frame draw,0x84bb0,,1
+0x31cd70,ESP per-frame draw,0x7a4e0,,1
+0x31cd70,ESP per-frame draw,0x49f6a0,,1
+0x31cd70,ESP per-frame draw,0x86cd0,,1
+0x31cd70,ESP per-frame draw,0x8e4f0,,1
+0x31cd70,ESP per-frame draw,0x3b850,,1
+0x31cd70,ESP per-frame draw,0x880f0,,1
+0x31cd70,ESP per-frame draw,0x88d60,,1
+0x31cd70,ESP per-frame draw,0x86dc0,,1
+0x31cd70,ESP per-frame draw,0x323d90,,1
+0x31cd70,ESP per-frame draw,0xca90,,1
+0x31cd70,ESP per-frame draw,0x108e0,,1
+0x31cd70,ESP per-frame draw,0x56b4d0,,1
+0x31cd70,ESP per-frame draw,0x59370,,1
+0x31cd70,ESP per-frame draw,0x27cd20,,1
+0x31cd70,ESP per-frame draw,0x86680,,1
+0x31cd70,ESP per-frame draw,0x4a07c4,,1
+0x31cd70,ESP per-frame draw,0x7c410,,1
+0x31cd70,ESP per-frame draw,0x5ce0,,1
+0x31cd70,ESP per-frame draw,0x7c0c0,,1
+0x31cd70,ESP per-frame draw,0x7c220,,1
+0x31cd70,ESP per-frame draw,0x2e9d0,,1
+0x31cd70,ESP per-frame draw,0x2f1b0,,1
+0x31cd70,ESP per-frame draw,0x4be040,,1
+0x30e10,ESP option processing,0x10ce0,Config object destructor,42
+0x30e10,ESP option processing,0x108e0,,19
+0x30e10,ESP option processing,0xca20,Config object constructor,17
+0x30e10,ESP option processing,0x10600,,14
+0x30e10,ESP option processing,0x34fe0,,12
+0x30e10,ESP option processing,0x7330,,11
+0x30e10,ESP option processing,0x6cb0,,10
+0x30e10,ESP option processing,0x14cb00,,9
+0x30e10,ESP option processing,0x14d410,,8
+0x30e10,ESP option processing,0x55e80,,8
+0x30e10,ESP option processing,0x2a060,,8
+0x30e10,ESP option processing,0xca90,,7
+0x30e10,ESP option processing,0x7930,,7
+0x30e10,ESP option processing,0xf400,,6
+0x30e10,ESP option processing,0x2a700,,6
+0x30e10,ESP option processing,0x2826e0,,6
+0x30e10,ESP option processing,0x35a60,,5
+0x30e10,ESP option processing,0xf340,Boolean config accessor,5
+0x30e10,ESP option processing,0x1eb30,,5
+0x30e10,ESP option processing,0x49c290,,5
+0x30e10,ESP option processing,0xeac0,,4
+0x30e10,ESP option processing,0x57020,,3
+0x30e10,ESP option processing,0x368f0,,3
+0x30e10,ESP option processing,0xf3c0,,3
+0x30e10,ESP option processing,0x52d50,,3
+0x30e10,ESP option processing,0x55ca0,,3
+0x30e10,ESP option processing,0x4c2024,,3
+0x30e10,ESP option processing,0x36940,,2
+0x30e10,ESP option processing,0x55c00,,2
+0x30e10,ESP option processing,0x52dc0,,2
+0x30e10,ESP option processing,0x32de20,,2
+0x30e10,ESP option processing,0x5695e0,,2
+0x30e10,ESP option processing,0x7eb0,,2
+0x30e10,ESP option processing,0x5f00,,2
+0x30e10,ESP option processing,0x2a6a00,,2
+0x30e10,ESP option processing,0x2a6b00,,2
+0x30e10,ESP option processing,0x362b0,,2
+0x30e10,ESP option processing,0x120e0,,2
+0x30e10,ESP option processing,0x300a0,,2
+0x30e10,ESP option processing,0x35480,,2
+0x30e10,ESP option processing,0x1e980,,2
+0x30e10,ESP option processing,0x193a0,,2
+0x30e10,ESP option processing,0x19380,,2
+0x30e10,ESP option processing,0x73d0,,2
+0x30e10,ESP option processing,0x11830,,2
+0x30e10,ESP option processing,0x7470,,2
+0x30e10,ESP option processing,0x29bd0,,2
+0x30e10,ESP option processing,0x36990,,2
+0x30e10,ESP option processing,0x58280,,2
+0x30e10,ESP option processing,0x15010,,2
+0x30e10,ESP option processing,0x49cc80,,1
+0x30e10,ESP option processing,0x29310,,1
+0x30e10,ESP option processing,0x22960,,1
+0x30e10,ESP option processing,0x2e110,,1
+0x30e10,ESP option processing,0x3d520,,1
+0x30e10,ESP option processing,0x2e490,,1
+0x30e10,ESP option processing,0x65e0,,1
+0x30e10,ESP option processing,0x9710,,1
+0x30e10,ESP option processing,0x96f0,,1
+0x30e10,ESP option processing,0x5db0,,1
+0x30e10,ESP option processing,0x5d40,,1
+0x30e10,ESP option processing,0x5d70,,1
+0x30e10,ESP option processing,0x76d0,,1
+0x30e10,ESP option processing,0x7770,,1
+0x30e10,ESP option processing,0x130e0,,1
+0x30e10,ESP option processing,0x56b110,,1
+0x30e10,ESP option processing,0x6c40,,1
+0x30e10,ESP option processing,0x2a6b40,,1
+0x30e10,ESP option processing,0x36210,,1
+0x30e10,ESP option processing,0x35ec0,,1
+0x30e10,ESP option processing,0x36a50,,1
+0x30e10,ESP option processing,0x384d0,,1
+0x30e10,ESP option processing,0xefc0,,1
+0x30e10,ESP option processing,0x6ca0,,1
+0x30e10,ESP option processing,0x321e20,,1
+0x30e10,ESP option processing,0x36ae0,,1
+0x30e10,ESP option processing,0x361f0,,1
+0x30e10,ESP option processing,0x35f70,,1
+0x30e10,ESP option processing,0x36450,,1
+0x30e10,ESP option processing,0x2d530,,1
+0x30e10,ESP option processing,0x2fa00,,1
+0x30e10,ESP option processing,0x2b8f0,,1
+0x30e10,ESP option processing,0x7400,,1
+0x30e10,ESP option processing,0x1e8e0,,1
+0x30e10,ESP option processing,0x190e0,,1
+0x30e10,ESP option processing,0x302f0,,1
+0x30e10,ESP option processing,0x2fee0,,1
+0x30e10,ESP option processing,0x2f9f0,,1
+0x30e10,ESP option processing,0x30840,,1
+0x30e10,ESP option processing,0x35f90,,1
+0x30e10,ESP option processing,0x367a0,,1
+0x30e10,ESP option processing,0x36910,,1
+0x30e10,ESP option processing,0x70e0,,1
+0x30e10,ESP option processing,0x7630,,1
+0x30e10,ESP option processing,0x17160,,1
+0x30e10,ESP option processing,0x2f700,,1
+0x30e10,ESP option processing,0x7500,,1
+0x30e10,ESP option processing,0x7160,,1
+0x30e10,ESP option processing,0x3a230,,1
+0x30e10,ESP option processing,0x3ce30,,1
+0x30e10,ESP option processing,0x3d150,,1
+0x30e10,ESP option processing,0x35fb0,,1
+0x30e10,ESP option processing,0x38240,,1
+0x30e10,ESP option processing,0x38200,,1
+0x30e10,ESP option processing,0x36400,,1
+0x30e10,ESP option processing,0xe9c0,,1
+0x30e10,ESP option processing,0xec70,,1
+0x138b0,Backtrack consumer,0x5695e0,,6
+0x138b0,Backtrack consumer,0x566ed0,,4
+0x138b0,Backtrack consumer,0x566610,,4
+0x138b0,Backtrack consumer,0x569290,,4
+0x138b0,Backtrack consumer,0x49c290,,3
+0x138b0,Backtrack consumer,0x4c2024,,3
+0x138b0,Backtrack consumer,0x10600,,2
+0x138b0,Backtrack consumer,0x163b0,Backtrack interp reader,2
+0x138b0,Backtrack consumer,0x6cb0,,2
+0x138b0,Backtrack consumer,0x13740,,2
+0x138b0,Backtrack consumer,0x6020,,2
+0x138b0,Backtrack consumer,0x16d80,,2
+0x138b0,Backtrack consumer,0x15010,,2
+0x138b0,Backtrack consumer,0x108e0,,1
+0x138b0,Backtrack consumer,0xfc90,,1
+0x138b0,Backtrack consumer,0x7470,,1
+0x138b0,Backtrack consumer,0x5f00,,1
+0x138b0,Backtrack consumer,0x566040,,1
+0x138b0,Backtrack consumer,0x566180,,1
+0x163b0,Backtrack interp reader,0x49be68,,4
+0x163b0,Backtrack interp reader,0x49bdfc,,4
+0x163b0,Backtrack interp reader,0x15450,,2
+0x163b0,Backtrack interp reader,0x16ef0,,2
+0x163b0,Backtrack interp reader,0x153f0,,2
+0x163b0,Backtrack interp reader,0x49c290,,2
+0x163b0,Backtrack interp reader,0x4c2024,,2
+0x2f8f20,Movement helper (bhop/strafe),0x108e0,,15
+0x2f8f20,Movement helper (bhop/strafe),0x10600,,9
+0x2f8f20,Movement helper (bhop/strafe),0x49c290,,8
+0x2f8f20,Movement helper (bhop/strafe),0x4c2024,,7
+0x2f8f20,Movement helper (bhop/strafe),0x11830,,6
+0x2f8f20,Movement helper (bhop/strafe),0x10150,,5
+0x2f8f20,Movement helper (bhop/strafe),0x7430,,4
+0x2f8f20,Movement helper (bhop/strafe),0x65e0,,2
+0x2f8f20,Movement helper (bhop/strafe),0x4c241c,,2
+0x2f8f20,Movement helper (bhop/strafe),0x1a6e50,,1
+0x2f8f20,Movement helper (bhop/strafe),0x10ce0,Config object destructor,1
+0x2f8f20,Movement helper (bhop/strafe),0x2f5f10,,1
+0x2f8f20,Movement helper (bhop/strafe),0x2f6460,,1
+0x2f8f20,Movement helper (bhop/strafe),0x2f4c20,,1
+0x2f8f20,Movement helper (bhop/strafe),0x6cb0,,1
+0x2f8f20,Movement helper (bhop/strafe),0x56bee0,,1
+0x2f8f20,Movement helper (bhop/strafe),0xfc90,,1
+0x2f8f20,Movement helper (bhop/strafe),0x2f81b0,,1
+0x2f6d40,Fake-duck,0x108e0,,4
+0x2f6d40,Fake-duck,0x49c290,,3
+0x2f6d40,Fake-duck,0x4c2024,,3
+0x2f6d40,Fake-duck,0x6cb0,,2
+0x2f6d40,Fake-duck,0x10150,,2
+0x2f6d40,Fake-duck,0x10600,,1
+0x2f6d40,Fake-duck,0x65e0,,1
+0x31bd50,Chams rendering hook,0x1d4b0,,5
+0x31bd50,Chams rendering hook,0x108e0,,3
+0x31bd50,Chams rendering hook,0x1c1a00,,3
+0x31bd50,Chams rendering hook,0x10600,,2
+0x31bd50,Chams rendering hook,0x49c290,,2
+0x31bd50,Chams rendering hook,0x27dd50,,2
+0x31bd50,Chams rendering hook,0x2f3560,,2
+0x31bd50,Chams rendering hook,0x4c2024,,2
+0x31bd50,Chams rendering hook,0x2826e0,,1
+0x31bd50,Chams rendering hook,0x27e380,,1
+0x31bd50,Chams rendering hook,0x1a4b0,Chams draw body,1
+0x31bd50,Chams rendering hook,0x525a0,,1
+0x31bd50,Chams rendering hook,0x510a0,,1
+0x31bd50,Chams rendering hook,0x57020,,1
+0x31bd50,Chams rendering hook,0xf400,,1
+0x31bd50,Chams rendering hook,0x14ce20,,1
+0x31bd50,Chams rendering hook,0x10ce0,Config object destructor,1
+0x31bd50,Chams rendering hook,0xeac0,,1
+0x31fc20,DrawModelExecute hook,0x108e0,,25
+0x31fc20,DrawModelExecute hook,0x200c0,,17
+0x31fc20,DrawModelExecute hook,0x11830,,13
+0x31fc20,DrawModelExecute hook,0x7330,,9
+0x31fc20,DrawModelExecute hook,0x49c290,,8
+0x31fc20,DrawModelExecute hook,0x10ce0,Config object destructor,8
+0x31fc20,DrawModelExecute hook,0x4c2024,,8
+0x31fc20,DrawModelExecute hook,0x10150,,7
+0x31fc20,DrawModelExecute hook,0xecd0,,6
+0x31fc20,DrawModelExecute hook,0xef20,,6
+0x31fc20,DrawModelExecute hook,0x10600,,5
+0x31fc20,DrawModelExecute hook,0x1d4b0,,4
+0x31fc20,DrawModelExecute hook,0x19040,,3
+0x31fc20,DrawModelExecute hook,0x1d440,,2
+0x31fc20,DrawModelExecute hook,0x19de0,,2
+0x31fc20,DrawModelExecute hook,0x5695e0,,1
+0x31fc20,DrawModelExecute hook,0xf9e0,,1
+0x31fc20,DrawModelExecute hook,0x7430,,1
+0x31fc20,DrawModelExecute hook,0x7100,,1
+0x31fc20,DrawModelExecute hook,0x193e0,,1
+0x31fc20,DrawModelExecute hook,0x7400,,1
+0x31fc20,DrawModelExecute hook,0x190e0,,1
+0x31fc20,DrawModelExecute hook,0xca20,Config object constructor,1
+0x31fc20,DrawModelExecute hook,0x1e9a0,,1
+0x31fc20,DrawModelExecute hook,0x1e820,,1
+0x31fc20,DrawModelExecute hook,0xca60,,1
+0x31fc20,DrawModelExecute hook,0xca90,,1
+0x31fc20,DrawModelExecute hook,0x20360,,1
+0x31fc20,DrawModelExecute hook,0x4bde40,,1
+0x31fc20,DrawModelExecute hook,0x15010,,1
+0x2f9d60,CreateMove precursor,0x108e0,,11
+0x2f9d60,CreateMove precursor,0x49c290,,9
+0x2f9d60,CreateMove precursor,0x15570,,8
+0x2f9d60,CreateMove precursor,0x4c2024,,8
+0x2f9d60,CreateMove precursor,0x10150,,5
+0x2f9d60,CreateMove precursor,0x10600,,4
+0x2f9d60,CreateMove precursor,0x6cb0,,4
+0x2f9d60,CreateMove precursor,0x65e0,,2
+0x2f9d60,CreateMove precursor,0x17160,,2
+0x2f9d60,CreateMove precursor,0x10ce0,Config object destructor,1
+0x2f9d60,CreateMove precursor,0x7430,,1
+0x2f9d60,CreateMove precursor,0x5695e0,,1
+0x2f9d60,CreateMove precursor,0x11830,,1
+0x2f9d60,CreateMove precursor,0x49be68,,1
+0x2f9d60,CreateMove precursor,0x49bdfc,,1
+0x1b4120,Rage spread and seed,0x11830,,17
+0x1b4120,Rage spread and seed,0x49c290,,9
+0x1b4120,Rage spread and seed,0xca90,,8
+0x1b4120,Rage spread and seed,0x4c2024,,8
+0x1b4120,Rage spread and seed,0x932c0,,7
+0x1b4120,Rage spread and seed,0x108e0,,6
+0x1b4120,Rage spread and seed,0x7330,,5
+0x1b4120,Rage spread and seed,0x1b30e0,,4
+0x1b4120,Rage spread and seed,0x6020,,3
+0x1b4120,Rage spread and seed,0x1b3e50,,3
+0x1b4120,Rage spread and seed,0x49fbb0,,3
+0x1b4120,Rage spread and seed,0x1b1a10,,3
+0x1b4120,Rage spread and seed,0x6330,,3
+0x1b4120,Rage spread and seed,0x49be68,,2
+0x1b4120,Rage spread and seed,0x49bdfc,,2
+0x1b4120,Rage spread and seed,0x10150,,2
+0x1b4120,Rage spread and seed,0x56b4d0,,2
+0x1b4120,Rage spread and seed,0x55e80,,2
+0x1b4120,Rage spread and seed,0x6cb0,,2
+0x1b4120,Rage spread and seed,0x1b3b10,,2
+0x1b4120,Rage spread and seed,0x1b3fc0,,2
+0x1b4120,Rage spread and seed,0x566610,,2
+0x1b4120,Rage spread and seed,0x4d3330,,2
+0x1b4120,Rage spread and seed,0x1b3670,,2
+0x1b4120,Rage spread and seed,0x1b1ab0,,2
+0x1b4120,Rage spread and seed,0xfc90,,1
+0x1b4120,Rage spread and seed,0x10600,,1
+0x1b4120,Rage spread and seed,0x56f80,,1
+0x1b4120,Rage spread and seed,0x53060,,1
+0x1b4120,Rage spread and seed,0x10ce0,Config object destructor,1
+0x1b4120,Rage spread and seed,0x5695e0,,1
+0x1b4120,Rage spread and seed,0x567440,,1
+0x1b4120,Rage spread and seed,0x1b2d20,,1
+0x1b4120,Rage spread and seed,0x1b2f50,,1
+0x1b4120,Rage spread and seed,0x5f00,,1
+0x1b4120,Rage spread and seed,0x13080,,1
+0x1b4120,Rage spread and seed,0x5db0,,1
+0x1b4120,Rage spread and seed,0x1b1800,,1
+0x1b4120,Rage spread and seed,0x5ce0,,1
+0x1b6360,Rage recoil,0x56b4d0,,10
+0x1b6360,Rage recoil,0x49c290,,9
+0x1b6360,Rage recoil,0x108e0,,7
+0x1b6360,Rage recoil,0x4c2024,,5
+0x1b6360,Rage recoil,0x11830,,4
+0x1b6360,Rage recoil,0x5ce0,,4
+0x1b6360,Rage recoil,0x566610,,2
+0x1b6360,Rage recoil,0xfc90,,1
+0x1b6360,Rage recoil,0xca90,,1
+0x1b6360,Rage recoil,0x10150,,1
+0x1b6360,Rage recoil,0x4c2070,,1
+0x1b6360,Rage recoil,0x7330,,1
+0x1b6360,Rage recoil,0x5695e0,,1
+0x1b6360,Rage recoil,0x56bbf0,,1
+0x1b6360,Rage recoil,0x7370,,1
+0x568060,Legit numeric loop,0x56aba0,Legit numerical helper,16
+0x56aba0,Legit numerical helper,0x4e0570,,1
+0xf340,Boolean config accessor,0x10600,,1
+0xf280,Integer config accessor,0x10150,,1
+0xf120,Float config accessor,0xfc90,,1
+0xca20,Config object constructor,0xca90,,1
+0x10ce0,Config object destructor,0x49c290,,1
+0x10ce0,Config object destructor,0x4c2024,,1

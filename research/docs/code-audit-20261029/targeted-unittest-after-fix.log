@@ -1,0 +1,15 @@
+test_classifier_has_no_unreachable_fault_recovery_path (test_carrier_result_classification.CarrierClassificationContract.test_classifier_has_no_unreachable_fault_recovery_path) ... ok
+test_classifier_is_the_single_source_of_truth (test_carrier_result_classification.CarrierClassificationContract.test_classifier_is_the_single_source_of_truth) ... ok
+test_config_defaults_checks_worker_quiesce (test_carrier_result_classification.CarrierClassificationContract.test_config_defaults_checks_worker_quiesce) ... ok
+test_config_defaults_reports_the_carrier_sub_result (test_carrier_result_classification.CarrierClassificationContract.test_config_defaults_reports_the_carrier_sub_result) ... ok
+test_distinct_codes_for_dead_carrier_and_lost_target (test_carrier_result_classification.CarrierClassificationContract.test_distinct_codes_for_dead_carrier_and_lost_target) ... ok
+test_fault_record_carries_process_facts (test_carrier_result_classification.CarrierClassificationContract.test_fault_record_carries_process_facts) ... ok
+test_recovery_requires_completed_recovery_and_live_target (test_carrier_result_classification.CarrierClassificationContract.test_recovery_requires_completed_recovery_and_live_target) ... ok
+test_registered_handler_memory_is_retained_after_thread_exit (test_carrier_result_classification.CarrierClassificationContract.test_registered_handler_memory_is_retained_after_thread_exit) ... ok
+test_rollback_is_not_claimed_for_a_dead_target (test_carrier_result_classification.CarrierClassificationContract.test_rollback_is_not_claimed_for_a_dead_target) ... ok
+test_target_liveness_is_sampled_after_the_carrier_thread_finishes (test_carrier_result_classification.CarrierClassificationContract.test_target_liveness_is_sampled_after_the_carrier_thread_finishes) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.001s
+
+OK

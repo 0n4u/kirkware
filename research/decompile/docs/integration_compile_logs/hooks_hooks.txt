@@ -1,0 +1,5 @@
+COMMAND: ["C:\\tools\\llvm-mingw\\bin\\clang++.exe", "-std=c++20", "-fsyntax-only", "-fno-color-diagnostics", "-ferror-limit=5", "-DKIRKWARE_REAL_IMGUI=1", "-I", "D:\\new\\research\\decompile\\recovered-cpp", "-I", "D:\\new\\research\\decompile\\recovered-cpp\\hooks\\third_party\\minhook-v1.3.4\\include", "-isystem", "D:\\new\\research\\patched-build\\source\\third_party\\imgui-1.90-wip-18995", "-isystem", "D:\\new\\research\\patched-build\\source\\third_party\\imgui-1.90-wip-18995\\backends", "D:\\new\\research\\decompile\\recovered-cpp\\hooks\\hooks.cpp"]
+EXIT: 0
+STDOUT:
+
+STDERR:

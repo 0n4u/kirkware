@@ -1,0 +1,18 @@
+# Local tool environment and build output
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.uv-cache/
+.env
+.env.*
+credentials*.json
+auth.json
+secrets*.json
+*.log
+
+# Build outputs (loader exe, payload DLL/objects, test binaries);
+# tracked parity evidence stays.
+/build/*
+!/build/parity-evidence/

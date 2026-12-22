@@ -1,0 +1,12 @@
+2026-10-26 16:04:12 INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_earlyremoval decompile completed=true c=true ms=904   
+2026-10-26 16:04:12 INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_doublesub decompile completed=true c=true ms=574   
+2026-10-26 16:04:13 INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_earlyremoval decompile completed=true c=true ms=471   
+2026-10-26 16:04:13 INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_doublesub decompile completed=true c=true ms=456   
+2026-10-26 16:04:14 INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_earlyremoval decompile completed=true c=true ms=409   
+2026-10-26 16:04:14 INFO  AlternativeDecompile.java> ALT 0x12EC00 rule_off_doublesub decompile completed=true c=true ms=538   
+2026-10-26 16:04:16 INFO  AlternativeDecompile.java> ALT 0x232C60 groups_off_stackvars decompile completed=true c=true ms=1400   
+2026-10-26 16:04:17 INFO  AlternativeDecompile.java> ALT 0x232C60 groups_off_protorecovery_a decompile completed=true c=true ms=1397   
+2026-10-26 16:04:19 INFO  AlternativeDecompile.java> ALT 0x232C60 groups_off_stackvars decompile completed=true c=true ms=1483   
+2026-10-26 16:04:20 INFO  AlternativeDecompile.java> ALT 0x232C60 groups_off_protorecovery_a decompile completed=true c=true ms=1628   
+2026-10-26 16:04:22 INFO  AlternativeDecompile.java> ALT 0x232C60 groups_off_stackvars decompile completed=true c=true ms=1364   
+2026-10-26 16:04:23 INFO  AlternativeDecompile.java> ALT 0x232C60 groups_off_protorecovery_a decompile completed=true c=true ms=1542   

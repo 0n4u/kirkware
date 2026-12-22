@@ -1,0 +1,2562 @@
+{
+  "scope": "strict four-line scalar writes in Ghidra function 0x340590 only",
+  "limitations": "no default inferred for omitted keys; no color/string/multi or persistence",
+  "records": [
+    {
+      "key": "misc_fov_changer_deg",
+      "type": "float",
+      "value": 30.0,
+      "value_bits": "0x41f00000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 235
+    },
+    {
+      "key": "misc_fov_viewmodel_deg",
+      "type": "float",
+      "value": 30.0,
+      "value_bits": "0x41f00000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 239
+    },
+    {
+      "key": "misc_thirdperson_dis",
+      "type": "float",
+      "value": 5.0,
+      "value_bits": "0x40a00000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 243
+    },
+    {
+      "key": "misc_freecam_speed",
+      "type": "float",
+      "value": 5.0,
+      "value_bits": "0x40a00000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 247
+    },
+    {
+      "key": "misc_freecam_forward_key",
+      "type": "int32",
+      "value": 87,
+      "value_bits": "0x00000057",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 251
+    },
+    {
+      "key": "misc_freecam_back_key",
+      "type": "int32",
+      "value": 83,
+      "value_bits": "0x00000053",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 255
+    },
+    {
+      "key": "misc_freecam_left_key",
+      "type": "int32",
+      "value": 65,
+      "value_bits": "0x00000041",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 259
+    },
+    {
+      "key": "misc_freecam_right_key",
+      "type": "int32",
+      "value": 68,
+      "value_bits": "0x00000044",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 263
+    },
+    {
+      "key": "misc_freecam_up_key",
+      "type": "int32",
+      "value": 32,
+      "value_bits": "0x00000020",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 267
+    },
+    {
+      "key": "misc_freecam_down_key",
+      "type": "int32",
+      "value": 162,
+      "value_bits": "0x000000a2",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 271
+    },
+    {
+      "key": "misc_freecam_speed_key",
+      "type": "int32",
+      "value": 160,
+      "value_bits": "0x000000a0",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 275
+    },
+    {
+      "key": "misc_freecam_spectate_key",
+      "type": "int32",
+      "value": 1,
+      "value_bits": "0x00000001",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 279
+    },
+    {
+      "key": "misc_freecam_stop_spectate_key",
+      "type": "int32",
+      "value": 2,
+      "value_bits": "0x00000002",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 283
+    },
+    {
+      "key": "legit_fov",
+      "type": "float",
+      "value": 1.0,
+      "value_bits": "0x3f800000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 287
+    },
+    {
+      "key": "rage_fov",
+      "type": "float",
+      "value": 1.0,
+      "value_bits": "0x3f800000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 291
+    },
+    {
+      "key": "legit_smoothing_speed",
+      "type": "float",
+      "value": 1.0,
+      "value_bits": "0x3f800000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 295
+    },
+    {
+      "key": "misc_fakelag_ticks",
+      "type": "int32",
+      "value": 14,
+      "value_bits": "0x0000000e",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 443
+    },
+    {
+      "key": "menu_key",
+      "type": "int32",
+      "value": 45,
+      "value_bits": "0x0000002d",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 447
+    },
+    {
+      "key": "console_key",
+      "type": "int32",
+      "value": 36,
+      "value_bits": "0x00000024",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 451
+    },
+    {
+      "key": "misc_bunnyhop_chance",
+      "type": "int32",
+      "value": 50,
+      "value_bits": "0x00000032",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 455
+    },
+    {
+      "key": "menu_hotkeys_x",
+      "type": "float",
+      "value": 200.0,
+      "value_bits": "0x43480000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 459
+    },
+    {
+      "key": "menu_hotkeys_y",
+      "type": "float",
+      "value": 200.0,
+      "value_bits": "0x43480000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 463
+    },
+    {
+      "key": "menu_spectators_x",
+      "type": "float",
+      "value": 400.0,
+      "value_bits": "0x43c80000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 467
+    },
+    {
+      "key": "menu_spectators_y",
+      "type": "float",
+      "value": 200.0,
+      "value_bits": "0x43480000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 471
+    },
+    {
+      "key": "misc_auto_pistol_delay",
+      "type": "float",
+      "value": 0.10000000149011612,
+      "value_bits": "0x3dcccccd",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 475
+    },
+    {
+      "key": "misc_auto_strafe_smooth",
+      "type": "int32",
+      "value": 70,
+      "value_bits": "0x00000046",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 479
+    },
+    {
+      "key": "misc_auto_strafe_forward_key",
+      "type": "int32",
+      "value": 87,
+      "value_bits": "0x00000057",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 483
+    },
+    {
+      "key": "misc_auto_strafe_back_key",
+      "type": "int32",
+      "value": 83,
+      "value_bits": "0x00000053",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 487
+    },
+    {
+      "key": "misc_auto_strafe_left_key",
+      "type": "int32",
+      "value": 65,
+      "value_bits": "0x00000041",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 491
+    },
+    {
+      "key": "misc_auto_strafe_right_key",
+      "type": "int32",
+      "value": 68,
+      "value_bits": "0x00000044",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 495
+    },
+    {
+      "key": "esp_player_hitsound_volume",
+      "type": "float",
+      "value": 30.0,
+      "value_bits": "0x41f00000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 503
+    },
+    {
+      "key": "executor_api",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 507
+    },
+    {
+      "key": "exploits_seq_freeze_amt",
+      "type": "int32",
+      "value": 30,
+      "value_bits": "0x0000001e",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 511
+    },
+    {
+      "key": "legit_enable",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 515
+    },
+    {
+      "key": "legit_recoil",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 519
+    },
+    {
+      "key": "legit_fov_circle",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 523
+    },
+    {
+      "key": "legit_hitscan",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 527
+    },
+    {
+      "key": "legit_hitboxes",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 531
+    },
+    {
+      "key": "legit_round_values",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 535
+    },
+    {
+      "key": "legit_sort",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 539
+    },
+    {
+      "key": "rage_enable",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 543
+    },
+    {
+      "key": "rage_autofire",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 547
+    },
+    {
+      "key": "rage_nospread",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 551
+    },
+    {
+      "key": "rage_norecoil",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 555
+    },
+    {
+      "key": "rage_fov_circle",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 559
+    },
+    {
+      "key": "rage_target_lock",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 563
+    },
+    {
+      "key": "rage_hitscan",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 567
+    },
+    {
+      "key": "rage_visualization",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 571
+    },
+    {
+      "key": "rage_hitboxes",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 575
+    },
+    {
+      "key": "rage_sort",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 579
+    },
+    {
+      "key": "esp_player_enable",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 583
+    },
+    {
+      "key": "esp_player_dormant",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 587
+    },
+    {
+      "key": "esp_player_box",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 591
+    },
+    {
+      "key": "esp_player_name",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 595
+    },
+    {
+      "key": "esp_player_usergroup",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 599
+    },
+    {
+      "key": "esp_player_hpbar",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 603
+    },
+    {
+      "key": "esp_player_arbar",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 607
+    },
+    {
+      "key": "esp_player_weapon",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 611
+    },
+    {
+      "key": "esp_override_health",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 615
+    },
+    {
+      "key": "esp_override_armor",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 619
+    },
+    {
+      "key": "esp_player_team",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 623
+    },
+    {
+      "key": "esp_override_team",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 627
+    },
+    {
+      "key": "esp_player_skeleton",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 631
+    },
+    {
+      "key": "esp_player_tung_sahur",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 635
+    },
+    {
+      "key": "esp_target_line",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 655
+    },
+    {
+      "key": "esp_player_backtrack",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 659
+    },
+    {
+      "key": "esp_player_render_distance",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 663
+    },
+    {
+      "key": "esp_player_hitsound",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 667
+    },
+    {
+      "key": "esp_player_flag_noclip",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 671
+    },
+    {
+      "key": "esp_player_flag_cloaked",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 675
+    },
+    {
+      "key": "entities_enable",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 679
+    },
+    {
+      "key": "entities_hardcoded_bbox",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 683
+    },
+    {
+      "key": "entities_dormant",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 687
+    },
+    {
+      "key": "entities_box",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 691
+    },
+    {
+      "key": "entities_name",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 695
+    },
+    {
+      "key": "entities_distance",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 699
+    },
+    {
+      "key": "entities_filter_owner",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 703
+    },
+    {
+      "key": "exploits_slowmotion",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 707
+    },
+    {
+      "key": "exploits_slowmotion_amt",
+      "type": "int32",
+      "value": 6,
+      "value_bits": "0x00000006",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 711
+    },
+    {
+      "key": "exploits_airstuck",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 715
+    },
+    {
+      "key": "exploits_seq_freeze",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 719
+    },
+    {
+      "key": "misc_fakelag",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 723
+    },
+    {
+      "key": "misc_fakelag_onshot",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 727
+    },
+    {
+      "key": "misc_net_cheat_heuristics",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 731
+    },
+    {
+      "key": "misc_net_cheat_log",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 735
+    },
+    {
+      "key": "misc_net_cheat_notify",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 739
+    },
+    {
+      "key": "exploits_freeze_players",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 743
+    },
+    {
+      "key": "exploits_server_crasher",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 747
+    },
+    {
+      "key": "exploits_tickbase_shift",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 751
+    },
+    {
+      "key": "backtrack",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 755
+    },
+    {
+      "key": "backtrack_onshot",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 759
+    },
+    {
+      "key": "backtrack_ticks",
+      "type": "float",
+      "value": 0.0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 763
+    },
+    {
+      "key": "misc_bunnyhop",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 767
+    },
+    {
+      "key": "misc_bunnyhop_mode",
+      "type": "int32",
+      "value": 1,
+      "value_bits": "0x00000001",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 771
+    },
+    {
+      "key": "misc_bunnyhop_skip",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 775
+    },
+    {
+      "key": "misc_bunnyhop_skip_ticks",
+      "type": "int32",
+      "value": 13,
+      "value_bits": "0x0000000d",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 779
+    },
+    {
+      "key": "misc_bunnyhop_airheld",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 783
+    },
+    {
+      "key": "misc_bunnyhop_airheld_ticks",
+      "type": "int32",
+      "value": 4,
+      "value_bits": "0x00000004",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 787
+    },
+    {
+      "key": "misc_auto_strafe",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 791
+    },
+    {
+      "key": "misc_air_strafe_style",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 795
+    },
+    {
+      "key": "misc_auto_strafe_avoid_collision",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 799
+    },
+    {
+      "key": "misc_engine_pred",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 803
+    },
+    {
+      "key": "misc_use_spam",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 807
+    },
+    {
+      "key": "misc_auto_pistol",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 811
+    },
+    {
+      "key": "menu_hotkeys",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 815
+    },
+    {
+      "key": "menu_spectators",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 819
+    },
+    {
+      "key": "menu_watermark",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 823
+    },
+    {
+      "key": "misc_fov_changer",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 827
+    },
+    {
+      "key": "misc_zoom",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 831
+    },
+    {
+      "key": "misc_thirdperson",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 835
+    },
+    {
+      "key": "misc_freecam",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 839
+    },
+    {
+      "key": "executor_isolate",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 843
+    },
+    {
+      "key": "exploits_script_dump",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 847
+    },
+    {
+      "key": "playerlist_show_steam_name",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 851
+    },
+    {
+      "key": "rage_antiaim_jitter_range",
+      "type": "int32",
+      "value": 60,
+      "value_bits": "0x0000003c",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 855
+    },
+    {
+      "key": "rage_antiaim_spin_speed",
+      "type": "int32",
+      "value": 100,
+      "value_bits": "0x00000064",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 859
+    },
+    {
+      "key": "rage_antiaim_random_speed",
+      "type": "int32",
+      "value": 100,
+      "value_bits": "0x00000064",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 863
+    },
+    {
+      "key": "entities_render_distance",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 867
+    },
+    {
+      "key": "playerlist_highlight_staff",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 887
+    },
+    {
+      "key": "exploit_break_lc_ticks",
+      "type": "int32",
+      "value": 16,
+      "value_bits": "0x00000010",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 891
+    },
+    {
+      "key": "esp_player_oof",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 927
+    },
+    {
+      "key": "esp_player_oof_distance",
+      "type": "int32",
+      "value": 250,
+      "value_bits": "0x000000fa",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 931
+    },
+    {
+      "key": "esp_player_oof_size",
+      "type": "int32",
+      "value": 5,
+      "value_bits": "0x00000005",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 935
+    },
+    {
+      "key": "esp_player_hit_notify",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 939
+    },
+    {
+      "key": "exploit_break_lc",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 943
+    },
+    {
+      "key": "rage_antiaim_direction_custom",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 947
+    },
+    {
+      "key": "esp_player_backtrack_all",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 951
+    },
+    {
+      "key": "esp_player_backtrack_teambased",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 955
+    },
+    {
+      "key": "esp_other_crosshair_thickness",
+      "type": "int32",
+      "value": 2,
+      "value_bits": "0x00000002",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 991
+    },
+    {
+      "key": "esp_other_crosshair_size",
+      "type": "int32",
+      "value": 20,
+      "value_bits": "0x00000014",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 995
+    },
+    {
+      "key": "esp_other_crosshair_rotation",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 999
+    },
+    {
+      "key": "esp_other_crosshair_thickness_s",
+      "type": "int32",
+      "value": 2,
+      "value_bits": "0x00000002",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1003
+    },
+    {
+      "key": "esp_other_crosshair_size_s",
+      "type": "int32",
+      "value": 10,
+      "value_bits": "0x0000000a",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1007
+    },
+    {
+      "key": "esp_other_crosshair_speed",
+      "type": "float",
+      "value": 0.3499999940395355,
+      "value_bits": "0x3eb33333",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 1011
+    },
+    {
+      "key": "esp_other_crosshair_size_i",
+      "type": "int32",
+      "value": 3,
+      "value_bits": "0x00000003",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1015
+    },
+    {
+      "key": "esp_other_crosshair_speed_i",
+      "type": "float",
+      "value": 0.10000000149011612,
+      "value_bits": "0x3dcccccd",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 1019
+    },
+    {
+      "key": "esp_other_crosshair_style",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1023
+    },
+    {
+      "key": "esp_other_crosshair_rainbow",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1027
+    },
+    {
+      "key": "esp_player_skeleton_teambased",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1031
+    },
+    {
+      "key": "exploits_fakeduck",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1035
+    },
+    {
+      "key": "esp_other_crosshair_rainbow",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1039
+    },
+    {
+      "key": "rage_aim_backtrack",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1043
+    },
+    {
+      "key": "misc_fakelag_variance",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1047
+    },
+    {
+      "key": "exploits_tickbase_shift_ticks",
+      "type": "int32",
+      "value": 2,
+      "value_bits": "0x00000002",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1051
+    },
+    {
+      "key": "misc_zoom_amount",
+      "type": "float",
+      "value": 40.0,
+      "value_bits": "0x42200000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 1055
+    },
+    {
+      "key": "rage_antiaim_enable",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1059
+    },
+    {
+      "key": "chams_enable",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1063
+    },
+    {
+      "key": "chams_material",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1067
+    },
+    {
+      "key": "chams_overlay",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1071
+    },
+    {
+      "key": "chams_backtrack_enable",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1107
+    },
+    {
+      "key": "chams_backtrack_material",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1111
+    },
+    {
+      "key": "chams_backtrack_overlay",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1115
+    },
+    {
+      "key": "esp_player_name_steam",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1151
+    },
+    {
+      "key": "esp_player_dormant_show_friends",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1155
+    },
+    {
+      "key": "esp_player_dormant_show_priority",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1159
+    },
+    {
+      "key": "rage_nospread_standalone",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1163
+    },
+    {
+      "key": "rage_norecoil_standalone",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1167
+    },
+    {
+      "key": "rage_norecoil_absolute",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1171
+    },
+    {
+      "key": "rage_norecoil_visual",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1175
+    },
+    {
+      "key": "rage_nospread_strength",
+      "type": "float",
+      "value": 1.0,
+      "value_bits": "0x3f800000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 1179
+    },
+    {
+      "key": "rage_norecoil_strength",
+      "type": "float",
+      "value": 1.0,
+      "value_bits": "0x3f800000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 1183
+    },
+    {
+      "key": "esp_player_dormant_render_distance",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1187
+    },
+    {
+      "key": "rage_autofire_rapid",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1191
+    },
+    {
+      "key": "rage_autofire_rapid_delay",
+      "type": "float",
+      "value": 0.10000000149011612,
+      "value_bits": "0x3dcccccd",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 1195
+    },
+    {
+      "key": "rage_autofire_ammo",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1199
+    },
+    {
+      "key": "rage_fix_movement",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1203
+    },
+    {
+      "key": "rage_quantize_movement",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1207
+    },
+    {
+      "key": "chams_material_color_options",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1211
+    },
+    {
+      "key": "chams_overlay_color_options",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1215
+    },
+    {
+      "key": "exploits_script_dump_immediate",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1219
+    },
+    {
+      "key": "exploits_server_crasher_method",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1223
+    },
+    {
+      "key": "misc_screengrab_notify",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1227
+    },
+    {
+      "key": "misc_screengrab_preview",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1231
+    },
+    {
+      "key": "esp_other_tracer",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1235
+    },
+    {
+      "key": "esp_other_tracer_time",
+      "type": "int32",
+      "value": 1,
+      "value_bits": "0x00000001",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1283
+    },
+    {
+      "key": "legit_triggerbot",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1287
+    },
+    {
+      "key": "legit_triggerbot_delay",
+      "type": "float",
+      "value": 0.0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 1291
+    },
+    {
+      "key": "legit_triggerbot_delay_max",
+      "type": "float",
+      "value": 0.0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 1295
+    },
+    {
+      "key": "legit_triggerbot_hitchance",
+      "type": "float",
+      "value": 100.0,
+      "value_bits": "0x42c80000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 1299
+    },
+    {
+      "key": "legit_triggerbot_ammo",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1303
+    },
+    {
+      "key": "legit_triggerbot_canshoot",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1307
+    },
+    {
+      "key": "misc_pathfinder_enable",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1311
+    },
+    {
+      "key": "misc_pathfinder_jump",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1315
+    },
+    {
+      "key": "misc_pathfinder_crouch",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1319
+    },
+    {
+      "key": "misc_pathfinder_run",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1323
+    },
+    {
+      "key": "misc_pathfinder_walk_path",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1327
+    },
+    {
+      "key": "misc_pathfinder_walk_to_start",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1331
+    },
+    {
+      "key": "misc_pathfinder_node_radius",
+      "type": "int32",
+      "value": 20,
+      "value_bits": "0x00000014",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1335
+    },
+    {
+      "key": "misc_pathfinder_point_size",
+      "type": "int32",
+      "value": 5,
+      "value_bits": "0x00000005",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1339
+    },
+    {
+      "key": "misc_pathfinder_aim",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1343
+    },
+    {
+      "key": "misc_pathfinder_routine_enable",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1347
+    },
+    {
+      "key": "misc_pathfinder_visualize",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1351
+    },
+    {
+      "key": "misc_pathfinder_traces",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1355
+    },
+    {
+      "key": "misc_pathfinder_quantize_movement",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1359
+    },
+    {
+      "key": "misc_anonymous_mode",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1395
+    },
+    {
+      "key": "misc_anonymous_join_leave_notify",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1399
+    },
+    {
+      "key": "esp_player_dormant_show_secret",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1403
+    },
+    {
+      "key": "esp_player_name_secret",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1423
+    },
+    {
+      "key": "esp_show_health",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1427
+    },
+    {
+      "key": "esp_show_armor",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1431
+    },
+    {
+      "key": "esp_player_hpbar_display_mode",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1435
+    },
+    {
+      "key": "esp_player_arbar_display_mode",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1439
+    },
+    {
+      "key": "rage_nospread_type",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1443
+    },
+    {
+      "key": "rage_antiaim_micromove",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1447
+    },
+    {
+      "key": "exploits_desynculator_state",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1451
+    },
+    {
+      "key": "netlogger_block_log",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1455
+    },
+    {
+      "key": "misc_block_luacmd_log",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1459
+    },
+    {
+      "key": "misc_screengrab_log",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1463
+    },
+    {
+      "key": "exploits_fakeduck_ticks",
+      "type": "int32",
+      "value": 2,
+      "value_bits": "0x00000002",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1579
+    },
+    {
+      "key": "rage_simulation",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1583
+    },
+    {
+      "key": "exploits_desynculator",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1587
+    },
+    {
+      "key": "exploits_tickbase_uncharge_attack",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1591
+    },
+    {
+      "key": "menu_dpi_scaling",
+      "type": "int32",
+      "value": 5,
+      "value_bits": "0x00000005",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1595
+    },
+    {
+      "key": "menu_effects",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1599
+    },
+    {
+      "key": "misc_event_listeners",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1603
+    },
+    {
+      "key": "esp_player_weapon_class_name",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1607
+    },
+    {
+      "key": "rage_visible_check",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1611
+    },
+    {
+      "key": "legit_visible_check",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1615
+    },
+    {
+      "key": "legit_aimingat_check",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1619
+    },
+    {
+      "key": "legit_smoothing_delta",
+      "type": "float",
+      "value": 0.10000000149011612,
+      "value_bits": "0x3dcccccd",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 1623
+    },
+    {
+      "key": "legit_smoothing_multiply",
+      "type": "float",
+      "value": 2.0,
+      "value_bits": "0x40000000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 1627
+    },
+    {
+      "key": "legit_smoothing_distance",
+      "type": "float",
+      "value": 10.0,
+      "value_bits": "0x41200000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 1631
+    },
+    {
+      "key": "legit_smoothing_overshoot",
+      "type": "float",
+      "value": 2.0,
+      "value_bits": "0x40000000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 1635
+    },
+    {
+      "key": "legit_smoothing_normalization",
+      "type": "float",
+      "value": 10.0,
+      "value_bits": "0x41200000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 1639
+    },
+    {
+      "key": "legit_smoothing_randomization",
+      "type": "float",
+      "value": 0.0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 1643
+    },
+    {
+      "key": "legit_reaction_delay_min",
+      "type": "float",
+      "value": 0.0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 1647
+    },
+    {
+      "key": "legit_reaction_delay_max",
+      "type": "float",
+      "value": 0.0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 1651
+    },
+    {
+      "key": "legit_aim_noise",
+      "type": "float",
+      "value": 0.0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 1655
+    },
+    {
+      "key": "legit_max_angle_step",
+      "type": "float",
+      "value": 0.0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 1659
+    },
+    {
+      "key": "legit_aim_skip_chance",
+      "type": "float",
+      "value": 0.0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 1663
+    },
+    {
+      "key": "executor_static_source",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1671
+    },
+    {
+      "key": "esp_player_skeleton_visible",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1691
+    },
+    {
+      "key": "rage_max_distance",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1695
+    },
+    {
+      "key": "legit_max_distance",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1699
+    },
+    {
+      "key": "esp_font_size",
+      "type": "int32",
+      "value": 2,
+      "value_bits": "0x00000002",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1703
+    },
+    {
+      "key": "misc_block_lua_errors",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1707
+    },
+    {
+      "key": "misc_block_steamworks_ugc",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1711
+    },
+    {
+      "key": "esp_font",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1715
+    },
+    {
+      "key": "menu_exploits",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1723
+    },
+    {
+      "key": "menu_exploits_x",
+      "type": "float",
+      "value": 600.0,
+      "value_bits": "0x44160000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 1727
+    },
+    {
+      "key": "menu_exploits_y",
+      "type": "float",
+      "value": 200.0,
+      "value_bits": "0x43480000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 1731
+    },
+    {
+      "key": "misc_aspect_ratio_enable",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1767
+    },
+    {
+      "key": "misc_aspect_ratio",
+      "type": "float",
+      "value": 1.5,
+      "value_bits": "0x3fc00000",
+      "accessor_rva": "0xF120",
+      "source_rva": "0x340590",
+      "source_line": 1771
+    },
+    {
+      "key": "misc_safe_mode",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1775
+    },
+    {
+      "key": "menu_gameui",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1779
+    },
+    {
+      "key": "esp_player_hpbar_style",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1815
+    },
+    {
+      "key": "esp_player_arbar_style",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1835
+    },
+    {
+      "key": "rage_seed_manipulation",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1857
+    },
+    {
+      "key": "rage_custom_seed",
+      "type": "int32",
+      "value": 1,
+      "value_bits": "0x00000001",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1861
+    },
+    {
+      "key": "misc_engine_pred_fix",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1865
+    },
+    {
+      "key": "esp_override_team_fallback",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1869
+    },
+    {
+      "key": "exploits_fake_latency_amount",
+      "type": "int32",
+      "value": 50,
+      "value_bits": "0x00000032",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1873
+    },
+    {
+      "key": "rage_can_fire",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1877
+    },
+    {
+      "key": "misc_pathfinder_optimization",
+      "type": "int32",
+      "value": 1,
+      "value_bits": "0x00000001",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1881
+    },
+    {
+      "key": "misc_reduce_latency",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1885
+    },
+    {
+      "key": "misc_reduce_latency_amt",
+      "type": "int32",
+      "value": 66,
+      "value_bits": "0x00000042",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1889
+    },
+    {
+      "key": "exploits_script_dump_protection",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1893
+    },
+    {
+      "key": "exploits_script_dump_duplicates",
+      "type": "int32",
+      "value": 25,
+      "value_bits": "0x00000019",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1897
+    },
+    {
+      "key": "chams_weapon_enable",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1901
+    },
+    {
+      "key": "chams_hands_enable",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1937
+    },
+    {
+      "key": "rage_bound_optimization",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1973
+    },
+    {
+      "key": "legit_bound_optimization",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1977
+    },
+    {
+      "key": "legit_tpt",
+      "type": "int32",
+      "value": 128,
+      "value_bits": "0x00000080",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1981
+    },
+    {
+      "key": "rage_tpt",
+      "type": "int32",
+      "value": 128,
+      "value_bits": "0x00000080",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1985
+    },
+    {
+      "key": "exploits_rapidfire_speed",
+      "type": "int32",
+      "value": 6,
+      "value_bits": "0x00000006",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 1989
+    },
+    {
+      "key": "misc_mouse_spoofing",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1993
+    },
+    {
+      "key": "misc_mouse_spoofing_server",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 1997
+    },
+    {
+      "key": "misc_mouse_spoofing_client",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 2001
+    },
+    {
+      "key": "misc_safe_mode_alert",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 2005
+    },
+    {
+      "key": "chams_backtrack_overlay_color_override_friend",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 2009
+    },
+    {
+      "key": "chams_backtrack_overlay_color_override_priority",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 2013
+    },
+    {
+      "key": "chams_backtrack_material_color_override_friend",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 2017
+    },
+    {
+      "key": "chams_backtrack_material_color_override_priority",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 2021
+    },
+    {
+      "key": "chams_overlay_color_override_friend",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 2025
+    },
+    {
+      "key": "chams_overlay_color_override_priority",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 2029
+    },
+    {
+      "key": "chams_material_color_override_friend",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 2033
+    },
+    {
+      "key": "chams_material_color_override_priority",
+      "type": "byte",
+      "value": 1,
+      "value_bits": "0x01",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 2037
+    },
+    {
+      "key": "exploits_net_delimiter",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 2041
+    },
+    {
+      "key": "exploits_freeze_players_delay",
+      "type": "int32",
+      "value": 100,
+      "value_bits": "0x00000064",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 2045
+    },
+    {
+      "key": "exploits_freeze_players_amount",
+      "type": "int32",
+      "value": 36,
+      "value_bits": "0x00000024",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 2049
+    },
+    {
+      "key": "exploits_freeze_players_key",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 2053
+    },
+    {
+      "key": "exploits_freeze_players_key_style",
+      "type": "int32",
+      "value": 0,
+      "value_bits": "0x00000000",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 2057
+    },
+    {
+      "key": "exploits_freeze_players_small_buffer",
+      "type": "byte",
+      "value": 0,
+      "value_bits": "0x00",
+      "accessor_rva": "0xF340",
+      "source_rva": "0x340590",
+      "source_line": 2061
+    },
+    {
+      "key": "exploits_server_crasher_ticks",
+      "type": "int32",
+      "value": 45,
+      "value_bits": "0x0000002d",
+      "accessor_rva": "0xF280",
+      "source_rva": "0x340590",
+      "source_line": 2065
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+// RVA 0x4820  EA 0x1E5DCC04820  size 54
+// name sub_1E5DCC04820
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+__int64 sub_1E5DCC04820()
+{
+  unsigned __int64 i; // rax
+
+  for ( i = 0; i < 300; i += 2LL )
+  {
+    dword_1E5DD76AA50[i + 1] = 0;
+    LOBYTE(dword_1E5DD76AA50[i + 2]) = 0;
+  }
+  return sub_1E5DD16B110(&unk_1E5DD76AF04, 0, 600);
+}
+

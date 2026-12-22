@@ -1,0 +1,10 @@
+title,owner_rva,callsite_rva,flags,meaning
+##Backbuffer,0x1e4210,0x1e42ef,0xc0381,drawing backbuffer; also contains in-game presentation data
+##watermark,0x296e50,0x297e59,0x12f,watermark
+keybind list,0x29a230,0x29c630,0x12b,keybind display
+exploits,0x29d870,0x29df2a,0x12b,exploit/status display
+spectator list,0x29f5d0,0x29fc22,0x12b,spectator display
+secretservice,0x30d600,0x30e57f,0x129,main menu; visible header rebranded separately
+executor window,0x30d600,0x30f946,0x121,detachable executor
+automation editor,0x30d600,0x310335,0x121,detachable automation editor
+secretservice_console,0x30d600,0x318093,0x129,console

@@ -1,0 +1,87 @@
+{
+  "compiler": "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+  "imgui_headers": "D:\\new\\research\\patched-build\\source\\third_party\\imgui-1.90-wip-18995",
+  "note": "Compile-only diagnostics; ImGui fork is launcher provenance, not payload equivalence.",
+  "units": [
+    {
+      "unit": "loader.cpp",
+      "exit": 0,
+      "errors": [],
+      "log": "D:\\new\\research\\decompile\\docs\\integration_compile_logs\\loader.txt"
+    },
+    {
+      "unit": "core.cpp",
+      "exit": 0,
+      "errors": [],
+      "log": "D:\\new\\research\\decompile\\docs\\integration_compile_logs\\core.txt"
+    },
+    {
+      "unit": "hooks/hooks.cpp",
+      "exit": 0,
+      "errors": [],
+      "log": "D:\\new\\research\\decompile\\docs\\integration_compile_logs\\hooks_hooks.txt"
+    },
+    {
+      "unit": "sdk_interfaces.cpp",
+      "exit": 0,
+      "errors": [],
+      "log": "D:\\new\\research\\decompile\\docs\\integration_compile_logs\\sdk_interfaces.txt"
+    },
+    {
+      "unit": "menu/menu.cpp",
+      "exit": 0,
+      "errors": [],
+      "log": "D:\\new\\research\\decompile\\docs\\integration_compile_logs\\menu_menu.txt"
+    },
+    {
+      "unit": "esp/esp.cpp",
+      "exit": 0,
+      "errors": [],
+      "log": "D:\\new\\research\\decompile\\docs\\integration_compile_logs\\esp_esp.txt"
+    },
+    {
+      "unit": "chams/chams.cpp",
+      "exit": 0,
+      "errors": [],
+      "log": "D:\\new\\research\\decompile\\docs\\integration_compile_logs\\chams_chams.txt"
+    },
+    {
+      "unit": "config/config_manager.cpp",
+      "exit": 0,
+      "errors": [],
+      "log": "D:\\new\\research\\decompile\\docs\\integration_compile_logs\\config_config_manager.txt"
+    },
+    {
+      "unit": "gameplay-next/auto_pistol_cadence.cpp",
+      "exit": 0,
+      "errors": [],
+      "log": "D:\\new\\research\\decompile\\docs\\integration_compile_logs\\gameplay-next_auto_pistol_cadence.txt"
+    },
+    {
+      "unit": "esp/projection_binding.cpp",
+      "exit": 0,
+      "errors": [],
+      "log": "D:\\new\\research\\decompile\\docs\\integration_compile_logs\\esp_projection_binding.txt"
+    },
+    {
+      "unit": "esp/projection_7930.cpp",
+      "exit": 0,
+      "errors": [],
+      "log": "D:\\new\\research\\decompile\\docs\\integration_compile_logs\\esp_projection_7930.txt"
+    },
+    {
+      "unit": "render/d3d9_hook.cpp",
+      "exit": 0,
+      "errors": [],
+      "log": "D:\\new\\research\\decompile\\docs\\integration_compile_logs\\render_d3d9_hook.txt"
+    }
+  ],
+  "link": {
+    "exit": 0,
+    "undefined_symbols": [],
+    "output": "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\kirkware-integration-link\\payload-active.dll",
+    "log": "D:\\new\\research\\decompile\\docs\\integration_compile_logs\\link.txt",
+    "note": "diagnostic link only; not the original payload and never executed",
+    "bytes": 1066496
+  }
+}

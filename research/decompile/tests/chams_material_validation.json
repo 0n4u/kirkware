@@ -1,0 +1,87 @@
+{
+  "scope": "Material selection only, not integrated with legacy chams.cpp sketch",
+  "oracle_sha256": "0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e",
+  "fragment_sha256": "34b4c09ec57803420106f9a459f623ac0e6c783cdae8eb37625cd0430bc88324",
+  "fragment_hex": "85ff741c83ef01740e83ff0175194c8b2ddf9a4c00eb104c8b2dce9a4c00eb074c8b2dbd9a4c00",
+  "fragment_rva_half_open": [
+    "0x3205e4",
+    "0x32060b"
+  ],
+  "slot_rvas": [
+    "0x7ea0c8",
+    "0x7ea0d0",
+    "0x7ea0d8"
+  ],
+  "imgui_header": "%USERPROFILE%\\Desktop\\new\\patched-build\\source\\third_party\\imgui-1.90-wip-18995\\imgui.h",
+  "imgui_header_sha256": "fba42db3409cbb847e046f76929a60d65adc5128834f1f95315002e6e10f544b",
+  "production_sha256": "9e80ff852bd7f32b904373812e7404c96e678c7ed5301d2c265ac5c624ad3f5c",
+  "vectors_per_run": 3640,
+  "repeat_runs": 2,
+  "mismatches": 0,
+  "green_build": {
+    "command": [
+      "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+      "-std=c++20",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-static",
+      "-isystem",
+      "%USERPROFILE%\\Desktop\\new\\patched-build\\source\\third_party\\imgui-1.90-wip-18995",
+      "-I",
+      "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams",
+      "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\chams_material_test.cpp",
+      "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\material_decision.cpp",
+      "-o",
+      "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\chams-material-decision\\green.exe"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "mutations_killed": {
+    "swap_slot_0": {
+      "mismatches": 5,
+      "compile_exit": 0
+    },
+    "drop_slot_2": {
+      "mismatches": 5,
+      "compile_exit": 0
+    },
+    "invalid_falls_back": {
+      "mismatches": 2585,
+      "compile_exit": 0
+    },
+    "null_falls_back": {
+      "mismatches": 1,
+      "compile_exit": 0
+    }
+  },
+  "legacy_sketch_compile_informational": {
+    "command": [
+      "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+      "-std=c++20",
+      "-fsyntax-only",
+      "-fno-color-diagnostics",
+      "-isystem",
+      "%USERPROFILE%\\Desktop\\new\\patched-build\\source\\third_party\\imgui-1.90-wip-18995",
+      "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp"
+    ],
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp:34:20: error: no viable overloaded '='\n   34 |     g_materials[0] = {\"VertexLitGeneric\", true};\n      |     ~~~~~~~~~~~~~~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~\n%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp:13:8: note: candidate function (the implicit copy assignment operator) not viable: cannot convert initializer list argument to 'const Material'\n   13 | struct Material {\n      |        ^~~~~~~~\n%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp:13:8: note: candidate function (the implicit move assignment operator) not viable: cannot convert initializer list argument to 'Material'\n   13 | struct Material {\n      |        ^~~~~~~~\n%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp:37:20: error: no viable overloaded '='\n   37 |     g_materials[1] = {\"UnlitGeneric\", true};\n      |     ~~~~~~~~~~~~~~ ^ ~~~~~~~~~~~~~~~~~~~~~~\n%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp:13:8: note: candidate function (the implicit copy assignment operator) not viable: cannot convert initializer list argument to 'const Material'\n   13 | struct Material {\n      |        ^~~~~~~~\n%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp:13:8: note: candidate function (the implicit move assignment operator) not viable: cannot convert initializer list argument to 'Material'\n   13 | struct Material {\n      |        ^~~~~~~~\n%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp:40:20: error: no viable overloaded '='\n   40 |     g_materials[2] = {\"Wireframe\", true};\n      |     ~~~~~~~~~~~~~~ ^ ~~~~~~~~~~~~~~~~~~~\n%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp:13:8: note: candidate function (the implicit copy assignment operator) not viable: cannot convert initializer list argument to 'const Material'\n   13 | struct Material {\n      |        ^~~~~~~~\n%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp:13:8: note: candidate function (the implicit move assignment operator) not viable: cannot convert initializer list argument to 'Material'\n   13 | struct Material {\n      |        ^~~~~~~~\n%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp:43:20: error: no viable overloaded '='\n   43 |     g_materials[3] = {\"Reflective\", true};\n      |     ~~~~~~~~~~~~~~ ^ ~~~~~~~~~~~~~~~~~~~~\n%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp:13:8: note: candidate function (the implicit copy assignment operator) not viable: cannot convert initializer list argument to 'const Material'\n   13 | struct Material {\n      |        ^~~~~~~~\n%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp:13:8: note: candidate function (the implicit move assignment operator) not viable: cannot convert initializer list argument to 'Material'\n   13 | struct Material {\n      |        ^~~~~~~~\n%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp:46:20: error: no viable overloaded '='\n   46 |     g_materials[4] = {\"Custom\", true};\n      |     ~~~~~~~~~~~~~~ ^ ~~~~~~~~~~~~~~~~\n%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp:13:8: note: candidate function (the implicit copy assignment operator) not viable: cannot convert initializer list argument to 'const Material'\n   13 | struct Material {\n      |        ^~~~~~~~\n%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp:13:8: note: candidate function (the implicit move assignment operator) not viable: cannot convert initializer list argument to 'Material'\n   13 | struct Material {\n      |        ^~~~~~~~\n%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp:49:20: error: no viable overloaded '='\n   49 |     g_materials[5] = {\"GlowOverlay\", true};\n      |     ~~~~~~~~~~~~~~ ^ ~~~~~~~~~~~~~~~~~~~~~\n%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp:13:8: note: candidate function (the implicit copy assignment operator) not viable: cannot convert initializer list argument to 'const Material'\n   13 | struct Material {\n      |        ^~~~~~~~\n%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp:13:8: note: candidate function (the implicit move assignment operator) not viable: cannot convert initializer list argument to 'Material'\n   13 | struct Material {\n      |        ^~~~~~~~\n%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp:50:20: error: no viable overloaded '='\n   50 |     g_materials[6] = {\"WireframeOverlay\", true};\n      |     ~~~~~~~~~~~~~~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~\n%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp:13:8: note: candidate function (the implicit copy assignment operator) not viable: cannot convert initializer list argument to 'const Material'\n   13 | struct Material {\n      |        ^~~~~~~~\n%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp:13:8: note: candidate function (the implicit move assignment operator) not viable: cannot convert initializer list argument to 'Material'\n   13 | struct Material {\n      |        ^~~~~~~~\n%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp:51:20: error: no viable overloaded '='\n   51 |     g_materials[7] = {\"MetallicOverlay\", true};\n      |     ~~~~~~~~~~~~~~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~\n%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp:13:8: note: candidate function (the implicit copy assignment operator) not viable: cannot convert initializer list argument to 'const Material'\n   13 | struct Material {\n      |        ^~~~~~~~\n%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp:13:8: note: candidate function (the implicit move assignment operator) not viable: cannot convert initializer list argument to 'Material'\n   13 | struct Material {\n      |        ^~~~~~~~\n%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp:117:35: error: unknown type name 'ColorOverride'; did you mean 'ChamsConfig::ColorOverride'?\n  117 | ImVec4 GetColorWithOverride(const ColorOverride& override, const ImVec4& base_color) noexcept {\n      |                                   ^~~~~~~~~~~~~\n      |                                   ChamsConfig::ColorOverride\n%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams/chams.hpp:73:12: note: 'ChamsConfig::ColorOverride' declared here\n   73 |     struct ColorOverride {\n      |            ^\n%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp:367:47: error: use of undeclared identifier 'model'\n  367 |         RenderChams(entity, const_cast<void*>(model), bone_to_world);\n      |                                               ^~~~~\n%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp:369:60: error: use of undeclared identifier 'model'\n  369 |             RenderBacktrackChams(entity, const_cast<void*>(model), bone_to_world);\n      |                                                            ^~~~~\n%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp:372:53: error: use of undeclared identifier 'model'\n  372 |         RenderWeaponChams(entity, const_cast<void*>(model), bone_to_world);\n      |                                                     ^~~~~\n%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\chams\\chams.cpp:374:52: error: use of undeclared identifier 'model'\n  374 |         RenderHandsChams(entity, const_cast<void*>(model), bone_to_world);\n      |                                                    ^~~~~\n13 errors generated.\n"
+  },
+  "evidence": {
+    "decompile": "ghidra-decompilation/functions/0031FC20_FUN_1e5dcf1fc20.c:521-536,660-683",
+    "caller": "config lookup call 0x3205b8 -> 0x10150; int32 load at 0x3205c0",
+    "live_in": "R13 zeroed at 0x31fc7f; no R13 writes until fragment",
+    "consumer": "0x320b04 null guard; 0x320bbd RDX=R13; 0x320bc0 vtable+8 call; original draw 0x320bd6 via global 0x823850",
+    "material_creation_gap": "0x320465 -> 0x193e0 -> protected 0xe7350f; not recovered"
+  },
+  "gaps": [
+    "Legacy chams.cpp still does not compile; fabricated initializer repairs intentionally not applied.",
+    "No shader identities, material creation, colors, engine ABI, hook wiring, or full draw sequence parity.",
+    "Sampled int32 domain, including signed extremes; not exhaustive 2^32 values.",
+    "No game, loader, native oracle execution, attachment, injection, or GUI use."
+  ]
+}

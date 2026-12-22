@@ -1,0 +1,75 @@
+{
+  "scope": "long-key color writes immediately following builtin_strncpy in RVA 0x340590",
+  "source": "ghidra-decompilation/functions/00340590_FUN_1e5dcf40590.c",
+  "source_sha256": "756f76780853cb52594d245b5dc5eae1d5d5fd6e7d286c590e48e74c0f16a42a",
+  "limitations": [
+    "helper storage semantics and offset meaning are not independently proven",
+    "these writes are not merged into explicit-color-defaults.json",
+    "Ghidra statement order is a hypothesis, not a native oracle"
+  ],
+  "records": [
+    {
+      "key": "entities_name_color",
+      "helper_seed": "0x72",
+      "offset": "0x30",
+      "value_bits": "0x3f800000",
+      "source_line": 112
+    },
+    {
+      "key": "entities_name_color",
+      "helper_seed": "0x72",
+      "offset": "0x34",
+      "value_bits": "0x3f800000",
+      "source_line": 125
+    },
+    {
+      "key": "entities_name_color",
+      "helper_seed": "0x72",
+      "offset": "0x38",
+      "value_bits": "0x3f800000",
+      "source_line": 138
+    },
+    {
+      "key": "entities_name_color",
+      "helper_seed": "0x72",
+      "offset": "0x3c",
+      "value_bits": "0x3f800000",
+      "source_line": 151
+    },
+    {
+      "key": "entities_distance_color",
+      "helper_seed": "0x6f6c",
+      "offset": "0x30",
+      "value_bits": "0x3f800000",
+      "source_line": 164
+    },
+    {
+      "key": "entities_distance_color",
+      "helper_seed": "0x6f6c",
+      "offset": "0x34",
+      "value_bits": "0x3f800000",
+      "source_line": 177
+    },
+    {
+      "key": "entities_distance_color",
+      "helper_seed": "0x6f6c",
+      "offset": "0x38",
+      "value_bits": "0x3f800000",
+      "source_line": 190
+    },
+    {
+      "key": "entities_distance_color",
+      "helper_seed": "0x6f6c",
+      "offset": "0x3c",
+      "value_bits": "0x3f800000",
+      "source_line": 203
+    },
+    {
+      "key": "entities_index_color",
+      "helper_seed": "0x726f6c6f",
+      "offset": "0x30",
+      "value_bits": "0x3f800000",
+      "source_line": 216
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema": "kirkware measured-symbol-table v1",
+  "image": {
+    "file": "bootstrap-b1.dll",
+    "sha256": "0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e",
+    "payload_base": "0x1E5DCC00000",
+    "rva_rule": "rva = ea - payload_base"
+  },
+  "notes": [
+    "One entry per measured function body. rva is the payload-image RVA.",
+    "port names the kirkware source that reproduces the body.",
+    "status: measured = decompile read end to end; ported = implemented in port; live = proven in-game.",
+    "Never add an entry without a decompile file path."
+  ],
+  "entries": [
+    {"rva": "0x848C0", "name": "fs root registrar", "contract": "register 0x84660 under key \"fs\" via 0x599F0", "decompile": "functions/000848c0.c", "port": "lua_runtime.cpp FsDispatch", "status": "ported"},
+    {"rva": "0x84660", "name": "fs table builder", "members": ["read","write","isfile","isfolder","listfiles","makefolder","delfolder","delfile","append","sanitize","extname","filename","dirname","join","forward","backward"], "decompile": "functions/00084660.c", "port": "interstellar_registry.hpp + FsDispatch", "status": "ported"},
+    {"rva": "0x2920", "name": "forbidden write extensions", "contract": "set of .exe .scr .bat .com .csh .msi .vb .vbs .vbe .ws .wsf .wsh .ps1 (13)", "decompile": "functions/00002920.c", "port": "ForbiddenExtension", "status": "ported"},
+    {"rva": "0x4C71B8", "name": "ascii uppercase mapper", "contract": "a-z minus 32; locale branch 0xC7058 when TLS flag set", "decompile": "functions/004c71b8.c", "port": "UpperAscii", "status": "ported"},
+    {"rva": "0x4C718C", "name": "ascii lowercase mapper", "contract": "A-Z plus 32; locale branch 0xC6F24 when TLS flag set", "decompile": "functions/004c718c.c", "port": "LowerAscii", "status": "ported"},
+    {"rva": "0x80B20", "name": "fs.sanitize", "contract": "copy arg, run 0x80140, push string, return 1", "decompile": "functions/00080b20.c", "port": "FsDispatch sanitize", "status": "ported"},
+    {"rva": "0x80140", "name": "sanitize body", "contract": "keep printable ASCII 0x20..0x7E; trim trailing spaces/dots; uppercase copy looked up in reserved-name set {CON,PRN,AUX,NUL,COM1-9,LPT1-9}; match appends \"_safe\"; empty -> \"blank\"", "decompile": "functions/00080140.c", "port": "SanitizeName", "status": "ported"},
+    {"rva": "0x80E20", "name": "fs.read", "contract": "root C:\\secretservice\\workspace; escape -> raise \"fs.read, attempt to escape directory\"; missing -> raise \"fs.read, file does not exist\"; push contents, return 1", "decompile": "functions/00080e20.c", "port": "FsDispatch read", "status": "ported"},
+    {"rva": "0x817E0", "name": "fs.write", "contract": "escape raise; PathFindExtensionA on full path, lowercase, exact vs 13-list -> raise \"fs.write, forbidden extension\"; ofstream trunc; open fail -> raise \"fs.write, failed to open file for writing\"; return 0", "decompile": "functions/000817e0.c", "port": "FsDispatch write", "status": "ported"},
+    {"rva": "0x81EC0", "name": "fs.isfile", "contract": "status==2 pushboolean; escape raise \"fs.isfile, attempt to escape directory\"; return 1", "decompile": "functions/00081ec0.c", "port": "FsDispatch isfile", "status": "ported"},
+    {"rva": "0x822D0", "name": "fs.isfolder", "contract": "status==3 pushboolean; escape raise \"fs.isfolder, attempt to escape directory\"; return 1", "decompile": "functions/000822d0.c", "port": "FsDispatch isfolder", "status": "ported"},
+    {"rva": "0x82630", "name": "fs.listfiles", "contract": "escape raise; newtable + rawseti per entry; push table, return 1", "decompile": "functions/00082630.c", "port": "FsDispatch listfiles", "status": "ported"},
+    {"rva": "0x82E00", "name": "fs.makefolder", "contract": "escape raise; create_directories, pushboolean(result), return 0 (result discarded)", "decompile": "functions/00082e00.c", "port": "FsDispatch makefolder", "status": "ported"},
+    {"rva": "0x831D0", "name": "fs.delfolder", "contract": "escape raise; non-recursive remove via 0x7D540; false -> raise \"fs.delfolder, folder does not exist or could not be deleted\"; return 0", "decompile": "functions/000831d0.c", "port": "FsDispatch delfolder", "status": "ported"},
+    {"rva": "0x83740", "name": "fs.delfile", "contract": "escape raise; DeleteFileW via 0x0A14B0; fail -> raise \"fs.delfile, file does not exist or could not be deleted\"; return 0", "decompile": "functions/00083740.c", "port": "FsDispatch delfile", "status": "ported"},
+    {"rva": "0x83EE0", "name": "fs.append", "contract": "escape raise; extension list raise; target must be existing file (status==2) else raise \"fs.append, file does not exist\"; ofstream app; return 0", "decompile": "functions/00083ee0.c", "port": "FsDispatch append", "status": "ported"},
+    {"rva": "0x7F1B0", "name": "fs.extname", "contract": "strext helper path; push string, return 1", "decompile": "functions/0007f1b0.c", "port": "FsDispatch extname", "status": "ported"},
+    {"rva": "0x7F760", "name": "fs.filename", "contract": "strext helper path; push string, return 1", "decompile": "functions/0007f760.c", "port": "FsDispatch filename", "status": "ported"},
+    {"rva": "0x7FBF0", "name": "fs.dirname", "contract": "strext helper path; push string, return 1", "decompile": "functions/0007fbf0.c", "port": "FsDispatch dirname", "status": "ported"},
+    {"rva": "0x7EA60", "name": "fs.join", "contract": "join wide args with backslash; push string, return 1", "decompile": "functions/0007ea60.c", "port": "JoinFs", "status": "ported"},
+    {"rva": "0x7F000", "name": "fs.forward", "contract": "backslash -> forward slash; push string, return 1", "decompile": "functions/0007f000.c", "port": "FsDispatch forward", "status": "ported"},
+    {"rva": "0x7F040", "name": "fs.backward", "contract": "forward slash -> backslash; push string, return 1", "decompile": "functions/0007f040.c", "port": "FsDispatch backward", "status": "ported"},
+    {"rva": "0x7A910", "name": "strext core", "contract": "drive/root aware path splitting used by extname/filename/dirname", "decompile": "functions/0007a910.c", "port": "std::filesystem equivalents (documented gap: drive-root edge cases)", "status": "measured"},
+    {"rva": "0x7A4E0", "name": "path prefix scanner", "contract": "skips drive/UNC prefixes, returns filename start", "decompile": "functions/0007a4e0.c", "port": "std::filesystem equivalents", "status": "measured"},
+    {"rva": "0x7A660", "name": "dirname helper", "contract": "path root aware parent extraction", "decompile": "functions/0007a660.c", "port": "std::filesystem parent_path", "status": "measured"},
+    {"rva": "0x7CEA0", "name": "file status", "contract": "GetFileAttributesW wrapper; type 2 = file, 3 = directory", "decompile": "functions/0007cea0.c", "port": "is_regular_file / is_directory", "status": "ported"},
+    {"rva": "0x7D540", "name": "non-recursive delete", "contract": "RemoveDirectory/DeleteFile wrapper returning success bool", "decompile": "functions/0007d540.c", "port": "std::filesystem::remove", "status": "ported"},
+    {"rva": "0x94EC0", "name": "linker.net table builder", "contract": "14 channel slots resolved against the client net library", "decompile": "functions/00094ec0.c", "port": "LinkerDispatch", "status": "live"},
+    {"rva": "0x94A70", "name": "linker.net.GetList", "contract": "enumerate ids 1..8096 via util.NetworkIDToString", "decompile": "functions/00094a70.c", "port": "NetExpression GetList", "status": "live"},
+    {"rva": "0x968F0", "name": "linker NW getter table", "contract": "NW getters over client state", "decompile": "functions/000968f0.c", "port": "LinkerDispatch nvar/NW", "status": "live"},
+    {"rva": "0x97790", "name": "linker.nvar table", "contract": "DT getters over entity GetDT*", "decompile": "functions/00097790.c", "port": "LinkerDispatch nvar", "status": "live"}
+  ]
+}

@@ -1,0 +1,120 @@
+Phase 2t - smooth auto-strafe 0x2F56E0 + avoid-collision 0x2F4ED0 (2026-12-12)
+================================================================================
+
+Images
+------
+- Active payload image: kirkware/source/assets/active-image-b1.bin
+  SHA-256 22679533585d62dc8bad322938823d6e89a7b4a92def46aa0ebb9f00f48e56ac
+- Decompiles: research/decompile/ida-decompilation-named/functions/
+  002f56e0.c (2,090 bytes) and 002f4ed0.c (2,052 bytes)
+- Annotated disassembly: %TEMP%\kwdump\disasm_2f56e0.txt,
+  disasm_2f4ed0.txt (interpreter constants resolved to image RVAs)
+
+0x2F4ED0 - avoid-collision helper (measured)
+--------------------------------------------
+Signature (cmd rcx, pawn rdx): actually (pawn rcx, speed2d xmm1, float* ref
+r8). Gates in order: config byte misc_auto_strafe_avoid_collision, non-null
+pawn, engine trace global 0x7EA898, globals 0x7EA8B8, speed2d < 0.5 (ordered;
+NaN passes). Both sweeps use hull Ray_t InitRay from the netvars m_vecMins /
+m_vecMaxs, mask 0x201400B, CTraceFilter vtable 0x643970 skipping the pawn
+(type 0 everything). Trace 1: origin = entity vtable slot 9 (+0x48), forward
+basis from AngleVectors(0, yaw, 0) through 0x5F00 with the denorm normaliser,
+reach = dir*speed*interval*3. Exit on fraction >= 1 (NaN exits) or
+|normal.z| >= 1e-4 (NaN exits). Slide math on speed-scaled components:
+
+  proj = (sy*ny + sx*nx) + sz*nz
+  tx = sx - nx*proj;  ty = sy - ny*proj
+  t  = ny*ty + nx*tx + (sz - nz*proj)*nz
+  if (t < 0) { t = min(t, -0.03125); tx -= nx*t; ty -= ny*t; }
+  exit when tx^2 + ty^2 <= 1e-4 (NaN exits)
+  heading = atan2(ty, tx) * RAD2DEG
+  if |remainder(heading - *ref, 360)| > 90: heading += 180
+Trace 2 starts at endpos1 + dir*maxspeed*interval (sv_maxspeed, 320 fallback)
+and rises by (step + 0.03125) on Z (m_flStepSize; <= 0 or NaN -> 18).
+Write *ref = remainder(heading, 360) is skipped only when trace 2 starts solid
+without being all solid.
+
+0x2F56E0 - smooth style-3 producer (measured)
+---------------------------------------------
+Signature (cmd rcx, pawn rdx). Null cmd or null pawn -> return. Velocity
+netvar m_vecVelocity[0] read #1; speed3d = sqrt((vy^2 + vx^2) + vz^2);
+10.0 > speed3d exits (ordered; NaN passes). Keys forward/left/back/right are
+config ints behind the old IInputSystem ABI: VirtualKeyToButtonCode
+(vtable+0x168, vk 0 inactive, -1 rejects) then IsButtonDown (vtable+0x78).
+Angle table (forward dominates, then back):
+  fwd+left 45   fwd+right -45   fwd 0
+  back+left 135 back+right -135 back 180 (every back combo also zeroes
+  cmd->move.x +0x14; the tail overwrites it)
+  left 90       right -90       none 0
+Any key adds remainder(angle, 360) to the reference-yaw global 0x7CE984
+(unconditional write after the gates, including angle 0). Smooth factor =
+1.0 - 0.15*(1.0 - cfg*0.01). Velocity read #2, speed2d =
+sqrt((vy^2 + vx^2) + 0.0). ref_local = remainder(ref_global, 360);
+AvoidCollision(pawn, speed2d, &ref_local). If speed2d ordered <= 0.5:
+cmd->move.x = 450, nothing else. Else:
+  a = remainder(ref_local - atan2(vy,vx)*RAD2DEG, 360)
+  move.x = clamp(5850/speed2d, +-450)  (pointer-select; NaN stays ratio)
+  move.y = a > 0 ? -450 : +450         (NaN -> +450)
+  ref_global = remainder(ref_local - a*smooth, 360)
+
+Frozen replays
+--------------
+- tools/avoid_collision_oracle.py: whole-body Unicorn replay of
+  [0x2F4ED0, +2,052) with config/netvars/InitRay/traces/atan2/remainder/cvar
+  decode substituted; 24 rows in tests/payload/avoid_collision_vectors.txt.
+- tools/autostrafe_smooth_oracle.py: whole-body replay of
+  [0x2F56E0, 0x2F5E8C) with netvar lookups, operator new/delete, config int
+  getter 0x10150, old-input-ABI slots 0x168/0x78, sqrt/remainder/atan2 and
+  the 0x2F4ED0 seam substituted; 27 rows in
+  tests/payload/autostrafe_smooth_vectors.txt (gates, missing netvar, speed
+  NaN/low, every key combo, vk/input/button gates, ref seed, avoid add,
+  slow path, clamp, vel2 divergence, smooth 50/100).
+- Frozen rows measured: no_keys writes (58.5, 450) at speed 100; fwd+left
+  writes (-450) and ref 6.75 at smooth 0; speed NaN runs and produces
+  move.x NaN, move.y 450, ref NaN; back combos write the same magnitudes.
+- tests/payload/avoid_collision_test.cpp and autostrafe_smooth_test.cpp
+  replay every row; both green:
+  PASS avoid-collision: 24 original-byte rows (gates, wall slide, second
+       sweep, hull, yaw write)
+  PASS smooth auto-strafe: 27 original-byte rows (gates, key angles, smooth
+       factor, avoid seam, clamp, slow path)
+
+Live wiring
+-----------
+- gameplay-next/autostrafe_smooth.hpp: RunSmoothStrafe kernel.
+- gameplay-next/avoid_collision.hpp: RunAvoidCollision kernel (phase2t part 1)
+  now called from the smooth body's seam.
+- gameplay-next/movement.hpp: style-3 delegate runs RunSmoothStyle3 with the
+  world env. The entry body (0x2F5F10) now reports wrote_reference only for
+  style 0; style 3's delegate owns the reference global exactly like the
+  module global. MovementEnv carries pawn/origin/hull/step/interval/
+  max_speed/trace capabilities.
+- sdk/trace_client: TraceHullSkipTwo + Ray_t::InitHull with the measured
+  InitRay layout (start + centre offset, extents (maxs-mins)/2, is_ray when
+  extents^2 < 1e-6, is_swept when delta^2 != 0, flags at +0x48/+0x49, older
+  0x40 copy preserved).
+- core.cpp: AvoidCollisionTraceBridge calls TraceHullSkipTwo with the
+  reference mask and skips the local pawn; TickContext carries
+  have_globals/have_engine_trace/sv_maxspeed/avoid_trace/context. sv_maxspeed
+  reads the live ConVar (plain int32 at +0x58 through FindVar slot 12) with
+  the reference 320 fallback.
+- netvar_resolver: m_vecMins / m_vecMaxs / m_flStepSize resolved by name
+  (vector tail derived from x when element metadata is absent); snapshot
+  carries local_mins/local_maxs/local_step_size.
+- The four smooth directional keys are the raw config vk codes polled with
+  GetAsyncKeyState in core.cpp (vk 0 inactive), matching the measured
+  no-style raw-button gate; style-3 ignores the legacy stand-in configs
+  (strafe/forward override, sidemove speed), proven by movement_test.
+- movement_test style-3 block rewritten to the measured body (pawn gate,
+  speed scaling, key-angle yaw, smooth 0 vs 100 correction, avoid gate-off
+  without tracer).
+
+Verification
+------------
+- Data plane: PASS avoid-collision 24 rows, PASS smooth auto-strafe 27 rows,
+  movement/combat/autostrafe suites green.
+- .\GATE.ps1: data-plane, phase2..2l, chams-relation, gui-parity all PASS
+  (187 tests) after regenerating FEATURE_MATRIX line refs.
+- original-parity.csv regenerated: 246 rows -> 107 ported / 34 aliased /
+  105 missing (cheat 50 / 34 / 13); 0x2F4ED0 and 0x2F56E0 now ported with
+  real source hits (6 and 4).

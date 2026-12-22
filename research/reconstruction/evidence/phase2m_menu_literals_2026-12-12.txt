@@ -1,0 +1,64 @@
+Phase 2m - initialize_pages widget literals (menu label/bounds/format fidelity)
+================================================================================
+
+Date: 2026-12-12 04:05 local
+Source of truth: the 11 unnamed bodies in parity/original-parity.csv that carry
+`ui::initialize_pages` lambda names (0x2EC7D0..0x2EE8E0), decompiled from
+bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e.
+Cross-checks: parity/inputs/menu-metadata/menu_catalog.json defaults, live
+original screenshot research/reconstruction/evidence/phase0-menu-live-20261209.png
+(labels render lowercase).
+
+Measured widget literals
+------------------------
+| RVA | key | label literal | widget | bounds | format |
+|------|-----|---------------|--------|--------|--------|
+| 0x2EC7D0 | misc_aspect_ratio | "aspect ratio" | slider kind 8 | 0.5 .. 2.0 | "%.2f%" |
+| 0x2EC960 | misc_zoom_amount | "zoom amount" | slider kind 8 | 1.0 .. 40.0 | "%.f%" |
+| 0x2ECB20 | misc_auto_pistol_delay | "auto pistol delay" | slider kind 8 | 0.0 .. 0.9 | "%.1f ms" |
+| 0x2ECC90 | misc_engine_pred_fix | "fix low fps" | toggle | - | - |
+| 0x2ECE00 | misc_block_luacmd_log | "log to console ##luacmd" | toggle | - | - |
+| 0x2ECF30 | misc_anonymous_join_leave_notify | "join / leave notifications" | toggle | - | - |
+| 0x2ED060 | misc_safe_mode_alert | "safe mode alert" | toggle | - | - |
+| 0x2EE2C0 | esp_player_weapon_class_name | "display class name" | toggle | - | - |
+| 0x2EE5A0 | rage_antiaim_micromove | "micromove" | toggle + help | - | - |
+| 0x2EE7B0 | rage_custom_seed | "seed" | slider kind 4 | 1 .. 255 | "%d %" |
+| 0x2EE8E0 | rage_quantize_movement | "quantize movement ##rage" | toggle + help | - | - |
+
+Decoding notes:
+- Slider bounds are the two float pointers passed to 0x211570 (a4 = min,
+  a5 = max; 0x211570 forwards them to the draw helper 0x2111D0 at line 169).
+  In the lambdas the pointers are &v8 (first) and &v7 (second), loaded as
+  LODWORD constants: 1056964608=0.5f, 1073741824=2.0f; 1065353216=1.0f,
+  1109393408=40.0f; 0=0.0f, 1063675494=0.9f (0x3F666666); 1 and 255 for the
+  int slider (kind 4, "%d %").
+- The original toggle/slider constructors are passed the raw lowercase
+  literal; the live original renders that literal verbatim (screenshot). The
+  "##" suffixes are ImGui ids, invisible.
+- 0x2EE5A0 and 0x2EE8E0 attach help through 0x2A1A00 with the literals
+  "the cheat will micromove in an attempt to extend the fake angle." and
+  "quantize forward/side move to 2500/5000/7500/10000 (e.g. for anticheats
+  that restrict movement values)." 0x2ECC90 attaches
+  "fixes some issues caused by low fps, but may cause issues on certain
+  servers, such as problems with jumping or movement."
+
+Changes landed
+--------------
+The live menu is the data-driven table recovered_menu_data.h; it already
+carried every literal above byte-exactly, and recovered_widget_args.h arms the
+three help markers. The drift was in the legacy SettingDef table (kSettings in
+menu_config.hpp) that feeds ConfigManager::ApplyDefaults and the uncompiled
+menu_render.cpp:
+- kSettings: 11 labels aligned to the measured literals; misc_zoom_amount
+  becomes 1.0..40.0 "%.f%"; misc_auto_pistol_delay 0.0..0.9 "%.1f ms";
+  misc_aspect_ratio 0.5..2.0 "%.2f%"; rage_custom_seed 1..255 with label
+  "seed"; misc_safe_mode_alert row added (the key already existed in
+  native_schema/scalar_defaults and the core.cpp safe-mode alert consumer but
+  had no kSettings row, so ApplyDefaults skipped it).
+
+Files
+-----
+source/payload/menu/menu_config.hpp
+parity/original-parity.csv (11 rows remain "missing" until the builder learns
+lambda-body aliases; their behavior is now byte-literally represented in the
+menu table)

@@ -1,0 +1,41 @@
+; RVA 0x332B30  EA 0x1E5DCF32B30  size 654
+; name sub_1E5DCF32B30
+; hexrays refused (frame build raised TypeError); listing exported
+
+000001E5DCF32B30  push    rbp
+000001E5DCF32B32  lea     rbp, [rsp-57h]
+000001E5DCF32B37  sub     rsp, 0A0h
+000001E5DCF32B3E  mov     rdx, [rcx]
+000001E5DCF32B41  mov     ecx, [rdx]
+000001E5DCF32B43  test    ecx, ecx
+000001E5DCF32B45  jz      loc_1E5DCF32DAC
+000001E5DCF32B4B  sub     ecx, 1
+000001E5DCF32B4E  jz      loc_1E5DCF32D9F
+000001E5DCF32B54  sub     ecx, 1
+000001E5DCF32B57  jz      loc_1E5DCF32DB5
+000001E5DCF32B5D  sub     ecx, 1
+000001E5DCF32B60  jz      short loc_1E5DCF32B78
+000001E5DCF32B62  cmp     ecx, 1
+000001E5DCF32B65  jnz     loc_1E5DCF32DB5
+000001E5DCF32B6B  add     rsp, 0A0h
+000001E5DCF32B72  pop     rbp
+000001E5DCF32B73  jmp     near ptr sub_1E5DCF2E4B0
+000001E5DCF32B78  mov     [rsp+0A0h+arg_0], rbx
+000001E5DCF32B80  mov     [rsp+0A0h+arg_8], rsi
+000001E5DCF32B88  mov     [rsp+0A0h+arg_10], rdi
+000001E5DCF32B90  mov     [rsp+0A0h+var_8], r12
+000001E5DCF32B98  mov     [rsp+0A0h+var_10], r13
+000001E5DCF32BA0  mov     [rsp+0A0h+var_18], r14
+000001E5DCF32BA8  mov     [rsp+0A0h+var_20], r15
+000001E5DCF32BB0  jmp     loc_1E5DDC0ACBF
+000001E5DCF32BB5  push    rax
+000001E5DCF32BB8  jns     short near ptr loc_1E5DCF32B98+2
+000001E5DCF32D98  db 61h, 88h, 0DBh, 88h, 0DBh, 88h, 0C0h
+000001E5DCF32D9F  add     rsp, 0A0h
+000001E5DCF32DA6  pop     rbp
+000001E5DCF32DA7  jmp     sub_1E5DCF32530
+000001E5DCF32DAC  mov     rcx, [rdx+8]
+000001E5DCF32DB0  call    sub_1E5DCF2FE50
+000001E5DCF32DB5  add     rsp, 0A0h
+000001E5DCF32DBC  pop     rbp
+000001E5DCF32DBD  retn

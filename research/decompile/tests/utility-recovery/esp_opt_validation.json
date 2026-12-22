@@ -1,0 +1,32 @@
+{
+  "pair": [
+    "0x2a6a00 membership in [0xb6b810], [0xb6b818)",
+    "0x2a6b00 membership in [0xb6b828], [0xb6b830)"
+  ],
+  "element": "8 bytes",
+  "probes": {
+    "list_a": 373,
+    "list_b": 373
+  },
+  "green": "PASS",
+  "mutants_killed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "mutants_survived": [],
+  "pinned": [
+    "an empty list writes 0 and reads no element",
+    "exactly 8 bytes are read at *arg0",
+    "exactly 1 byte is written at *arg1",
+    "the answer comes from the function's own global pair"
+  ],
+  "substitution": "__isa_enabled at 0x6f8bdc patched 0x6e -> 0x4e once before emulation, because Unicorn 2.1.4 has no 256-bit AVX; the vendored __std_find_trivial_8 then takes its own SSE4.2 and scalar paths, and 114 of 373 vectors per function are re-verified against the unpatched image",
+  "excluded": "none; no SSE arithmetic touches the vectors, so the two-NaN-operand exclusion does not apply",
+  "note": "bounded leaf replay; two membership helpers, not a feature. RAX is not a result (SETNE writes only AL) and is not modelled. What the global lists hold is not established by these leaves"
+}

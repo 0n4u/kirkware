@@ -1,0 +1,29 @@
+// RVA 0x65510  EA 0x1E5DCC65510  size 116
+// name bxz::detail::z_stream_wrapper::vfunc1
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+__int64 __fastcall bxz::detail::z_stream_wrapper::vfunc1(__int64 a1)
+{
+  __int64 v2; // rcx
+  __int64 result; // rax
+  int v4; // ebx
+  _QWORD v5[4]; // [rsp+20h] [rbp-68h] BYREF
+  _BYTE v6[72]; // [rsp+40h] [rbp-48h] BYREF
+
+  v2 = a1 + 8;
+  if ( !a1 )
+    v2 = 0;
+  result = sub_1E5DCF49FF0(v2);
+  v4 = result;
+  *(_DWORD *)(a1 + 100) = result;
+  if ( (unsigned int)result > 1 )
+  {
+    sub_1E5DCC0CA20((__int64)v5, *(_QWORD *)(a1 + 40));
+    sub_1E5DCC64E90((__int64)v6, v5, v4);
+    sub_1E5DD0BE040(v6, &_TI2_AVzException_bxz__);
+    JUMPOUT(0x1E5DCC65583LL);
+  }
+  return result;
+}
+

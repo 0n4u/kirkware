@@ -1,0 +1,410 @@
+{
+  "pid": 20636,
+  "created": 1793259374.5868511,
+  "scope": "read-only, private/local map, default-disabled gameplay features",
+  "complete": true,
+  "samples": [
+    {
+      "time": "2026-10-29T03:00:07.494446-05:00",
+      "elapsed_seconds": 0.0,
+      "identity_ok": true,
+      "alive": true,
+      "window_responsive": true,
+      "payload_ready": 1,
+      "renderer_hook_flag": 1,
+      "cpu_seconds": 139.0,
+      "rss_bytes": 593068032,
+      "new_error_log_bytes": {
+        "kirkware-injection-errors.log": 0,
+        "kirkware-hook-failures.log": 0
+      },
+      "ok": true
+    },
+    {
+      "time": "2026-10-29T03:00:12.536445-05:00",
+      "elapsed_seconds": 5.031,
+      "identity_ok": true,
+      "alive": true,
+      "window_responsive": true,
+      "payload_ready": 1,
+      "renderer_hook_flag": 1,
+      "cpu_seconds": 140.078,
+      "rss_bytes": 593272832,
+      "new_error_log_bytes": {
+        "kirkware-injection-errors.log": 0,
+        "kirkware-hook-failures.log": 0
+      },
+      "ok": true
+    },
+    {
+      "time": "2026-10-29T03:00:17.550535-05:00",
+      "elapsed_seconds": 10.047,
+      "identity_ok": true,
+      "alive": true,
+      "window_responsive": true,
+      "payload_ready": 1,
+      "renderer_hook_flag": 1,
+      "cpu_seconds": 141.234,
+      "rss_bytes": 593108992,
+      "new_error_log_bytes": {
+        "kirkware-injection-errors.log": 0,
+        "kirkware-hook-failures.log": 0
+      },
+      "ok": true
+    },
+    {
+      "time": "2026-10-29T03:00:22.564382-05:00",
+      "elapsed_seconds": 15.062,
+      "identity_ok": true,
+      "alive": true,
+      "window_responsive": true,
+      "payload_ready": 1,
+      "renderer_hook_flag": 1,
+      "cpu_seconds": 142.344,
+      "rss_bytes": 592457728,
+      "new_error_log_bytes": {
+        "kirkware-injection-errors.log": 0,
+        "kirkware-hook-failures.log": 0
+      },
+      "ok": true
+    },
+    {
+      "time": "2026-10-29T03:00:27.565931-05:00",
+      "elapsed_seconds": 20.062,
+      "identity_ok": true,
+      "alive": true,
+      "window_responsive": true,
+      "payload_ready": 1,
+      "renderer_hook_flag": 1,
+      "cpu_seconds": 143.344,
+      "rss_bytes": 592457728,
+      "new_error_log_bytes": {
+        "kirkware-injection-errors.log": 0,
+        "kirkware-hook-failures.log": 0
+      },
+      "ok": true
+    },
+    {
+      "time": "2026-10-29T03:00:32.592426-05:00",
+      "elapsed_seconds": 25.094,
+      "identity_ok": true,
+      "alive": true,
+      "window_responsive": true,
+      "payload_ready": 1,
+      "renderer_hook_flag": 1,
+      "cpu_seconds": 144.375,
+      "rss_bytes": 592457728,
+      "new_error_log_bytes": {
+        "kirkware-injection-errors.log": 0,
+        "kirkware-hook-failures.log": 0
+      },
+      "ok": true
+    },
+    {
+      "time": "2026-10-29T03:00:37.611587-05:00",
+      "elapsed_seconds": 30.109,
+      "identity_ok": true,
+      "alive": true,
+      "window_responsive": true,
+      "payload_ready": 1,
+      "renderer_hook_flag": 1,
+      "cpu_seconds": 145.547,
+      "rss_bytes": 592691200,
+      "new_error_log_bytes": {
+        "kirkware-injection-errors.log": 0,
+        "kirkware-hook-failures.log": 0
+      },
+      "ok": true
+    },
+    {
+      "time": "2026-10-29T03:00:42.616976-05:00",
+      "elapsed_seconds": 35.125,
+      "identity_ok": true,
+      "alive": true,
+      "window_responsive": true,
+      "payload_ready": 1,
+      "renderer_hook_flag": 1,
+      "cpu_seconds": 146.578,
+      "rss_bytes": 592699392,
+      "new_error_log_bytes": {
+        "kirkware-injection-errors.log": 0,
+        "kirkware-hook-failures.log": 0
+      },
+      "ok": true
+    },
+    {
+      "time": "2026-10-29T03:00:47.621299-05:00",
+      "elapsed_seconds": 40.125,
+      "identity_ok": true,
+      "alive": true,
+      "window_responsive": true,
+      "payload_ready": 1,
+      "renderer_hook_flag": 1,
+      "cpu_seconds": 147.594,
+      "rss_bytes": 592740352,
+      "new_error_log_bytes": {
+        "kirkware-injection-errors.log": 0,
+        "kirkware-hook-failures.log": 0
+      },
+      "ok": true
+    },
+    {
+      "time": "2026-10-29T03:00:52.650651-05:00",
+      "elapsed_seconds": 45.156,
+      "identity_ok": true,
+      "alive": true,
+      "window_responsive": true,
+      "payload_ready": 1,
+      "renderer_hook_flag": 1,
+      "cpu_seconds": 148.703,
+      "rss_bytes": 592740352,
+      "new_error_log_bytes": {
+        "kirkware-injection-errors.log": 0,
+        "kirkware-hook-failures.log": 0
+      },
+      "ok": true
+    },
+    {
+      "time": "2026-10-29T03:00:57.673282-05:00",
+      "elapsed_seconds": 50.172,
+      "identity_ok": true,
+      "alive": true,
+      "window_responsive": true,
+      "payload_ready": 1,
+      "renderer_hook_flag": 1,
+      "cpu_seconds": 149.953,
+      "rss_bytes": 592879616,
+      "new_error_log_bytes": {
+        "kirkware-injection-errors.log": 0,
+        "kirkware-hook-failures.log": 0
+      },
+      "ok": true
+    },
+    {
+      "time": "2026-10-29T03:01:02.720555-05:00",
+      "elapsed_seconds": 55.219,
+      "identity_ok": true,
+      "alive": true,
+      "window_responsive": true,
+      "payload_ready": 1,
+      "renderer_hook_flag": 1,
+      "cpu_seconds": 151.109,
+      "rss_bytes": 592879616,
+      "new_error_log_bytes": {
+        "kirkware-injection-errors.log": 0,
+        "kirkware-hook-failures.log": 0
+      },
+      "ok": true
+    },
+    {
+      "time": "2026-10-29T03:01:07.745053-05:00",
+      "elapsed_seconds": 60.25,
+      "identity_ok": true,
+      "alive": true,
+      "window_responsive": true,
+      "payload_ready": 1,
+      "renderer_hook_flag": 1,
+      "cpu_seconds": 152.172,
+      "rss_bytes": 592883712,
+      "new_error_log_bytes": {
+        "kirkware-injection-errors.log": 0,
+        "kirkware-hook-failures.log": 0
+      },
+      "ok": true
+    },
+    {
+      "time": "2026-10-29T03:01:12.746641-05:00",
+      "elapsed_seconds": 65.25,
+      "identity_ok": true,
+      "alive": true,
+      "window_responsive": true,
+      "payload_ready": 1,
+      "renderer_hook_flag": 1,
+      "cpu_seconds": 153.312,
+      "rss_bytes": 592883712,
+      "new_error_log_bytes": {
+        "kirkware-injection-errors.log": 0,
+        "kirkware-hook-failures.log": 0
+      },
+      "ok": true
+    },
+    {
+      "time": "2026-10-29T03:01:17.797135-05:00",
+      "elapsed_seconds": 70.297,
+      "identity_ok": true,
+      "alive": true,
+      "window_responsive": true,
+      "payload_ready": 1,
+      "renderer_hook_flag": 1,
+      "cpu_seconds": 154.094,
+      "rss_bytes": 592883712,
+      "new_error_log_bytes": {
+        "kirkware-injection-errors.log": 0,
+        "kirkware-hook-failures.log": 0
+      },
+      "ok": true
+    },
+    {
+      "time": "2026-10-29T03:01:22.804927-05:00",
+      "elapsed_seconds": 75.312,
+      "identity_ok": true,
+      "alive": true,
+      "window_responsive": true,
+      "payload_ready": 1,
+      "renderer_hook_flag": 1,
+      "cpu_seconds": 154.906,
+      "rss_bytes": 592883712,
+      "new_error_log_bytes": {
+        "kirkware-injection-errors.log": 0,
+        "kirkware-hook-failures.log": 0
+      },
+      "ok": true
+    },
+    {
+      "time": "2026-10-29T03:01:27.855655-05:00",
+      "elapsed_seconds": 80.359,
+      "identity_ok": true,
+      "alive": true,
+      "window_responsive": true,
+      "payload_ready": 1,
+      "renderer_hook_flag": 1,
+      "cpu_seconds": 155.672,
+      "rss_bytes": 592883712,
+      "new_error_log_bytes": {
+        "kirkware-injection-errors.log": 0,
+        "kirkware-hook-failures.log": 0
+      },
+      "ok": true
+    },
+    {
+      "time": "2026-10-29T03:01:32.905033-05:00",
+      "elapsed_seconds": 85.406,
+      "identity_ok": true,
+      "alive": true,
+      "window_responsive": true,
+      "payload_ready": 1,
+      "renderer_hook_flag": 1,
+      "cpu_seconds": 156.625,
+      "rss_bytes": 592887808,
+      "new_error_log_bytes": {
+        "kirkware-injection-errors.log": 0,
+        "kirkware-hook-failures.log": 0
+      },
+      "ok": true
+    },
+    {
+      "time": "2026-10-29T03:01:37.954991-05:00",
+      "elapsed_seconds": 90.453,
+      "identity_ok": true,
+      "alive": true,
+      "window_responsive": true,
+      "payload_ready": 1,
+      "renderer_hook_flag": 1,
+      "cpu_seconds": 157.531,
+      "rss_bytes": 592887808,
+      "new_error_log_bytes": {
+        "kirkware-injection-errors.log": 0,
+        "kirkware-hook-failures.log": 0
+      },
+      "ok": true
+    },
+    {
+      "time": "2026-10-29T03:01:43.005408-05:00",
+      "elapsed_seconds": 95.5,
+      "identity_ok": true,
+      "alive": true,
+      "window_responsive": true,
+      "payload_ready": 1,
+      "renderer_hook_flag": 1,
+      "cpu_seconds": 158.422,
+      "rss_bytes": 593072128,
+      "new_error_log_bytes": {
+        "kirkware-injection-errors.log": 0,
+        "kirkware-hook-failures.log": 0
+      },
+      "ok": true
+    },
+    {
+      "time": "2026-10-29T03:01:48.055170-05:00",
+      "elapsed_seconds": 100.562,
+      "identity_ok": true,
+      "alive": true,
+      "window_responsive": true,
+      "payload_ready": 1,
+      "renderer_hook_flag": 1,
+      "cpu_seconds": 159.422,
+      "rss_bytes": 593276928,
+      "new_error_log_bytes": {
+        "kirkware-injection-errors.log": 0,
+        "kirkware-hook-failures.log": 0
+      },
+      "ok": true
+    },
+    {
+      "time": "2026-10-29T03:01:53.105430-05:00",
+      "elapsed_seconds": 105.609,
+      "identity_ok": true,
+      "alive": true,
+      "window_responsive": true,
+      "payload_ready": 1,
+      "renderer_hook_flag": 1,
+      "cpu_seconds": 160.359,
+      "rss_bytes": 593481728,
+      "new_error_log_bytes": {
+        "kirkware-injection-errors.log": 0,
+        "kirkware-hook-failures.log": 0
+      },
+      "ok": true
+    },
+    {
+      "time": "2026-10-29T03:01:58.155397-05:00",
+      "elapsed_seconds": 110.656,
+      "identity_ok": true,
+      "alive": true,
+      "window_responsive": true,
+      "payload_ready": 1,
+      "renderer_hook_flag": 1,
+      "cpu_seconds": 161.266,
+      "rss_bytes": 593690624,
+      "new_error_log_bytes": {
+        "kirkware-injection-errors.log": 0,
+        "kirkware-hook-failures.log": 0
+      },
+      "ok": true
+    },
+    {
+      "time": "2026-10-29T03:02:03.170867-05:00",
+      "elapsed_seconds": 115.672,
+      "identity_ok": true,
+      "alive": true,
+      "window_responsive": true,
+      "payload_ready": 1,
+      "renderer_hook_flag": 1,
+      "cpu_seconds": 162.219,
+      "rss_bytes": 593219584,
+      "new_error_log_bytes": {
+        "kirkware-injection-errors.log": 0,
+        "kirkware-hook-failures.log": 0
+      },
+      "ok": true
+    },
+    {
+      "time": "2026-10-29T03:02:08.219204-05:00",
+      "elapsed_seconds": 120.719,
+      "identity_ok": true,
+      "alive": true,
+      "window_responsive": true,
+      "payload_ready": 1,
+      "renderer_hook_flag": 1,
+      "cpu_seconds": 163.125,
+      "rss_bytes": 592826368,
+      "new_error_log_bytes": {
+        "kirkware-injection-errors.log": 0,
+        "kirkware-hook-failures.log": 0
+      },
+      "ok": true
+    }
+  ],
+  "failure_count": 0,
+  "observed_duration_seconds": 120.75
+}

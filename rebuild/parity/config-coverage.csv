@@ -1,0 +1,433 @@
+config_key,native_type,native_present,typed_binding_count,widget_ids,contract_default_status,contract_default_value,contract_default_data_type,contract_default_source_rva,keybind_value_keys,keybind_mode_keys,keybind_mode_options,recovered_initializer_status,recovered_initializer_kind,recovered_initializer_bits,classification,persistence,backend_readers,blocker
+backtrack,b,true,1,002bd580_0190,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+backtrack_onshot,b,true,1,002bdd60_0038,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+backtrack_ticks,f,true,1,002bdd60_0077,recovered,0.0,float32,0x340590,,,,recovered,Float,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+chams_backtrack_enable,b,true,1,002b5b90_0331,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+chams_backtrack_material,i,true,1,002b5b90_0350,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+chams_backtrack_material_color,none,false,1,002b5b90_0391,recovered,1.0|1.0|1.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+chams_backtrack_material_color_options,i,true,1,002b5b90_0424,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+chams_backtrack_material_color_override_friend,b,true,1,002b5b90_0436,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+chams_backtrack_material_color_override_priority,b,true,1,002b5b90_0450,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+chams_backtrack_overlay,i,true,1,002b5b90_0369,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+chams_backtrack_overlay_color,none,false,1,002b5b90_0472,recovered,1.0|1.0|1.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+chams_backtrack_overlay_color_options,i,true,1,002b5b90_0497,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+chams_backtrack_overlay_color_override_friend,b,true,1,002b5b90_0511,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+chams_backtrack_overlay_color_override_priority,b,true,1,002b5b90_0525,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+chams_enable,b,true,1,002b5b90_0103,,,,,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+chams_hands_enable,b,true,1,002b72f0_0224,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+chams_hands_material,i,true,1,002b72f0_0243,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+chams_hands_material_color,none,false,1,002b72f0_0284,recovered,1.0|1.0|1.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+chams_hands_overlay,i,true,1,002b72f0_0262,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+chams_hands_overlay_color,none,false,1,002b72f0_0306,recovered,1.0|1.0|1.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+chams_material,i,true,1,002b5b90_0118,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+chams_material_color,none,false,1,002b5b90_0155,recovered,1.0|1.0|1.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+chams_material_color_options,i,true,1,002b5b90_0207,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+chams_material_color_override_friend,b,true,1,002b5b90_0221,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+chams_material_color_override_priority,b,true,1,002b5b90_0235,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+chams_overlay,i,true,1,002b5b90_0133,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+chams_overlay_color,none,false,1,002b5b90_0257,recovered,1.0|1.0|1.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+chams_overlay_color_options,i,true,1,002b5b90_0287,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+chams_overlay_color_override_friend,b,true,1,002b5b90_0301,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+chams_overlay_color_override_priority,b,true,1,002b5b90_0315,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+chams_selection,i,true,1,002b5b90_0071,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+chams_weapon_enable,b,true,1,002b72f0_0119,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+chams_weapon_material,i,true,1,002b72f0_0138,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+chams_weapon_material_color,none,false,1,002b72f0_0179,recovered,1.0|1.0|1.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+chams_weapon_overlay,i,true,1,002b72f0_0157,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+chams_weapon_overlay_color,none,false,1,002b72f0_0201,recovered,1.0|1.0|1.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+console_key,i,true,1,002bdfa0_0156,recovered,36,int32,0x340590,,console_key_style,,recovered,Int,0x00000024,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+console_key_style,i,true,0,,,,,,console_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+entities_box,b,true,1,002b8c20_0096,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+entities_box_color,none,false,1,002b8c20_0123,unknown,,,,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+entities_box_style,i,true,1,002edf00_0028,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+entities_click_manager_key,i,true,1,002b8c20_0335,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+entities_click_manager_key_style,i,true,0,,,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+entities_distance,b,true,1,002b8c20_0238,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+entities_distance_color,none,false,1,002b8c20_0268,unknown,,,,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+entities_dormant,b,true,1,002b8c20_0077,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+entities_enable,b,true,1,002b8c20_0053,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+entities_filter_owner,b,true,1,002b9930_0055,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+entities_hardcoded_bbox,b,true,1,002b9930_0031,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+entities_index,b,true,1,002b8c20_0187,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+entities_index_color,none,false,1,002b8c20_0214,unknown,,,,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+entities_name,b,true,1,002b8c20_0141,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+entities_name_color,none,false,1,002b8c20_0169,unknown,,,,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+entities_render_distance,i,true,1,002b8c20_0300,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_armor_color,none,false,1,002af2e0_0281,recovered,0.0|0.5|1.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_box_color,none,false,1,002af2e0_0137,recovered,1.0|1.0|1.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_box_style,i,true,1,002b1720_0046,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_font,i,true,1,002b0cb0_0070,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_font_path,s,true,0,,,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_font_size,i,true,1,002b0cb0_0165,unknown,,,,,,,recovered,Int,0x00000002,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_health_color,none,false,1,002af2e0_0252,recovered,0.0|1.0|0.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_name_color,none,false,1,002af2e0_0172,recovered,1.0|1.0|1.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_other_crosshair,b,true,1,002b3c90_0150,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_other_crosshair_color,none,false,1,002b4e60_0043,recovered,1.0|1.0|1.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_other_crosshair_outline,b,true,1,002b4e60_0145,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_other_crosshair_outline_color,none,false,1,002b4e60_0061,recovered,0.0|0.0|0.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_other_crosshair_rainbow,b,true,1,002b4e60_0103,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_other_crosshair_rotation,i,true,1,002b4e60_0206,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_other_crosshair_size,i,true,1,002b4e60_0185,recovered,20,int32,0x340590,,,,recovered,Int,0x00000014,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_other_crosshair_size_i,i,true,1,002b4e60_0288,unknown,,,,,,,recovered,Int,0x00000003,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_other_crosshair_size_s,i,true,1,002b4e60_0250,unknown,,,,,,,recovered,Int,0x0000000a,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_other_crosshair_speed,f,true,1,002b4e60_0271,recovered,0.3499999940395355,float32,0x340590,,,,recovered,Float,0x3eb33333,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_other_crosshair_speed_i,f,true,1,002b4e60_0304,recovered,0.10000000149011612,float32,0x340590,,,,recovered,Float,0x3dcccccd,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_other_crosshair_style,i,true,1,002b4e60_0082,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_other_crosshair_thickness,i,true,1,002b4e60_0165,unknown,,,,,,,recovered,Int,0x00000002,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_other_crosshair_thickness_s,i,true,1,002b4e60_0230,unknown,,,,,,,recovered,Int,0x00000002,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_other_tracer,b,true,1,002b3c90_0126,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_other_tracer_box_color,none,false,1,002b4820_0165,recovered,1.0|0.0|0.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_other_tracer_line_color,none,false,1,002b4820_0123,recovered,1.0|0.0|0.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_other_tracer_time,i,true,1,002b4820_0082,recovered,1,int32,0x340590,,,,recovered,Int,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_other_tracer_visualization,none,false,1,002b4820_0038,unknown,,,,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_override_armor,b,true,1,002b2150_0056,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_override_health,b,true,1,002b1b00_0056,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_override_team,b,true,1,002b2780_0031,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_override_team_fallback,b,true,1,002b2780_0051,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_arbar,b,true,1,002af2e0_0267,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_arbar_display_mode,i,true,1,002b2150_0050,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_arbar_gradient,none,false,1,002b2150_0101,recovered,0.0|0.0|1.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_player_arbar_style,i,true,1,002b2150_0045,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_backtrack,b,true,1,002af2e0_0541,,,,,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_backtrack_all,b,true,1,002b2d30_0051,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_backtrack_color,none,false,1,002af2e0_0547,unknown,,,,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_player_backtrack_teambased,b,true,1,002b2d30_0031,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_box,b,true,1,002af2e0_0118,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_distance,b,true,1,002af2e0_0353,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_distance_color,none,false,1,002af2e0_0371,recovered,1.0|1.0|1.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_player_dormant,b,true,1,002af2e0_0102,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_dormant_render_distance,i,true,1,002b12f0_0120,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_dormant_show_friends,b,true,1,002b12f0_0038,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_dormant_show_priority,b,true,1,002b12f0_0060,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_dormant_show_secret,b,true,1,002b12f0_0081,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_enable,b,true,1,002af2e0_0058,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_flag_cloaked,b,true,1,002af2e0_0481,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_flag_cloaked_color,none,false,1,002af2e0_0501,unknown,,,,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_player_flag_noclip,b,true,1,002af2e0_0449,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_flag_noclip_color,none,false,1,002af2e0_0467,recovered,1.0|1.0|1.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_player_friend_color,none,false,1,002e1780_0433,recovered,0.0|1.0|0.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_player_hardcoded_bbox,b,true,1,002b0cb0_0048,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_hit_notify,b,true,1,002b3c90_0080,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_hitsound,b,true,1,002b3c90_0103,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_hitsound_name,s,true,0,,,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_hitsound_type,i,true,1,002b42b0_0043,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_hitsound_volume,f,true,1,002b42b0_0150,recovered,30.0,float32,0x340590,,,,recovered,Float,0x41f00000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_hpbar,b,true,1,002af2e0_0234,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_hpbar_display_mode,i,true,1,002b1b00_0050,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_hpbar_gradient,none,false,1,002b1b00_0101,recovered,1.0|0.0|0.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_player_hpbar_style,i,true,1,002b1b00_0045,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_ignore,none,false,1,002af2e0_0082,unknown,,,,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_player_name,b,true,1,002af2e0_0153,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_name_secret,b,true,1,002b1900_0051,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_name_steam,b,true,1,002b1900_0031,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_oof,b,true,1,002af2e0_0553,,,,,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_oof_color,none,false,1,002b2f30_0073,recovered,1.0|1.0|1.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_player_oof_color_outline,none,false,1,002b2f30_0092,recovered,1.0|1.0|1.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_player_oof_distance,i,true,1,002b2f30_0033,recovered,250,int32,0x340590,,,,recovered,Int,0x000000fa,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_oof_size,i,true,1,002b2f30_0054,unknown,,,,,,,recovered,Int,0x00000005,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_priority_color,none,false,1,002e1780_0407,recovered,1.0|0.0|0.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_player_render_distance,i,true,1,002b3c90_0067,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_simulation,b,true,1,002af2e0_0417,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_simulation_color,none,false,1,002af2e0_0435,recovered,1.0|1.0|1.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_player_skeleton,b,true,1,002af2e0_0518,,,,,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_skeleton_teambased,b,true,1,002b2970_0032,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_skeleton_visible,b,true,1,002b2970_0052,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_skeleton_visible_color,none,false,1,002b2970_0091,recovered,0.0|1.0|0.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_player_team,b,true,1,002af2e0_0325,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_teambased,b,true,1,002b1720_0031,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_tung_sahur,b,true,1,002af2e0_0506,,,,,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_tung_sahur_color,none,false,1,002af2e0_0512,unknown,,,,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_player_usergroup,b,true,1,002af2e0_0191,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_velocity,b,true,1,002af2e0_0385,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_velocity_color,none,false,1,002af2e0_0403,recovered,1.0|1.0|1.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_player_weapon,b,true,1,002af2e0_0296,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_player_weapon_class_name,b,true,1,002ee2c0_0031,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_show_armor,b,true,0,,,,,,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_show_armor_color,none,false,1,002b2150_0120,recovered,1.0|1.0|1.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_show_health,b,true,0,,,,,,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_show_health_color,none,false,1,002b1b00_0120,recovered,1.0|1.0|1.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_skeleton_color,none,false,1,002af2e0_0524,unknown,,,,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_target_color,none,false,1,002af2e0_0535,unknown,,,,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_target_line,b,true,1,002af2e0_0529,,,,,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+esp_team_color,none,false,1,002af2e0_0339,recovered,1.0|1.0|1.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_usergroup_color,none,false,1,002af2e0_0214,recovered,1.0|1.0|1.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+esp_weapon_color,none,false,1,002af2e0_0314,recovered,1.0|1.0|1.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+executor_api,b,true,0,,,,,,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+executor_isolate,b,true,0,,,,,,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+executor_source_name,s,true,0,,,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+executor_static_source,b,true,1,002c63f0_0199,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploit_break_lc,b,true,1,002bd580_0122,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploit_break_lc_ticks,i,true,1,002ed510_0032,recovered,16,int32,0x340590,,,,recovered,Int,0x00000010,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_airstuck,b,true,0,,,,,,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_breaklc_key,i,true,1,002bd580_0161,unknown,,,,,exploits_breaklc_key_style,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_breaklc_key_style,i,true,0,,,,,,exploits_breaklc_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_cusercmd_override,b,true,1,002b9b70_0320,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_cusercmd_restoration,b,true,1,002b9b70_0343,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_desynculator,b,true,1,002bd580_0047,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_desynculator_key,i,true,1,002bd580_0089,unknown,,,,,exploits_desynculator_key_style,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_desynculator_key_style,i,true,0,,,,,,exploits_desynculator_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_desynculator_state,b,true,0,,,,,,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_fake_latency,b,true,1,002bac60_0093,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_fake_latency_amount,i,true,1,002ed8e0_0032,recovered,50,int32,0x340590,,,,recovered,Int,0x00000032,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_fake_latency_key,i,true,1,002bac60_0135,unknown,,,,,exploits_fake_latency_key_style,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_fake_latency_key_style,i,true,0,,,,,,exploits_fake_latency_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_fakeduck,b,true,1,002b9b70_0118,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_fakeduck_key,i,true,1,002b9b70_0156,unknown,,,,,exploits_fakeduck_key_style,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_fakeduck_key_style,i,true,0,,,,,,exploits_fakeduck_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_fakeduck_ticks,i,true,1,002edc30_0032,unknown,,,,,,,recovered,Int,0x00000002,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_freeze_players,b,true,1,002bb7d0_0048,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_freeze_players_amount,i,true,1,002bbd20_0058,recovered,36,int32,0x340590,,,,recovered,Int,0x00000024,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_freeze_players_delay,i,true,1,002bbd20_0036,unknown,,,,,,,recovered,Int,0x00000064,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_freeze_players_key,i,true,1,002bb7d0_0090,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_freeze_players_key_style,i,true,0,,,,,,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_freeze_players_small_buffer,b,true,1,002bbd20_0079,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_net_delimiter,b,true,1,002bac60_0172,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_rapidfire,b,true,1,002bc2a0_0054,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_rapidfire_key,i,true,1,002bc2a0_0096,unknown,,,,,exploits_rapidfire_key_style,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_rapidfire_key_style,i,true,0,,,,,,exploits_rapidfire_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_rapidfire_speed,i,true,1,002ed6e0_0032,unknown,,,,,,,recovered,Int,0x00000006,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_script_dump,b,true,1,002c63f0_0222,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_script_dump_duplicates,i,true,1,002c6ea0_0181,recovered,25,int32,0x340590,,,,recovered,Int,0x00000019,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_script_dump_immediate,b,true,1,002c6ea0_0100,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_script_dump_protection,b,true,1,002c6ea0_0074,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_seq_freeze,b,true,1,002b9b70_0189,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_seq_freeze_amt,i,true,1,002edae0_0032,recovered,30,int32,0x340590,,,,recovered,Int,0x0000001e,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_seq_freeze_key,i,true,1,002b9b70_0227,unknown,,,,,exploits_seq_freeze_key_style,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_seq_freeze_key_style,i,true,0,,,,,,exploits_seq_freeze_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_server_crasher,b,true,1,002bb7d0_0123,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_server_crasher_method,i,true,1,002bc050_0031,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_server_crasher_ticks,i,true,1,002bc050_0052,recovered,45,int32,0x340590,,,,recovered,Int,0x0000002d,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_slowmotion,b,true,1,002b9b70_0047,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_slowmotion_amt,i,true,1,002edd80_0032,unknown,,,,,,,recovered,Int,0x00000006,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_slowmotion_key,i,true,1,002b9b70_0085,unknown,,,,,exploits_slowmotion_key_style,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_slowmotion_key_style,i,true,0,,,,,,exploits_slowmotion_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_tickbase_set_uncharge_rate,b,true,0,,,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_tickbase_shift,b,true,1,002bc2a0_0136,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_tickbase_shift_fakecommands,b,true,1,002bcdc0_0027,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_tickbase_shift_key,i,true,1,002bc2a0_0205,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_tickbase_shift_key2,i,true,1,002bc2a0_0283,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_tickbase_shift_key2_style,i,true,0,,,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_tickbase_shift_key_style,i,true,0,,,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_tickbase_shift_ticks,i,true,1,002bc2a0_0164,unknown,,,,,,,recovered,Int,0x00000002,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_tickbase_uncharge_attack,b,true,1,002bcdc0_0033,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+exploits_tickbase_uncharge_rate,i,true,0,,,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+fov_circle_color_legit,none,false,1,002a8ee0_0028,recovered,1.0|1.0|1.0|0.5799999833106995,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+fov_circle_color_legit_border,none,false,1,002a8ee0_0047,recovered,0.0|0.0|0.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+fov_circle_color_rage,none,false,1,002ad2c0_0028,recovered,1.0|1.0|1.0|0.5799999833106995,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+fov_circle_color_rage_border,none,false,1,002ad2c0_0047,recovered,0.0|0.0|0.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+legit_aim_noise,f,true,1,002a9db0_0085,recovered,0.0,float32,0x340590,,,,recovered,Float,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_aim_skip_chance,f,true,1,002a9db0_0127,recovered,0.0,float32,0x340590,,,,recovered,Float,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_aimingat_check,b,true,1,002a8340_0188,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_bezier_0,f,true,0,,,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_bezier_1,f,true,0,,,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_bezier_2,f,true,0,,,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_bezier_3,f,true,0,,,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_bound_optimization,b,true,1,002a8ce0_0035,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_enable,b,true,1,002a8340_0042,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_enable_key,i,true,1,002a8340_0082,unknown,,,,,legit_enable_key_style,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_enable_key_style,i,true,0,,,,,,legit_enable_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_fov,f,true,1,002a9090_0076,recovered,1.0,float32,0x340590,,,,recovered,Float,0x3f800000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_fov_circle,b,true,1,002a8340_0213,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_hitboxes,i,true,1,002a9090_0123,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_hitscan,b,true,1,002a8340_0229,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_ignore,none,false,1,002a9090_0155,unknown,,,,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+legit_max_angle_step,f,true,1,002a9db0_0106,recovered,0.0,float32,0x340590,,,,recovered,Float,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_max_distance,i,true,1,002a9090_0115,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_reaction_delay_max,f,true,1,002a9db0_0068,recovered,0.0,float32,0x340590,,,,recovered,Float,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_reaction_delay_min,f,true,1,002a9db0_0045,recovered,0.0,float32,0x340590,,,,recovered,Float,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_recoil,b,true,1,002a8340_0110,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_round_values,b,true,1,002a8340_0133,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_smoothing_delta,f,true,1,002a9670_0045,recovered,0.10000000149011612,float32,0x340590,,,,recovered,Float,0x3dcccccd,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_smoothing_distance,f,true,1,002a9670_0068,recovered,10.0,float32,0x340590,,,,recovered,Float,0x41200000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_smoothing_multiply,f,true,1,002a9670_0093,recovered,2.0,float32,0x340590,,,,recovered,Float,0x40000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_smoothing_normalization,f,true,1,002a9670_0142,recovered,10.0,float32,0x340590,,,,recovered,Float,0x41200000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_smoothing_overshoot,f,true,1,002a9670_0118,recovered,2.0,float32,0x340590,,,,recovered,Float,0x40000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_smoothing_randomization,f,true,1,002a9670_0165,recovered,0.0,float32,0x340590,,,,recovered,Float,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_smoothing_speed,f,true,0,,,,,,,,,recovered,Float,0x3f800000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_sort,i,true,1,002a9090_0140,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_tpt,i,true,1,002a8ce0_0057,recovered,128,int32,0x340590,,,,recovered,Int,0x00000080,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_triggerbot,b,true,1,002aa3e0_0064,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_triggerbot_ammo,b,true,1,002aac10_0031,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_triggerbot_canshoot,b,true,1,002aac10_0053,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_triggerbot_delay,f,true,1,002aa3e0_0142,recovered,0.0,float32,0x340590,,,,recovered,Float,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_triggerbot_delay_max,f,true,1,002aa3e0_0167,recovered,0.0,float32,0x340590,,,,recovered,Float,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_triggerbot_hitchance,f,true,1,002aa3e0_0192,recovered,100.0,float32,0x340590,,,,recovered,Float,0x42c80000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_triggerbot_ignore,none,false,1,002aa3e0_0217,unknown,,,,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+legit_triggerbot_key,i,true,1,002aa3e0_0104,unknown,,,,,legit_triggerbot_key_style,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_triggerbot_key_style,i,true,0,,,,,,legit_triggerbot_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+legit_visible_check,b,true,1,002a8340_0161,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+menu_dpi_scaling,i,true,1,002bdfa0_0072,unknown,,,,,,,recovered,Int,0x00000005,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+menu_effects,i,true,1,002bdfa0_0091,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+menu_exploits,b,true,1,002bdfa0_0252,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+menu_exploits_lists,none,false,1,002ed250_0034,unknown,,,,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+menu_exploits_x,f,true,0,,,,,,,,,recovered,Float,0x44160000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+menu_exploits_y,f,true,0,,,,,,,,,recovered,Float,0x43480000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+menu_gameui,b,true,1,002bdfa0_0184,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+menu_hotkeys,b,true,1,002bdfa0_0219,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+menu_hotkeys_x,f,true,0,,,,,,,,,recovered,Float,0x43480000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+menu_hotkeys_y,f,true,0,,,,,,,,,recovered,Float,0x43480000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+menu_key,i,true,1,002bdfa0_0114,recovered,45,int32,0x340590,,menu_key_style,,recovered,Int,0x0000002d,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+menu_key_style,i,true,0,,,,,,menu_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+menu_spectators,b,true,1,002bdfa0_0235,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+menu_spectators_x,f,true,0,,,,,,,,,recovered,Float,0x43c80000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+menu_spectators_y,f,true,0,,,,,,,,,recovered,Float,0x43480000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+menu_watermark,b,true,1,002bdfa0_0203,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+menu_watermark_extras,none,false,1,002ed380_0036,unknown,,,,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+misc_air_strafe_style,i,true,1,002bfa70_0048,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_anonymous_join_leave_notify,b,true,1,002ecf30_0031,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_anonymous_mode,b,true,1,002c04c0_0072,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_aspect_ratio,f,true,1,002ec7d0_0032,recovered,1.5,float32,0x340590,,,,recovered,Float,0x3fc00000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_aspect_ratio_enable,b,true,1,002c3b50_0264,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_auto_pistol,b,true,1,002c04c0_0261,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_auto_pistol_delay,f,true,1,002ecb20_0032,recovered,0.10000000149011612,float32,0x340590,,,,recovered,Float,0x3dcccccd,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_auto_strafe,b,true,1,002beae0_0113,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_auto_strafe_avoid_collision,b,true,1,002bfa70_0089,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_auto_strafe_back_key,i,true,1,002bfa70_0181,recovered,83,int32,0x340590,,misc_auto_strafe_back_key_style,,recovered,Int,0x00000053,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_auto_strafe_back_key_style,i,true,0,,,,,,misc_auto_strafe_back_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_auto_strafe_forward_key,i,true,1,002bfa70_0139,recovered,87,int32,0x340590,,misc_auto_strafe_forward_key_style,,recovered,Int,0x00000057,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_auto_strafe_forward_key_style,i,true,0,,,,,,misc_auto_strafe_forward_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_auto_strafe_key,i,true,1,002beae0_0150,unknown,,,,,misc_auto_strafe_key_style,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_auto_strafe_key_style,i,true,0,,,,,,misc_auto_strafe_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_auto_strafe_left_key,i,true,1,002bfa70_0223,recovered,65,int32,0x340590,,misc_auto_strafe_left_key_style,,recovered,Int,0x00000041,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_auto_strafe_left_key_style,i,true,0,,,,,,misc_auto_strafe_left_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_auto_strafe_right_key,i,true,1,002bfa70_0266,recovered,68,int32,0x340590,,misc_auto_strafe_right_key_style,,recovered,Int,0x00000044,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_auto_strafe_right_key_style,i,true,0,,,,,,misc_auto_strafe_right_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_auto_strafe_smooth,i,true,1,002bfa70_0111,recovered,70,int32,0x340590,,,,recovered,Int,0x00000046,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_block_lua_errors,b,true,1,002c63f0_0243,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_block_luacmd,b,true,1,002c04c0_0095,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_block_luacmd_log,b,true,1,002ece00_0031,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_block_steamworks_ugc,b,true,1,002c04c0_0119,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_bunnyhop,b,true,1,002beae0_0041,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_bunnyhop_airheld,b,true,1,002bf280_0140,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_bunnyhop_airheld_ticks,i,true,1,002bf280_0180,unknown,,,,,,,recovered,Int,0x00000004,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_bunnyhop_chance,i,true,1,002bf280_0057,,,,,,,,recovered,Int,0x00000032,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_bunnyhop_key,i,true,1,002beae0_0080,unknown,,,,,misc_bunnyhop_key_style,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_bunnyhop_key_style,i,true,0,,,,,,misc_bunnyhop_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_bunnyhop_mode,i,true,1,002bf280_0200,recovered,1,int32,0x340590,,,,recovered,Int,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_bunnyhop_skip,b,true,1,002bf280_0078,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_bunnyhop_skip_ticks,i,true,1,002bf280_0118,recovered,13,int32,0x340590,,,,recovered,Int,0x0000000d,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_engine_pred,b,true,1,002c04c0_0194,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_engine_pred_fix,b,true,1,002ecc90_0031,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_event_listeners,b,true,1,002c04c0_0168,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_fakelag,b,true,1,002b9b70_0256,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_fakelag_key,i,true,1,002b9b70_0296,unknown,,,,,misc_fakelag_key_style,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_fakelag_key_style,i,true,0,,,,,,misc_fakelag_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_fakelag_onshot,b,true,1,002ba960_0079,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_fakelag_ticks,i,true,1,002ba960_0036,recovered,14,int32,0x340590,,,,recovered,Int,0x0000000e,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_fakelag_variance,i,true,1,002ba960_0058,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_faststop,b,true,1,002beae0_0178,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_fov_changer,b,true,1,002c3b50_0044,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_fov_changer_deg,f,true,1,002c4600_0033,recovered,30.0,float32,0x340590,,,,recovered,Float,0x41f00000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_fov_viewmodel_deg,f,true,1,002c4600_0054,recovered,30.0,float32,0x340590,,,,recovered,Float,0x41f00000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_freecam,b,true,1,002c3b50_0193,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_freecam_back_key,i,true,1,002c4a30_0110,recovered,83,int32,0x340590,,misc_freecam_back_key_style,,recovered,Int,0x00000053,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_freecam_back_key_style,i,true,0,,,,,,misc_freecam_back_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_freecam_down_key,i,true,1,002c4a30_0279,recovered,162,int32,0x340590,,misc_freecam_down_key_style,,recovered,Int,0x000000a2,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_freecam_down_key_style,i,true,0,,,,,,misc_freecam_down_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_freecam_forward_key,i,true,1,002c4a30_0068,recovered,87,int32,0x340590,,misc_freecam_forward_key_style,,recovered,Int,0x00000057,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_freecam_forward_key_style,i,true,0,,,,,,misc_freecam_forward_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_freecam_key,i,true,1,002c3b50_0231,unknown,,,,,misc_freecam_key_style,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_freecam_key_style,i,true,0,,,,,,misc_freecam_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_freecam_left_key,i,true,1,002c4a30_0152,recovered,65,int32,0x340590,,misc_freecam_left_key_style,,recovered,Int,0x00000041,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_freecam_left_key_style,i,true,0,,,,,,misc_freecam_left_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_freecam_right_key,i,true,1,002c4a30_0194,recovered,68,int32,0x340590,,misc_freecam_right_key_style,,recovered,Int,0x00000044,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_freecam_right_key_style,i,true,0,,,,,,misc_freecam_right_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_freecam_spectate_key,i,true,1,002c4a30_0341,recovered,1,int32,0x340590,,misc_freecam_spectate_key_style,,recovered,Int,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_freecam_spectate_key_style,i,true,0,,,,,,misc_freecam_spectate_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_freecam_speed,f,true,1,002c4a30_0039,recovered,5.0,float32,0x340590,,,,recovered,Float,0x40a00000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_freecam_speed_key,i,true,1,002c4a30_0310,recovered,160,int32,0x340590,,misc_freecam_speed_key_style,,recovered,Int,0x000000a0,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_freecam_speed_key_style,i,true,0,,,,,,misc_freecam_speed_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_freecam_stop_spectate_key,i,true,1,002c4a30_0372,unknown,,,,,misc_freecam_stop_spectate_key_style,,recovered,Int,0x00000002,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_freecam_stop_spectate_key_style,i,true,0,,,,,,misc_freecam_stop_spectate_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_freecam_up_key,i,true,1,002c4a30_0236,recovered,32,int32,0x340590,,misc_freecam_up_key_style,,recovered,Int,0x00000020,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_freecam_up_key_style,i,true,0,,,,,,misc_freecam_up_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_mouse_spoofing,b,true,1,002c04c0_0145,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_mouse_spoofing_client,b,true,1,002c1060_0051,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_mouse_spoofing_server,b,true,1,002c1060_0031,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_net_cheat_heuristics,b,true,1,002bac60_0049,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_net_cheat_log,b,true,1,002bb3a0_0031,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_net_cheat_notify,b,true,1,002bb3a0_0051,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_pathfinder_aim,b,true,0,,,,,,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_pathfinder_crouch,b,true,0,,,,,,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_pathfinder_enable,b,true,1,002c58e0_0051,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_pathfinder_jump,b,true,0,,,,,,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_pathfinder_node_radius,i,true,0,,,,,,,,,recovered,Int,0x00000014,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_pathfinder_optimization,i,true,1,002c58e0_0148,recovered,1,int32,0x340590,,,,recovered,Int,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_pathfinder_point_size,i,true,0,,,,,,,,,recovered,Int,0x00000005,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_pathfinder_quantize_movement,b,true,1,002c58e0_0122,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_pathfinder_routine_enable,b,true,0,,,,,,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_pathfinder_run,b,true,0,,,,,,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_pathfinder_traces,b,true,1,002c58e0_0101,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_pathfinder_visualize,b,true,1,002c58e0_0079,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_pathfinder_walk_path,b,true,0,,,,,,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_pathfinder_walk_to_start,b,true,0,,,,,,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_reduce_latency,b,true,1,002bac60_0070,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_reduce_latency_amt,i,true,1,002bb590_0085,recovered,66,int32,0x340590,,,,recovered,Int,0x00000042,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_safe_mode,b,true,1,002c04c0_0048,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_safe_mode_alert,b,true,1,002ed060_0031,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_screengrab_log,b,true,1,002c1260_0031,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_screengrab_notify,b,true,1,002c04c0_0218,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_screengrab_preview,b,true,1,002c1260_0051,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_thirdperson,b,true,1,002c3b50_0127,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_thirdperson_dis,f,true,1,002c4810_0033,recovered,5.0,float32,0x340590,,,,recovered,Float,0x40a00000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_thirdperson_height,f,true,1,002c4810_0054,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_thirdperson_key,i,true,1,002c3b50_0164,unknown,,,,,misc_thirdperson_key_style,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_thirdperson_key_style,i,true,0,,,,,,misc_thirdperson_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_use_spam,b,true,1,002c04c0_0237,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_zoom,b,true,1,002c3b50_0061,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_zoom_amount,f,true,1,002ec960_0032,recovered,40.0,float32,0x340590,,,,recovered,Float,0x42200000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_zoom_key,i,true,1,002c3b50_0094,unknown,,,,,misc_zoom_key_style,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+misc_zoom_key_style,i,true,0,,,,,,misc_zoom_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+netlogger_block_log,b,true,2,002cb530_0202;002ccd60_0264,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+playerlist_highlight_staff,b,true,1,002def30_0198,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+playerlist_highlight_staff_color,none,false,1,002def30_0211,recovered,1.0|0.0|0.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+playerlist_secretservice,b,true,1,002def30_0229,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+playerlist_secretservice_color,none,false,1,002def30_0241,recovered,0.0|0.5|1.0|1.0,color_rgba_float32,0x340590,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+playerlist_show_steam_name,b,true,1,002def30_0183,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_aim_backtrack,b,true,1,002ab810_0230,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_antiaim_direction,i,true,1,002ad460_0162,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_antiaim_direction_custom,i,true,1,002ad460_0215,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_antiaim_enable,b,true,1,002ad460_0082,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_antiaim_enable_key,i,true,1,002ad460_0126,unknown,,,,,rage_antiaim_enable_key_style,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_antiaim_enable_key_style,i,true,0,,,,,,rage_antiaim_enable_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_antiaim_fake_enable,b,true,1,002ad460_0371,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_antiaim_jitter_range,i,true,1,002ad460_0287,recovered,60,int32,0x340590,,,,recovered,Int,0x0000003c,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_antiaim_micromove,b,true,1,002ee5a0_0031,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_antiaim_pitch_type,i,true,1,002ad460_0346,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_antiaim_random_speed,i,true,1,002ad460_0323,unknown,,,,,,,recovered,Int,0x00000064,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_antiaim_spin_speed,i,true,1,002ad460_0306,unknown,,,,,,,recovered,Int,0x00000064,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_antiaim_yaw_type,i,true,1,002ad460_0233,unknown,,,,,,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_autofire,b,true,1,002ab810_0104,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_autofire_ammo,b,true,1,002ac780_0036,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_autofire_rapid,b,true,1,002ac780_0060,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_autofire_rapid_delay,f,true,1,002ac780_0086,recovered,0.10000000149011612,float32,0x340590,,,,recovered,Float,0x3dcccccd,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_bound_optimization,b,true,1,002ac480_0058,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_can_fire,b,true,1,002ac480_0032,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_custom_seed,i,true,1,002ee7b0_0032,recovered,1,int32,0x340590,,,,recovered,Int,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_enable,b,true,1,002ab810_0042,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_enable_key,i,true,1,002ab810_0075,unknown,,,,,rage_enable_key_style,,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_enable_key_style,i,true,0,,,,,,rage_enable_key,,hold|toggle|always,unknown,,,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_fix_movement,b,true,1,002ab810_0171,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_fov,f,true,1,002ae1f0_0151,recovered,1.0,float32,0x340590,,,,recovered,Float,0x3f800000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_fov_circle,b,true,1,002ab810_0249,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_hitboxes,i,true,1,002ae1f0_0102,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_hitscan,b,true,1,002ab810_0279,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_ignore,none,false,1,002ae1f0_0134,unknown,,,,,,,unknown,,,typed_binding_without_native_schema,unverified,not_yet_verified,not present in native sanitizer schema
+rage_max_distance,i,true,1,002ae1f0_0189,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_norecoil,b,true,1,002ab810_0207,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_norecoil_absolute,b,true,1,002acee0_0081,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_norecoil_standalone,b,true,1,002acee0_0036,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_norecoil_strength,f,true,1,002acee0_0059,recovered,1.0,float32,0x340590,,,,recovered,Float,0x3f800000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_norecoil_visual,b,true,1,002acee0_0103,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_nospread,b,true,1,002ab810_0190,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_nospread_standalone,b,true,1,002acab0_0044,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_nospread_strength,f,true,1,002acab0_0066,recovered,1.0,float32,0x340590,,,,recovered,Float,0x3f800000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_nospread_type,i,true,1,002acab0_0118,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_quantize_movement,b,true,1,002ee8e0_0031,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_seed_manipulation,b,true,1,002acab0_0088,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_simulation,b,true,1,002ab810_0120,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_sort,i,true,1,002ae1f0_0119,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_target_lock,b,true,1,002ab810_0265,recovered,False,bool,0x340590,,,,recovered,Byte,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_tpt,i,true,1,002ac480_0080,recovered,128,int32,0x340590,,,,recovered,Int,0x00000080,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_visible_check,b,true,1,002ab810_0147,recovered,True,bool,0x340590,,,,recovered,Byte,0x00000001,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified
+rage_visualization,i,true,1,002ae1f0_0087,recovered,0,int32,0x340590,,,,recovered,Int,0x00000000,persistent_native_config,persistent,not_yet_verified,backend reader not yet verified

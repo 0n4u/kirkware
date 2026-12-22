@@ -1,0 +1,19 @@
+[
+  {
+    "pid": 436,
+    "name": "gmod.exe",
+    "create_time": 1793370876.9905453,
+    "exe": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\GarrysMod\\bin\\win64\\gmod.exe",
+    "cmdline": [
+      "C:\\Program Files (x86)\\Steam\\steamapps\\common\\GarrysMod\\bin\\win64\\gmod.exe",
+      "-steam",
+      "-game",
+      "garrysmod",
+      "-insecure",
+      "-noaddons",
+      "-noworkshop",
+      "+sv_lan",
+      "1"
+    ]
+  }
+]

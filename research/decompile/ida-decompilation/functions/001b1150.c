@@ -1,0 +1,30 @@
+// RVA 0x1B1150  EA 0x1E5DCDB1150  size 194
+// name sub_1E5DCDB1150
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+unsigned __int64 *__fastcall sub_1E5DCDB1150(unsigned __int64 *a1, __int64 a2, _QWORD *a3, __int64 a4, __int64 *a5)
+{
+  _QWORD *v5; // rsi
+  __int64 v7; // rbx
+  unsigned __int64 v8; // r8
+
+  v5 = a3;
+  *(_OWORD *)a1 = 0;
+  a1[2] = 0;
+  a1[3] = 15;
+  *(_BYTE *)a1 = 0;
+  v7 = (__int64)a5;
+  sub_1E5DCC1E9F0(a1, a3[2] + a5[2] + 32);
+  sub_1E5DCC2A7F0(a1, (__int64)"invalid UTF-8 byte at index ", 0x1Cu);
+  v8 = v5[2];
+  if ( v5[3] > 0xFu )
+    v5 = (_QWORD *)*v5;
+  sub_1E5DCC2A7F0(a1, (__int64)v5, v8);
+  sub_1E5DCC2A7F0(a1, (__int64)": 0x", 4u);
+  if ( (unsigned __int64)a5[3] > 0xF )
+    v7 = *a5;
+  sub_1E5DCC2A7F0(a1, v7, a5[2]);
+  return a1;
+}
+

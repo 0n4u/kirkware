@@ -1,0 +1,54 @@
+/*
+ * Program: bootstrap-b1-oracle.dll
+ * Address: 1e5dcf6eea0
+ * RVA: 0x36EEA0
+ * Ghidra symbol: FUN_1e5dcf6eea0
+ * Signature: undefined FUN_1e5dcf6eea0(void)
+ */
+
+void FUN_1e5dcf6eea0(longlong *param_1)
+
+{
+  ulonglong uVar1;
+  longlong lVar2;
+  longlong lVar3;
+  ulonglong uVar4;
+  
+  uVar1 = param_1[7];
+  if (0xf < uVar1) {
+    lVar2 = param_1[4];
+    uVar4 = uVar1 + 1;
+    lVar3 = lVar2;
+    if (0xfff < uVar4) {
+      lVar3 = *(longlong *)(lVar2 + -8);
+      uVar4 = uVar1 + 0x28;
+      lVar2 = lVar2 - lVar3;
+      if (0x1f < lVar2 - 8U) goto LAB_1e5dcf6ef43;
+    }
+    thunk_FUN_1e5dcd2e250(lVar3,uVar4);
+  }
+  param_1[6] = 0;
+  param_1[7] = 0xf;
+  *(undefined1 *)(param_1 + 4) = 0;
+  uVar4 = param_1[3];
+  if (0xf < uVar4) {
+    lVar2 = *param_1;
+    lVar3 = lVar2;
+    if (0xfff < uVar4 + 1) {
+      lVar3 = *(longlong *)(lVar2 + -8);
+      uVar4 = uVar4 + 0x28;
+      lVar2 = lVar2 - lVar3;
+      if (0x1f < lVar2 - 8U) {
+LAB_1e5dcf6ef43:
+                    /* WARNING: Subroutine does not return */
+        FUN_1e5dd0c1ff4(lVar2,uVar4);
+      }
+    }
+    thunk_FUN_1e5dcd2e250(lVar3);
+  }
+  param_1[2] = 0;
+  param_1[3] = 0xf;
+  *(undefined1 *)param_1 = 0;
+  return;
+}
+

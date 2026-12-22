@@ -1,0 +1,67 @@
+2F3300: push rbx
+2F3302: sub rsp, 0x20
+2F3306: mov rbx, qword ptr [rcx + 8]
+2F330A: test rbx, rbx
+2F330D: je 0x2f3334
+2F330F: mov rdx, qword ptr [rbx + 0x10]
+2F3313: mov rax, qword ptr [rbx]
+2F3316: mov qword ptr [rdx], rax
+2F3319: mov rcx, qword ptr [rbx + 8]
+2F331D: call 0x49c290
+2F3322: mov edx, 0x28
+2F3327: mov rcx, rbx
+2F332A: add rsp, 0x20
+2F332E: pop rbx
+2F332F: jmp 0x49c290
+2F3334: add rsp, 0x20
+2F3338: pop rbx
+2F3339: ret 
+49C290: jmp 0x12e250
+12E250: jmp 0x4c58e0
+4C58E0: jmp 0x4e06e0
+4C58E5: int3 
+4C58E6: int3 
+4C58E7: int3 
+4C58E8: push rbx
+4C58EA: sub rsp, 0x20
+4C58EE: mov rbx, rcx
+4C58F1: test rcx, rcx
+4C58F4: jne 0x4c5905
+4C58F6: call qword ptr [rip + 0xc99f4]
+4C58FC: mov ecx, eax
+4C58FE: call qword ptr [rip + 0xc9b8c]
+4C5904: int3 
+4C5905: call 0x4de8b8
+4C590A: mov qword ptr [rax + 0x3c0], rbx
+4C5911: call 0x4e317c
+4C5916: cmp eax, 2
+4C5919: jne 0x4c592b
+4C591B: lea ecx, [rax - 1]
+4C591E: call 0x4e2e14
+4C5923: test eax, eax
+4C5925: sete al
+4C5928: mov byte ptr [rbx + 0x20], al
+4C592B: mov rcx, qword ptr [rbx + 8]
+4C592F: mov rax, qword ptr [rbx]
+4C5932: call 0x56b0d0
+4C5937: mov ecx, eax
+4C5939: call 0x4c5af8
+4C593E: nop 
+4C593F: mov ecx, eax
+4C5941: call 0x4d37cc
+4C5946: nop 
+4C5947: add rsp, 0x20
+4C594B: pop rbx
+4C594C: ret 
+4C594D: int3 
+4C594E: int3 
+4C594F: int3 
+4C5950: mov qword ptr [rsp + 8], rbx
+4C5955: push rdi
+4C5956: sub rsp, 0x20
+4C595A: mov edi, ecx
+4C595C: call 0x4de918
+4C5961: test rax, rax
+4C5964: je 0x4c59a8
+4C5966: mov rbx, qword ptr [rax + 0x3c0]
+4C596D: test rbx, rbx

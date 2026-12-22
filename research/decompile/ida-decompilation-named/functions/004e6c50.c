@@ -1,0 +1,14 @@
+// RVA 0x4E6C50  EA 0x1E5DD0E6C50  size 36
+// name sub_1E5DD0E6C50
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+__int64 __fastcall sub_1E5DD0E6C50(__int64 a1, __int64 a2)
+{
+  if ( dword_1E5DD3E5C90 )
+    return sub_1E5DD0E6C80(a1, a2, 0);
+  if ( a1 && a2 )
+    return sub_1E5DD0E6BF0((unsigned __int16 *)a1, (unsigned __int16 *)a2);
+  return sub_1E5DD0E6BC0(a1, a2);
+}
+

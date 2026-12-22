@@ -1,0 +1,231 @@
+"""
+Passive GMod watcher + injector for Kirkware loader testing.
+Detects gmod.exe launch, waits for client.dll/engine.dll, then injects payload DLL.
+Logs all lifecycle events to timestamped file.
+"""
+import os
+import sys
+import time
+import ctypes
+import ctypes.wintypes
+import subprocess
+import threading
+from datetime import datetime
+from pathlib import Path
+
+# Configuration
+GMod_EXE = r"C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\gmod.exe"
+PAYLOAD_DLL = r"build\kirkware-mouse-retarget-EXPERIMENTAL.exe"  # This is the experimental loader EXE
+LOG_DIR = Path(r"logs")
+LOG_DIR.mkdir(parents=True, exist_ok=True)
+
+LOG_FILE = LOG_DIR / f"kirkware_live_{datetime.now().strftime('%Y%m%d_%H%M%S')}.log"
+
+# Windows API constants
+PROCESS_CREATE_THREAD = 0x0002
+PROCESS_QUERY_INFORMATION = 0x0400
+PROCESS_VM_OPERATION = 0x0008
+PROCESS_VM_READ = 0x0010
+PROCESS_VM_WRITE = 0x0020
+MEM_COMMIT = 0x1000
+MEM_RESERVE = 0x2000
+PAGE_READWRITE = 0x04
+INFINITE = 0xFFFFFFFF
+
+kernel32 = ctypes.windll.kernel32
+OpenProcess = kernel32.OpenProcess
+OpenProcess.argtypes = [ctypes.wintypes.DWORD, ctypes.wintypes.BOOL, ctypes.wintypes.DWORD]
+OpenProcess.restype = ctypes.wintypes.HANDLE
+
+VirtualAllocEx = kernel32.VirtualAllocEx
+VirtualAllocEx.argtypes = [ctypes.wintypes.HANDLE, ctypes.wintypes.LPVOID, ctypes.c_size_t, ctypes.wintypes.DWORD, ctypes.wintypes.DWORD]
+VirtualAllocEx.restype = ctypes.wintypes.LPVOID
+
+WriteProcessMemory = kernel32.WriteProcessMemory
+WriteProcessMemory.argtypes = [ctypes.wintypes.HANDLE, ctypes.wintypes.LPVOID, ctypes.wintypes.LPCVOID, ctypes.c_size_t, ctypes.POINTER(ctypes.c_size_t)]
+WriteProcessMemory.restype = ctypes.wintypes.BOOL
+
+CreateRemoteThread = kernel32.CreateRemoteThread
+CreateRemoteThread.argtypes = [ctypes.wintypes.HANDLE, ctypes.wintypes.LPVOID, ctypes.c_size_t, ctypes.wintypes.LPVOID, ctypes.wintypes.LPVOID, ctypes.wintypes.DWORD, ctypes.POINTER(ctypes.wintypes.DWORD)]
+CreateRemoteThread.restype = ctypes.wintypes.HANDLE
+
+WaitForSingleObject = kernel32.WaitForSingleObject
+WaitForSingleObject.argtypes = [ctypes.wintypes.HANDLE, ctypes.wintypes.DWORD]
+WaitForSingleObject.restype = ctypes.wintypes.DWORD
+
+GetModuleHandleEx = kernel32.GetModuleHandleExW
+GetModuleHandleEx.argtypes = [ctypes.wintypes.DWORD, ctypes.wintypes.LPCWSTR, ctypes.POINTER(ctypes.wintypes.HMODULE)]
+GetModuleHandleEx.restype = ctypes.wintypes.BOOL
+
+CloseHandle = kernel32.CloseHandle
+CloseHandle.argtypes = [ctypes.wintypes.HANDLE]
+CloseHandle.restype = ctypes.wintypes.BOOL
+
+def log(msg: str):
+    timestamp = datetime.now().strftime("%H:%M:%S.%f")[:-3]
+    line = f"[{timestamp}] {msg}"
+    print(line, flush=True)
+    with open(LOG_FILE, "a", encoding="utf-8") as f:
+        f.write(line + "\n")
+
+def find_gmod_pid() -> int:
+    """Find gmod.exe PID using tasklist."""
+    try:
+        out = subprocess.check_output(["tasklist", "/FI", "IMAGENAME eq gmod.exe", "/FO", "CSV"], text=True)
+        lines = out.strip().split("\n")
+        if len(lines) >= 2:
+            parts = lines[1].split(",")
+            if len(parts) >= 2:
+                return int(parts[1].strip('"'))
+    except Exception as e:
+        log(f"tasklist error: {e}")
+    return 0
+
+def get_module_base(pid: int, module_name: str) -> int:
+    """Get module base address in target process using CreateToolhelp32Snapshot."""
+    TH32CS_SNAPMODULE = 0x00000008
+    TH32CS_SNAPMODULE32 = 0x00000010
+    
+    h_snap = kernel32.CreateToolhelp32Snapshot(TH32CS_SNAPMODULE | TH32CS_SNAPMODULE32, pid)
+    if h_snap == ctypes.wintypes.HANDLE(-1).value:
+        return 0
+    
+    class MODULEENTRY32(ctypes.Structure):
+        _fields_ = [
+            ("dwSize", ctypes.wintypes.DWORD),
+            ("th32ModuleID", ctypes.wintypes.DWORD),
+            ("th32ProcessID", ctypes.wintypes.DWORD),
+            ("GlblcntUsage", ctypes.wintypes.DWORD),
+            ("ProccntUsage", ctypes.wintypes.DWORD),
+            ("modBaseAddr", ctypes.wintypes.LPVOID),
+            ("modBaseSize", ctypes.wintypes.DWORD),
+            ("hModule", ctypes.wintypes.HMODULE),
+            ("szModule", ctypes.c_char * 256),
+            ("szExePath", ctypes.c_char * 260),
+        ]
+    
+    me32 = MODULEENTRY32()
+    me32.dwSize = ctypes.sizeof(MODULEENTRY32)
+    
+    if kernel32.Module32First(h_snap, ctypes.byref(me32)):
+        while True:
+            if module_name.lower() in me32.szModule.decode('utf-8', errors='ignore').lower():
+                kernel32.CloseHandle(h_snap)
+                return int(me32.modBaseAddr)
+            if not kernel32.Module32Next(h_snap, ctypes.byref(me32)):
+                break
+    
+    kernel32.CloseHandle(h_snap)
+    return 0
+
+def inject_dll(pid: int, dll_path: str) -> bool:
+    """Inject DLL into target process using LoadLibraryW remote thread."""
+    log(f"Injecting {dll_path} into PID {pid}")
+    
+    h_process = OpenProcess(
+        PROCESS_CREATE_THREAD | PROCESS_QUERY_INFORMATION | 
+        PROCESS_VM_OPERATION | PROCESS_VM_READ | PROCESS_VM_WRITE,
+        False, pid
+    )
+    if not h_process:
+        log(f"OpenProcess failed: {ctypes.get_last_error()}")
+        return False
+    
+    try:
+        # Allocate memory for DLL path
+        dll_path_w = dll_path.encode('utf-16le') + b'\x00\x00'
+        path_size = len(dll_path_w)
+        remote_path = VirtualAllocEx(h_process, None, path_size, MEM_COMMIT | MEM_RESERVE, PAGE_READWRITE)
+        if not remote_path:
+            log(f"VirtualAllocEx failed: {ctypes.get_last_error()}")
+            return False
+        
+        written = ctypes.c_size_t(0)
+        if not WriteProcessMemory(h_process, remote_path, dll_path_w, path_size, ctypes.byref(written)):
+            log(f"WriteProcessMemory failed: {ctypes.get_last_error()}")
+            return False
+        
+        # Get LoadLibraryW address - use direct function pointer (same address in all processes)
+        load_library_w = ctypes.windll.kernel32.LoadLibraryW
+        if not load_library_w:
+            log("LoadLibraryW address resolution failed")
+            return False
+        
+        # Create remote thread
+        thread_id = ctypes.wintypes.DWORD(0)
+        h_thread = CreateRemoteThread(h_process, None, 0, load_library_w, remote_path, 0, ctypes.byref(thread_id))
+        if not h_thread:
+            log(f"CreateRemoteThread failed: {ctypes.get_last_error()}")
+            return False
+        
+        log(f"Remote thread created (TID={thread_id.value}), waiting for completion...")
+        wait_result = WaitForSingleObject(h_thread, 30000)
+        if wait_result != 0:  # WAIT_OBJECT_0 = 0
+            log(f"WaitForSingleObject failed or timeout: {wait_result}")
+            return False
+        
+        log("Injection thread completed")
+        return True
+        
+    finally:
+        CloseHandle(h_process)
+
+def watcher_loop():
+    log("=== Kirkware Live Watcher Started ===")
+    log(f"Target: {GMod_EXE}")
+    log(f"Payload: {PAYLOAD_DLL}")
+    log(f"Log file: {LOG_FILE}")
+    log("Waiting for gmod.exe...")
+    
+    injected = False
+    last_pid = 0
+    
+    while True:
+        pid = find_gmod_pid()
+        if pid and pid != last_pid:
+            log(f"gmod.exe detected (PID={pid})")
+            last_pid = pid
+            
+            if not injected:
+                # Wait for client.dll and engine.dll
+                log("Waiting for client.dll and engine.dll...")
+                for _ in range(60):  # 30 seconds max
+                    client_base = get_module_base(pid, "client.dll")
+                    engine_base = get_module_base(pid, "engine.dll")
+                    if client_base and engine_base:
+                        log(f"client.dll @ 0x{client_base:X}, engine.dll @ 0x{engine_base:X}")
+                        break
+                    time.sleep(0.5)
+                else:
+                    log("Timeout waiting for modules")
+                    continue
+                
+                # Additional delay for game to fully load (matching loader.cpp)
+                log("Game modules loaded, waiting 2s for full init...")
+                time.sleep(2)
+                
+                # Inject
+                if inject_dll(pid, PAYLOAD_DLL):
+                    log("Injection SUCCESS")
+                    injected = True
+                else:
+                    log("Injection FAILED")
+            else:
+                log("Already injected, monitoring...")
+        
+        elif not pid and last_pid:
+            log("gmod.exe exited")
+            last_pid = 0
+            injected = False
+        
+        time.sleep(1)
+
+if __name__ == "__main__":
+    try:
+        watcher_loop()
+    except KeyboardInterrupt:
+        log("Watcher stopped by user")
+    except Exception as e:
+        log(f"Watcher error: {e}")
+        import traceback
+        traceback.print_exc()

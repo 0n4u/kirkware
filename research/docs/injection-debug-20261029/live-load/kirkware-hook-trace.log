@@ -1,0 +1,3 @@
+trace install_start pid=20636 image_base=0x000001E5DCC00000
+trace dynamic_binding_skipped index=1
+trace native_register_skipped index=5 rva=0x0009CD90 reason=payload_raises_STATUS_STACK_OVERFLOW_on_this_build

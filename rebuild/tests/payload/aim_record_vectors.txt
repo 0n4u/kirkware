@@ -1,0 +1,383 @@
+# Original-byte replay of 0x1BA350 (rage aim-record selector).
+# Entity vfuncs, lag-record accessors 0x1B7D00/0x1B7D60, config
+# getter 0x10600, validators 0x1B7DD0/0x1B90D0 and the notify
+# callback are substituted at their measured call sites.
+# kind: 0 none, 1 simulation (oldest), 2 static, 3 backtrack (newest).
+row nothing
+  entity 1
+  handle 1
+  target 1
+  v9 1
+  owner 3
+  newest 256
+  oldest 144
+  simulation 0
+  backtrack 0
+  blocked 0
+  validate_oldest 0
+  static_trace 0
+  validate_newest 0
+  notify_byte 0
+  calls vfunc5,vfunc9_v8,fromhandle,vfunc4,vfunc9_v9,newest,vfunc4,vfunc9_v9,oldest,cfg:simulation,static,new,cfg:aim_backtrack,free
+result selected 0 record 0 kind 0 notify 0
+
+row sim_no_oldest
+  entity 1
+  handle 1
+  target 1
+  v9 1
+  owner 3
+  newest 256
+  oldest 0
+  simulation 1
+  backtrack 0
+  blocked 0
+  validate_oldest 0
+  static_trace 0
+  validate_newest 0
+  notify_byte 0
+  calls vfunc5,vfunc9_v8,fromhandle,vfunc4,vfunc9_v9,newest,vfunc4,vfunc9_v9,oldest,cfg:simulation,static,new,cfg:aim_backtrack,free
+result selected 0 record 0 kind 0 notify 0
+
+row sim_hit
+  entity 1
+  handle 1
+  target 1
+  v9 1
+  owner 3
+  newest 256
+  oldest 144
+  simulation 1
+  backtrack 0
+  blocked 0
+  validate_oldest 1
+  static_trace 0
+  validate_newest 0
+  notify_byte 0
+  calls vfunc5,vfunc9_v8,fromhandle,vfunc4,vfunc9_v9,newest,vfunc4,vfunc9_v9,oldest,cfg:simulation,validate_oldest
+result selected 1 record 144 kind 1 notify 0
+
+row sim_miss_static
+  entity 1
+  handle 1
+  target 1
+  v9 1
+  owner 3
+  newest 256
+  oldest 144
+  simulation 1
+  backtrack 0
+  blocked 0
+  validate_oldest 0
+  static_trace 1
+  validate_newest 0
+  notify_byte 0
+  calls vfunc5,vfunc9_v8,fromhandle,vfunc4,vfunc9_v9,newest,vfunc4,vfunc9_v9,oldest,cfg:simulation,validate_oldest,static
+result selected 1 record 0 kind 2 notify 0
+
+row sim_miss_backtrack
+  entity 1
+  handle 1
+  target 1
+  v9 1
+  owner 3
+  newest 256
+  oldest 144
+  simulation 1
+  backtrack 1
+  blocked 0
+  validate_oldest 0
+  static_trace 0
+  validate_newest 1
+  notify_byte 0
+  calls vfunc5,vfunc9_v8,fromhandle,vfunc4,vfunc9_v9,newest,vfunc4,vfunc9_v9,oldest,cfg:simulation,validate_oldest,static,new,cfg:aim_backtrack,free,validate_newest
+result selected 1 record 256 kind 3 notify 0
+
+row sim_miss_all
+  entity 1
+  handle 1
+  target 1
+  v9 1
+  owner 3
+  newest 256
+  oldest 144
+  simulation 1
+  backtrack 0
+  blocked 0
+  validate_oldest 0
+  static_trace 0
+  validate_newest 0
+  notify_byte 0
+  calls vfunc5,vfunc9_v8,fromhandle,vfunc4,vfunc9_v9,newest,vfunc4,vfunc9_v9,oldest,cfg:simulation,validate_oldest,static,new,cfg:aim_backtrack,free
+result selected 0 record 0 kind 0 notify 0
+
+row blocked_sim
+  entity 1
+  handle 1
+  target 1
+  v9 1
+  owner 3
+  newest 256
+  oldest 144
+  simulation 1
+  backtrack 0
+  blocked 1
+  validate_oldest 1
+  static_trace 0
+  validate_newest 0
+  notify_byte 0
+  calls vfunc5,vfunc9_v8,fromhandle,vfunc4,vfunc9_v9,newest,vfunc4,vfunc9_v9,oldest,cfg:simulation,static,new,cfg:aim_backtrack,free
+result selected 0 record 0 kind 0 notify 0
+
+row blocked_static
+  entity 1
+  handle 1
+  target 1
+  v9 1
+  owner 3
+  newest 256
+  oldest 144
+  simulation 1
+  backtrack 0
+  blocked 1
+  validate_oldest 1
+  static_trace 1
+  validate_newest 0
+  notify_byte 0
+  calls vfunc5,vfunc9_v8,fromhandle,vfunc4,vfunc9_v9,newest,vfunc4,vfunc9_v9,oldest,cfg:simulation,static
+result selected 1 record 0 kind 2 notify 0
+
+row blocked_static_bt
+  entity 1
+  handle 1
+  target 1
+  v9 1
+  owner 3
+  newest 256
+  oldest 144
+  simulation 0
+  backtrack 1
+  blocked 1
+  validate_oldest 0
+  static_trace 1
+  validate_newest 1
+  notify_byte 0
+  calls vfunc5,vfunc9_v8,fromhandle,vfunc4,vfunc9_v9,newest,vfunc4,vfunc9_v9,oldest,cfg:simulation,static
+result selected 1 record 0 kind 2 notify 0
+
+row blocked_backtrack
+  entity 1
+  handle 1
+  target 1
+  v9 1
+  owner 3
+  newest 256
+  oldest 144
+  simulation 0
+  backtrack 1
+  blocked 1
+  validate_oldest 0
+  static_trace 0
+  validate_newest 1
+  notify_byte 0
+  calls vfunc5,vfunc9_v8,fromhandle,vfunc4,vfunc9_v9,newest,vfunc4,vfunc9_v9,oldest,cfg:simulation,static,new,cfg:aim_backtrack,free
+result selected 0 record 0 kind 0 notify 0
+
+row backtrack_hit
+  entity 1
+  handle 1
+  target 1
+  v9 1
+  owner 3
+  newest 256
+  oldest 144
+  simulation 0
+  backtrack 1
+  blocked 0
+  validate_oldest 0
+  static_trace 0
+  validate_newest 1
+  notify_byte 0
+  calls vfunc5,vfunc9_v8,fromhandle,vfunc4,vfunc9_v9,newest,vfunc4,vfunc9_v9,oldest,cfg:simulation,static,new,cfg:aim_backtrack,free,validate_newest
+result selected 1 record 256 kind 3 notify 0
+
+row backtrack_no_cfg
+  entity 1
+  handle 1
+  target 1
+  v9 1
+  owner 3
+  newest 256
+  oldest 144
+  simulation 0
+  backtrack 0
+  blocked 0
+  validate_oldest 0
+  static_trace 0
+  validate_newest 1
+  notify_byte 0
+  calls vfunc5,vfunc9_v8,fromhandle,vfunc4,vfunc9_v9,newest,vfunc4,vfunc9_v9,oldest,cfg:simulation,static,new,cfg:aim_backtrack,free
+result selected 0 record 0 kind 0 notify 0
+
+row backtrack_miss
+  entity 1
+  handle 1
+  target 1
+  v9 1
+  owner 3
+  newest 256
+  oldest 144
+  simulation 0
+  backtrack 1
+  blocked 0
+  validate_oldest 0
+  static_trace 0
+  validate_newest 0
+  notify_byte 0
+  calls vfunc5,vfunc9_v8,fromhandle,vfunc4,vfunc9_v9,newest,vfunc4,vfunc9_v9,oldest,cfg:simulation,static,new,cfg:aim_backtrack,free,validate_newest
+result selected 0 record 0 kind 0 notify 0
+
+row static_notify
+  entity 1
+  handle 1
+  target 1
+  v9 1
+  owner 3
+  newest 256
+  oldest 144
+  simulation 0
+  backtrack 0
+  blocked 0
+  validate_oldest 0
+  static_trace 1
+  validate_newest 0
+  notify_byte 1
+  calls vfunc5,vfunc9_v8,fromhandle,vfunc4,vfunc9_v9,newest,vfunc4,vfunc9_v9,oldest,cfg:simulation,static,notify
+result selected 1 record 0 kind 2 notify 1
+
+row static_plain
+  entity 1
+  handle 1
+  target 1
+  v9 1
+  owner 3
+  newest 256
+  oldest 144
+  simulation 0
+  backtrack 0
+  blocked 0
+  validate_oldest 0
+  static_trace 1
+  validate_newest 0
+  notify_byte 0
+  calls vfunc5,vfunc9_v8,fromhandle,vfunc4,vfunc9_v9,newest,vfunc4,vfunc9_v9,oldest,cfg:simulation,static
+result selected 1 record 0 kind 2 notify 0
+
+row no_target
+  entity 1
+  handle 1
+  target 0
+  v9 1
+  owner 3
+  newest 256
+  oldest 144
+  simulation 0
+  backtrack 0
+  blocked 0
+  validate_oldest 0
+  static_trace 0
+  validate_newest 0
+  notify_byte 0
+  calls vfunc5,vfunc9_v8,fromhandle
+result selected 0 record 0 kind 0 notify 0
+
+row no_handle
+  entity 1
+  handle 0
+  target 1
+  v9 1
+  owner 3
+  newest 256
+  oldest 144
+  simulation 0
+  backtrack 0
+  blocked 0
+  validate_oldest 0
+  static_trace 0
+  validate_newest 0
+  notify_byte 0
+  calls vfunc5,vfunc9_v8
+result selected 0 record 0 kind 0 notify 0
+
+row no_entity
+  entity 0
+  handle 1
+  target 1
+  v9 1
+  owner 3
+  newest 256
+  oldest 144
+  simulation 0
+  backtrack 0
+  blocked 0
+  validate_oldest 0
+  static_trace 0
+  validate_newest 0
+  notify_byte 0
+  calls 
+result selected 0 record 0 kind 0 notify 0
+
+row sim_hit_before_static
+  entity 1
+  handle 1
+  target 1
+  v9 1
+  owner 3
+  newest 256
+  oldest 144
+  simulation 1
+  backtrack 0
+  blocked 0
+  validate_oldest 1
+  static_trace 1
+  validate_newest 0
+  notify_byte 0
+  calls vfunc5,vfunc9_v8,fromhandle,vfunc4,vfunc9_v9,newest,vfunc4,vfunc9_v9,oldest,cfg:simulation,validate_oldest
+result selected 1 record 144 kind 1 notify 0
+
+row sim_miss_before_bt
+  entity 1
+  handle 1
+  target 1
+  v9 1
+  owner 3
+  newest 256
+  oldest 144
+  simulation 1
+  backtrack 1
+  blocked 0
+  validate_oldest 0
+  static_trace 0
+  validate_newest 1
+  notify_byte 0
+  calls vfunc5,vfunc9_v8,fromhandle,vfunc4,vfunc9_v9,newest,vfunc4,vfunc9_v9,oldest,cfg:simulation,validate_oldest,static,new,cfg:aim_backtrack,free,validate_newest
+result selected 1 record 256 kind 3 notify 0
+
+row no_newest
+  entity 1
+  handle 1
+  target 1
+  v9 1
+  owner 3
+  newest 0
+  oldest 144
+  simulation 1
+  backtrack 1
+  blocked 0
+  validate_oldest 1
+  static_trace 0
+  validate_newest 0
+  notify_byte 0
+  calls vfunc5,vfunc9_v8,fromhandle,vfunc4,vfunc9_v9,newest,vfunc4,vfunc9_v9,oldest,cfg:simulation,validate_oldest
+result selected 1 record 144 kind 1 notify 0
+

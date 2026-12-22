@@ -1,0 +1,14 @@
+{
+  "backup": "%USERPROFILE%\\Desktop\\new\\docs\\gui-revert-20261030-071616",
+  "restored_from": [
+    "before-shutdown-main.cpp",
+    "kirkware_ui.before-inert-options.cpp",
+    "ui-poll-noexcept-before-162255144447/source/ui/kirkware_ui.h"
+  ],
+  "retained": [
+    "worker shutdown guard",
+    "allocation-free close status",
+    "honest inert options"
+  ],
+  "core_unchanged": true
+}

@@ -1,0 +1,27 @@
+{
+  "cmd": [
+    "C:\\tools\\ghidra_12.1.3_PUBLIC\\ghidra_12.1.3_PUBLIC\\support\\analyzeHeadless.bat",
+    "%USERPROFILE%\\Desktop\\new\\decompile\\ghidra-decompilation\\alternative\\verified-recovery-v2\\project",
+    "FreshKirkware",
+    "-process",
+    "bootstrap-b1-oracle.dll",
+    "-noanalysis",
+    "-readOnly",
+    "-scriptPath",
+    "%USERPROFILE%\\Desktop\\new\\decompile\\ghidra-decompilation\\alternative\\verified-recovery-v2\\scripts",
+    "-postScript",
+    "AlternativeDecompile.java",
+    "%USERPROFILE%\\Desktop\\new\\decompile\\ghidra-decompilation\\alternative\\verified-recovery-v2\\results",
+    "-log",
+    "%USERPROFILE%\\Desktop\\new\\decompile\\ghidra-decompilation\\alternative\\verified-recovery-v2\\headless.log",
+    "-scriptlog",
+    "%USERPROFILE%\\Desktop\\new\\decompile\\ghidra-decompilation\\alternative\\verified-recovery-v2\\script.log"
+  ],
+  "env_overrides": {
+    "GHIDRA_HEADLESS_MAXMEM": "4G",
+    "GHIDRA_HEADLESS_JAVA_OPTIONS": "-Duser.home=decompile/ghidra-decompilation/alternative/verified-recovery-v2/user-home -Djava.io.tmpdir=decompile/ghidra-decompilation/alternative/verified-recovery-v2/tmp -Dapplication.settingsdir=decompile/ghidra-decompilation/alternative/verified-recovery-v2/settings -Dapplication.cachedir=decompile/ghidra-decompilation/alternative/verified-recovery-v2/cache -Dalt.mode=verify",
+    "TEMP": "%USERPROFILE%\\Desktop\\new\\decompile\\ghidra-decompilation\\alternative\\verified-recovery-v2\\tmp",
+    "TMP": "%USERPROFILE%\\Desktop\\new\\decompile\\ghidra-decompilation\\alternative\\verified-recovery-v2\\tmp"
+  },
+  "script_sha256": "66f095ba2b7884983f4804ef3d3a60473cae60b6337bb8ba3437964ba8cb12b4"
+}

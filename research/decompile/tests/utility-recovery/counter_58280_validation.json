@@ -1,0 +1,16 @@
+{
+  "rva": "0x58280",
+  "global": "0x7ea560",
+  "vectors": 3840,
+  "green": "PASS",
+  "mutants_killed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "mutants_survived": [],
+  "note": "bounded leaf transition replay; not a recovered feature"
+}

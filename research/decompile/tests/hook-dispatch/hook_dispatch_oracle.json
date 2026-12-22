@@ -1,0 +1,128 @@
+{
+  "oracle_sha256": "0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e",
+  "active_image_sha256": "22679533585d62dc8bad322938823d6e89a7b4a92def46aa0ebb9f00f48e56ac",
+  "scope": "branch destination, RAX and RDX at isolated detour exit only",
+  "inputs": {
+    "fallback": 1610625024,
+    "virtual": 1610620928,
+    "vtable": 1610616832,
+    "initial_rax": 9833440827789222417,
+    "initial_rdx": 1234605616436508552
+  },
+  "blocks": {
+    "0x32c750": {
+      "bytes_hex": "803dc1f48300007513803db9f4830000750a488b05c7fe500048ffe033c0c3cc",
+      "rip_references": [
+        11975704,
+        11975705,
+        8635952
+      ],
+      "vectors": [
+        {
+          "first": 0,
+          "second": 0,
+          "destination": "fallback",
+          "target": 1610625024,
+          "rax": 1610625024,
+          "rdx": 1234605616436508552
+        },
+        {
+          "first": 0,
+          "second": 1,
+          "destination": "return-zero",
+          "target": 0,
+          "rax": 0,
+          "rdx": 1234605616436508552
+        },
+        {
+          "first": 0,
+          "second": 255,
+          "destination": "return-zero",
+          "target": 0,
+          "rax": 0,
+          "rdx": 1234605616436508552
+        },
+        {
+          "first": 1,
+          "second": 0,
+          "destination": "return-zero",
+          "target": 0,
+          "rax": 0,
+          "rdx": 1234605616436508552
+        },
+        {
+          "first": 1,
+          "second": 1,
+          "destination": "return-zero",
+          "target": 0,
+          "rax": 0,
+          "rdx": 1234605616436508552
+        },
+        {
+          "first": 1,
+          "second": 255,
+          "destination": "return-zero",
+          "target": 0,
+          "rax": 0,
+          "rdx": 1234605616436508552
+        },
+        {
+          "first": 255,
+          "second": 0,
+          "destination": "return-zero",
+          "target": 0,
+          "rax": 0,
+          "rdx": 1234605616436508552
+        },
+        {
+          "first": 255,
+          "second": 1,
+          "destination": "return-zero",
+          "target": 0,
+          "rax": 0,
+          "rdx": 1234605616436508552
+        },
+        {
+          "first": 255,
+          "second": 255,
+          "destination": "return-zero",
+          "target": 0,
+          "rax": 0,
+          "rdx": 1234605616436508552
+        }
+      ]
+    },
+    "0x3359b0": {
+      "bytes_hex": "80b99900000000740d488b01488b900801000048ffe248ff256b504d00",
+      "rip_references": [
+        8432184
+      ],
+      "vectors": [
+        {
+          "first": 0,
+          "second": 0,
+          "destination": "fallback",
+          "target": 1610625024,
+          "rax": 9833440827789222417,
+          "rdx": 1234605616436508552
+        },
+        {
+          "first": 1,
+          "second": 0,
+          "destination": "virtual",
+          "target": 1610620928,
+          "rax": 1610616832,
+          "rdx": 1610620928
+        },
+        {
+          "first": 255,
+          "second": 0,
+          "destination": "virtual",
+          "target": 1610620928,
+          "rax": 1610616832,
+          "rdx": 1610620928
+        }
+      ]
+    }
+  }
+}

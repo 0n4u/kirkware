@@ -1,0 +1,30 @@
+{
+  "game_cfg": {
+    "restored": [
+      "autoexec.cfg",
+      "config.cfg",
+      "mountdepots.txt",
+      "server_blacklist.txt"
+    ],
+    "mismatches": [],
+    "new_files": []
+  },
+  "root_cfg": {
+    "restored": [],
+    "new_files": []
+  },
+  "product": {
+    "restored": [],
+    "mismatches": [],
+    "new_files": []
+  },
+  "carrier_cache": {
+    "restored": [
+      "carriers/5281D7D5F6D6D70F2F912281DD9E05169683898A2735452E87C07B0E82FDF143/bootstrap-b2.dll",
+      "logger/injector-20260907-162642.log",
+      "logger/injector-20260907-171108.log"
+    ],
+    "mismatches": [],
+    "new_files": []
+  }
+}

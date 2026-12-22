@@ -1,0 +1,284 @@
+[
+  {
+    "name": "merged-icons",
+    "rva": "0x6fad30",
+    "va": "0x1e5dd2fad30",
+    "length": 763488,
+    "sha256": "6d553fdfa726bb47fc2ebf01a6b22da7417645e51ad69b17f90ad9a1a5941939",
+    "output": "assets/merged-icons-006fad30.otf",
+    "magic": "4f54544f000a00800003002043464620",
+    "tables": [
+      {
+        "tag": "CFF ",
+        "offset": 43420,
+        "length": 673365,
+        "checksum": "0x556467eb"
+      },
+      {
+        "tag": "GSUB",
+        "offset": 721316,
+        "length": 42170,
+        "checksum": "0xd599e85c"
+      },
+      {
+        "tag": "OS/2",
+        "offset": 272,
+        "length": 96,
+        "checksum": "0x614ae268"
+      },
+      {
+        "tag": "cmap",
+        "offset": 1376,
+        "length": 42012,
+        "checksum": "0x2e38b5f"
+      },
+      {
+        "tag": "head",
+        "offset": 172,
+        "length": 54,
+        "checksum": "0x20ec54df"
+      },
+      {
+        "tag": "hhea",
+        "offset": 228,
+        "length": 36,
+        "checksum": "0x44306ac"
+      },
+      {
+        "tag": "hmtx",
+        "offset": 716788,
+        "length": 4528,
+        "checksum": "0xb0000000"
+      },
+      {
+        "tag": "maxp",
+        "offset": 264,
+        "length": 6,
+        "checksum": "0x46c5000"
+      },
+      {
+        "tag": "name",
+        "offset": 368,
+        "length": 1005,
+        "checksum": "0xb61dace4"
+      },
+      {
+        "tag": "post",
+        "offset": 43388,
+        "length": 32,
+        "checksum": "0x30000"
+      }
+    ],
+    "sfnt_max_table_end": 763486,
+    "font_names": [
+      {
+        "id": 1,
+        "value": "Font Awesome 6 Free Solid",
+        "platform": 1
+      },
+      {
+        "id": 2,
+        "value": "Solid",
+        "platform": 1
+      },
+      {
+        "id": 4,
+        "value": "Font Awesome 6 Free Solid",
+        "platform": 1
+      },
+      {
+        "id": 6,
+        "value": "FontAwesome6Free-Solid",
+        "platform": 1
+      },
+      {
+        "id": 1,
+        "value": "Font Awesome 6 Free Solid",
+        "platform": 3
+      },
+      {
+        "id": 2,
+        "value": "Solid",
+        "platform": 3
+      },
+      {
+        "id": 4,
+        "value": "Font Awesome 6 Free Solid",
+        "platform": 3
+      },
+      {
+        "id": 6,
+        "value": "FontAwesome6Free-Solid",
+        "platform": 3
+      }
+    ]
+  },
+  {
+    "name": "embedded-small-font",
+    "rva": "0x7b5450",
+    "va": "0x1e5dd3b5450",
+    "length": 25600,
+    "sha256": "0e71338a9ae45df2ede080567cfab831627bac9a83be601521ddbace4cbed11e",
+    "output": "assets/embedded-small-font-007b5450.ttf",
+    "magic": "00010000000c0080000300404f532f32",
+    "tables": [
+      {
+        "tag": "OS/2",
+        "offset": 328,
+        "length": 96,
+        "checksum": "0x64b3fc7d"
+      },
+      {
+        "tag": "VDMX",
+        "offset": 1688,
+        "length": 1504,
+        "checksum": "0x68606ff7"
+      },
+      {
+        "tag": "cmap",
+        "offset": 3192,
+        "length": 1328,
+        "checksum": "0x7a5f8023"
+      },
+      {
+        "tag": "gasp",
+        "offset": 25592,
+        "length": 8,
+        "checksum": "0xffff0001"
+      },
+      {
+        "tag": "glyf",
+        "offset": 4520,
+        "length": 17684,
+        "checksum": "0xbdd21221"
+      },
+      {
+        "tag": "head",
+        "offset": 204,
+        "length": 54,
+        "checksum": "0xfe1a92cf"
+      },
+      {
+        "tag": "hhea",
+        "offset": 260,
+        "length": 36,
+        "checksum": "0x7a005bb"
+      },
+      {
+        "tag": "hmtx",
+        "offset": 424,
+        "length": 1264,
+        "checksum": "0x66760000"
+      },
+      {
+        "tag": "loca",
+        "offset": 22204,
+        "length": 634,
+        "checksum": "0xef71de0c"
+      },
+      {
+        "tag": "maxp",
+        "offset": 296,
+        "length": 32,
+        "checksum": "0x1410033"
+      },
+      {
+        "tag": "name",
+        "offset": 22840,
+        "length": 1069,
+        "checksum": "0xff478a55"
+      },
+      {
+        "tag": "post",
+        "offset": 23912,
+        "length": 1678,
+        "checksum": "0x7cfaa8a0"
+      }
+    ],
+    "sfnt_max_table_end": 25600,
+    "font_names": [
+      {
+        "id": 1,
+        "value": "Smallest Pixel-7",
+        "platform": 1
+      },
+      {
+        "id": 2,
+        "value": "Regular",
+        "platform": 1
+      },
+      {
+        "id": 4,
+        "value": "Smallest Pixel-7",
+        "platform": 1
+      },
+      {
+        "id": 6,
+        "value": "SmallestPixel-7",
+        "platform": 1
+      },
+      {
+        "id": 1,
+        "value": "Smallest Pixel-7",
+        "platform": 3
+      },
+      {
+        "id": 2,
+        "value": "Regular",
+        "platform": 3
+      },
+      {
+        "id": 4,
+        "value": "Smallest Pixel-7",
+        "platform": 3
+      },
+      {
+        "id": 6,
+        "value": "SmallestPixel-7",
+        "platform": 3
+      }
+    ]
+  },
+  {
+    "name": "bouncing-image",
+    "rva": "0x7bb9a0",
+    "va": "0x1e5dd3bb9a0",
+    "length": 25434,
+    "sha256": "81092db3a53be7580cde90ee5ac4170ee505de23deefa76fabc98041c9c1105f",
+    "output": "assets/bouncing-image-007bb9a0.jpg",
+    "magic": "ffd8ffe000104a464946000101000001",
+    "width": 405,
+    "height": 720,
+    "format": "JPEG"
+  },
+  {
+    "name": "text-glyph-ranges",
+    "rva": "0x670178",
+    "length": 18,
+    "sha256": "73e518fad7dd10eeda3d266672b74a76a81f08d3f80f5dfc81919b1b7639da4f",
+    "values": [
+      "0x20",
+      "0xff",
+      "0x400",
+      "0x52f",
+      "0x2de0",
+      "0x2dff",
+      "0xa640",
+      "0xa69f",
+      "0x0"
+    ],
+    "output": "assets/text-glyph-ranges-00670178.bin"
+  },
+  {
+    "name": "icon-glyph-ranges",
+    "rva": "0x678ec8",
+    "length": 6,
+    "sha256": "366f7e1279cb5ef1142d47215af54593ce433e518dd159f9e46093e28a5ded66",
+    "values": [
+      "0xe005",
+      "0xf8ff",
+      "0x0"
+    ],
+    "output": "assets/icon-glyph-ranges-00678ec8.bin"
+  }
+]

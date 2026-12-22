@@ -1,0 +1,51 @@
+Dear ImGui 1.90 WIP (18995) vendored-library verification
+frozen payload version literal at 0x66E69D: 'Dear ImGui 1.90 WIP (18995)'
+vendored tree: source/third_party/imgui-1.90-wip-18995
+
+library  = every decompiled literal appears in the vendored sources AND
+           at least one single vendored function contains all of them
+owned    = at least one literal is absent from the vendored sources
+unknown  = body has no distinctive literals (call-graph needed)
+
+0x1C98B0  1369 library imgui.cpp:3751 ImGuiWindow::ImGuiWindow    pinned: MoveId = GetID("#MOVE") at imgui.cpp:3759; settings-handler registration; object init
+0x1CA250   344 library imgui.cpp:3868 ImGui::SetActiveID          pinned: log "SetActiveID() old:0x%08X (window \"%s\") -> new:0x%08X" and "SetActiveID() cancel MovingWindow"
+0x1CA670   487 library imgui.cpp:4111 ImGui::ItemHoverable        pinned: hovered-id bookkeeping then inlined debug GetForegroundDrawList()->AddRect(bb.Min, bb.Max, 0xFFFF00FF) (imgui.cpp:4169)
+0x1CEC80  2971 library imgui.cpp:5852 ImGui::UpdateWindowManualRe literals=#RESIZE
+0x1D0030  1252 library imgui.cpp:6120 ImGui::RenderWindowTitleBar literals=#COLLAPSE|#CLOSE
+0x1D0520  9188 library imgui.cpp:6268 ImGui::Begin                literals=##scrolling_anim
+0x1D2B30  1012 library imgui.cpp:7096 ImGui::FocusWindow          pinned: log "[focus] FocusWindow(\"%s\", UnlessBelowModal): prevented by \"%s\"." and calls SetNavWindow / ClosePopupsOverWindow / SetActiveID(0,0)
+0x1D7B70   414 library imgui.cpp:10244 ImGui::BeginTooltipEx      literals=##Tooltip_%02d
+0x1D7E80    93 library imgui.cpp:10390 ImGui::OpenPopup(const cha pinned: log "[popup] OpenPopup(\"%s\" -> 0x%08X)" then OpenPopupEx
+0x1D7EE0   671 library imgui.cpp:10407 ImGui::OpenPopupEx         pinned: log "[popup] OpenPopupEx(0x%08X)"; OpenPopupData fill; ClosePopupToLevel tail
+0x1D8180   256 library imgui.cpp:10456 ImGui::ClosePopupsOverWind pinned: log "[popup] ClosePopupsOverWindow(\"%s\")"; IsWindowWithinBeginStackOf walk; ClosePopupToLevel tail
+0x1D8280   239 library imgui.cpp:10515 ImGui::ClosePopupToLevel   pinned: log "[popup] ClosePopupToLevel(%d), restore_focus_to_window_under_popup=%d"
+0x1D8370   208 library imgui.cpp:10537 ImGui::CloseCurrentPopup   pinned: log "[popup] CloseCurrentPopup %d -> %d"
+0x1D8440   154 library imgui.cpp:10568 ImGui::BeginPopupEx        literals=##Menu_%02d|##Popup_%08x
+0x1D8710   201 library imgui.cpp:10706 ImGui::BeginPopupContextWi literals=window_context|##Popup_%08x
+0x1D8E50   166 library imgui.cpp:10876 ImGui::SetNavWindow        pinned: log "[focus] SetNavWindow(\"%s\")"; NavWindow/NavId writes
+0x1D9D20   417 library imgui.cpp:11399 ImGui::NavInitWindow       pinned: log "[nav] NavInitRequest: from NavInitWindow(), init_for_nav=%d, window=\"%s\", layer=%d"
+0x1DCE70   415 library imgui.cpp:12435 ImGui::BeginTooltipHidden  literals=##Tooltip_Hidden
+0x1DE6E0   435 library imgui.cpp:14868 ImGui::DebugLocateItemReso pinned: green 0xFF00FF00 rect expanded 3.0f around g.LastItemData plus mouse->clamped line, inlined GetForegroundDrawList
+0x209CE0   441 library imgui_widgets.cpp:864 ImGui::GetWindowScro literals=#SCROLLY|#SCROLLX
+0x20BF80   118 library imgui_widgets.cpp:5958 ImGui::ColorPickerO literals=Alpha Bar
+0x2195F0 10377 owned   absent: ##Input                            literals=alpha|Current|##current|Original
+        candidates: imgui_widgets.cpp:5398 ImGui::ColorPicker4, imgui_widgets.cpp:5130 ImGui::ColorEdit4, imgui_widgets.cpp:4097 ImGui::InputTextEx
+0x21C700   800 library imgui_widgets.cpp:5870 ImGui::ColorTooltip literals=##preview|H: %.3f, S: %.3f|H: %.3f, S: %.3f
+0x21CA20  1507 library imgui_widgets.cpp:5905 ImGui::ColorEditOpt literals=context|##Popup_%08x|0..255|0.00..1.00
+0x25AF40  5792 owned   absent: ##ac_list ; ##ac_row               literals=suggestions|suggestion|##ac_list|##ac_row
+0x281D70    73 stl     MSVC std::_Func_impl_no_alloc vfunc4 destr literals=
+0x281DC0     8 stl     MSVC std::_Func_impl_no_alloc vfunc3 RTTI  literals=
+0x281DD0    37 stl     MSVC std::_Func_impl_no_alloc vfunc2 targe literals=
+0x281E00   107 stl     MSVC std::_Func_impl_no_alloc vfunc0 clone literals=
+0x284800  5356 owned   absent: lui_ ; _bool_style ; _bool         literals=lui_|%.3f|_bool_style|_bool
+        candidates: imgui_widgets.cpp:7158 ImGui::Value, imgui_widgets.cpp:5905 ImGui::ColorEditOptionsPopup, imgui_widgets.cpp:5870 ImGui::ColorTooltip
+0x28AF10  1485 owned   absent: traceback ; ##trace_arr            literals=traceback|##trace_arr
+0x28BD90  6114 owned   absent: signal ; connection ; ##sig_regist literals=signal|connection|state|##sig_registry
+        candidates: imgui_widgets.cpp:8838 ImGui::TabItemLabelAndCloseButton, imgui_widgets.cpp:6151 ImGui::TreeNodeBehavior, imgui_widgets.cpp:6105 ImGui::TreeNodeUpdateNextOpen
+0x28D8E0   363 owned   absent: ##trace_sec                        literals=##trace_sec
+0x296970  1233 owned   absent: ##text_animation                   literals=##text_animation
+0x2A5990   622 owned   absent: ##cpy ; copied to clipboard!       literals=##cpy|copied to clipbo|copy
+        candidates: imgui_widgets.cpp:4097 ImGui::InputTextEx, imgui_widgets.cpp:3301 ImParseFormatTrimDecorations, imgui_widgets.cpp:480 ImGui::ButtonBehavior
+
+counts: library=23 owned=8 unknown=0 stl=4
+

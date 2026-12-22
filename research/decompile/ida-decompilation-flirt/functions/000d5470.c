@@ -1,0 +1,50 @@
+// RVA 0xD5470  EA 0x1E5DCCD5470  size 164
+// name sub_1E5DCCD5470
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+unsigned __int64 __fastcall sub_1E5DCCD5470(_QWORD *a1)
+{
+  unsigned __int64 v1; // rdx
+  __int64 v3; // rcx
+  unsigned __int64 result; // rax
+  _QWORD *v5; // rcx
+  _QWORD *v6; // rbx
+  unsigned __int64 *v7; // rdx
+  unsigned __int64 *v8; // rcx
+  unsigned __int64 v9; // [rsp+30h] [rbp+8h] BYREF
+
+  v1 = a1[2];
+  if ( v1 )
+  {
+    v3 = a1[1];
+    if ( a1[7] >> 3 <= v1 )
+    {
+      **(_QWORD **)(v3 + 8) = 0;
+      v5 = *(_QWORD **)v3;
+      if ( v5 )
+      {
+        do
+        {
+          v6 = (_QWORD *)*v5;
+          j_j_j__free_base(v5);
+          v5 = v6;
+        }
+        while ( v6 );
+      }
+      *(_QWORD *)a1[1] = a1[1];
+      *(_QWORD *)(a1[1] + 8LL) = a1[1];
+      a1[2] = 0;
+      v7 = (unsigned __int64 *)a1[4];
+      v8 = (unsigned __int64 *)a1[3];
+      v9 = a1[1];
+      return sub_1E5DCC0F950(v8, v7, &v9);
+    }
+    else
+    {
+      return sub_1E5DCCD57B0(a1, *(_QWORD *)v3, v3);
+    }
+  }
+  return result;
+}
+

@@ -1,0 +1,52 @@
+[2026-09-07 17:11:08.971] logger initialized path=%USERPROFILE%\AppData\Local\kirkware\logger\injector-20260907-171108.log
+[2026-09-07 17:11:32.035] INF  loader                   handoff
+[2026-09-07 17:11:32.035] TRC  loader                   argv=handoff %USERPROFILE%\AppData\Local\Temp\KWP7EBB3CF617C54E15E695BBC3BA715B84.tmp\handoff.bin larp
+[2026-09-07 17:11:32.036] TRC  loader                   handoff exit=0
+[2026-09-07 17:11:32.036] INF  loader                   envelope
+[2026-09-07 17:11:32.036] TRC  loader                   argv=envelope %USERPROFILE%\AppData\Local\Temp\KWP7EBB3CF617C54E15E695BBC3BA715B84.tmp\active-image-b1.bin %USERPROFILE%\AppData\Local\Temp\KWP7EBB3CF617C54E15E695BBC3BA715B84.tmp\handoff.bin %USERPROFILE%\AppData\Local\Temp\KWP7EBB3CF617C54E15E695BBC3BA715B84.tmp\envelope.bin
+[2026-09-07 17:11:32.048] TRC  loader                   envelope exit=0
+[2026-09-07 17:11:32.056] INF  loader                   swap
+[2026-09-07 17:11:32.056] TRC  loader                   argv=swap 17356 %USERPROFILE%\AppData\Local\Temp\KWP7EBB3CF617C54E15E695BBC3BA715B84.tmp\active-image-b1.bin %USERPROFILE%\AppData\Local\Temp\KWP7EBB3CF617C54E15E695BBC3BA715B84.tmp\handoff.bin . %USERPROFILE%\AppData\Local\Temp\KWP7EBB3CF617C54E15E695BBC3BA715B84.tmp\reconstructed-bss.bin %USERPROFILE%\AppData\Local\Temp\KWP7EBB3CF617C54E15E695BBC3BA715B84.tmp\reconstructed-bss.mask.bin bootstrap-b1.dll
+[2026-09-07 17:11:32.455] TRC  loader                   swap exit=0
+[2026-09-07 17:11:32.455] INF  loader                   context
+[2026-09-07 17:11:32.456] TRC  loader                   argv=context 17356 1E5DCC00000 %USERPROFILE%\AppData\Local\Temp\KWP7EBB3CF617C54E15E695BBC3BA715B84.tmp\envelope.bin envelope
+[2026-09-07 17:11:32.456] TRC  loader                   context exit=0
+[2026-09-07 17:11:32.456] INF  loader                   lua_resolver
+[2026-09-07 17:11:32.456] TRC  loader                   argv=lua-resolver 17356
+[2026-09-07 17:11:32.461] TRC  loader                   lua_resolver exit=0
+[2026-09-07 17:11:32.461] INF  loader                   worker_idle
+[2026-09-07 17:11:32.461] TRC  loader                   argv=worker-idle 17356
+[2026-09-07 17:11:32.461] TRC  loader                   worker_idle exit=0
+[2026-09-07 17:11:32.487] INF  loader                   steam_offline_guard
+[2026-09-07 17:11:32.487] TRC  loader                   argv=steam-offline-guard 17356
+[2026-09-07 17:11:32.487] TRC  loader                   steam_offline_guard exit=0
+[2026-09-07 17:11:32.487] INF  loader                   locale
+[2026-09-07 17:11:32.487] TRC  loader                   argv=locale 17356 0x1E5DCC00000 %USERPROFILE%\AppData\Local\Temp\KWP7EBB3CF617C54E15E695BBC3BA715B84.tmp\mbcinfo-template.bin
+[2026-09-07 17:11:32.487] INF  locale                   pid=17356 image=0x2086762708992
+[2026-09-07 17:11:32.487] INF  locale                   result=1
+[2026-09-07 17:11:32.487] TRC  loader                   locale exit=0
+[2026-09-07 17:11:32.487] INF  loader                   carrier_config_defaults
+[2026-09-07 17:11:32.487] TRC  loader                   argv=carrier 17356 0x1E5DCF40590
+[2026-09-07 17:11:32.491] TRC  loader                   carrier_config_defaults exit=0
+[2026-09-07 17:11:32.494] INF  loader                   carrier_b2_crt_initialize
+[2026-09-07 17:11:32.494] TRC  loader                   argv=carrier 17356 0x1E5DFDDC61C 0x1E5DF940000 0x0
+[2026-09-07 17:11:32.499] TRC  loader                   carrier_b2_crt_initialize exit=0
+[2026-09-07 17:11:32.499] INF  loader                   carrier_b2_config_defaults
+[2026-09-07 17:11:32.499] TRC  loader                   argv=carrier 17356 0x1E5DFC80590
+[2026-09-07 17:11:32.501] TRC  loader                   carrier_b2_config_defaults exit=0
+[2026-09-07 17:11:32.502] INF  loader                   interfaces
+[2026-09-07 17:11:32.502] TRC  loader                   argv=interfaces 17356
+[2026-09-07 17:11:32.502] INF  interfaces               argc=2
+[2026-09-07 17:11:32.680] INF  interfaces               globals_rva=0x5058176 view_render_rva=0x10689728 hostname_rva=0x10607808 client_mode_rva=0x9363808 engine_code_rva=0x616912 client_state_rva=0x6765096 prediction_seed_rva=0x8860872
+[2026-09-07 17:11:32.692] INF  interfaces               verified=1
+[2026-09-07 17:11:32.692] TRC  loader                   interfaces exit=0
+[2026-09-07 17:11:32.692] INF  loader                   game_hooks
+[2026-09-07 17:11:32.692] TRC  loader                   argv=game_hooks 17356
+[2026-09-07 17:11:32.692] INF  hooks                    main pid=17356 image_base=default
+[2026-09-07 17:11:37.543] TRC  loader                   game_hooks exit=0
+[2026-09-07 17:11:37.543] INF  loader                   carrier
+[2026-09-07 17:11:37.543] TRC  loader                   argv=carrier 17356 0x1E5DCF18B60
+[2026-09-07 17:11:37.732] TRC  loader                   carrier exit=0
+[2026-09-07 17:11:42.649] INF  loader                   steam_offline_guard_reverify
+[2026-09-07 17:11:42.649] TRC  loader                   argv=steam-offline-guard 17356
+[2026-09-07 17:11:42.649] TRC  loader                   steam_offline_guard_reverify exit=0

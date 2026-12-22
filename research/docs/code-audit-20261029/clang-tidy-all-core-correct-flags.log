@@ -1,0 +1,97 @@
+== entries, files=14, return=0 ==
+[1/14] Processing file REBUILD/source/core/build_kirkware_entry_envelope.cpp.
+[2/14] Processing file REBUILD/source/core/build_kirkware_offline_handoff.cpp.
+[3/14] Processing file REBUILD/source/core/call_kirkware_carrier_thread.cpp.
+[4/14] Processing file REBUILD/source/core/inject_library.cpp.
+[5/14] Processing file REBUILD/source/core/install_kirkware_context.cpp.
+[6/14] Processing file REBUILD/source/core/install_kirkware_game_hooks.cpp.
+[7/14] Processing file REBUILD/source/core/install_kirkware_locale.cpp.
+[8/14] Processing file REBUILD/source/core/install_kirkware_network_worker_idle.cpp.
+[9/14] Processing file REBUILD/source/core/install_kirkware_steam_offline_guard.cpp.
+[10/14] Processing file REBUILD/source/core/invoke_kirkware_veh.cpp.
+[11/14] Processing file REBUILD/source/core/kirkware_deferred_event_worker.cpp.
+[12/14] Processing file REBUILD/source/core/manual_map_kirkware_active.cpp.
+[13/14] Processing file REBUILD/source/core/resolve_kirkware_interfaces.cpp.
+[14/14] Processing file REBUILD/source/core/resolve_kirkware_lua_exports.cpp.
+REBUILD/source/core/call_kirkware_carrier_thread.cpp:80:5: warning: Call to function 'strcpy' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcpy'. CWE-119 [clang-analyzer-security.insecureAPI.strcpy]
+   80 |     std::strcpy(tail + 1, "kirkware-carrier-trace.log");
+      |     ^~~~~~~~~~~
+REBUILD/source/core/call_kirkware_carrier_thread.cpp:80:5: note: Call to function 'strcpy' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcpy'. CWE-119
+   80 |     std::strcpy(tail + 1, "kirkware-carrier-trace.log");
+      |     ^~~~~~~~~~~
+REBUILD/source/core/install_kirkware_game_hooks.cpp:10248:9: warning: Value stored to 'live_target' is never read [clang-analyzer-deadcode.DeadStores]
+ 10248 |         live_target = state.target;
+       |         ^             ~~~~~~~~~~~~
+REBUILD/source/core/install_kirkware_game_hooks.cpp:10248:9: note: Value stored to 'live_target' is never read
+ 10248 |         live_target = state.target;
+       |         ^             ~~~~~~~~~~~~
+REBUILD/source/core/invoke_kirkware_veh.cpp:736:16: warning: Value stored to 'registered_hybrid' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+  736 |     const bool registered_hybrid =
+      |                ^~~~~~~~~~~~~~~~~
+  737 |         RemoteImageIsRegisteredHybrid(process, image_base);
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+REBUILD/source/core/invoke_kirkware_veh.cpp:736:16: note: Value stored to 'registered_hybrid' during its initialization is never read
+  736 |     const bool registered_hybrid =
+      |                ^~~~~~~~~~~~~~~~~
+  737 |         RemoteImageIsRegisteredHybrid(process, image_base);
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+REBUILD/source/core/resolve_kirkware_interfaces.cpp:779:5: warning: Call to function 'strcpy' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcpy'. CWE-119 [clang-analyzer-security.insecureAPI.strcpy]
+  779 |     std::strcpy(context.names, name);
+      |     ^~~~~~~~~~~
+REBUILD/source/core/resolve_kirkware_interfaces.cpp:779:5: note: Call to function 'strcpy' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcpy'. CWE-119
+  779 |     std::strcpy(context.names, name);
+      |     ^~~~~~~~~~~
+REBUILD/source/core/resolve_kirkware_interfaces.cpp:1276:5: warning: Call to function 'strcpy' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcpy'. CWE-119 [clang-analyzer-security.insecureAPI.strcpy]
+ 1276 |     std::strcpy(context.names, argv[3]);
+      |     ^~~~~~~~~~~
+REBUILD/source/core/resolve_kirkware_interfaces.cpp:1276:5: note: Call to function 'strcpy' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcpy'. CWE-119
+ 1276 |     std::strcpy(context.names, argv[3]);
+      |     ^~~~~~~~~~~
+REBUILD/source/core/resolve_kirkware_interfaces.cpp:1509:5: warning: Call to function 'strcpy' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcpy'. CWE-119 [clang-analyzer-security.insecureAPI.strcpy]
+ 1509 |     std::strcpy(context.names + input_offset, "InputSystemVersion001");
+      |     ^~~~~~~~~~~
+REBUILD/source/core/resolve_kirkware_interfaces.cpp:1509:5: note: Call to function 'strcpy' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcpy'. CWE-119
+ 1509 |     std::strcpy(context.names + input_offset, "InputSystemVersion001");
+      |     ^~~~~~~~~~~
+REBUILD/source/core/resolve_kirkware_interfaces.cpp:1513:5: warning: Call to function 'strcpy' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcpy'. CWE-119 [clang-analyzer-security.insecureAPI.strcpy]
+ 1513 |     std::strcpy(context.names + engine_offset, "VEngineClient015");
+      |     ^~~~~~~~~~~
+REBUILD/source/core/resolve_kirkware_interfaces.cpp:1513:5: note: Call to function 'strcpy' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcpy'. CWE-119
+ 1513 |     std::strcpy(context.names + engine_offset, "VEngineClient015");
+      |     ^~~~~~~~~~~
+REBUILD/source/core/resolve_kirkware_interfaces.cpp:1517:5: warning: Call to function 'strcpy' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcpy'. CWE-119 [clang-analyzer-security.insecureAPI.strcpy]
+ 1517 |     std::strcpy(context.names + client_offset, "VClientEntityList003");
+      |     ^~~~~~~~~~~
+REBUILD/source/core/resolve_kirkware_interfaces.cpp:1517:5: note: Call to function 'strcpy' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcpy'. CWE-119
+ 1517 |     std::strcpy(context.names + client_offset, "VClientEntityList003");
+      |     ^~~~~~~~~~~
+REBUILD/source/core/resolve_kirkware_interfaces.cpp:1521:5: warning: Call to function 'strcpy' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcpy'. CWE-119 [clang-analyzer-security.insecureAPI.strcpy]
+ 1521 |     std::strcpy(context.names + cvar_offset, "VEngineCvar007");
+      |     ^~~~~~~~~~~
+REBUILD/source/core/resolve_kirkware_interfaces.cpp:1521:5: note: Call to function 'strcpy' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcpy'. CWE-119
+ 1521 |     std::strcpy(context.names + cvar_offset, "VEngineCvar007");
+      |     ^~~~~~~~~~~
+REBUILD/source/core/resolve_kirkware_interfaces.cpp:1584:5: warning: Call to function 'strcpy' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcpy'. CWE-119 [clang-analyzer-security.insecureAPI.strcpy]
+ 1584 |     std::strcpy(context.names + model_offset, "VEngineModel016");
+      |     ^~~~~~~~~~~
+REBUILD/source/core/resolve_kirkware_interfaces.cpp:1584:5: note: Call to function 'strcpy' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcpy'. CWE-119
+ 1584 |     std::strcpy(context.names + model_offset, "VEngineModel016");
+      |     ^~~~~~~~~~~
+REBUILD/source/core/resolve_kirkware_interfaces.cpp:1588:5: warning: Call to function 'strcpy' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcpy'. CWE-119 [clang-analyzer-security.insecureAPI.strcpy]
+ 1588 |     std::strcpy(context.names + lua_offset, "LUASHARED003");
+      |     ^~~~~~~~~~~
+REBUILD/source/core/resolve_kirkware_interfaces.cpp:1588:5: note: Call to function 'strcpy' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcpy'. CWE-119
+ 1588 |     std::strcpy(context.names + lua_offset, "LUASHARED003");
+      |     ^~~~~~~~~~~
+REBUILD/source/core/resolve_kirkware_interfaces.cpp:1592:5: warning: Call to function 'strcpy' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcpy'. CWE-119 [clang-analyzer-security.insecureAPI.strcpy]
+ 1592 |     std::strcpy(context.names + panel_offset, "VGUI_Panel009");
+      |     ^~~~~~~~~~~
+REBUILD/source/core/resolve_kirkware_interfaces.cpp:1592:5: note: Call to function 'strcpy' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcpy'. CWE-119
+ 1592 |     std::strcpy(context.names + panel_offset, "VGUI_Panel009");
+      |     ^~~~~~~~~~~
+== linked, files=5, return=0 ==
+[1/5] Processing file REBUILD/source/core/gmod_main_menu_gate.cpp.
+[2/5] Processing file REBUILD/source/core/kirkware_bone_access_compat.cpp.
+[3/5] Processing file REBUILD/source/core/kirkware_clean_traces.cpp.
+[4/5] Processing file REBUILD/source/core/kirkware_config_sanitizer.cpp.
+[5/5] Processing file REBUILD/source/core/kirkware_native_main.cpp.

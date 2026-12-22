@@ -1,0 +1,7 @@
+# Build tools for the payload DLL (development only; the product ships no Python).
+# Install into the project venv alongside requirements-tools.txt:
+#   .venv/Scripts/python.exe -m pip install -r tools/gui_parity/requirements-build.txt
+# scripts/build_payload.sh resolves cmake from .venv/Scripts and the C++ toolchain
+# from CLANG_ROOT (default C:/tools/llvm-mingw).
+cmake==4.5.1
+ninja==1.13.2

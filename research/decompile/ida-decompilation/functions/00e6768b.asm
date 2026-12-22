@@ -1,0 +1,8 @@
+; RVA 0xE6768B  EA 0x1E5DDA6768B  size 221
+; name sub_1E5DDA6768B
+; hexrays refused (frame build raised TypeError); listing exported
+
+000001E5DDA6768B  push    rdx
+000001E5DDA6768C  push    rdi
+000001E5DDA6768D  db 9Ah, 0DAh, 27h
+000001E5DDA67690  dq 2B581A64136CA6CEh, 43366D45595F03ACh, 0C3A388626D3502E3h

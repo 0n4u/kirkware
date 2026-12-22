@@ -1,0 +1,21 @@
+test_absent_build_graph_cannot_pass (test_identity_gate.IdentityGateTests.test_absent_build_graph_cannot_pass) ... ok
+test_artifact_requires_exact_hash_and_amd64_dll (test_identity_gate.IdentityGateTests.test_artifact_requires_exact_hash_and_amd64_dll) ... ok
+test_cli_rejects_weakening_renderer_source_override (test_identity_gate.IdentityGateTests.test_cli_rejects_weakening_renderer_source_override) ... ok
+test_current_clean_build_rejected_for_mock_renderer (test_identity_gate.IdentityGateTests.test_current_clean_build_rejected_for_mock_renderer) ... ok
+test_mock_in_payload_target_is_rejected_even_if_other_target_has_real_imgui (test_identity_gate.IdentityGateTests.test_mock_in_payload_target_is_rejected_even_if_other_target_has_real_imgui) ... ok
+test_real_sources_must_belong_to_payload_target (test_identity_gate.IdentityGateTests.test_real_sources_must_belong_to_payload_target) ... ok
+test_gameplay_profile_retains_gameplay_symbols (test_trial_profiles.TrialProfileArtifactContracts.test_gameplay_profile_retains_gameplay_symbols) ... ok
+test_menu_profile_excludes_gameplay_symbols (test_trial_profiles.TrialProfileArtifactContracts.test_menu_profile_excludes_gameplay_symbols) ... ok
+test_static_artifacts_do_not_import_cxx_runtime (test_trial_profiles.TrialProfileArtifactContracts.test_static_artifacts_do_not_import_cxx_runtime) ... ok
+test_d3d9_render_path_is_wired_for_hook_profiles (test_trial_profiles.TrialProfileSourceContracts.test_d3d9_render_path_is_wired_for_hook_profiles) ... ok
+test_gameplay_sources_are_behind_the_gameplay_option (test_trial_profiles.TrialProfileSourceContracts.test_gameplay_sources_are_behind_the_gameplay_option) ... ok
+test_hook_failure_rolls_back_before_failure_state (test_trial_profiles.TrialProfileSourceContracts.test_hook_failure_rolls_back_before_failure_state) ... ok
+test_loader_state_machine_and_status_exports (test_trial_profiles.TrialProfileSourceContracts.test_loader_state_machine_and_status_exports) ... ok
+test_menu_binds_config_storage_instead_of_null (test_trial_profiles.TrialProfileSourceContracts.test_menu_binds_config_storage_instead_of_null) ... ok
+test_profile_options_and_guards_exist (test_trial_profiles.TrialProfileSourceContracts.test_profile_options_and_guards_exist) ... ok
+test_runtime_config_is_synced_from_the_menu_manager (test_trial_profiles.TrialProfileSourceContracts.test_runtime_config_is_synced_from_the_menu_manager) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.227s
+
+OK

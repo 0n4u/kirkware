@@ -1,0 +1,74 @@
+.....FF.F.F.................................                [100%]
+================================== FAILURES ===================================
+___ ReadOnlyProbeTests.test_cef_child_is_refused_even_with_correct_creation ___
+
+self = <test_marker_live_probe.ReadOnlyProbeTests testMethod=test_cef_child_is_refused_even_with_correct_creation>
+
+    def test_cef_child_is_refused_even_with_correct_creation(self):
+        import ctypes
+        from ctypes import wintypes
+        api = ctypes.WinDLL("kernel32", use_last_error=True)
+        api.OpenProcess.argtypes = (wintypes.DWORD, wintypes.BOOL, wintypes.DWORD)
+        api.OpenProcess.restype = wintypes.HANDLE
+        api.GetProcessTimes.argtypes = (wintypes.HANDLE, *([ctypes.POINTER(wintypes.FILETIME)] * 4))
+        api.GetProcessTimes.restype = wintypes.BOOL
+        api.CloseHandle.argtypes = (wintypes.HANDLE,)
+        handle = api.OpenProcess(0x1000, False, 15356)
+>       self.assertTrue(handle, f"OpenProcess CEF query failed: {ctypes.get_last_error()}")
+E       AssertionError: None is not true : OpenProcess CEF query failed: 87
+
+tools\tests\test_marker_live_probe.py:62: AssertionError
+____ ReadOnlyProbeTests.test_default_is_readonly_exact_main_pid_preflight _____
+
+self = <test_marker_live_probe.ReadOnlyProbeTests testMethod=test_default_is_readonly_exact_main_pid_preflight>
+
+    def test_default_is_readonly_exact_main_pid_preflight(self):
+        self.assertTrue(EXE.is_file(), "dedicated marker preflight binary is not built")
+        before = marker_state()
+        result = subprocess.run([str(EXE), *ARGS], capture_output=True, text=True, timeout=15)
+>       self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+E       AssertionError: 2 != 0 : mode=dry-run live_injection=not_implemented process_access=PROCESS_QUERY_LIMITED_INFORMATION
+E       marker_pe=x64_PE32+_DLL characteristics=0x2022 sha256=34c523ab3e72c04c628f7a4c2627e75202ed7dd56822f2ab5d0fc9f4c1513cdb
+E       marker_path=build\kirkware_test.dll
+E       WIN32_FAILED api=OpenProcess(query-only) error=87 hex=0x00000057
+E       message=The parameter is incorrect.
+E       
+E       
+E       STOP no retry; OpenProcess(query-only)
+
+tools\tests\test_marker_live_probe.py:25: AssertionError
+__________ ReadOnlyProbeTests.test_explicit_dry_run_matches_default ___________
+
+self = <test_marker_live_probe.ReadOnlyProbeTests testMethod=test_explicit_dry_run_matches_default>
+
+    def test_explicit_dry_run_matches_default(self):
+        result = subprocess.run([str(EXE), "--dry-run", *ARGS], capture_output=True, text=True, timeout=15)
+>       self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+E       AssertionError: 2 != 0 : mode=dry-run live_injection=not_implemented process_access=PROCESS_QUERY_LIMITED_INFORMATION
+E       marker_pe=x64_PE32+_DLL characteristics=0x2022 sha256=34c523ab3e72c04c628f7a4c2627e75202ed7dd56822f2ab5d0fc9f4c1513cdb
+E       marker_path=build\kirkware_test.dll
+E       WIN32_FAILED api=OpenProcess(query-only) error=87 hex=0x00000057
+E       message=The parameter is incorrect.
+E       
+E       
+E       STOP no retry; OpenProcess(query-only)
+
+tools\tests\test_marker_live_probe.py:32: AssertionError
+____________ ReadOnlyProbeTests.test_stale_pid_creation_is_refused ____________
+
+self = <test_marker_live_probe.ReadOnlyProbeTests testMethod=test_stale_pid_creation_is_refused>
+
+    def test_stale_pid_creation_is_refused(self):
+        result = subprocess.run([str(EXE), "--dry-run", "--pid", "14584", "--expect-created", "1"],
+                                capture_output=True, text=True, timeout=15)
+        self.assertEqual(result.returncode, 2)
+>       self.assertIn("stale/reused PID refused", result.stderr)
+E       AssertionError: 'stale/reused PID refused' not found in 'WIN32_FAILED api=OpenProcess(query-only) error=87 hex=0x00000057\nmessage=The parameter is incorrect.\n\n\nSTOP no retry; OpenProcess(query-only)\n'
+
+tools\tests\test_marker_live_probe.py:44: AssertionError
+=========================== short test summary info ===========================
+FAILED tools/tests/test_marker_live_probe.py::ReadOnlyProbeTests::test_cef_child_is_refused_even_with_correct_creation
+FAILED tools/tests/test_marker_live_probe.py::ReadOnlyProbeTests::test_default_is_readonly_exact_main_pid_preflight
+FAILED tools/tests/test_marker_live_probe.py::ReadOnlyProbeTests::test_explicit_dry_run_matches_default
+FAILED tools/tests/test_marker_live_probe.py::ReadOnlyProbeTests::test_stale_pid_creation_is_refused
+4 failed, 40 passed, 1597 subtests passed in 2.26s

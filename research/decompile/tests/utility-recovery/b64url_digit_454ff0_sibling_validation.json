@@ -1,0 +1,394 @@
+{
+  "oracle_sha256": "0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e",
+  "code_sha256": "e1646fed1766183bbceac0dbb5a71cbee136fc03829062e88df779d8114084f5",
+  "oracle_evaluations": 512,
+  "tool_versions": {
+    "capstone": "5.0.7",
+    "unicorn": "2.1.4",
+    "pefile": "2024.8.26"
+  },
+  "scratch": "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4",
+  "compiler_version": {
+    "command": [
+      "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+      "--version"
+    ],
+    "exit_code": 0,
+    "stdout": "clang version 23.1.0 (https://github.com/llvm/llvm-project.git ea7d852a70e8bdfaf601d6626a760f9771b2c4b4)\nTarget: x86_64-w64-windows-gnu\nThread model: posix\nInstalledDir: C:/Tools/llvm-mingw/bin\nConfiguration file: C:/Tools/llvm-mingw/bin/x86_64-w64-windows-gnu.cfg\n",
+    "stderr": ""
+  },
+  "build": {
+    "command": [
+      "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+      "-std=c++20",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-static",
+      "-O2",
+      "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\utility-recovery\\b64_digit_454f50_test.cpp",
+      "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\utility-recovery\\b64_digit_454f50.cpp",
+      "-o",
+      "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\b64_digit_454f50_test.exe"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "unit": {
+    "command": [
+      "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\b64_digit_454f50_test.exe"
+    ],
+    "exit_code": 0,
+    "stdout": "PASS 1356 checks; all 256 bytes under both promotions; unsigned domain: 64 valid, 192 invalid; signed high bytes: 63\n",
+    "stderr": ""
+  },
+  "dump": {
+    "command": [
+      "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\b64_digit_454f50_test.exe",
+      "--dump"
+    ],
+    "exit_code": 0,
+    "stdout": "255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n62\n255\n255\n255\n63\n52\n53\n54\n55\n56\n57\n58\n59\n60\n61\n255\n255\n255\n255\n255\n255\n255\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n255\n255\n255\n255\n255\n255\n26\n27\n28\n29\n30\n31\n32\n33\n34\n35\n36\n37\n38\n39\n40\n41\n42\n43\n44\n45\n46\n47\n48\n49\n50\n51\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n255\n62\n255\n255\n255\n63\n52\n53\n54\n55\n56\n57\n58\n59\n60\n61\n255\n255\n255\n255\n255\n255\n255\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n255\n255\n255\n255\n255\n255\n26\n27\n28\n29\n30\n31\n32\n33\n34\n35\n36\n37\n38\n39\n40\n41\n42\n43\n44\n45\n46\n47\n48\n49\n50\n51\n255\n255\n255\n255\n255\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n63\n",
+    "stderr": ""
+  },
+  "cpp_oracle_comparisons": 512,
+  "test_executable_import_dlls": [
+    "KERNEL32.dll",
+    "api-ms-win-crt-convert-l1-1-0.dll",
+    "api-ms-win-crt-environment-l1-1-0.dll",
+    "api-ms-win-crt-filesystem-l1-1-0.dll",
+    "api-ms-win-crt-heap-l1-1-0.dll",
+    "api-ms-win-crt-locale-l1-1-0.dll",
+    "api-ms-win-crt-math-l1-1-0.dll",
+    "api-ms-win-crt-multibyte-l1-1-0.dll",
+    "api-ms-win-crt-private-l1-1-0.dll",
+    "api-ms-win-crt-runtime-l1-1-0.dll",
+    "api-ms-win-crt-stdio-l1-1-0.dll",
+    "api-ms-win-crt-string-l1-1-0.dll",
+    "api-ms-win-crt-time-l1-1-0.dll"
+  ],
+  "mutations": [
+    {
+      "name": "uppercase endpoint",
+      "build": {
+        "command": [
+          "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+          "-std=c++20",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-static",
+          "-O2",
+          "-I",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\utility-recovery",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\utility-recovery\\b64_digit_454f50_test.cpp",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\mutant_0.cpp",
+          "-o",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\mutant_0.exe"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "test": {
+        "command": [
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\mutant_0.exe"
+        ],
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "FAIL alphabet mapping input=90\n"
+      }
+    },
+    {
+      "name": "lowercase start",
+      "build": {
+        "command": [
+          "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+          "-std=c++20",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-static",
+          "-O2",
+          "-I",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\utility-recovery",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\utility-recovery\\b64_digit_454f50_test.cpp",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\mutant_1.cpp",
+          "-o",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\mutant_1.exe"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "test": {
+        "command": [
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\mutant_1.exe"
+        ],
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "FAIL alphabet mapping input=97\n"
+      }
+    },
+    {
+      "name": "digit endpoint",
+      "build": {
+        "command": [
+          "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+          "-std=c++20",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-static",
+          "-O2",
+          "-I",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\utility-recovery",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\utility-recovery\\b64_digit_454f50_test.cpp",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\mutant_2.cpp",
+          "-o",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\mutant_2.exe"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "test": {
+        "command": [
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\mutant_2.exe"
+        ],
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "FAIL alphabet mapping input=57\n"
+      }
+    },
+    {
+      "name": "plus changed to URL alphabet",
+      "build": {
+        "command": [
+          "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+          "-std=c++20",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-static",
+          "-O2",
+          "-I",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\utility-recovery",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\utility-recovery\\b64_digit_454f50_test.cpp",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\mutant_3.cpp",
+          "-o",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\mutant_3.exe"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "test": {
+        "command": [
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\mutant_3.exe"
+        ],
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "FAIL alphabet mapping input=43\n"
+      }
+    },
+    {
+      "name": "slash changed to URL alphabet",
+      "build": {
+        "command": [
+          "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+          "-std=c++20",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-static",
+          "-O2",
+          "-I",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\utility-recovery",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\utility-recovery\\b64_digit_454f50_test.cpp",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\mutant_4.cpp",
+          "-o",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\mutant_4.exe"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "test": {
+        "command": [
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\mutant_4.exe"
+        ],
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "FAIL alphabet mapping input=47\n"
+      }
+    },
+    {
+      "name": "invalid sentinel removed",
+      "build": {
+        "command": [
+          "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+          "-std=c++20",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-static",
+          "-O2",
+          "-I",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\utility-recovery",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\utility-recovery\\b64_digit_454f50_test.cpp",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\mutant_5.cpp",
+          "-o",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\mutant_5.exe"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "test": {
+        "command": [
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\mutant_5.exe"
+        ],
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "FAIL original instruction oracle input=0\n"
+      }
+    },
+    {
+      "name": "A exception changed",
+      "build": {
+        "command": [
+          "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+          "-std=c++20",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-static",
+          "-O2",
+          "-I",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\utility-recovery",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\utility-recovery\\b64_digit_454f50_test.cpp",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\mutant_6.cpp",
+          "-o",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\mutant_6.exe"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "test": {
+        "command": [
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\mutant_6.exe"
+        ],
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "FAIL alphabet mapping input=65\n"
+      }
+    },
+    {
+      "name": "range logical shift removed",
+      "build": {
+        "command": [
+          "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+          "-std=c++20",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-static",
+          "-O2",
+          "-I",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\utility-recovery",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\utility-recovery\\b64_digit_454f50_test.cpp",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\mutant_7.cpp",
+          "-o",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\mutant_7.exe"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "test": {
+        "command": [
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\mutant_7.exe"
+        ],
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "FAIL alphabet mapping input=65\n"
+      }
+    },
+    {
+      "name": "signed-promotion behavior normalized away",
+      "build": {
+        "command": [
+          "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+          "-std=c++20",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-static",
+          "-O2",
+          "-I",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\utility-recovery",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\utility-recovery\\b64_digit_454f50_test.cpp",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\mutant_8.cpp",
+          "-o",
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\mutant_8.exe"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "test": {
+        "command": [
+          "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\mutant_8.exe"
+        ],
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "FAIL caller signed-promotion oracle input=128\n"
+      }
+    }
+  ],
+  "restored_green": {
+    "command": [
+      "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\b64_digit_454f50_test.exe"
+    ],
+    "exit_code": 0,
+    "stdout": "PASS 1356 checks; all 256 bytes under both promotions; unsigned domain: 64 valid, 192 invalid; signed high bytes: 63\n",
+    "stderr": ""
+  },
+  "source_files_sha256": {
+    "b64_digit_454f50.cpp": "5fea9ce98694430c75ccfe778966754e8bde172fc43e18af2a9f48e7c3edc832",
+    "b64_digit_454f50.hpp": "0d6b425d5b81f74f7e450e1ab5c59b69587c1c91aa10ffacbb9b7864f5439f04",
+    "b64_digit_454f50_test.cpp": "162b8a3d3ec85f37d3e276c8e2e93c73f533e2cf71a2ffe7c934a9244edd059d",
+    "b64_digit_454f50_oracle.hpp": "4e134fbec40a61aefdae010f46510873c568038f6365c22e86b5bb95753668ce",
+    "b64_digit_454f50_verify.py": "728587c4c66e1d81c58c91377ca1cb364049f2d7d1d2280f3a7f7a85dba0fbd9"
+  },
+  "test_executable_sha256": "4bcd8b6f93c01a88e74cb474a49c5cbbe76222352d005a189acdb3d3a77d0992",
+  "source_only_build": {
+    "command": [
+      "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+      "-std=c++20",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-static",
+      "-O2",
+      "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\source-only\\tests\\utility-recovery\\b64_digit_454f50_test.cpp",
+      "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\source-only\\recovered-cpp\\utility-recovery\\b64_digit_454f50.cpp",
+      "-o",
+      "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\source-only\\source_only_test.exe"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "source_only_run": {
+    "command": [
+      "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\b64-digit-454f50-nukkxwq4\\source-only\\source_only_test.exe"
+    ],
+    "exit_code": 0,
+    "stdout": "PASS 1356 checks; all 256 bytes under both promotions; unsigned domain: 64 valid, 192 invalid; signed high bytes: 63\n",
+    "stderr": ""
+  }
+}

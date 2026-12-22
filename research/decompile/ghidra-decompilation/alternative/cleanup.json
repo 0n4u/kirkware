@@ -1,0 +1,18 @@
+{
+  "removed_temporary_javac_outputs": [
+    "action-groups\\classes",
+    "action-groups\\javac.args",
+    "extended-groups\\classes",
+    "extended-groups\\javac.args",
+    "individual-rules\\classes",
+    "individual-rules\\javac.args",
+    "option-matrix\\classes",
+    "option-matrix\\javac.args",
+    "option-matrix-v2\\classes",
+    "option-matrix-v2\\javac.args",
+    "verified-recovery\\classes",
+    "verified-recovery\\javac.args",
+    "verified-recovery-v2\\classes",
+    "verified-recovery-v2\\javac.args"
+  ]
+}

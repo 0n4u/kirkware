@@ -1,0 +1,110 @@
+// RVA 0x4AD7B0  EA 0x1E5DD0AD7B0  size 524
+// name sub_1E5DD0AD7B0
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+__int64 *__fastcall sub_1E5DD0AD7B0(__int64 *a1)
+{
+  int v2; // edi
+  __int64 v3; // rcx
+  __int64 v4; // rcx
+  __int64 v5; // rax
+  bool v6; // al
+  __int64 *v7; // rax
+  __int64 v8; // rsi
+  __int64 v9; // r15
+  void (__fastcall ***v10)(_QWORD, __int64); // rax
+  __int64 v11; // rax
+  char v12; // dl
+  __int64 v13; // rcx
+  int v14; // edi
+  int v15; // edx
+  int v16; // edx
+  __int64 v17; // rcx
+  const char *v19; // rbx
+  __int64 v20; // rax
+  char v21; // [rsp+40h] [rbp-78h] BYREF
+  __int64 v22; // [rsp+48h] [rbp-70h]
+  _BYTE v23[16]; // [rsp+50h] [rbp-68h] BYREF
+  _BYTE v24[88]; // [rsp+60h] [rbp-58h] BYREF
+
+  v2 = 0;
+  v3 = *(__int64 *)((char *)a1 + *(int *)(*a1 + 4) + 72);
+  if ( v3 )
+    (*(void (__fastcall **)(__int64))(*(_QWORD *)v3 + 8LL))(v3);
+  v4 = *a1;
+  v5 = *(int *)(*a1 + 4);
+  if ( *(_DWORD *)((char *)a1 + v5 + 16) )
+  {
+    v6 = 0;
+  }
+  else
+  {
+    v7 = *(__int64 **)((char *)a1 + v5 + 80);
+    if ( !v7 || v7 == a1 )
+    {
+      v6 = 1;
+    }
+    else
+    {
+      sub_1E5DCC39B30(v7);
+      v4 = *a1;
+      v6 = *(_DWORD *)((char *)a1 + *(int *)(*a1 + 4) + 16) == 0;
+    }
+  }
+  if ( v6 )
+  {
+    v8 = *(_QWORD *)(*(__int64 *)((char *)a1 + *(int *)(v4 + 4) + 64) + 8);
+    v22 = v8;
+    (*(void (__fastcall **)(__int64))(*(_QWORD *)v8 + 8LL))(v8);
+    v9 = sub_1E5DCC386A0(&v21);
+    if ( v8 )
+    {
+      v10 = (void (__fastcall ***)(_QWORD, __int64))(*(__int64 (__fastcall **)(__int64))(*(_QWORD *)v8 + 16LL))(v8);
+      if ( v10 )
+        (**v10)(v10, 1);
+    }
+    v11 = *(__int64 *)((char *)a1 + *(int *)(*a1 + 4) + 72);
+    v21 = 0;
+    v22 = v11;
+    (*(void (__fastcall **)(__int64, _BYTE *, char *))(*(_QWORD *)v9 + 64LL))(v9, v23, &v21);
+    v12 = 4;
+    if ( v23[0] )
+      v2 = 4;
+  }
+  else
+  {
+    v12 = 4;
+  }
+  v13 = (__int64)a1 + *(int *)(*a1 + 4);
+  v14 = *(_DWORD *)(v13 + 16) | v2;
+  if ( *(_QWORD *)(v13 + 72) )
+    v12 = 0;
+  v15 = ((unsigned __int8)v14 | (unsigned __int8)v12) & 0x17;
+  *(_DWORD *)(v13 + 16) = v15;
+  v16 = *(_DWORD *)(v13 + 20) & v15;
+  if ( v16 )
+  {
+    if ( (v16 & 4) != 0 )
+    {
+      v19 = "ios_base::badbit set";
+    }
+    else
+    {
+      v19 = "ios_base::failbit set";
+      if ( (v16 & 2) == 0 )
+        v19 = "ios_base::eofbit set";
+    }
+    v20 = sub_1E5DCC2E9D0(v23, 1);
+    sub_1E5DCC2F1B0(v24, v19, v20);
+    sub_1E5DD0BE040(v24, &_TI5_AVfailure_ios_base_std__);
+    JUMPOUT(0x1E5DD0AD9BBLL);
+  }
+  if ( !(unsigned __int8)sub_1E5DD0A29A0() )
+    sub_1E5DCC3B6B0(a1);
+  v17 = *(__int64 *)((char *)a1 + *(int *)(*a1 + 4) + 72);
+  if ( v17 )
+    (*(void (__fastcall **)(__int64))(*(_QWORD *)v17 + 16LL))(v17);
+  return a1;
+}
+

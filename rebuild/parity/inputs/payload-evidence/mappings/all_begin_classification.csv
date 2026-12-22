@@ -1,0 +1,35 @@
+callsite_rva,pdata_owner,category,near_string_candidates
+0xb4ca1,0xb40b0,Lua-generated ##script_ui_window_ surface,
+0x1cc5bb,0x1cc541,ImGui popup/tooltip/navigation/combo/child implementation,0x1cc580:Debug##Default
+0x1cdad1,0x1cd990,ImGui popup/tooltip/navigation/combo/child implementation,0x1cda82:%s/%s_%08X | 0x1cda9a:%s/%08X
+0x1d7cfc,0x1d7b70,ImGui popup/tooltip/navigation/combo/child implementation,0x1d7cbc:##Tooltip_%02d
+0x1d84ad,0x1d8440,ImGui popup/tooltip/navigation/combo/child implementation,0x1d8482:##Menu_%02d | 0x1d848e:##Popup_%08x
+0x1d8610,0x1d8540,ImGui popup/tooltip/navigation/combo/child implementation,
+0x1d87ad,0x1d8710,ImGui popup/tooltip/navigation/combo/child implementation,0x1d878a:##Popup_%08x
+0x1dcc67,0x1dcaef,ImGui popup/tooltip/navigation/combo/child implementation,0x1dcc50:###NavWindowingList
+0x1dcfb4,0x1dce70,ImGui popup/tooltip/navigation/combo/child implementation,0x1dcfa5:##Tooltip_Hidden
+0x1e42ef,0x1e4210,fixed application surface,0x1e42e8:##Backbuffer
+0x20bc15,0x20b170,ImGui popup/tooltip/navigation/combo/child implementation,0x20bbf4:##Popup_%08x
+0x20dab9,0x20d0f0,ImGui popup/tooltip/navigation/combo/child implementation,
+0x21919c,0x2186b7,ImGui popup/tooltip/navigation/combo/child implementation,0x21917b:##Popup_%08x
+0x21cb2e,0x21ca82,ImGui popup/tooltip/navigation/combo/child implementation,0x21cb0d:##Popup_%08x
+0x21cd17,0x21cb4e,ImGui popup/tooltip/navigation/combo/child implementation,0x21ccf6:##Popup_%08x
+0x21d121,0x21d07d,ImGui popup/tooltip/navigation/combo/child implementation,0x21d0fe:##Popup_%08x
+0x29607c,0x2958c0,ImGui popup/tooltip/navigation/combo/child implementation,0x29605b:##Popup_%08x
+0x297e59,0x296e50,fixed application surface,0x297e52:##watermark
+0x29c630,0x29a230,fixed application surface,0x29c629:keybind list
+0x29df2a,0x29d870,fixed application surface,0x29df20:exploits
+0x29fc22,0x29f5d0,fixed application surface,0x29fc1b:spectator list
+0x2b6216,0x2b5b90,ImGui popup/tooltip/navigation/combo/child implementation,0x2b61f5:##Popup_%08x
+0x2c305d,0x2c1490,ImGui popup/tooltip/navigation/combo/child implementation,0x2c303a:##Popup_%08x
+0x2c3479,0x2c1490,ImGui popup/tooltip/navigation/combo/child implementation,0x2c3456:##Popup_%08x
+0x2c6344,0x2c5f20,ImGui popup/tooltip/navigation/combo/child implementation,0x2c6323:##Popup_%08x
+0x2c976e,0x2c7c20,ImGui popup/tooltip/navigation/combo/child implementation,0x2c974b:##Popup_%08x
+0x2c9cc4,0x2c7c20,ImGui popup/tooltip/navigation/combo/child implementation,0x2c9ca1:##Popup_%08x
+0x2cf035,0x2ce980,ImGui popup/tooltip/navigation/combo/child implementation,0x2cf012:##Popup_%08x
+0x2d06c9,0x2cfee0,ImGui popup/tooltip/navigation/combo/child implementation,0x2d06a6:##Popup_%08x
+0x2d2de5,0x2d2730,ImGui popup/tooltip/navigation/combo/child implementation,0x2d2dc2:##Popup_%08x
+0x30e57f,0x30d600,fixed application surface,0x30e578:secretservice
+0x30f946,0x30d600,fixed application surface,0x30f93f:executor window
+0x310335,0x30d600,fixed application surface,0x31032e:automation editor
+0x318093,0x30d600,fixed application surface,0x31808c:secretservice_console

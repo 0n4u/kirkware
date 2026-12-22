@@ -1,0 +1,25 @@
+CLuaInterface COL=0xaed38 vtable=0x948f8 vtable[111]=0x10540
+case=resume_failure code=37 caught=0 suspends=1 resumes=1 unmaps=1 maps=1 restores=0 published=1 verified=3 allocation_exceptions=0 failed_allocation_size=0 closes=1
+case=verification_failure code=34 caught=0 suspends=1 resumes=0 unmaps=1 maps=1 restores=0 published=1 verified=1 allocation_exceptions=0 failed_allocation_size=0 closes=1
+case=import_failure code=27 caught=0 suspends=1 resumes=0 unmaps=1 maps=1 restores=0 published=0 verified=0 allocation_exceptions=0 failed_allocation_size=0 closes=1
+case=import_exception code=-1 caught=1 suspends=1 resumes=0 unmaps=1 maps=1 restores=0 published=0 verified=0 allocation_exceptions=1 failed_allocation_size=16 closes=1
+case=pre_unmap_exception code=-1 caught=1 suspends=1 resumes=1 unmaps=0 maps=0 restores=0 published=0 verified=0 allocation_exceptions=0 failed_allocation_size=0 closes=1
+case=patch_failure code=18 caught=0 suspends=1 resumes=1 unmaps=0 maps=0 restores=0 published=0 verified=0 allocation_exceptions=0 failed_allocation_size=0 closes=1
+case=patch_restore_failure code=18 caught=0 suspends=1 resumes=0 unmaps=0 maps=0 restores=0 published=0 verified=0 allocation_exceptions=0 failed_allocation_size=0 closes=1
+case=unmap_failure code=19 caught=0 suspends=1 resumes=1 unmaps=1 maps=0 restores=1 published=0 verified=0 allocation_exceptions=0 failed_allocation_size=0 closes=1
+case=restore_failure code=19 caught=0 suspends=1 resumes=0 unmaps=1 maps=0 restores=1 published=0 verified=0 allocation_exceptions=0 failed_allocation_size=0 closes=1
+case=verification_exception code=-1 caught=1 suspends=1 resumes=0 unmaps=1 maps=1 restores=0 published=1 verified=0 allocation_exceptions=0 failed_allocation_size=0 closes=1
+pid=42 image=0x1E5DCC00000 blob=0x104 imports=324 mapped=1 swap=1 tls=1 unwind=0x1 network_guarded=16 guard_page=0x500 iat_sealed=1 guard_verified=1 bone_compat=1 setup=0x0 push=0x0 pop=0x0
+case=success code=0 caught=0 suspends=1 resumes=1 unmaps=1 maps=1 restores=0 published=1 verified=3 allocation_exceptions=0 failed_allocation_size=0 closes=1
+----------------------------------------------------------------------
+Ran 117 tests in 55.163s
+
+OK
+Evidence: %TEMP%\hermes\cache\scratch\ssorig_hook_census_uwn4qayz\ssorig_hook_census.json
+ours resolved: 64 /69
+ours index16: {'index': 16, 'module': 0, 'baseline_rva': 909536, 'exact_count': 0, 'exact_rva': 0, 'normalized_count': 0, 'normalized_rva': 0, 'resolved_rva': 0, 'stage': 'fingerprint', 'predicate': 'exact_present'}
+upstream resolved: 62 /69
+upstream index16: {'index': 16, 'module': 0, 'baseline_rva': 908208, 'exact_count': 0, 'exact_rva': 0, 'normalized_count': 0, 'normalized_rva': 0, 'resolved_rva': 0, 'stage': 'fingerprint', 'predicate': 'exact_present'}
+all close states correct; zero allocation attempts
+bad_alloc propagated; published result preserved
+snapshot status, phase, code, pid, option, and owned message preserved

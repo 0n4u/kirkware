@@ -1,0 +1,14 @@
+{
+  "time": "2026-10-29T02:49:58.020903-05:00",
+  "loader_pid": 12404,
+  "game_pid": 20636,
+  "game_created": 1793259374.5868511,
+  "sha256": "5e0dac86d21914747f714d93bef6d79c958332f1c597a71cb4265e15b6a7b1af",
+  "log_offsets": {
+    "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\injection-debug-20261029\\live-temp\\kirkware-hook-diag.log": 0,
+    "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\injection-debug-20261029\\live-temp\\kirkware-hook-failures.log": 0,
+    "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\injection-debug-20261029\\live-temp\\kirkware-injection-errors.log": 0,
+    "%USERPROFILE%\\Desktop\\new\\build\\kirkware-carrier-trace.log": 125096
+  },
+  "scope": "one authorized Load in private main-menu process; no retries after fault"
+}

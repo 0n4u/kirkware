@@ -1,0 +1,12 @@
+{
+  "sha256": "ad702868a639998fcde8bfc75808e1ccdb0396325ad19b7466646df21f5b8813",
+  "images": [
+    "login.png",
+    "home.png"
+  ],
+  "session": "proc_fc426eb4de35",
+  "exit_code": 0,
+  "load_clicked": false,
+  "non_secret_name": "reliability_test",
+  "password_entered": false
+}

@@ -1,0 +1,814 @@
+# Original-byte replay of 0x192C60 (path-script interpreter).
+# Format: row / node / ret / host / runs. Nodes are dumped with
+# their full field list so the C++ replay rebuilds the image.
+row inactive
+active 0
+cursor 0
+interval 0.015
+node 1 -1 -1 
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 0
+runs 
+
+row empty_vector
+active 1
+cursor 0
+interval 0.015
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 0
+runs 
+
+row type1_stored
+active 1
+cursor 0
+interval 0.015
+node 1 -1 -1 16:00002841 24:0000a441 300:01000000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 1
+runs b693ee:01 b6967c:01 b6967e:01 b6b6aa:2841 b6b6b2:a441
+
+row type1_timed
+active 1
+cursor 0
+interval 0.015
+node 1 -1 -1 16:0000803f 24:00000040 292:01000000 296:0000fa43 300:00000000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 0
+runs b69708:01 b6b5c2:803f b6b5cb:40 6fa993:3f
+
+row type2_hold
+active 1
+cursor 0
+interval 0.015
+node 2 -1 -1 28:34120000 32:00007a43
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 1
+runs b6967b:00 b6a2f8:01 b6b5d8:14ae873e b6b6f4:3412
+
+row type2_flag
+active 1
+cursor 0
+interval 0.015
+node 2 -1 -1 28:20000000 32:00000000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 1
+runs b693ec:01 b6967b:00 b6a2f8:01 b6b6f4:20
+
+row type4_wait
+active 1
+cursor 0
+interval 0.015
+node 4 -1 -1 36:0000c843
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 1
+runs b6a2f8:01 b6b5ac:e17ad43e
+
+row type6
+active 1
+cursor 0
+interval 0.015
+node 6 -1 -1 148:00000000 156:00000000 160:00000000 168:00000000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 0
+runs b6967f:01
+
+row type7
+active 1
+cursor 0
+interval 0.015
+node 7 -1 -1 172:feca0000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 7
+runs b6942c:01 6fa8f8:feca
+
+row type8
+active 1
+cursor 0
+interval 0.015
+node 8 -1 -1 176:00009643 180:0000c8c3
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 1
+runs b6967b:00 b6a2f8:01 b6b5be:c8c3 b6b6b6:9643
+
+row type9
+active 1
+cursor 0
+interval 0.015
+node 9 -1 -1 184:11110000 186:22220000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 1
+runs b6967b:00 b69788:2222 b69818:1111 b6a2f8:01
+
+row type10a
+active 1
+cursor 0
+interval 0.015
+node 10 -1 -1 32:0080a643 188:0000003f 204:0000803e 220:0000003e 236:0000803d 252:0000003d 268:00000000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 0
+runs b6942e:01 b69a13:3f b69a22:803e b69a33:3e b69a42:803d b69a53:3d b6b178:0e2db23e
+
+row type10b
+active 1
+cursor 0
+interval 0.015
+node 10 -1 -1 32:00000000 268:01000000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 1
+runs b6942e:01 b69679:01 b69a60:01
+
+row type11
+active 1
+cursor 0
+interval 0.015
+node 11 -1 -1 272:05000000 276:06000000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 1
+runs b6967b:00 b6a2f8:01 6fa77c:05
+
+row type13
+active 1
+cursor 0
+interval 0.015
+node 13 -1 -1 148:00000000 156:00000000 160:00000000 168:00000000 272:01000000 276:02000000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 0
+runs b693ed:01 b6b5a8:01 6fa998:02
+
+row type15
+active 1
+cursor 0
+interval 0.015
+node 15 -1 -1 272:03000000 276:04000000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 1
+runs b6967b:00 b6a2f8:01 6fa770:04 6fa79c:03
+
+row type16
+active 1
+cursor 0
+interval 0.015
+node 16 -1 -1 272:01000000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 1
+runs 6fa7f4:ffffffff
+
+row type17
+active 1
+cursor 0
+interval 0.015
+node 17 -1 -1 4:00000000 12:00000000 272:00000000 276:01000000 284:0000c842
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 1
+runs b69709:01 b6b64a:c842 6fa774:01
+
+row type18
+active 1
+cursor 0
+interval 0.015
+node 18 -1 -1 272:00000000 276:01000000 288:00001643
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 1
+runs b6b6d6:1643 83c64e:01 6fa780:01
+
+row type19
+active 1
+cursor 0
+interval 0.015
+node 19 -1 -1 16:0000c841 24:00000000 272:00000000 276:01000000 288:00000000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 1
+runs b69428:01 b6b5f2:c841 6fa7ca:a040 6fa9a0:01
+
+row type20
+active 1
+cursor 0
+interval 0.015
+node 20 -1 -1 28:10000000 272:00000000 276:01000000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 1
+runs b6967a:01 b6b644:10 6fa988:01
+
+row type21
+active 1
+cursor 0
+interval 0.015
+node 21 -1 -1 272:00000000 276:01000000 288:0000e040
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 1
+runs b6967d:01 6fa792:e040 6fa99c:01
+
+row type22
+active 1
+cursor 0
+interval 0.015
+node 22 -1 -1 272:05000000 276:06000000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 6
+runs b693ef:01 6fa8fc:06 6fa90c:05
+
+row type23
+active 1
+cursor 0
+interval 0.015
+node 23 -1 -1 272:08000000 276:09000000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 9
+runs b69429:01 6fa7fc:09 6fa9ac:08
+
+row type24
+active 1
+cursor 0
+interval 0.015
+node 24 -1 -1 272:01000000 276:02000000 288:0000a0c0
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 2
+runs 83c64f:01 6fa796:204102 6fa904:01
+
+row type26_stop
+active 1
+cursor 0
+interval 0.015
+node 26 -1 -1 
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 26
+runs b6967b:00
+
+row type28
+active 1
+cursor 0
+interval 0.015
+node 28 -1 -1 272:01000000 276:02000000 284:00000000 400:00000000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 0
+runs b693e9:01 6fa7a2:c842 6fa900:01 6fa9a4:02
+
+row skip_landing
+active 1
+cursor 0
+interval 0.015
+node 12 0 -1 
+node 1 -1 -1 
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 0
+runs b693ee:01 b6967c:01 b6a2f8:01
+
+row type12_plain
+active 1
+cursor 0
+interval 0.015
+node 12 -1 -1 280:00000000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 1
+runs b6967b:00 b6a2f8:01
+
+row type12_count3
+active 1
+cursor 0
+interval 0.015
+node 12 -1 -1 280:03000000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 1
+runs b6967b:00 b69a08:01 b6a2f8:01
+
+row type12_count1
+active 1
+cursor 0
+interval 0.015
+node 12 -1 -1 280:01000000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 1
+runs b6967b:00 b69a08:01 b6a2f8:01
+
+row type12_count1_jump
+active 1
+cursor 0
+interval 0.015
+node 12 -1 -1 272:01000000 280:01000000
+node 1 -1 -1 16:0000a040 24:0000c040 300:01000000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 1
+runs b693ee:01 b6967c:01 b6967e:01 b69a08:01 b6a2f8:01 b6b6aa:a040 b6b6b2:c040
+
+row type12_plain_jump
+active 1
+cursor 0
+interval 0.015
+node 12 -1 -1 272:01000000 280:00000000
+node 1 -1 -1 16:0000a040 24:0000c040 300:01000000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 1
+runs b693ee:01 b6967c:01 b6967e:01 b6a2f8:01 b6b6aa:a040 b6b6b2:c040
+
+row type12_locked_jump
+active 1
+cursor 0
+interval 0.015
+node 12 -1 -1 272:01000000 280:03000000
+node 1 -1 -1 16:0000a040 24:0000c040 300:01000000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 1
+runs b693ee:01 b6967c:01 b6967e:01 b69a08:01 b6a2f8:01 b6b6aa:a040 b6b6b2:c040
+
+row type14
+active 1
+cursor 0
+interval 0.015
+node 14 -1 -1 272:04000000 276:ffffffff
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 1
+runs b6967b:00 b6a2f8:01 6fa98c:04
+
+row type14_jump
+active 1
+cursor 0
+interval 0.015
+node 14 -1 -1 272:00000000 276:01000000
+node 26 -1 -1 
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 26
+runs b6967b:00 b6a2f8:01
+
+row type15_jump_stay
+active 1
+cursor 0
+interval 0.015
+node 15 -1 -1 272:00000000 276:01000000
+node 26 -1 -1 
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 26
+runs b6967b:00 b6a2f8:01 6fa770:01
+
+row type25
+active 1
+cursor 0
+interval 0.015
+node 25 -1 -1 272:01000000 276:02000000 336:00000000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 2
+runs b69678:01 6fa788:02 6fa964:01
+
+row type27
+active 1
+cursor 0
+interval 0.015
+node 27 -1 -1 148:00000000 156:00000000 160:00000000 168:00000000 272:01000000 276:02000000 368:00000000 400:03000000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 3
+runs b693eb:01 6fa7a4:02 6fa7cc:03 6fa7f0:01
+
+row type0
+active 1
+cursor 0
+interval 0.015
+node 0 -1 -1 4:00000000 12:00000000 301:00000000 304:00000000 308:00000000 312:00000000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 0
+runs b69ac0:01 b69ad0:01 b69b5d:01 b69bf8:feffffff b69c96:2042
+
+row type0_data
+active 1
+cursor 0
+interval 0.015
+node 0 -1 -1 4:0000c03f 8:00002040 12:00006040 301:07000000 304:2a000000 308:09000000 312:00007a43
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 0
+runs b69ac0:01 b69ad0:01 b69b5d:01 b69ba2:c03f b69ba6:2040 b69baa:6040 b69bf8:feffffff b69c88:07 b69c8c:2a b69c90:09 b69c96:7a43
+
+row type3_cmd
+active 1
+cursor 0
+interval 0.015
+node 3 -1 -1 48:7361792068656c6c6f00 64:0900000000000000 72:0f00000000000000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 1
+host cmd say hello
+runs b6967b:00 b6a2f8:01
+
+row type5_inline
+active 1
+cursor 0
+interval 0.015
+node 5 -1 -1 80:7072696e74282778272900 96:0a00000000000000 104:0f00000000000000 144:07000000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 1
+host lua_string print('x') 7
+runs b6967b:00 b6a2f8:01
+
+row type5_file
+active 1
+cursor 0
+interval 0.015
+node 5 -1 -1 112:6e696768742f7465737400 128:0a00000000000000 136:0f00000000000000 144:02000000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 1
+host lua_file C:/secretservice/luas/night/test.lua 2
+runs b6967b:00 b6a2f8:01
+
+row type5_file_lua
+active 1
+cursor 0
+interval 0.015
+node 5 -1 -1 112:6e696768742f746573742e6c756100 128:0e00000000000000 136:0f00000000000000 144:03000000
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 1
+host lua_file C:/secretservice/luas/night/test.lua 3
+runs b6967b:00 b6a2f8:01
+
+row type5_empty
+active 1
+cursor 0
+interval 0.015
+node 5 -1 -1 
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 1
+runs b6967b:00 b6a2f8:01
+
+row type29_find
+active 1
+cursor 0
+interval 0.015
+node 29 -1 -1 301:05000000 304:00002842 308:06000000 312:00001643 328:01000000 368:6e70635f74617267657400 384:0a00000000000000 392:0f00000000000000 400:ffffffff
+hcfg local_entity 1
+hcfg local_index 2
+hcfg alive 1
+hcfg find 1
+hcfg point 1.5 2.5 3.5
+hcfg origin 9 8 7
+hcfg aim 0 0
+ret 0
+host find 4294967295 2 1 npc_target
+runs b6970a:0101 b69ac0:01 b69ad0:01 b69b5d:01 b69ba2:c03f b69ba6:2040 b69baa:6040 b69bf8:feffffff b69c88:05 b69c8e:284206 b69c96:1643 b6b67a:1041 b6b67f:41 b6b682:e040 b6b6ba:c03f b6b6be:2040 b6b6c2:6040 b6b722:c03f b6b726:2040 b6b72a:6040
+
+row type29_nofind
+active 1
+cursor 0
+interval 0.015
+node 29 -1 -1 328:00000000 368:6e706300 384:0300000000000000 392:0f00000000000000 400:ffffffff
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 0
+host find 4294967295 0 0 npc
+runs b6967b:00 b6a2f8:01
+
+row type29_find_nolocal
+active 1
+cursor 0
+interval 0.015
+node 29 -1 -1 312:00000000 328:01000000 368:6e706300 384:0300000000000000 392:0f00000000000000 400:05000000
+hcfg local_entity 0
+hcfg local_index -1
+hcfg alive 1
+hcfg find 1
+hcfg point -4 0.5 2
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 0
+host find 5 4294967295 1 npc
+runs b6970a:0101 b69ac0:01 b69ad0:01 b69b5d:01 b69ba2:80c0 b69ba7:3f b69bab:40 b69bf8:feffffff b69c96:2042 b6b6ba:80c0 b6b6bf:3f b6b6c3:40 b6b722:80c0 b6b727:3f b6b72b:40
+
+row type30_hit_view
+active 1
+cursor 0
+interval 0.015
+node 30 -1 -1 292:01000000 296:00007a43 300:02000000 328:01000000 368:6e706300 384:0300000000000000 392:0f00000000000000 400:ffffffff
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 1
+hcfg point 1 2 3
+hcfg origin 10 20 30
+hcfg aim 12.5 -33.25
+ret 2
+host find 4294967295 0 1 npc
+runs b6967e:02 b69708:01 b6b5c2:4841 b6b5c6:05c2 6fa992:803e
+
+row type30_hit_stored
+active 1
+cursor 0
+interval 0.015
+node 30 -1 -1 292:00000000 296:00007a43 300:04000000 328:01000000 368:6e706300 384:0300000000000000 392:0f00000000000000 400:ffffffff
+hcfg local_entity 1
+hcfg local_index 0
+hcfg alive 1
+hcfg find 1
+hcfg point 1 2 3
+hcfg origin 10 20 30
+hcfg aim -5.5 44
+ret 4
+host find 4294967295 0 1 npc
+runs b693ee:01 b6967c:01 b6967e:04 b6b6aa:b0c0 b6b6ae:3042
+
+row type30_miss_wait
+active 1
+cursor 0
+interval 0.015
+node 30 -1 -1 36:0000c843 272:01000000 292:00000000 296:00000000 300:00000000 328:01000000 368:6e706300 384:0300000000000000 392:0f00000000000000 400:ffffffff
+node 1 -1 -1 16:0000a040 24:0000c040 300:01000000
+hcfg local_entity 0
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 1
+runs b693ee:01 b6967c:01 b6967e:01 b6a2f8:01 b6b6aa:a040 b6b6b2:c040
+
+row type30_miss_next
+active 1
+cursor 0
+interval 0.015
+node 30 -1 -1 36:00000000 272:01000000 292:00000000 296:00000000 300:00000000 328:01000000 368:6e706300 384:0300000000000000 392:0f00000000000000 400:ffffffff
+node 1 -1 -1 16:0000a040 24:0000c040 300:01000000
+hcfg local_entity 0
+hcfg local_index 0
+hcfg alive 1
+hcfg find 0
+hcfg point 0 0 0
+hcfg origin 0 0 0
+hcfg aim 0 0
+ret 1
+runs b693ee:01 b6967c:01 b6967e:01 b6a2f8:01 b6b6aa:a040 b6b6b2:c040
+

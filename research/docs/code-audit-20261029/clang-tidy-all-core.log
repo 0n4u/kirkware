@@ -1,0 +1,159 @@
+[1/19] Processing file REBUILD/source/core/build_kirkware_entry_envelope.cpp.
+[2/19] Processing file REBUILD/source/core/build_kirkware_offline_handoff.cpp.
+[3/19] Processing file REBUILD/source/core/call_kirkware_carrier_thread.cpp.
+Error while processing REBUILD/source/core/call_kirkware_carrier_thread.cpp.
+[4/19] Processing file REBUILD/source/core/gmod_main_menu_gate.cpp.
+Error while processing REBUILD/source/core/gmod_main_menu_gate.cpp.
+[5/19] Processing file REBUILD/source/core/inject_library.cpp.
+Error while processing REBUILD/source/core/inject_library.cpp.
+[6/19] Processing file REBUILD/source/core/install_kirkware_context.cpp.
+Error while processing REBUILD/source/core/install_kirkware_context.cpp.
+[7/19] Processing file REBUILD/source/core/install_kirkware_game_hooks.cpp.
+Error while processing REBUILD/source/core/install_kirkware_game_hooks.cpp.
+[8/19] Processing file REBUILD/source/core/install_kirkware_locale.cpp.
+Error while processing REBUILD/source/core/install_kirkware_locale.cpp.
+[9/19] Processing file REBUILD/source/core/install_kirkware_network_worker_idle.cpp.
+Error while processing REBUILD/source/core/install_kirkware_network_worker_idle.cpp.
+[10/19] Processing file REBUILD/source/core/install_kirkware_steam_offline_guard.cpp.
+Error while processing REBUILD/source/core/install_kirkware_steam_offline_guard.cpp.
+[11/19] Processing file REBUILD/source/core/invoke_kirkware_veh.cpp.
+Error while processing REBUILD/source/core/invoke_kirkware_veh.cpp.
+[12/19] Processing file REBUILD/source/core/kirkware_bone_access_compat.cpp.
+Error while processing REBUILD/source/core/kirkware_bone_access_compat.cpp.
+[13/19] Processing file REBUILD/source/core/kirkware_clean_traces.cpp.
+Error while processing REBUILD/source/core/kirkware_clean_traces.cpp.
+[14/19] Processing file REBUILD/source/core/kirkware_config_sanitizer.cpp.
+Error while processing REBUILD/source/core/kirkware_config_sanitizer.cpp.
+[15/19] Processing file REBUILD/source/core/kirkware_deferred_event_worker.cpp.
+Error while processing REBUILD/source/core/kirkware_deferred_event_worker.cpp.
+[16/19] Processing file REBUILD/source/core/kirkware_native_main.cpp.
+Error while processing REBUILD/source/core/kirkware_native_main.cpp.
+[17/19] Processing file REBUILD/source/core/manual_map_kirkware_active.cpp.
+Error while processing REBUILD/source/core/manual_map_kirkware_active.cpp.
+[18/19] Processing file REBUILD/source/core/resolve_kirkware_interfaces.cpp.
+Error while processing REBUILD/source/core/resolve_kirkware_interfaces.cpp.
+[19/19] Processing file REBUILD/source/core/resolve_kirkware_lua_exports.cpp.
+Error while processing REBUILD/source/core/resolve_kirkware_lua_exports.cpp.
+REBUILD/source/core/call_kirkware_carrier_thread.cpp:38:17: error: no matching function for call to '_stricmp' [clang-diagnostic-error]
+   38 |             if (_stricmp(entry.szModule, wanted) == 0) {
+      |                 ^~~~~~~~
+C:/Tools/llvm-mingw/include/string.h:63:23: note: candidate function not viable: no known conversion from 'WCHAR[256]' (aka 'wchar_t[256]') to 'const char *' for 1st argument
+   63 |   _CRTIMP int __cdecl _stricmp(const char *_Str1,const char *_Str2);
+      |                       ^        ~~~~~~~~~~~~~~~~~
+REBUILD/source/core/install_kirkware_game_hooks.cpp:372:21: error: no matching function for call to 'Lower' [clang-diagnostic-error]
+  372 |                 if (Lower(entry.szModule) == wanted ||
+      |                     ^~~~~
+REBUILD/source/core/install_kirkware_game_hooks.cpp:343:13: note: candidate function not viable: no known conversion from 'WCHAR[256]' (aka 'wchar_t[256]') to 'std::string' (aka 'basic_string<char>') for 1st argument
+  343 | std::string Lower(std::string value) {
+      |             ^     ~~~~~~~~~~~~~~~~~
+REBUILD/source/core/install_kirkware_game_hooks.cpp:373:27: error: no matching function for call to 'BaseName' [clang-diagnostic-error]
+  373 |                     Lower(BaseName(entry.szExePath)) == wanted) {
+      |                           ^~~~~~~~
+REBUILD/source/core/install_kirkware_game_hooks.cpp:351:13: note: candidate function not viable: no known conversion from 'WCHAR[260]' (aka 'wchar_t[260]') to 'const std::string' (aka 'const basic_string<char>') for 1st argument
+  351 | std::string BaseName(const std::string& path) {
+      |             ^        ~~~~~~~~~~~~~~~~~~~~~~~
+REBUILD/source/core/install_kirkware_game_hooks.cpp:377:25: error: no viable conversion from 'WCHAR[260]' (aka 'wchar_t[260]') to 'std::string' (aka 'basic_string<char>') [clang-diagnostic-error]
+  377 |                         entry.szExePath};
+      |                         ^~~~~~~~~~~~~~~
+C:/Tools/llvm-mingw/include/c++/v1/string:959:33: note: candidate constructor not viable: no known conversion from 'WCHAR[260]' (aka 'wchar_t[260]') to 'const std::string &' for 1st argument
+  959 |   _LIBCPP_CONSTEXPR_SINCE_CXX20 basic_string(const basic_string& __str)
+      |                                 ^            ~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Tools/llvm-mingw/include/c++/v1/string:977:55: note: candidate constructor not viable: no known conversion from 'WCHAR[260]' (aka 'wchar_t[260]') to 'std::string &&' for 1st argument
+  977 |   _LIBCPP_HIDE_FROM_ABI _LIBCPP_CONSTEXPR_SINCE_CXX20 basic_string(basic_string&& __str)
+      |                                                       ^            ~~~~~~~~~~~~~~~~~~~~
+C:/Tools/llvm-mingw/include/c++/v1/string:1010:3: note: candidate constructor template not viable: no known conversion from 'WCHAR[260]' (aka 'wchar_t[260]') to 'const char * _Nonnull' for 1st argument
+ 1010 |   basic_string(const _CharT* _LIBCPP_DIAGNOSE_NULLPTR __s, const _Allocator& __a = _Allocator())
+      |   ^            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Tools/llvm-mingw/include/c++/v1/string:1119:33: note: candidate constructor not viable: no known conversion from 'WCHAR[260]' (aka 'wchar_t[260]') to 'initializer_list<char>' for 1st argument
+ 1119 |   _LIBCPP_CONSTEXPR_SINCE_CXX20 basic_string(initializer_list<_CharT> __il, const _Allocator& __a = _Allocator())
+      |                                 ^            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Tools/llvm-mingw/include/c++/v1/string:949:64: note: explicit constructor is not a candidate
+  949 |   _LIBCPP_HIDE_FROM_ABI _LIBCPP_CONSTEXPR_SINCE_CXX20 explicit basic_string(const allocator_type& __a)
+      |                                                                ^
+C:/Tools/llvm-mingw/include/c++/v1/string:1091:42: note: explicit constructor is not a candidate
+ 1091 |   _LIBCPP_CONSTEXPR_SINCE_CXX20 explicit basic_string(const _Tp& __t, const allocator_type& __a = allocator_type())
+      |                                          ^
+REBUILD/source/core/invoke_kirkware_veh.cpp:397:17: error: no matching function for call to 'Lower' [clang-diagnostic-error]
+  397 |             if (Lower(entry.szModule) == wanted ||
+      |                 ^~~~~
+REBUILD/source/core/invoke_kirkware_veh.cpp:351:13: note: candidate function not viable: no known conversion from 'WCHAR[256]' (aka 'wchar_t[256]') to 'std::string' (aka 'basic_string<char>') for 1st argument
+  351 | std::string Lower(std::string value) {
+      |             ^     ~~~~~~~~~~~~~~~~~
+REBUILD/source/core/invoke_kirkware_veh.cpp:398:23: error: no matching function for call to 'BaseName' [clang-diagnostic-error]
+  398 |                 Lower(BaseName(entry.szExePath)) == wanted) {
+      |                       ^~~~~~~~
+REBUILD/source/core/invoke_kirkware_veh.cpp:381:13: note: candidate function not viable: no known conversion from 'WCHAR[260]' (aka 'wchar_t[260]') to 'const std::string' (aka 'const basic_string<char>') for 1st argument
+  381 | std::string BaseName(const std::string& path) {
+      |             ^        ~~~~~~~~~~~~~~~~~~~~~~~
+REBUILD/source/core/manual_map_kirkware_active.cpp:143:17: error: no matching function for call to 'Lower' [clang-diagnostic-error]
+  143 |             if (Lower(entry.szModule) == wanted ||
+      |                 ^~~~~
+REBUILD/source/core/manual_map_kirkware_active.cpp:115:13: note: candidate function not viable: no known conversion from 'WCHAR[256]' (aka 'wchar_t[256]') to 'std::string' (aka 'basic_string<char>') for 1st argument
+  115 | std::string Lower(std::string value) {
+      |             ^     ~~~~~~~~~~~~~~~~~
+REBUILD/source/core/manual_map_kirkware_active.cpp:144:23: error: no matching function for call to 'BaseName' [clang-diagnostic-error]
+  144 |                 Lower(BaseName(entry.szExePath)) == wanted) {
+      |                       ^~~~~~~~
+REBUILD/source/core/manual_map_kirkware_active.cpp:121:13: note: candidate function not viable: no known conversion from 'WCHAR[260]' (aka 'wchar_t[260]') to 'const std::string' (aka 'const basic_string<char>') for 1st argument
+  121 | std::string BaseName(const std::string& path) {
+      |             ^        ~~~~~~~~~~~~~~~~~~~~~~~
+REBUILD/source/core/manual_map_kirkware_active.cpp:234:17: error: no matching function for call to 'Lower' [clang-diagnostic-error]
+  234 |             if (Lower(entry.szModule) == wanted ||
+      |                 ^~~~~
+REBUILD/source/core/manual_map_kirkware_active.cpp:115:13: note: candidate function not viable: no known conversion from 'WCHAR[256]' (aka 'wchar_t[256]') to 'std::string' (aka 'basic_string<char>') for 1st argument
+  115 | std::string Lower(std::string value) {
+      |             ^     ~~~~~~~~~~~~~~~~~
+REBUILD/source/core/manual_map_kirkware_active.cpp:235:23: error: no matching function for call to 'BaseName' [clang-diagnostic-error]
+  235 |                 Lower(BaseName(entry.szExePath)) == wanted) {
+      |                       ^~~~~~~~
+REBUILD/source/core/manual_map_kirkware_active.cpp:121:13: note: candidate function not viable: no known conversion from 'WCHAR[260]' (aka 'wchar_t[260]') to 'const std::string' (aka 'const basic_string<char>') for 1st argument
+  121 | std::string BaseName(const std::string& path) {
+      |             ^        ~~~~~~~~~~~~~~~~~~~~~~~
+REBUILD/source/core/manual_map_kirkware_active.cpp:236:24: error: no viable overloaded '=' [clang-diagnostic-error]
+  236 |                 result = entry.szExePath;
+      |                 ~~~~~~ ^ ~~~~~~~~~~~~~~~
+C:/Tools/llvm-mingw/include/c++/v1/string:1134:47: note: candidate function not viable: no known conversion from 'WCHAR[260]' (aka 'wchar_t[260]') to 'const std::string' for 1st argument
+ 1134 |   _LIBCPP_CONSTEXPR_SINCE_CXX20 basic_string& operator=(const basic_string& __str);
+      |                                               ^         ~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Tools/llvm-mingw/include/c++/v1/string:1147:3: note: candidate function not viable: no known conversion from 'WCHAR[260]' (aka 'wchar_t[260]') to 'std::string' for 1st argument
+ 1147 |   operator=(basic_string&& __str) noexcept(__noexcept_move_assign_container<_Allocator, __alloc_traits>::value) {
+      |   ^         ~~~~~~~~~~~~~~~~~~~~
+C:/Tools/llvm-mingw/include/c++/v1/string:1152:69: note: candidate function not viable: no known conversion from 'WCHAR[260]' (aka 'wchar_t[260]') to 'initializer_list<value_type>' (aka 'initializer_list<char>') for 1st argument
+ 1152 |   _LIBCPP_HIDE_FROM_ABI _LIBCPP_CONSTEXPR_SINCE_CXX20 basic_string& operator=(initializer_list<value_type> __il) {
+      |                                                                     ^         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Tools/llvm-mingw/include/c++/v1/string:1157:3: note: candidate function not viable: no known conversion from 'WCHAR[260]' (aka 'wchar_t[260]') to 'const value_type * _Nonnull' (aka 'const char *') for 1st argument
+ 1157 |   operator=(const value_type* _LIBCPP_DIAGNOSE_NULLPTR __s) {
+      |   ^         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Tools/llvm-mingw/include/c++/v1/string:1163:47: note: candidate function not viable: no known conversion from 'WCHAR[260]' (aka 'wchar_t[260]') to 'value_type' (aka 'char') for 1st argument
+ 1163 |   _LIBCPP_CONSTEXPR_SINCE_CXX20 basic_string& operator=(value_type __c);
+      |                                               ^         ~~~~~~~~~~~~~~
+C:/Tools/llvm-mingw/include/c++/v1/string:1140:47: note: candidate template ignored: requirement '__can_be_converted_to_string_view_v<char, std::char_traits<char>, wchar_t[260]>' was not satisfied [with _Tp = WCHAR[260]]
+ 1140 |   _LIBCPP_CONSTEXPR_SINCE_CXX20 basic_string& operator=(const _Tp& __t) {
+      |                                               ^
+REBUILD/source/core/resolve_kirkware_interfaces.cpp:224:17: error: no matching function for call to 'Lower' [clang-diagnostic-error]
+  224 |             if (Lower(entry.szModule) == Lower(name)) {
+      |                 ^~~~~
+REBUILD/source/core/resolve_kirkware_interfaces.cpp:206:13: note: candidate function not viable: no known conversion from 'WCHAR[256]' (aka 'wchar_t[256]') to 'std::string' (aka 'basic_string<char>') for 1st argument
+  206 | std::string Lower(std::string value) {
+      |             ^     ~~~~~~~~~~~~~~~~~
+REBUILD/source/core/resolve_kirkware_interfaces.cpp:227:29: error: no viable overloaded '=' [clang-diagnostic-error]
+  227 |                 result.path = entry.szExePath;
+      |                 ~~~~~~~~~~~ ^ ~~~~~~~~~~~~~~~
+C:/Tools/llvm-mingw/include/c++/v1/string:1134:47: note: candidate function not viable: no known conversion from 'WCHAR[260]' (aka 'wchar_t[260]') to 'const std::string' for 1st argument
+ 1134 |   _LIBCPP_CONSTEXPR_SINCE_CXX20 basic_string& operator=(const basic_string& __str);
+      |                                               ^         ~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Tools/llvm-mingw/include/c++/v1/string:1147:3: note: candidate function not viable: no known conversion from 'WCHAR[260]' (aka 'wchar_t[260]') to 'std::string' for 1st argument
+ 1147 |   operator=(basic_string&& __str) noexcept(__noexcept_move_assign_container<_Allocator, __alloc_traits>::value) {
+      |   ^         ~~~~~~~~~~~~~~~~~~~~
+C:/Tools/llvm-mingw/include/c++/v1/string:1152:69: note: candidate function not viable: no known conversion from 'WCHAR[260]' (aka 'wchar_t[260]') to 'initializer_list<value_type>' (aka 'initializer_list<char>') for 1st argument
+ 1152 |   _LIBCPP_HIDE_FROM_ABI _LIBCPP_CONSTEXPR_SINCE_CXX20 basic_string& operator=(initializer_list<value_type> __il) {
+      |                                                                     ^         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Tools/llvm-mingw/include/c++/v1/string:1157:3: note: candidate function not viable: no known conversion from 'WCHAR[260]' (aka 'wchar_t[260]') to 'const value_type * _Nonnull' (aka 'const char *') for 1st argument
+ 1157 |   operator=(const value_type* _LIBCPP_DIAGNOSE_NULLPTR __s) {
+      |   ^         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Tools/llvm-mingw/include/c++/v1/string:1163:47: note: candidate function not viable: no known conversion from 'WCHAR[260]' (aka 'wchar_t[260]') to 'value_type' (aka 'char') for 1st argument
+ 1163 |   _LIBCPP_CONSTEXPR_SINCE_CXX20 basic_string& operator=(value_type __c);
+      |                                               ^         ~~~~~~~~~~~~~~
+C:/Tools/llvm-mingw/include/c++/v1/string:1140:47: note: candidate template ignored: requirement '__can_be_converted_to_string_view_v<char, std::char_traits<char>, wchar_t[260]>' was not satisfied [with _Tp = WCHAR[260]]
+ 1140 |   _LIBCPP_CONSTEXPR_SINCE_CXX20 basic_string& operator=(const _Tp& __t) {
+      |                                               ^

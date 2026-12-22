@@ -1,0 +1,43 @@
+.....Fss.s...................................               [100%]
+================================== FAILURES ===================================
+____________ test_marker_injects_into_disposable_initialized_host _____________
+
+    def test_marker_injects_into_disposable_initialized_host():
+        child = subprocess.Popen([sys.executable, "-B", "-c", "import time;time.sleep(45)"],
+                                 cwd=ROOT, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        try:
+            h = module.K32.OpenProcess(0x1000, False, child.pid)
+            if not h:
+                module.fail("OpenProcess(disposable host)")
+            try:
+                born = module.created_filetime(h)
+            finally:
+                module.K32.CloseHandle(h)
+            print(f"DISPOSABLE_HOST pid={child.pid} created={born}", flush=True)
+            deadline = time.monotonic() + 5
+            while True:
+                if child.poll() is not None:
+                    raise RuntimeError(f"disposable host exited during startup: {child.returncode}")
+                try:
+>                   ready = any(name == 'kernel32.dll' for name, *_ in module.modules(child.pid))
+                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tools\tests\test_marker_inject_local.py:31: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tools\marker_inject_once.py:78: in modules
+    fail("CreateToolhelp32Snapshot(modules)")
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+api = 'CreateToolhelp32Snapshot(modules)'
+
+    def fail(api):
+        code = ctypes.get_last_error()
+>       raise ProbeError(f"{api} failed Win32={code} hex=0x{code:08X}: {ctypes.FormatError(code)}")
+E       marker_inject_once.ProbeError: CreateToolhelp32Snapshot(modules) failed Win32=299 hex=0x0000012B: Only part of a ReadProcessMemory or WriteProcessMemory request was completed.
+
+tools\marker_inject_once.py:67: ProbeError
+---------------------------- Captured stdout call -----------------------------
+DISPOSABLE_HOST pid=7952 created=134377822473183312
+=========================== short test summary info ===========================
+FAILED tools/tests/test_marker_inject_local.py::test_marker_injects_into_disposable_initialized_host
+1 failed, 41 passed, 3 skipped, 1597 subtests passed in 2.11s

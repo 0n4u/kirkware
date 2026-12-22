@@ -1,0 +1,27 @@
+[
+  {
+    "key": "esp_other_tracer_visualization",
+    "options": [
+      0,
+      1
+    ]
+  },
+  {
+    "key": "legit_ignore",
+    "options": [
+      0
+    ]
+  },
+  {
+    "key": "legit_triggerbot_ignore",
+    "options": [
+      0
+    ]
+  },
+  {
+    "key": "rage_ignore",
+    "options": [
+      0
+    ]
+  }
+]

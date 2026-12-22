@@ -1,0 +1,47 @@
+{
+  "created": "2026-10-30T09:32:57.907375-05:00",
+  "exe": "%USERPROFILE%\\Desktop\\new\\build\\kirkware-reliability-20261030.exe",
+  "sha256": "642202339a81bf19931007455d91990184c3d72655a6c62a773c1d0c498de9ef",
+  "build_id": "0EC347750EE390AD0C5F1F11D9EEEFFB57A7D276D0F87AEDDAC276C18D38704B",
+  "client_sha256": "c994603b24197396d83315eb685ebdda0a5437aa30a3ea3c5091599b4fb66e9c",
+  "snapshots": {
+    "game_cfg": {
+      "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\GarrysMod\\garrysmod\\cfg",
+      "hashes": {
+        "autoexec.cfg": "2bfd078ea38ec1a6e55aa3730c16e14a6bd33d203b5d2781763da8c475f37a48",
+        "config.cfg": "31d8308b9de6f0fc0f4de19091c0c3beab625a828e4f6fc45f7c59163e3f3dff",
+        "mountdepots.txt": "ab5ed8d047579648144af66668c2ae360b152763fcd7cb3803140c202eff02b5",
+        "server_blacklist.txt": "d74146704b557f89697a32946ba00691ff4911f0fdea47c2d1217822d4a50571"
+      }
+    },
+    "root_cfg": {
+      "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\GarrysMod\\cfg",
+      "hashes": null
+    },
+    "product": {
+      "path": "C:\\kirkware",
+      "hashes": {}
+    },
+    "carrier_cache": {
+      "path": "%USERPROFILE%\\AppData\\Local\\kirkware",
+      "hashes": {
+        "carriers/5281D7D5F6D6D70F2F912281DD9E05169683898A2735452E87C07B0E82FDF143/bootstrap-b2.dll": "5281d7d5f6d6d70f2f912281dd9e05169683898a2735452e87c07b0e82fdf143",
+        "logger/injector-20260907-162642.log": "346edf6c3f500389177ebd9ca865f219816a04533e4941512e92c06e430805db",
+        "logger/injector-20260907-171108.log": "f96d6034bcd48c837f8f23d9fce1158876c16eb9067c1cdb81e8eeff8d9fffde"
+      }
+    }
+  },
+  "temp": "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\kirkware-trial-trial-093257",
+  "log_offsets": {
+    "%USERPROFILE%\\Desktop\\new\\build\\kirkware-carrier-trace.log": 159281,
+    "%USERPROFILE%\\AppData\\Local\\Temp\\kirkware-injection-errors.log": 3639,
+    "%USERPROFILE%\\AppData\\Local\\Temp\\kirkware-carrier-trace.log": 0,
+    "%USERPROFILE%\\AppData\\Local\\Temp\\kirkware-hook-failures.log": 171,
+    "%USERPROFILE%\\AppData\\Local\\Temp\\kirkware-hook-diag.log": 66693,
+    "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\kirkware-trial-trial-093257\\kirkware-injection-errors.log": 0,
+    "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\kirkware-trial-trial-093257\\kirkware-carrier-trace.log": 0,
+    "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\kirkware-trial-trial-093257\\kirkware-hook-failures.log": 0,
+    "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\kirkware-trial-trial-093257\\kirkware-hook-diag.log": 0
+  },
+  "scope": "Steam fixed URI private/local launch only; no public server or forced unload"
+}

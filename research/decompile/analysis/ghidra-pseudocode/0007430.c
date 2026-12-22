@@ -1,0 +1,20 @@
+/* Ghidra decompilation of payload RVA 0x7430.
+   Recorded boundary 41 bytes; Ghidra body 41 bytes.
+   Raw-binary import at base 0: address == RVA.
+   Pseudocode, not evidence. Nothing here is
+   established until the oracle replay and the
+   mutants agree. */
+
+
+undefined4 FUN_00007430(longlong param_1)
+
+{
+  longlong lVar1;
+  
+  lVar1 = FUN_00006cb0(param_1,0x643820);
+  if (lVar1 == 0) {
+    return 0;
+  }
+  return *(undefined4 *)(lVar1 + param_1);
+}
+

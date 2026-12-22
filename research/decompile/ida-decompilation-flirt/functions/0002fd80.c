@@ -1,0 +1,10 @@
+// RVA 0x2FD80  EA 0x1E5DCC2FD80  size 33
+// name sub_1E5DCC2FD80
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+void __fastcall sub_1E5DCC2FD80(void *a1)
+{
+  `eh vector destructor iterator'(a1, 0x1B0u, 0x100u, (void (*)(void *))sub_1E5DCC2FD20);
+}
+

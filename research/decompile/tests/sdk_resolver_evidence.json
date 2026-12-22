@@ -1,0 +1,187 @@
+{
+  "scope": "raw files only; RVAs are not live pointers; payload ABI unproven",
+  "source": "%USERPROFILE%\\Desktop\\new\\patched-build\\source\\core\\resolve_kirkware_interfaces.cpp",
+  "source_sha256": "54161ee61b9e71f25c75033b07579e36e63cce2c92c14c935ba980bc0d7e60ce",
+  "source_lines": {
+    "globals": "250-319",
+    "client_mode": "1387-1406,1432-1433"
+  },
+  "images": [
+    {
+      "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\GarrysMod\\bin\\win64\\client.dll",
+      "size": 10155344,
+      "sha256": "c994603b24197396d83315eb685ebdda0a5437aa30a3ea3c5091599b4fb66e9c",
+      "machine": "0x8664",
+      "image_base": "0x180000000",
+      "size_of_image": 12034048,
+      "signature_size": 124,
+      "matches": [
+        {
+          "match_rva": 362688,
+          "raw_offset": 359616,
+          "displacement": 9016800,
+          "target_rva": 9379536,
+          "instruction_end_rva": 362736,
+          "match_hex": "40574883ec3065488b0425580000008b0ddb07a500ba04000000488b0cc88b040a3905519689007f53488d05e09589004883c4305fc30f10442420bafe08000048893d19968900488d0d029689000f110513968900ff150d9e5d00488d0d8ed25c00e8dd095700488d0d0a968900e8110b5700488bc74883c4305fc3",
+          "target_sections": [
+            ".data"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "name": ".text",
+          "virtual_size": 6491612,
+          "rva": 4096,
+          "raw_size": 6491648,
+          "raw_offset": 1024,
+          "flags": "0x60000020"
+        },
+        {
+          "name": ".rdata",
+          "virtual_size": 2287852,
+          "rva": 6496256,
+          "raw_size": 2288128,
+          "raw_offset": 6492672,
+          "flags": "0x40000040"
+        },
+        {
+          "name": ".data",
+          "virtual_size": 2397308,
+          "rva": 8785920,
+          "raw_size": 527872,
+          "raw_offset": 8780800,
+          "flags": "0xc0000040"
+        },
+        {
+          "name": ".pdata",
+          "virtual_size": 391332,
+          "rva": 11186176,
+          "raw_size": 391680,
+          "raw_offset": 9308672,
+          "flags": "0x40000040"
+        },
+        {
+          "name": "_RDATA",
+          "virtual_size": 131284,
+          "rva": 11579392,
+          "raw_size": 131584,
+          "raw_offset": 9700352,
+          "flags": "0x40000040"
+        },
+        {
+          "name": ".fptable",
+          "virtual_size": 256,
+          "rva": 11714560,
+          "raw_size": 512,
+          "raw_offset": 9831936,
+          "flags": "0xc0000040"
+        },
+        {
+          "name": ".rsrc",
+          "virtual_size": 728,
+          "rva": 11718656,
+          "raw_size": 1024,
+          "raw_offset": 9832448,
+          "flags": "0x40000040"
+        },
+        {
+          "name": ".reloc",
+          "virtual_size": 308720,
+          "rva": 11722752,
+          "raw_size": 308736,
+          "raw_offset": 9833472,
+          "flags": "0x42000040"
+        }
+      ]
+    },
+    {
+      "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\GarrysMod\\bin\\win64\\engine.dll",
+      "size": 5707088,
+      "sha256": "d8f74db72412ffa91c1f01a633d108331145d0a7dff6cffabe1b67ed5abe4fcb",
+      "machine": "0x8664",
+      "image_base": "0x180000000",
+      "size_of_image": 15020032,
+      "signature_size": 42,
+      "matches": [
+        {
+          "match_rva": 490052,
+          "raw_offset": 486980,
+          "displacement": 4568110,
+          "target_rva": 5058176,
+          "instruction_end_rva": 490066,
+          "match_hex": "488b0db57e59004c8d0d2eb44500488b1557c8d200488b0510d945004c8bc248894424204c8b1141ff12",
+          "target_sections": [
+            ".data"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "name": ".text",
+          "virtual_size": 3726201,
+          "rva": 4096,
+          "raw_size": 3726336,
+          "raw_offset": 1024,
+          "flags": "0x60000020"
+        },
+        {
+          "name": ".rdata",
+          "virtual_size": 1082314,
+          "rva": 3731456,
+          "raw_size": 1082368,
+          "raw_offset": 3727360,
+          "flags": "0x40000040"
+        },
+        {
+          "name": ".data",
+          "virtual_size": 9743116,
+          "rva": 4816896,
+          "raw_size": 436736,
+          "raw_offset": 4809728,
+          "flags": "0xc0000040"
+        },
+        {
+          "name": ".pdata",
+          "virtual_size": 216636,
+          "rva": 14561280,
+          "raw_size": 217088,
+          "raw_offset": 5246464,
+          "flags": "0x40000040"
+        },
+        {
+          "name": "_RDATA",
+          "virtual_size": 131284,
+          "rva": 14778368,
+          "raw_size": 131584,
+          "raw_offset": 5463552,
+          "flags": "0x40000040"
+        },
+        {
+          "name": ".fptable",
+          "virtual_size": 256,
+          "rva": 14913536,
+          "raw_size": 512,
+          "raw_offset": 5595136,
+          "flags": "0xc0000040"
+        },
+        {
+          "name": ".rsrc",
+          "virtual_size": 728,
+          "rva": 14917632,
+          "raw_size": 1024,
+          "raw_offset": 5595648,
+          "flags": "0x40000040"
+        },
+        {
+          "name": ".reloc",
+          "virtual_size": 97148,
+          "rva": 14921728,
+          "raw_size": 97280,
+          "raw_offset": 5596672,
+          "flags": "0x42000040"
+        }
+      ]
+    }
+  ]
+}

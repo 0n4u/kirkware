@@ -1,0 +1,6 @@
+program=bootstrap-b1-oracle.dll
+image_base=1e5dcc00000
+functions_total=17198
+decompiled_ok=17195
+decompiled_failed=3
+cancelled=false

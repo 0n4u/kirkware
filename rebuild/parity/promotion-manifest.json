@@ -1,0 +1,592 @@
+{
+  "source": "%USERPROFILE%\\Desktop\\new\\research\\decompile\\recovered-cpp",
+  "destination": "%USERPROFILE%\\Desktop\\new\\kirkware\\source\\payload",
+  "file_count": 117,
+  "files": [
+    {
+      "path": "CMakeLists.txt",
+      "sha256": "990de0a47d0c99f63a42bf5fd5425407b3364f0f2d0500466eb001344296ad9e",
+      "bytes": 10036
+    },
+    {
+      "path": "aimbot/0000D100_FUN_1e5dcc0d100.c",
+      "sha256": "491de46facd09846568713b65a6eab9023f560ae55337f2d5a8883b0694e1434",
+      "bytes": 17609
+    },
+    {
+      "path": "aimbot/001B4120_FUN_1e5dcdb4120.c",
+      "sha256": "a2216784d328f196a6239931eac236bbf675a37d0cbabf8f035d7c264d5d0cd4",
+      "bytes": 39640
+    },
+    {
+      "path": "aimbot/001B6360_FUN_1e5dcdb6360.c",
+      "sha256": "f61e49069526594b0bff9f643d2ebc1fdeed7a37afae83d36e0ffaeb185fe538",
+      "bytes": 24095
+    },
+    {
+      "path": "aimbot/001BD0C0_FUN_1e5dcdbd0c0.c",
+      "sha256": "0031f412deb531e6dc1e54c114ecfdee8caa8db7388acf39a890f7ca1d8bfd09",
+      "bytes": 39083
+    },
+    {
+      "path": "aimbot/00568060_FUN_1e5dd168060.c",
+      "sha256": "8559db6be231c8e30ea2c3566102fdda3504f68ce7a49b7cc0080d9091cb27c5",
+      "bytes": 16973
+    },
+    {
+      "path": "aimbot/0056ABA0_FUN_1e5dd16aba0.c",
+      "sha256": "50110056757200088b09f9edd1d22ccc21a95ec75123ec3ae59458b3b4036871",
+      "bytes": 967
+    },
+    {
+      "path": "antiaim/002F7110_FUN_1e5dcef7110.c",
+      "sha256": "ab4167e941c4ee364fc0f1615643d548b65aa7f3975a7cce20c7624247823e5d",
+      "bytes": 17283
+    },
+    {
+      "path": "chams/0001A4B0_FUN_1e5dcc1a4b0.c",
+      "sha256": "e03dd1f4d66a1fe835a1615e2c59f15dd8905e25171f4b974eb8cdfce0bac538",
+      "bytes": 59534
+    },
+    {
+      "path": "chams/0031BD50_FUN_1e5dcf1bd50.c",
+      "sha256": "5ecec1849f92927f7b171c0e07a5d71e11836951f8e257598ce91d8fa7cd23f5",
+      "bytes": 6815
+    },
+    {
+      "path": "chams/chams.cpp",
+      "sha256": "7736c2cc475c7930c47a0d23b2bffb607d1020fd7fb1805f7a3b5a5144a43a0a",
+      "bytes": 19208
+    },
+    {
+      "path": "chams/chams.hpp",
+      "sha256": "9a7b686c5c8b7d4cb53aad3b12e09308fe276e620ae1c9962bf609840d1b0d61",
+      "bytes": 4954
+    },
+    {
+      "path": "chams/material_decision.cpp",
+      "sha256": "9e80ff852bd7f32b904373812e7404c96e678c7ed5301d2c265ac5c624ad3f5c",
+      "bytes": 374
+    },
+    {
+      "path": "chams/material_decision.hpp",
+      "sha256": "98a296647d86032fc83db02a72304ba40079df5a6f55e628c19dfd85bc081c12",
+      "bytes": 1102
+    },
+    {
+      "path": "config-persistence/EVIDENCE.md",
+      "sha256": "6f9b195eab9e7ef483d9b9ae515a2bbd6551c570271817f16a5c12581bb1ce36",
+      "bytes": 10343
+    },
+    {
+      "path": "config-persistence/storage_contract.hpp",
+      "sha256": "35894f9f404ac84038ada14669afba563a12790c8877c68dc6ee80a3487f669e",
+      "bytes": 1013
+    },
+    {
+      "path": "config/0000CA20_FUN_1e5dcc0ca20.c",
+      "sha256": "3f273d07bfa0cd873a4fe5b0a9d97217eb4325db08170076c58f5ea1133d78bb",
+      "bytes": 458
+    },
+    {
+      "path": "config/0000F120_FUN_1e5dcc0f120.c",
+      "sha256": "b0a1143ff218f5f72fc805d0afab5bfe5377926f4d55279dc179c00fc1b38aa2",
+      "bytes": 375
+    },
+    {
+      "path": "config/0000F280_FUN_1e5dcc0f280.c",
+      "sha256": "0fee27d10b5b871d66327783f0f6ada59601790f4ca5ec61de1c92f4590fc139",
+      "bytes": 375
+    },
+    {
+      "path": "config/0000F340_FUN_1e5dcc0f340.c",
+      "sha256": "4b65c476711362677f52ffed9626e144ac0d61cfb5cc94868cbc8cce07a441c1",
+      "bytes": 375
+    },
+    {
+      "path": "config/00010CE0_FUN_1e5dcc10ce0.c",
+      "sha256": "6eb5d020ffa6cbe052643d57b36a774c2e41937ddd3b08d0ff110fe491e48690",
+      "bytes": 695
+    },
+    {
+      "path": "config/color_defaults.hpp",
+      "sha256": "2b3457bed5058034d9556236762c1f58926cd1b1cce0e17feb72424de49d56c3",
+      "bytes": 4751
+    },
+    {
+      "path": "config/config.cpp",
+      "sha256": "f10d47dfecfed28a98388f1d5e555a4647d8a7f0d4bc84c9d6b759cd41370fb4",
+      "bytes": 1186
+    },
+    {
+      "path": "config/config.hpp",
+      "sha256": "dba694666efe059de57af44f0b46e705e5fb8ac377f7a707fce694e0fdca4cd6",
+      "bytes": 1010
+    },
+    {
+      "path": "config/config_io.cpp",
+      "sha256": "14933be33ad2443aa73adfde21e28bac392ea6f099c70753f33528d261696111",
+      "bytes": 6055
+    },
+    {
+      "path": "config/config_io.hpp",
+      "sha256": "2ed3d8e6b6cf3344ba50aa0a1f567efd00ce00ebf8806561ed203aeb63e9a9e7",
+      "bytes": 1910
+    },
+    {
+      "path": "config/config_manager.cpp",
+      "sha256": "c4175d7abf02e02da54aa51d1b2642c9346a7e46c4298e2790cbf649a5d960d5",
+      "bytes": 11988
+    },
+    {
+      "path": "config/config_manager.hpp",
+      "sha256": "1ce8ff2dd125e3ed7c33ba10a47ba8ffdaba38a4ab646101610ef6b41a9fa76b",
+      "bytes": 2802
+    },
+    {
+      "path": "config/scalar_defaults.hpp",
+      "sha256": "951036285a494379bc50ca23c0f1faceffac3560bf8ef01874f6aabfebd63808",
+      "bytes": 19185
+    },
+    {
+      "path": "config/semantic_store.hpp",
+      "sha256": "190e703503b829d515f64e8b8839beabcd9c1747058dc2a893b96a23be354022",
+      "bytes": 3203
+    },
+    {
+      "path": "config/text_option_defaults.hpp",
+      "sha256": "6f0b4dc9e2c81599135791516d61923d96015a2dab1dc2f292863d2e20080099",
+      "bytes": 1330
+    },
+    {
+      "path": "core.cpp",
+      "sha256": "829dfdb60ce088493ae814fab54d144c261e01251d9f764c87bf79292747220d",
+      "bytes": 17502
+    },
+    {
+      "path": "core.hpp",
+      "sha256": "859254b6ad43e0e8dcef33734f6b7434f0ef334e7a7bda15f78f893c3b5d7733",
+      "bytes": 5575
+    },
+    {
+      "path": "decoder-recovery/base64_decoder_455090.cpp",
+      "sha256": "96a221bd37755ec213239cca0218c19137276b899cba7f9af39f849c211731ed",
+      "bytes": 4394
+    },
+    {
+      "path": "decoder-recovery/base64_decoder_455090.hpp",
+      "sha256": "67e3f681f6fe0128b25bb72e3f319dee591e8e7f03f42492aceb79e253ce2626",
+      "bytes": 965
+    },
+    {
+      "path": "esp/00030E10_FUN_1e5dcc30e10.c",
+      "sha256": "d2a71f2e10c36b076810a753418b2a0c4a995c7a9bf531aaf263469a5583971b",
+      "bytes": 85891
+    },
+    {
+      "path": "esp/0031CD70_FUN_1e5dcf1cd70.c",
+      "sha256": "e5ba7dc5d2b276b0960dd61d53f9dac5bbfac5271a00a38a5e2f6511b71cdb31",
+      "bytes": 25204
+    },
+    {
+      "path": "esp/PROJECTION_7930_EVIDENCE.md",
+      "sha256": "76be3d0b76be5cce4a4f7682a608fa53b40c9f19172443b6ee3767c9ca87503b",
+      "bytes": 10736
+    },
+    {
+      "path": "esp/esp.cpp",
+      "sha256": "6a0df0c2e732a95692ebe20584272453fb2c24ef274fed382abd5afb5e69a1b0",
+      "bytes": 16051
+    },
+    {
+      "path": "esp/esp.hpp",
+      "sha256": "6f7e071c3baae30c7d9cfdfcef55e3e52c282f18277aab37cd96cc5198089177",
+      "bytes": 6524
+    },
+    {
+      "path": "esp/projection_7930.cpp",
+      "sha256": "b619d7c015aff42a9904a637416000ca11830f98ce70ab076ce6874dc2077220",
+      "bytes": 1981
+    },
+    {
+      "path": "esp/projection_7930.hpp",
+      "sha256": "f68eeb2ea758c0c9dd192e0d695cdce8269b14a777d4d6e11306e07a21f083dc",
+      "bytes": 1055
+    },
+    {
+      "path": "esp/projection_binding.cpp",
+      "sha256": "8cc18c6d8d3e5c45845f6932bdc35402e5d1c469a47bd58ce4e753f412c54174",
+      "bytes": 1261
+    },
+    {
+      "path": "esp/projection_binding.hpp",
+      "sha256": "08f58b0308a16ebd328b6168d2bd3263e689cc5db8579de1e61cdf4c001d1bb2",
+      "bytes": 844
+    },
+    {
+      "path": "external/imgui.h",
+      "sha256": "5697bf74a8520ad05ae6547694ccee797ed0b67a1ba96b4e09eeecb19803e952",
+      "bytes": 13403
+    },
+    {
+      "path": "gameplay-next/FAKE_DUCK_RECOVERY.md",
+      "sha256": "27326b6a5138ae2923d4fafd576f1471f0dc74540a0567ae01cd0e0f6c329859",
+      "bytes": 3112
+    },
+    {
+      "path": "gameplay-next/RECOVERY.md",
+      "sha256": "d6f830a29c12f6db1202e8e2141dc439290e079068ea40684e6139054ea35bda",
+      "bytes": 11007
+    },
+    {
+      "path": "gameplay-next/anti_aim.hpp",
+      "sha256": "24da041487bf264bbcca958d5d9c016554163b4b4394d0170e72d39129515c72",
+      "bytes": 8959
+    },
+    {
+      "path": "gameplay-next/auto_pistol_cadence.cpp",
+      "sha256": "033f229372e5177e407655fc3aff6e4b41233486fd23c5300b6ffe838ef9f116",
+      "bytes": 1411
+    },
+    {
+      "path": "gameplay-next/auto_pistol_cadence.hpp",
+      "sha256": "fabf584561021af44f13fd139ff3ab9fe894a1db205afa52b89d02f756421d30",
+      "bytes": 638
+    },
+    {
+      "path": "gameplay-next/backtrack.hpp",
+      "sha256": "d2d4484eae80bb7358ae2566e7695ba3dcc8d54e2980d14cb1d9af7c6100a6ff",
+      "bytes": 8976
+    },
+    {
+      "path": "gameplay-next/createmove_orchestration.hpp",
+      "sha256": "b99760ab487d953bf9ed7c3e83c709d16520daaf89dca90b4da1fe2a9e20b617",
+      "bytes": 7117
+    },
+    {
+      "path": "gameplay-next/fake_duck.hpp",
+      "sha256": "f2a160414f4c67db6865b67fb65c795f0ad22b597db07c3b595b2c178d4e5b58",
+      "bytes": 3164
+    },
+    {
+      "path": "gameplay-next/gameplay_common.hpp",
+      "sha256": "56c1551774a33d24b594ded5c71ec0400a73bd6beeb68a4300b87d6e1d033a60",
+      "bytes": 692
+    },
+    {
+      "path": "gameplay-next/legit_smoothing.hpp",
+      "sha256": "eaec90a8050a0b0bf3814294df8bd801da129bb486343b33cc0a3813f059c09c",
+      "bytes": 7861
+    },
+    {
+      "path": "gameplay-next/legitbot.hpp",
+      "sha256": "03db7b4497ecfd31348fed47dd515e1a53b0d940ab639fdcd58239cd9cea3f24",
+      "bytes": 5805
+    },
+    {
+      "path": "gameplay-next/movement.hpp",
+      "sha256": "36b6a4667770fac2bc1faa61bb257edfb8bea68499b3513ba613407943d6bc86",
+      "bytes": 5282
+    },
+    {
+      "path": "gameplay-next/no_recoil.hpp",
+      "sha256": "75a190c1703712ed06cbdb9e167db933393691906fb443a7826c26e5069cf86b",
+      "bytes": 7701
+    },
+    {
+      "path": "gameplay-next/rage_spread.hpp",
+      "sha256": "4208d973ccddfb816bf77f8f17565a605f387854ab6d0e44b51cfde83b5c380a",
+      "bytes": 5969
+    },
+    {
+      "path": "gameplay-next/ragebot.hpp",
+      "sha256": "4b2d089f56ff425aaa043bc0ab7615a03877a3124aa49124d829545ac9af83a1",
+      "bytes": 5409
+    },
+    {
+      "path": "gameplay-recovery/bhop_mode0_2f9181.cpp",
+      "sha256": "ea3fa091b6936c41b08f2249afa7981dd587361a88a8fcf03c324dbfaffc049f",
+      "bytes": 516
+    },
+    {
+      "path": "gameplay-recovery/bhop_mode0_2f9181.hpp",
+      "sha256": "f7dbe5a1ff7057c3f764444f8a5bb1dc3f7f858443f5ecf8e0fdfbf099c45c0e",
+      "bytes": 937
+    },
+    {
+      "path": "gameplay-recovery/bhop_mode0_2f9181_RECOVERY.md",
+      "sha256": "a7d5401d5204684c64c78150fd9fab4fa7e6c29f9c961f026fa802c94d4622e4",
+      "bytes": 8649
+    },
+    {
+      "path": "gameplay/000138B0_FUN_1e5dcc138b0.c",
+      "sha256": "28dcaddc0cb8a0398a81c18e6b5ff7000b9a5328fec6729caba70043058f58a4",
+      "bytes": 12499
+    },
+    {
+      "path": "gameplay/000163B0_FUN_1e5dcc163b0.c",
+      "sha256": "729ff2cf882a81a284a4767f76e22672f765a18f70a0e92e9f1ec79724299361",
+      "bytes": 10112
+    },
+    {
+      "path": "gameplay/002F6D40_FUN_1e5dcef6d40.c",
+      "sha256": "421cc1aacae9cb0d07fdd1257d80e91ab66483ef18d8fb3af9d125b8dc797eac",
+      "bytes": 4171
+    },
+    {
+      "path": "gameplay/002F8F20_FUN_1e5dcef8f20.c",
+      "sha256": "639cd8955bae3c7e41ccd5c9e89e6b4b28b613d4ced6e851b5f9eaa1ce98d5a6",
+      "bytes": 15204
+    },
+    {
+      "path": "gameplay/002F9D60_FUN_1e5dcef9d60.c",
+      "sha256": "3835579eef0d38c370deaada1d401cfff5cd4442b2831264bfaddfe9fd9fe072",
+      "bytes": 15358
+    },
+    {
+      "path": "gameplay/002FC560_FUN_1e5dcefc560.c",
+      "sha256": "4d3c620603ee732b5a1f1d7cbf572bddb89196752de3fe7b20cd683733889d50",
+      "bytes": 25199
+    },
+    {
+      "path": "gameplay/002FDE50_FUN_1e5dcefde50.c",
+      "sha256": "72b19af3cda050c70cd57d48db8e88007476c2c6e9ae10ea15c05cfa7c185f43",
+      "bytes": 8952
+    },
+    {
+      "path": "hook-dispatch/selectors.hpp",
+      "sha256": "24fadacb547c3eb330692404651210942b0019386973d38f9a015783fdc00336",
+      "bytes": 1588
+    },
+    {
+      "path": "hooks/hooks.cpp",
+      "sha256": "d3391a489b9393d98803d7eaaf245214f607db2e2394d3820be24518aeb941ff",
+      "bytes": 20724
+    },
+    {
+      "path": "hooks/hooks.hpp",
+      "sha256": "1c72c2cdfb1ff6a484c21d255b7679f071716af526351b4afb84712f2c93330e",
+      "bytes": 4432
+    },
+    {
+      "path": "hooks/panel_abi.hpp",
+      "sha256": "be33313dc6f9caa9bf0a94580584d640b2e176854cfb83d3601251abbab56bca",
+      "bytes": 1047
+    },
+    {
+      "path": "hooks/third_party/minhook-v1.3.4/MinHook.h",
+      "sha256": "62dff05e63155c6bf8135c36a0d79dedbdcaaede9da26fe38daf0bea34323e38",
+      "bytes": 7530
+    },
+    {
+      "path": "hooks/third_party/minhook-v1.3.4/README.md",
+      "sha256": "3fe77346c7c155977de09bf76460b4a76636244826b10da93a1fc91bfb196693",
+      "bytes": 838
+    },
+    {
+      "path": "hooks/third_party/minhook-v1.3.4/include/MinHook.h",
+      "sha256": "62dff05e63155c6bf8135c36a0d79dedbdcaaede9da26fe38daf0bea34323e38",
+      "bytes": 7530
+    },
+    {
+      "path": "hooks/third_party/minhook-v1.3.4/src/buffer.c",
+      "sha256": "0ab484d7870c3a8e7a3a1ee61e2070072cf445ed85b619d4c4207fed34356d99",
+      "bytes": 9814
+    },
+    {
+      "path": "hooks/third_party/minhook-v1.3.4/src/buffer.h",
+      "sha256": "9769702bd625249e59a19ede05c84365fcc7707e1fa0e5df08df42227cee13e3",
+      "bytes": 1820
+    },
+    {
+      "path": "hooks/third_party/minhook-v1.3.4/src/hde/hde32.c",
+      "sha256": "5da4941e9044f7b325c7f952b5840089e365f374740b7fe7318805d08c0d6c32",
+      "bytes": 9318
+    },
+    {
+      "path": "hooks/third_party/minhook-v1.3.4/src/hde/hde32.h",
+      "sha256": "5132de5be8ac7a9d054420f5caef0fb01437faa892f03b3cdc77f795973bf15a",
+      "bytes": 2450
+    },
+    {
+      "path": "hooks/third_party/minhook-v1.3.4/src/hde/hde64.c",
+      "sha256": "824eafa315322e6da105a7ce4ec1fc0e0adeee0106d32152fbb0b59e709bd15c",
+      "bytes": 9507
+    },
+    {
+      "path": "hooks/third_party/minhook-v1.3.4/src/hde/hde64.h",
+      "sha256": "e99aa4997bda14b534c614c3d8cb78a72c4aca91a1212c8b03ec605d1d75e36e",
+      "bytes": 2602
+    },
+    {
+      "path": "hooks/third_party/minhook-v1.3.4/src/hde/pstdint.h",
+      "sha256": "604d1cdf45c5a95bc9cf1bbf39ca05ef83013541101d34971c5cd7577e3d5247",
+      "bytes": 1662
+    },
+    {
+      "path": "hooks/third_party/minhook-v1.3.4/src/hde/table32.h",
+      "sha256": "43bf687a9fff071b5f46070db4d36c846f8e069cdc57485ee897c499aacdde23",
+      "bytes": 3508
+    },
+    {
+      "path": "hooks/third_party/minhook-v1.3.4/src/hde/table64.h",
+      "sha256": "b774446d2f110ce954fb0a710f4693c5562ddbd8d56fe84106f2ee80db8b50a2",
+      "bytes": 3577
+    },
+    {
+      "path": "hooks/third_party/minhook-v1.3.4/src/hook.c",
+      "sha256": "edcce4c81985d7dd5b73feae96d6498c8f749b1bca4c3d2d9926ea9a17a84755",
+      "bytes": 26626
+    },
+    {
+      "path": "hooks/third_party/minhook-v1.3.4/src/trampoline.c",
+      "sha256": "f13a169f803ff5a8e45c58ce668b4377a9878c0fc4452369b8a1325065186b2b",
+      "bytes": 10718
+    },
+    {
+      "path": "hooks/third_party/minhook-v1.3.4/src/trampoline.h",
+      "sha256": "53ed9934492320617a27bfd952ffe7f5b7a4a1d09963d4512447082fe7b727b4",
+      "bytes": 3759
+    },
+    {
+      "path": "imgui/imgui.h",
+      "sha256": "d04477e68400937833f174b14d2c9af93c4b9a3cd3fb7ad260f3edabeab834c4",
+      "bytes": 323
+    },
+    {
+      "path": "imgui/imgui_mock_impl.cpp",
+      "sha256": "1600b2d5bac8b62894b08a9520a435c8469095673c802e4aefbb3f62b70e08ce",
+      "bytes": 5218
+    },
+    {
+      "path": "imgui_mock.hpp",
+      "sha256": "e9c6430f72c34cbfeb39d3964d165fc6acea5ac5255d1ed995c8f999ae65a087",
+      "bytes": 15321
+    },
+    {
+      "path": "loader.cpp",
+      "sha256": "d42d0152a8bef60525f343c49776ebf1f6ce6af62ec5fae1e2b37891e603389a",
+      "bytes": 9603
+    },
+    {
+      "path": "menu/002AF2E0_FUN_1e5dceaf2e0.c",
+      "sha256": "c2dd70fe6c6a11565b07fd39169bfc69afa34f6773f45090974a21c79a93c6cd",
+      "bytes": 20482
+    },
+    {
+      "path": "menu/00340590_FUN_1e5dcf40590.c",
+      "sha256": "756f76780853cb52594d245b5dc5eae1d5d5fd6e7d286c590e48e74c0f16a42a",
+      "bytes": 94669
+    },
+    {
+      "path": "menu/config_persistence.hpp",
+      "sha256": "974e5af7ba03244a54d6cfeb930a7f11c6971f23812a3da82114712302fe5e8c",
+      "bytes": 4258
+    },
+    {
+      "path": "menu/menu.cpp",
+      "sha256": "294c2bd3692c3d26bb8fa7273bc07fe4af2b4e56291a277ea1b164b3dd21417e",
+      "bytes": 1775
+    },
+    {
+      "path": "menu/menu.hpp",
+      "sha256": "418523f7f86d43b98add1f99a582689f382e5a17876c6e38cf60198e3dadb29d",
+      "bytes": 2008
+    },
+    {
+      "path": "menu/menu_config.hpp",
+      "sha256": "d532d2736de5dfed5c3dc7087d97d846b61988bfa4883e4f3a0e35ecb6311b22",
+      "bytes": 34534
+    },
+    {
+      "path": "menu/menu_original_evidence.md",
+      "sha256": "79da73c7d3a448c0afd157d8971c7098bf23f172af0c37e45c4f21d2e78b3beb",
+      "bytes": 6850
+    },
+    {
+      "path": "menu/menu_original_presentation.hpp",
+      "sha256": "baedf1cd316292de342b5c87ce94fa070d3b6ffbee4bf3eadc24311f10da1134",
+      "bytes": 3038
+    },
+    {
+      "path": "menu/menu_render.cpp",
+      "sha256": "8505b7af3db4c6472cb6bfd389de33a1b0b8068afb5c8940688fa155835b36f7",
+      "bytes": 44932
+    },
+    {
+      "path": "render/0031E550_FUN_1e5dcf1e550.c",
+      "sha256": "58e495c1e111915c1521115249f958ea6fecd35e402d768e24b46d2086244050",
+      "bytes": 19169
+    },
+    {
+      "path": "render/0031FC20_FUN_1e5dcf1fc20.c",
+      "sha256": "87ebb7413e414b5015901a8a0180fb3df1133c43dce80e681b9c99f3f8a3fc04",
+      "bytes": 31733
+    },
+    {
+      "path": "render/d3d9_hook.cpp",
+      "sha256": "8faefdab7651b72bb2573997cc4b4595d239f356b1460061920c3187e82a4236",
+      "bytes": 8343
+    },
+    {
+      "path": "render/d3d9_hook.hpp",
+      "sha256": "0617a87a02c86b889742b972cb3fbffa8f14de7586553d0ec49efc2189db2f2d",
+      "bytes": 606
+    },
+    {
+      "path": "sdk/offline_resolver.cpp",
+      "sha256": "beb6a1d4be58927a0bba399844219ce97182b8855504c1c16061b1c94128225b",
+      "bytes": 8619
+    },
+    {
+      "path": "sdk/offline_resolver.hpp",
+      "sha256": "1ead6900bce6e8c907831aed148e2eecff1727970063c26bb085d324144588f6",
+      "bytes": 1572
+    },
+    {
+      "path": "sdk/sdk_types.hpp",
+      "sha256": "06332f476b39b90e89bd1d434ee2eda1cbebf22be60925eaf14c86d684e40207",
+      "bytes": 5388
+    },
+    {
+      "path": "sdk_interfaces.cpp",
+      "sha256": "c26a712e164704be0c775904266653cd7f5a73de4662cc6dcdac3c540a5a46d2",
+      "bytes": 27443
+    },
+    {
+      "path": "sdk_interfaces.hpp",
+      "sha256": "53cdeab4e3f5e8877c6a27296f7e05d876708ef1648a3e0c3ffcce757e8b5611",
+      "bytes": 5649
+    },
+    {
+      "path": "utility-recovery/b64_digit_454f50.cpp",
+      "sha256": "5fea9ce98694430c75ccfe778966754e8bde172fc43e18af2a9f48e7c3edc832",
+      "bytes": 1383
+    },
+    {
+      "path": "utility-recovery/b64_digit_454f50.hpp",
+      "sha256": "0d6b425d5b81f74f7e450e1ab5c59b69587c1c91aa10ffacbb9b7864f5439f04",
+      "bytes": 498
+    },
+    {
+      "path": "utility-recovery/b64_digit_454f50_RECOVERY.md",
+      "sha256": "9c544d353140e2b40121160a62f291290ba7097aae4b7c48cfef4ba1be0a0036",
+      "bytes": 10433
+    },
+    {
+      "path": "utility-recovery/b64url_digit_454ff0.cpp",
+      "sha256": "dc66374ddfa96f4917ffa338ca27951300d97699d9deaeb4fb2923862988e316",
+      "bytes": 1321
+    },
+    {
+      "path": "utility-recovery/b64url_digit_454ff0.hpp",
+      "sha256": "1bc884e45e499916e017f3735d2e4c9062cddb0b443779c6ae6bb2362f8836e8",
+      "bytes": 213
+    },
+    {
+      "path": "utility-recovery/b64url_digit_454ff0_RECOVERY.md",
+      "sha256": "19311a7271fd4b1af5ec1c1a3e737651bedf9fd1ec65cd211cc7c2f4e7614a39",
+      "bytes": 9304
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "rva": "0x2e3f00",
+  "publishes": 90,
+  "green": "PASS",
+  "mutants_killed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "mutants_survived": [],
+  "note": "bounded leaf replay over strided arrays; not a recovered feature"
+}

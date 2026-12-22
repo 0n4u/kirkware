@@ -1,0 +1,10 @@
+; RVA 0x31BD00  EA 0x1E5DCF1BD00  size 80
+; name ShouldDrawLocalPlayerHook::vfunc1
+; hexrays refused (frame build raised TypeError); listing exported
+
+000001E5DCF1BD00  sub     rsp, 28h
+000001E5DCF1BD04  jmp     loc_1E5DDAB8C77
+000001E5DCF1BD09  push    rax
+000001E5DCF1BD10  retf
+000001E5DCF1BD11  sti
+000001E5DCF1BD18  dq 87AC6901EF30FED6h, 9B76EF18BF40134h, 0C889DB907B028C88h

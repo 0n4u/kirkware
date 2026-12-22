@@ -1,0 +1,62 @@
+{
+  "header_sha256": "6f7e071c3baae30c7d9cfdfcef55e3e52c282f18277aab37cd96cc5198089177",
+  "imgui_header": "D:\\new\\research\\patched-build\\source\\third_party\\imgui-1.90-wip-18995\\imgui.h",
+  "imgui_sha256": "fba42db3409cbb847e046f76929a60d65adc5128834f1f95315002e6e10f544b",
+  "missing_string_mutation_red": {
+    "command": [
+      "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+      "-std=c++20",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-static",
+      "-isystem",
+      "D:\\new\\research\\patched-build\\source\\third_party\\imgui-1.90-wip-18995",
+      "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\header_red.cpp",
+      "-o",
+      "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\header-red.exe"
+    ],
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "In file included from %USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\header_red.cpp:1:\n%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930/esp_missing_string.hpp:43:17: error: implicit instantiation of undefined template 'std::basic_string<char>'\n   43 |     std::string player_hitsound_name = \"full path\";\n      |                 ^\nC:/tools/llvm-mingw/include/c++/v1/__fwd/string.h:43:7: note: template is declared here\n   43 | class basic_string;\n      |       ^\nIn file included from %USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\header_red.cpp:1:\n%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930/esp_missing_string.hpp:124:17: error: implicit instantiation of undefined template 'std::basic_string<char>'\n  124 |     std::string font_path = \"C:\\\\Windows\\\\Fonts\\\\verdana.ttf\";\n      |                 ^\nC:/tools/llvm-mingw/include/c++/v1/__fwd/string.h:43:7: note: template is declared here\n   43 | class basic_string;\n      |       ^\n2 errors generated.\n"
+  },
+  "header_compile_green": {
+    "command": [
+      "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+      "-std=c++20",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-static",
+      "-isystem",
+      "D:\\new\\research\\patched-build\\source\\third_party\\imgui-1.90-wip-18995",
+      "D:\\new\\research\\decompile\\tests\\esp_header_test.cpp",
+      "-o",
+      "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\header.exe"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "header_run_green": {
+    "command": [
+      "%USERPROFILE%\\AppData\\Local\\hermes\\cache\\scratch\\esp-projection-7930\\header.exe"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "renderer_known_blocker": {
+    "command": [
+      "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+      "-std=c++20",
+      "-fsyntax-only",
+      "-isystem",
+      "D:\\new\\research\\patched-build\\source\\third_party\\imgui-1.90-wip-18995",
+      "D:\\new\\research\\decompile\\recovered-cpp\\esp\\esp.cpp"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+}

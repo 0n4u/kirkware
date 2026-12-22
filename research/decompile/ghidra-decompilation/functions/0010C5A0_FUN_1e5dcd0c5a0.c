@@ -1,0 +1,18 @@
+/*
+ * Program: bootstrap-b1-oracle.dll
+ * Address: 1e5dcd0c5a0
+ * RVA: 0x10C5A0
+ * Ghidra symbol: FUN_1e5dcd0c5a0
+ * Signature: undefined FUN_1e5dcd0c5a0(void)
+ */
+
+void FUN_1e5dcd0c5a0(longlong param_1,char param_2)
+
+{
+  FUN_1e5dcce7c30(param_1 + 8);
+  if (param_2 != '\0') {
+    thunk_FUN_1e5dcd2e250(param_1,0x38);
+  }
+  return;
+}
+

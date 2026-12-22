@@ -1,0 +1,90 @@
+2026-10-26 15:53:29 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Tools/ghidra_12.1.3_PUBLIC/ghidra_12.1.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-10-26 15:53:29 INFO  (LoggingInitialization) Using log file: decompile\ghidra-decompilation\alternative\option-matrix-v2\headless.log  
+2026-10-26 15:53:29 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-10-26 15:53:29 INFO  (Preferences) Loading user preferences: decompile\ghidra-decompilation\alternative\option-matrix-v2\settings\user-ghidra\ghidra_12.1.3_PUBLIC\preferences  
+2026-10-26 15:53:29 INFO  (ClassSearcher) Searching for classes...  
+2026-10-26 15:53:31 INFO  (ClassSearcher) Class search complete (1294 ms)  
+2026-10-26 15:53:31 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-10-26 15:53:31 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-10-26 15:53:31 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-10-26 15:53:31 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-10-26 15:53:31 INFO  (FileCacheMaintenanceDaemon) Starting cache cleanup: decompile\ghidra-decompilation\alternative\option-matrix-v2\cache\user-ghidra\fscache2  
+2026-10-26 15:53:31 INFO  (FileCacheMaintenanceDaemon) Finished cache cleanup, estimated storage used: 0  
+2026-10-26 15:53:32 INFO  (AnalyzeHeadless) Headless startup complete (4511 ms)  
+2026-10-26 15:53:32 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
+2026-10-26 15:53:32 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    decompile\ghidra-decompilation\alternative
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Tools\ghidra_12.1.3_PUBLIC\ghidra_12.1.3_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts  
+2026-10-26 15:53:32 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-10-26 15:53:32 INFO  (HeadlessAnalyzer) Opening existing project: decompile\ghidra-decompilation\alternative\option-matrix-v2\project\FreshKirkware  
+2026-10-26 15:53:32 DEBUG (DefaultProjectManager) No tools found; Installing default tools  
+2026-10-26 15:53:32 DEBUG (DefaultProjectManager) 	no recent project directories found  
+2026-10-26 15:53:32 INFO  (HeadlessProject) Opening project: decompile\ghidra-decompilation\alternative\option-matrix-v2\project\FreshKirkware  
+2026-10-26 15:53:37 INFO  (HeadlessAnalyzer) REPORT: Processing read-only project file: /bootstrap-b1-oracle.dll  
+2026-10-26 15:53:38 INFO  (HeadlessAnalyzer) REPORT: Execute script: AlternativeDecompile.java 'decompile\ghidra-decompilation\alternative\option-matrix-v2\results'   
+2026-10-26 15:53:41 INFO  (HeadlessAnalyzer) SCRIPT: decompile\ghidra-decompilation\alternative\AlternativeDecompile.java  
+2026-10-26 15:53:42 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x12EC00 baseline decompile completed=false c=false ms=566 
+Low-level Error: Free varnode has multiple descendants  
+2026-10-26 15:53:42 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x12EC00 no_doubleprec decompile completed=false c=false ms=335 
+Low-level Error: Free varnode has multiple descendants  
+2026-10-26 15:53:42 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x12EC00 no_splits decompile completed=false c=false ms=318 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+  
+2026-10-26 15:53:43 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x12EC00 no_unreachable decompile completed=false c=false ms=316 
+Low-level Error: Free varnode has multiple descendants  
+2026-10-26 15:53:43 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x12EC00 no_readonly decompile completed=false c=false ms=357 
+Low-level Error: Free varnode has multiple descendants  
+2026-10-26 15:53:43 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x12EC00 no_predicate decompile completed=false c=false ms=306 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+  
+2026-10-26 15:53:43 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x12EC00 no_aliasblock decompile completed=false c=false ms=309 
+Low-level Error: Free varnode has multiple descendants  
+2026-10-26 15:53:44 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x12EC00 conservative decompile completed=false c=false ms=449 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+  
+2026-10-26 15:53:44 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x12EC00 default normalize completed=false c=false ms=323 
+Low-level Error: Free varnode has multiple descendants  
+2026-10-26 15:53:45 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x12EC00 default paramid completed=false c=false ms=313 Exception while decompiling 1e5dcd2ec00: Decompiler process died
+  
+2026-10-26 15:53:45 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x12EC00 default register completed=true c=false ms=425   
+2026-10-26 15:53:45 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x12EC00 default firstpass completed=true c=false ms=371   
+2026-10-26 15:53:48 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x232C60 baseline decompile completed=false c=false ms=1771 
+Low-level Error: Forced merge caused intersection  
+2026-10-26 15:53:49 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x232C60 no_doubleprec decompile completed=false c=false ms=1299 
+Low-level Error: Forced merge caused intersection  
+2026-10-26 15:53:50 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x232C60 no_splits decompile completed=false c=false ms=1027 
+Low-level Error: Forced merge caused intersection  
+2026-10-26 15:53:51 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x232C60 no_unreachable decompile completed=false c=false ms=1175 
+Low-level Error: Forced merge caused intersection  
+2026-10-26 15:53:52 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x232C60 no_readonly decompile completed=false c=false ms=1230 
+Low-level Error: Forced merge caused intersection  
+2026-10-26 15:53:53 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x232C60 no_predicate decompile completed=false c=false ms=1055 
+Low-level Error: Forced merge caused intersection  
+2026-10-26 15:53:54 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x232C60 no_aliasblock decompile completed=false c=false ms=946 
+Low-level Error: Forced merge caused intersection  
+2026-10-26 15:53:56 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x232C60 conservative decompile completed=false c=false ms=1224 
+Low-level Error: Forced merge caused intersection  
+2026-10-26 15:53:57 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x232C60 default normalize completed=true c=false ms=1002   
+2026-10-26 15:53:58 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x232C60 default paramid completed=true c=false ms=1042   
+2026-10-26 15:53:58 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x232C60 default register completed=false c=false ms=744 
+Low-level Error: Free varnode has multiple descendants  
+2026-10-26 15:53:59 INFO  (GhidraScript) AlternativeDecompile.java> ALT 0x232C60 default firstpass completed=false c=false ms=507 
+Low-level Error: Free varnode has multiple descendants  

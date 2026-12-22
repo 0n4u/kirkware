@@ -1,0 +1,16 @@
+// RVA 0x58B830  EA 0x1E5DD18B830  size 92
+// name sub_1E5DD18B830
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+__int64 sub_1E5DD18B830()
+{
+  sub_1E5DCC3DF40(&unk_1E5DD2FA8A0);
+  sub_1E5DCC2E490(&unk_1E5DD2FA888);
+  sub_1E5DCC2E490(&unk_1E5DD2FA868);
+  sub_1E5DCC3DF40(&unk_1E5DD2FA850);
+  sub_1E5DCC3DF40(&unk_1E5DD2FA838);
+  sub_1E5DCC2E490(&unk_1E5DD2FA818);
+  return sub_1E5DCCD29D0(&unk_1E5DD2FA800);
+}
+

@@ -1,0 +1,115 @@
+Phase 2q - fast stop consumer 0x2F4C20 (2026-12-12)
+=====================================================
+
+Images
+------
+- Active payload image: kirkware/source/assets/active-image-b1.bin
+  SHA-256 22679533585d62dc8bad322938823d6e89a7b4a92def46aa0ebb9f00f48e56ac
+  Flat mapped at 0x1E5DCC00000 (RVA == file offset), size 0x1162000.
+- Carrier used for VA disassembly: kirkware/source/assets/bootstrap-b1.dll
+  SHA-256 45f1d09bea088ecf75bb2ab8df0ef56180086f96ba534dcdd51b0e5e0299790b
+  (byte-identical to research/decompile/payload/bootstrap-b1.dll).
+- Body decompile: research/decompile/ida-decompilation-named/functions/002f4c20.c
+  Helper 0x5F00: .../00005f00.c. fmod/remainder: .../004c2070.c.
+
+Call chain (measured)
+---------------------
+0x2F8F20 CreateMove pass:
+  RVA 0x2F993A call 0x2F5F10  (auto strafe style entry)
+  RVA 0x2F994D call 0x2F6460  (auto strafe full path, keybind gated)
+  RVA 0x2F9958 call 0x2F4C20  (fast stop consumer)
+The fast stop body never writes the shared movement yaw; it only reads it.
+
+Measured consumer semantics (instruction level)
+-----------------------------------------------
+- Config: "misc_faststop" bool at cache node +0x30 (getter 0x10600 at 0x2F4CA5).
+- Gate: m_fFlags netvar present and bit 0 set (0x2F4D0F test byte [rax+rbx],1).
+- Gate: (cmd->buttons & 0x61A) == 0 at cmd+0x20 (0x2F4D19).
+  0x61A = IN_JUMP|IN_FORWARD|IN_BACK|IN_MOVELEFT|IN_MOVERIGHT.
+  IN_ATTACK (0x1) and IN_DUCK (0x4) are not part of the mask (attack_duck row).
+- Velocity: m_vecVelocity[0] netvar, 12 bytes at +0/+4/+8 (0x2F4D48).
+  Missing netvar reads as (0,0,0).
+- Speed: sqrt(vx^2 + vy^2 + vz^2), sequential float adds (0x2F4D6C..0x2F4D9B).
+- Arm: comiss 5.0, speed; ja skip (0x2F4DAE; 5.0f at 0x1E5DD2834E0).
+- pitch = atan2f(-vz, sqrt(vx^2+vy^2)) * 57.295776
+  (0x2F4DE1..0x2F4DFD; RAD2DEG float at 0x1E5DD2835C4).
+- yaw = reference_yaw(0x1E5DD3CE984) - atan2f(vy, vx) * 57.295776
+  (0x2F4E03..0x2F4E24).
+- 0x5F00: forward = (cos(pitch)cos(yaw), cos(pitch)sin(yaw), -sin(pitch))
+  normalised by 1.0f / (len + denorm_min), addend 0x00000001 at
+  0x1E5DD283140, divisor 1.0f at 0x1E5DD2832B0 (0x5FBB, 0x5FD6).
+- move.x = -speed * forward.x; move.y = -speed * forward.y (0x2F4E4A..0x2F4E58).
+- Zero band: comiss speed, 13.0; ja keeps the counter write (0x2F4E64;
+  13.0f at 0x1E5DD283530). Not strictly above 13 writes 0/0.
+- NaN velocity: 5.0 > NaN is false (arm passes) and NaN > 13.0 is false
+  (zero band), so the original writes (0,0). The model mirrors COMISS/JA
+  ordering exactly; the nan_velocity vector row freezes it.
+
+Shared movement yaw global 0x7CE984 (EA 0x1E5DD3CE984)
+------------------------------------------------------
+- float, zero in the carrier .data file and zero in the runtime image dump.
+- Full .text scan (1,511,802 instructions) found 13 RIP-relative sites:
+  read   0x2F4E18                      fast stop consumer
+  write  0x2F5C46 0x2F5C52 0x2F5D75 0x2F5E50   body 0x2F56E0 (smooth)
+  write  0x2F6251 0x2F6300 0x2F6319             body 0x2F5F10 (style entry)
+  write  0x2F6A16 0x2F6A22 0x2F6B81 0x2F6C13 0x2F6C28   body 0x2F6460 (full)
+- 0x2F5F10 default style (misc_air_strafe_style == 0) stores
+  remainder(viewangles.y, 360.0) at 0x2F6251 (CUserCmd+0xC, 360.0f at
+  0x1E5DD2836A0). 0x4C2070 self-identifies as remainderf: half-even quotient
+  adjustment, sign restored (004c2070.c).
+- Producer bodies 0x2F56E0 / 0x2F5F10 / 0x2F6460 remain in the missing set.
+  The model carries the global in MovementState::reference_yaw (zero default,
+  the image's own initialiser) and mirrors the 0x2F5F10 default-style write at
+  the auto-strafe boundary; it is not attributed to the unported bodies.
+
+Original-byte oracle
+--------------------
+tools/faststop_oracle.py executes [0x2F4C20, 0x2F4C20 + 685) from the frozen
+active image in Unicorn and substitutes only external call sites:
+  0x2F4CA5  config cache getter 0x10600          -> scripted misc_faststop
+  0x2F4CE9  operator delete                      -> no-op
+  0x2F4D01  LookupNetvarOffset 0x6CB0 m_fFlags   -> 0x2C8 or 0
+  0x2F4D30  LookupNetvarOffset 0x6CB0 m_vecVel.. -> 0x6A0 (12 bytes)
+  0x2F4DF0  atan2f 0x566ED0                      -> math.atan2
+  0x2F4E0B  atan2f 0x569290                      -> math.atan2
+  0x5F38 0x5F51 cosf, 0x5F61 0x5F72 sinf         -> math.cos / math.sin
+0x5F00 AngleVectors executes as original code, normaliser included.
+17 rows: disabled, no_flags, airborne, jump_held, forward_held, moveleft,
+attack_duck, speed_4_99, speed_5, speed_13, speed_13_1, diag_50, with_vz,
+ref_90, ref_170, negative_vel, nan_velocity.
+Semantic checks: no gate leaks, 4.99 silent, 5/13 write zero, diag_50
+counter (-30,40), ref_90 (-40,-30), NaN writes zero. A cold run fails if
+tests/payload/faststop_vectors.txt drifts.
+
+Model
+-----
+source/payload/gameplay-next/faststop.hpp
+- ComputeFastStop(FastStopInput) -> FastStopOutput, engine-free.
+- Arm/zero compares written as (5.0 > speed) and !(speed > 13.0) so
+  unordered values behave like COMISS/JA.
+- FastStopForwardFromAngles mirrors 0x5F00, denorm addend included.
+- FastStopReferenceFromViewYaw = std::remainder(yaw, 360.0f), the UCRT
+  remainderf contract.
+- Wired in RunCombatTick after auto strafe/use spam, before clamp; writes
+  cmd.move only when the body writes. State field movement.reference_yaw.
+tests/payload/faststop_test.cpp replays all 17 rows (1e-4 float epsilon).
+scripts/test_payload_data_plane.sh runs the cold oracle first, then the test.
+
+Verification
+------------
+- data plane: "frozen faststop vectors match"; "PASS fast stop: 17
+  original-byte rows (gate, thresholds, counter direction, reference yaw)".
+- combat tick suite still PASS (movement/strafe ordering unchanged).
+- .\GATE.ps1 after rebuild: GATE_EXIT=0; data-plane, phase2..2g/2k/2l,
+  chams-relation PASS; gui-parity 187 passed in 52.94s.
+- DLL build/payload-menu/libkirkware_payload.dll rebuilt 2026-12-12 06:50.
+- Parity unchanged: 246 rows, 104 ported / 34 aliased / 108 missing
+  (cheat 47 ported / 34 aliased / 16 missing). 0x2F4C20 was already counted
+  as ported by the RVA needle; this checkpoint makes the classification true.
+
+Notes
+-----
+- The previous approximation (command view yaw, 2D speed, +-450 clamp) is
+  gone.
+- 0x2F4ED0 and the 0x2F56E0/0x2F5F10/0x2F6460 producer bodies stay missing;
+  their runtime paths are the next faststop-family items.

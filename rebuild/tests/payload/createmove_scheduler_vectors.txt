@@ -1,0 +1,92 @@
+# Original-byte replay of 0x2FC560; callees substituted, no DLL loaded.
+# scenario / tick / semantic call order / cmd fields / send / choke state.
+scenario off
+config move_type=2 command=100 ticks=1 threshold=2 alive=1 forward=2600.0 side=-2600.0 spoof=111,-222 start=0 angles=10.0,20.0,0.0 last=0.0,0.0,0.0
+tick 0
+calls engine_local_index entitylist_player cfg:bool:misc_engine_pred=0 engine_pred_start engine_pred_start snapshot unnamed layer_lookup layer_begin layer_lookup layer_push layer_lookup layer_push layer_end alive:player_alive1 aim cfg:bool:misc_engine_pred=0 presend_list vector_store history aa cfg:bool:misc_engine_pred=0 alive:player_alive2 cfg:bool:misc_auto_strafe=0 cfg:bool:rage_antiaim_enable=0 cfg:bool:rage_enable=0 fakelag_gate:1 alive:player_alive3 cfg:bool:misc_fakelag=0 cfg:int:misc_fakelag_ticks=0 feature_dispatch cfg:bool:misc_mouse_spoofing=0 presend_destroy
+cmd forward=2600.0 side=-2600.0 mousedx=0 mousedy=0
+send 1
+choke 0 0
+changed 
+scenario autostrafe
+config move_type=2 command=100 ticks=1 threshold=2 alive=1 forward=2600.0 side=-2600.0 spoof=111,-222 start=0 angles=10.0,20.0,0.0 last=0.0,0.0,0.0
+cfg misc_auto_strafe=1
+cfg rage_quantize_movement=1
+tick 0
+calls engine_local_index entitylist_player cfg:bool:misc_engine_pred=0 engine_pred_start engine_pred_start snapshot unnamed layer_lookup layer_begin layer_lookup layer_push layer_lookup layer_push layer_end alive:player_alive1 aim cfg:bool:misc_engine_pred=0 presend_list vector_store history aa cfg:bool:misc_engine_pred=0 alive:player_alive2 cfg:bool:misc_auto_strafe=1 movement_fix cfg:bool:misc_auto_strafe=1 key:misc_auto_strafe_key=0 cfg:bool:rage_quantize_movement=1 quantize:00802245:00401c45 quantize:008022c5:00401cc5 fakelag_gate:1 alive:player_alive3 cfg:bool:misc_fakelag=0 cfg:int:misc_fakelag_ticks=0 feature_dispatch cfg:bool:misc_mouse_spoofing=0 presend_destroy
+cmd forward=2500.0 side=-2500.0 mousedx=0 mousedy=0
+send 1
+choke 0 0
+changed 15 16 19 1a
+scenario autostrafe_move_type_8
+config move_type=8 command=100 ticks=1 threshold=2 alive=1 forward=2600.0 side=-2600.0 spoof=111,-222 start=0 angles=10.0,20.0,0.0 last=0.0,0.0,0.0
+cfg misc_auto_strafe=1
+cfg rage_quantize_movement=1
+tick 0
+calls engine_local_index entitylist_player cfg:bool:misc_engine_pred=0 engine_pred_start engine_pred_start snapshot unnamed layer_lookup layer_begin layer_lookup layer_push layer_lookup layer_push layer_end alive:player_alive1 aim cfg:bool:misc_engine_pred=0 presend_list vector_store history aa cfg:bool:misc_engine_pred=0 alive:player_alive2 fakelag_gate:1 alive:player_alive3 cfg:bool:misc_fakelag=0 cfg:int:misc_fakelag_ticks=0 feature_dispatch cfg:bool:misc_mouse_spoofing=0 presend_destroy
+cmd forward=2600.0 side=-2600.0 mousedx=0 mousedy=0
+send 1
+choke 0 0
+changed 
+scenario fakelag
+config move_type=2 command=100 ticks=6 threshold=2 alive=1 forward=2600.0 side=-2600.0 spoof=111,-222 start=0 angles=10.0,20.0,0.0 last=0.0,0.0,0.0
+cfg misc_fakelag=1
+int misc_fakelag_ticks=2
+int misc_fakelag_variance=0
+key misc_fakelag_key=1
+tick 0
+calls engine_local_index entitylist_player cfg:bool:misc_engine_pred=0 engine_pred_start engine_pred_start snapshot unnamed layer_lookup layer_begin layer_lookup layer_push layer_lookup layer_push layer_end alive:player_alive1 aim cfg:bool:misc_engine_pred=0 presend_list vector_store history aa cfg:bool:misc_engine_pred=0 alive:player_alive2 cfg:bool:misc_auto_strafe=0 cfg:bool:rage_antiaim_enable=0 cfg:bool:rage_enable=0 fakelag_gate:1 alive:player_alive3 cfg:bool:misc_fakelag=1 key:misc_fakelag_key=1 netvar_vec vel_hook cfg:int:misc_fakelag_ticks=2 cfg:int:misc_fakelag_variance=0 cfg:int:misc_fakelag_ticks=2 fakelag_threshold cfg:int:misc_fakelag_ticks=2 feature_dispatch cfg:bool:misc_mouse_spoofing=0 presend_destroy
+cmd forward=2600.0 side=-2600.0 mousedx=0 mousedy=0
+send 0
+choke 0 0
+changed 
+tick 1
+calls engine_local_index entitylist_player cfg:bool:misc_engine_pred=0 engine_pred_start engine_pred_start snapshot unnamed layer_lookup layer_begin layer_lookup layer_push layer_lookup layer_push layer_end alive:player_alive1 aim cfg:bool:misc_engine_pred=0 presend_list vector_store history aa cfg:bool:misc_engine_pred=0 alive:player_alive2 cfg:bool:misc_auto_strafe=0 cfg:bool:rage_antiaim_enable=0 cfg:bool:rage_enable=0 fakelag_gate:1 alive:player_alive3 cfg:bool:misc_fakelag=1 key:misc_fakelag_key=1 netvar_vec vel_hook cfg:int:misc_fakelag_ticks=2 cfg:int:misc_fakelag_variance=0 cfg:int:misc_fakelag_ticks=2 fakelag_threshold cfg:int:misc_fakelag_ticks=2 feature_dispatch cfg:bool:misc_mouse_spoofing=0 presend_destroy
+cmd forward=2600.0 side=-2600.0 mousedx=0 mousedy=0
+send 0
+choke 0 0
+changed 
+tick 2
+calls engine_local_index entitylist_player cfg:bool:misc_engine_pred=0 engine_pred_start engine_pred_start snapshot unnamed layer_lookup layer_begin layer_lookup layer_push layer_lookup layer_push layer_end alive:player_alive1 aim cfg:bool:misc_engine_pred=0 presend_list vector_store history aa cfg:bool:misc_engine_pred=0 alive:player_alive2 cfg:bool:misc_auto_strafe=0 cfg:bool:rage_antiaim_enable=0 cfg:bool:rage_enable=0 fakelag_gate:1 alive:player_alive3 cfg:bool:misc_fakelag=1 key:misc_fakelag_key=1 netvar_vec vel_hook cfg:int:misc_fakelag_ticks=2 cfg:int:misc_fakelag_variance=0 cfg:int:misc_fakelag_ticks=2 fakelag_threshold cfg:int:misc_fakelag_ticks=2 feature_dispatch cfg:bool:misc_mouse_spoofing=0 presend_destroy
+cmd forward=2600.0 side=-2600.0 mousedx=0 mousedy=0
+send 0
+choke 0 0
+changed 
+tick 3
+calls engine_local_index entitylist_player cfg:bool:misc_engine_pred=0 engine_pred_start engine_pred_start snapshot unnamed layer_lookup layer_begin layer_lookup layer_push layer_lookup layer_push layer_end alive:player_alive1 aim cfg:bool:misc_engine_pred=0 presend_list vector_store history aa cfg:bool:misc_engine_pred=0 alive:player_alive2 cfg:bool:misc_auto_strafe=0 cfg:bool:rage_antiaim_enable=0 cfg:bool:rage_enable=0 fakelag_gate:1 alive:player_alive3 cfg:bool:misc_fakelag=1 key:misc_fakelag_key=1 netvar_vec vel_hook cfg:int:misc_fakelag_ticks=2 cfg:int:misc_fakelag_variance=0 cfg:int:misc_fakelag_ticks=2 fakelag_threshold cfg:int:misc_fakelag_ticks=2 feature_dispatch cfg:bool:misc_mouse_spoofing=0 presend_destroy
+cmd forward=2600.0 side=-2600.0 mousedx=0 mousedy=0
+send 1
+choke 3 3
+changed 
+tick 4
+calls engine_local_index entitylist_player cfg:bool:misc_engine_pred=0 engine_pred_start engine_pred_start snapshot unnamed layer_lookup layer_begin layer_lookup layer_push layer_lookup layer_push layer_end alive:player_alive1 aim cfg:bool:misc_engine_pred=0 presend_list vector_store history aa cfg:bool:misc_engine_pred=0 alive:player_alive2 cfg:bool:misc_auto_strafe=0 cfg:bool:rage_antiaim_enable=0 cfg:bool:rage_enable=0 fakelag_gate:1 alive:player_alive3 cfg:bool:misc_fakelag=1 key:misc_fakelag_key=1 netvar_vec vel_hook cfg:int:misc_fakelag_ticks=2 cfg:int:misc_fakelag_variance=0 cfg:int:misc_fakelag_ticks=2 fakelag_threshold cfg:int:misc_fakelag_ticks=2 feature_dispatch cfg:bool:misc_mouse_spoofing=0 presend_destroy
+cmd forward=2600.0 side=-2600.0 mousedx=0 mousedy=0
+send 1
+choke 4 4
+changed 
+tick 5
+calls engine_local_index entitylist_player cfg:bool:misc_engine_pred=0 engine_pred_start engine_pred_start snapshot unnamed layer_lookup layer_begin layer_lookup layer_push layer_lookup layer_push layer_end alive:player_alive1 aim cfg:bool:misc_engine_pred=0 presend_list vector_store history aa cfg:bool:misc_engine_pred=0 alive:player_alive2 cfg:bool:misc_auto_strafe=0 cfg:bool:rage_antiaim_enable=0 cfg:bool:rage_enable=0 fakelag_gate:1 alive:player_alive3 cfg:bool:misc_fakelag=1 key:misc_fakelag_key=1 netvar_vec vel_hook cfg:int:misc_fakelag_ticks=2 cfg:int:misc_fakelag_variance=0 cfg:int:misc_fakelag_ticks=2 fakelag_threshold cfg:int:misc_fakelag_ticks=2 feature_dispatch cfg:bool:misc_mouse_spoofing=0 presend_destroy
+cmd forward=2600.0 side=-2600.0 mousedx=0 mousedy=0
+send 1
+choke 5 5
+changed 
+scenario spoof_server
+config move_type=2 command=100 ticks=1 threshold=2 alive=1 forward=2600.0 side=-2600.0 spoof=111,-222 start=0 angles=10.0,20.0,0.0 last=0.0,0.0,0.0
+cfg misc_mouse_spoofing=1
+cfg misc_mouse_spoofing_server=1
+tick 0
+calls engine_local_index entitylist_player cfg:bool:misc_engine_pred=0 engine_pred_start engine_pred_start snapshot unnamed layer_lookup layer_begin layer_lookup layer_push layer_lookup layer_push layer_end alive:player_alive1 aim cfg:bool:misc_engine_pred=0 presend_list vector_store history aa cfg:bool:misc_engine_pred=0 alive:player_alive2 cfg:bool:misc_auto_strafe=0 cfg:bool:rage_antiaim_enable=0 cfg:bool:rage_enable=0 fakelag_gate:1 alive:player_alive3 cfg:bool:misc_fakelag=0 cfg:int:misc_fakelag_ticks=0 feature_dispatch cfg:bool:misc_mouse_spoofing=1 cfg:bool:misc_mouse_spoofing_server=1 spoof:111:-222 presend_destroy
+cmd forward=2600.0 side=-2600.0 mousedx=111 mousedy=-222
+send 1
+choke 0 0
+changed 30 32 33
+scenario spoof_client
+config move_type=2 command=0 ticks=1 threshold=2 alive=1 forward=2600.0 side=-2600.0 spoof=111,-222 start=0 angles=10.0,20.0,0.0 last=1.0,2.0,3.0
+cfg misc_mouse_spoofing=1
+cfg misc_mouse_spoofing_client=1
+tick 0
+calls engine_local_index entitylist_player cfg:bool:misc_mouse_spoofing=1 cfg:bool:misc_mouse_spoofing_client=1 spoof:111:-222
+cmd forward=2600.0 side=-2600.0 mousedx=111 mousedy=-222
+send 0
+choke 0 0
+changed 30 32 33

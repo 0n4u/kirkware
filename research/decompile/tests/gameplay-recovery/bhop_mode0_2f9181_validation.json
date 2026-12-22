@@ -1,0 +1,229 @@
+{
+  "classification": "bounded original-byte fragment with substituted calls; not native/live gameplay parity",
+  "vectors": 91210,
+  "fixture_sha256": "490f86ec0914957556b732d475507bb9c1271e08ff3e08107edf5ec06639c0d3",
+  "mutations": [
+    {
+      "name": "reverse_chance",
+      "compile": {
+        "command": [
+          "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+          "-std=c++20",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-static",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\bhop_mode0_2f9181_test.cpp",
+          "-I",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\gameplay-recovery",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\build-pfs4xwml\\reverse_chance.cpp",
+          "-o",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\build-pfs4xwml\\probe.exe"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "test": {
+        "command": [
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\build-pfs4xwml\\probe.exe",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\bhop_mode0_2f9181_oracle.txt"
+        ],
+        "exit_code": 5,
+        "stdout": "",
+        "stderr": "Mismatch at row 8000: 2 0 -2147483648 0 -> 0 expected 2\n"
+      }
+    },
+    {
+      "name": "inclusive_threshold",
+      "compile": {
+        "command": [
+          "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+          "-std=c++20",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-static",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\bhop_mode0_2f9181_test.cpp",
+          "-I",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\gameplay-recovery",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\build-pfs4xwml\\inclusive_threshold.cpp",
+          "-o",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\build-pfs4xwml\\probe.exe"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "test": {
+        "command": [
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\build-pfs4xwml\\probe.exe",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\bhop_mode0_2f9181_oracle.txt"
+        ],
+        "exit_code": 5,
+        "stdout": "",
+        "stderr": "Mismatch at row 8200: 2 0 0 0 -> 0 expected 2\n"
+      }
+    },
+    {
+      "name": "swap_ground_phase",
+      "compile": {
+        "command": [
+          "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+          "-std=c++20",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-static",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\bhop_mode0_2f9181_test.cpp",
+          "-I",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\gameplay-recovery",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\build-pfs4xwml\\swap_ground_phase.cpp",
+          "-o",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\build-pfs4xwml\\probe.exe"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "test": {
+        "command": [
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\build-pfs4xwml\\probe.exe",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\bhop_mode0_2f9181_oracle.txt"
+        ],
+        "exit_code": 5,
+        "stdout": "",
+        "stderr": "Mismatch at row 8000: 2 0 -2147483648 0 -> 0 expected 2\n"
+      }
+    },
+    {
+      "name": "wrong_clear_mask",
+      "compile": {
+        "command": [
+          "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+          "-std=c++20",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-static",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\bhop_mode0_2f9181_test.cpp",
+          "-I",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\gameplay-recovery",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\build-pfs4xwml\\wrong_clear_mask.cpp",
+          "-o",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\build-pfs4xwml\\probe.exe"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "test": {
+        "command": [
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\build-pfs4xwml\\probe.exe",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\bhop_mode0_2f9181_oracle.txt"
+        ],
+        "exit_code": 5,
+        "stdout": "",
+        "stderr": "Mismatch at row 12300: 3 0 1 0 -> 0 expected 1\n"
+      }
+    },
+    {
+      "name": "unsigned_remainder",
+      "compile": {
+        "command": [
+          "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+          "-std=c++20",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-static",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\bhop_mode0_2f9181_test.cpp",
+          "-I",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\gameplay-recovery",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\build-pfs4xwml\\unsigned_remainder.cpp",
+          "-o",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\build-pfs4xwml\\probe.exe"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "test": {
+        "command": [
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\build-pfs4xwml\\probe.exe",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\bhop_mode0_2f9181_oracle.txt"
+        ],
+        "exit_code": 5,
+        "stdout": "",
+        "stderr": "Mismatch at row 21359: 2779096487 0 -1 -2147483648 -> 2779096487 expected 2779096485\n"
+      }
+    },
+    {
+      "name": "invented_clamp",
+      "compile": {
+        "command": [
+          "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+          "-std=c++20",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-static",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\bhop_mode0_2f9181_test.cpp",
+          "-I",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\gameplay-recovery",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\build-pfs4xwml\\invented_clamp.cpp",
+          "-o",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\build-pfs4xwml\\probe.exe"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "test": {
+        "command": [
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\build-pfs4xwml\\probe.exe",
+          "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\bhop_mode0_2f9181_oracle.txt"
+        ],
+        "exit_code": 5,
+        "stdout": "",
+        "stderr": "Mismatch at row 17022: 173606598 3956591732 -411076338 -652758138 -> 173606596 expected 173606598\n"
+      }
+    }
+  ],
+  "build": {
+    "command": [
+      "C:\\tools\\llvm-mingw\\bin\\clang++.exe",
+      "-std=c++20",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-static",
+      "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\bhop_mode0_2f9181_test.cpp",
+      "%USERPROFILE%\\Desktop\\new\\decompile\\recovered-cpp\\gameplay-recovery\\bhop_mode0_2f9181.cpp",
+      "-o",
+      "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\build-pfs4xwml\\probe.exe"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "green": {
+    "command": [
+      "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\build-pfs4xwml\\probe.exe",
+      "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\bhop_mode0_2f9181_oracle.txt"
+    ],
+    "exit_code": 0,
+    "stdout": "91210 frozen emulated-fragment vectors PASS\n",
+    "stderr": ""
+  },
+  "restored_green": {
+    "command": [
+      "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\build-pfs4xwml\\probe.exe",
+      "%USERPROFILE%\\Desktop\\new\\decompile\\tests\\gameplay-recovery\\bhop_mode0_2f9181_oracle.txt"
+    ],
+    "exit_code": 0,
+    "stdout": "91210 frozen emulated-fragment vectors PASS\n",
+    "stderr": ""
+  },
+  "source_sha256": "ea3fa091b6936c41b08f2249afa7981dd587361a88a8fcf03c324dbfaffc049f"
+}

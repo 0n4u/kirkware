@@ -1,0 +1,53 @@
+// RVA 0x5239B0  EA 0x1E5DD1239B0  size 214
+// name sub_1E5DD1239B0
+// engine ida-pro-9.3 / hexrays
+// image bootstrap-b1.dll sha256 0c24f933a1ff93e7b12cb24ddfc1c8d6bb7b6ce6b6ac60031ebc65e5847b6d1e
+
+__int64 __fastcall sub_1E5DD1239B0(unsigned int *a1, int *a2, unsigned __int64 a3)
+{
+  unsigned __int64 v3; // rbx
+  int *v4; // rdi
+  unsigned int v6; // ebp
+  unsigned __int64 v7; // r14
+  unsigned int v8; // eax
+  __int64 result; // rax
+
+  v3 = a3;
+  v4 = a2;
+  if ( !a3 )
+    return 0;
+  v6 = *a1 & 0x3F;
+  v7 = 64 - v6;
+  v8 = a3 + *a1;
+  *a1 = v8;
+  if ( v8 < (unsigned int)a3 )
+    ++a1[1];
+  if ( v6 && a3 >= v7 )
+  {
+    sub_1E5DD16B4D0((char *)a1 + v6 + 28, a2, 64 - v6);
+    result = sub_1E5DD121830(a1, (int *)a1 + 7);
+    if ( (_DWORD)result )
+      return result;
+    v4 = (int *)((char *)v4 + v7);
+    v3 -= v7;
+    v6 = 0;
+  }
+  if ( v3 < 0x40 )
+  {
+LABEL_11:
+    if ( v3 )
+      sub_1E5DD16B4D0((char *)a1 + v6 + 28, v4, v3);
+    return 0;
+  }
+  while ( 1 )
+  {
+    result = sub_1E5DD121830(a1, v4);
+    if ( (_DWORD)result )
+      return result;
+    v4 += 16;
+    v3 -= 64LL;
+    if ( v3 < 0x40 )
+      goto LABEL_11;
+  }
+}
+

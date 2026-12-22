@@ -1,0 +1,7 @@
+{
+  "catalogued_functions": 15648,
+  "functions_with_assembly": 13436,
+  "functions_with_pseudocode": 7,
+  "annotated_priority_functions": 28,
+  "direct_call_edges_from_priority": 565
+}
