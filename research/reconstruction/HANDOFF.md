@@ -5,15 +5,20 @@ Updated: 2026-12-22 (final three-folder tree layout verified end to end:
 all 13 gates green — `build:menu`, `data-plane`, `phase2`, `phase2b`–`phase2g`,
 `phase2k`, `phase2l`, `chams-relation`, `gui-parity` 173 passed / 14 skipped
 on a non-elevated host; the 14 skips are symlink-privilege cases only, 187
-total. Parity 167 ported / 79 aliased / 0 missing across 17,198 measured
-functions; FEATURE_MATRIX 451 keys = 94 LIVE / 346 OFFLINE / 7 BLOCKED /
-4 UNSUPPORTED. Registry widened from both measured `net` tables + sodium's
-named children; editor schema confirmed as 0x2516B0's only consumer (runtime
-global is `secret`, measured). Loader artifact: `rebuild/build/kirkware.exe`
-Build ID `7C1871B7C3FAEE9CC3ADCA25B5B5BA573F432DAB6197C09F0CCBEF6990C1B794`,
-SHA-256 `CAC45857D31BF69A4A47877290BD74B22A24E3DD09734498DF31C8D7377D3851`.
-Earlier log entries below may show historical counts and pre-cleanup paths;
-this header and the tree READMEs are authoritative.)
+total. Parity 167 ported / 79 aliased / 0 missing across the 246-row ledger;
+17,198 functions catalogued; FEATURE_MATRIX 451 keys = 94 LIVE / 346 OFFLINE /
+7 BLOCKED / 4 UNSUPPORTED. Registry widened from both measured `net` tables +
+sodium's named children; editor schema confirmed as 0x2516B0's only consumer
+(runtime global is `secret`, measured). Loader artifact:
+`rebuild/build/kirkware.exe` Build ID
+`7C1871B7C3FAEE9CC3ADCA25B5B5BA573F432DAB6197C09F0CCBEF6990C1B794`, SHA-256
+`CAC45857D31BF69A4A47877290BD74B22A24E3DD09734498DF31C8D7377D3851`.
+Curation pass: final annotated maps are `README.md`, `research/INDEX.md`,
+`original/INDEX.md`, and `rebuild/INDEX.md`; GUI parity audits, evidence crops,
+and historical records live under `research/` only, and decompiled staging
+bodies/recovery notes are out of `rebuild/source/`. Earlier log entries below
+may show historical counts and pre-cleanup paths; this header and the tree
+READMEs are authoritative.)
 Rewrite at the end of every working session; this is the first thing a new
 session reads.
 

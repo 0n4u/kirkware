@@ -1720,3 +1720,26 @@ ul.txt, LPT9_safe, empty -> lank);
   4 UNSUPPORTED). Loader `rebuild/build/kirkware.exe` Build ID
   `7C1871B7C3FAEE9CC3ADCA25B5B5BA573F432DAB6197C09F0CCBEF6990C1B794`
   (SHA-256 `CAC45857D31BF69A4A47877290BD74B22A24E3DD09734498DF31C8D7377D3851`).
+
+## 2026-12-22 - curation pass: research fully separated, annotated maps
+
+- Moved `rebuild/docs/gui-capture-parity.md` and
+  `kirkware-gui-parity-audit.md` to `research/reconstruction/audits/`;
+  moved zoomed evidence crops to `research/reconstruction/evidence/gui-crops/`
+  (`measure_evidence.py` now writes generated crops to `build/evidence-crops/`).
+- Moved pre-cleanup workspace records (`ORGANIZATION.md`,
+  `organization-review.md`, `README-before-organization.md`,
+  `VALIDATION_STATUS.md`) and the 2026-10-30 plan to `research/history/`.
+- Removed 20 original C-like bodies (`*_FUN_*.c`), 8 pasted recovery/evidence
+  notes, and `recovered_menu_integration.md` from `rebuild/source/payload/`;
+  the canonical copies live in `research/decompile/recovered-cpp/`.
+  `rebuild/source/payload` now contains product source only. Moved the
+  historical 117-file `promotion-manifest.json` to
+  `research/reconstruction/evidence/`.
+- Added annotated maps: `research/INDEX.md`, `original/INDEX.md`,
+  `rebuild/INDEX.md`; added specific READMEs for build/scripts/tools/tests/
+  parity/source/gui_parity/recovered-cpp/docs/evidence/history subfolders;
+  rewrote root, research, original, and rebuild READMEs.
+- `GATE.ps1 -Rebuild` exit 0 after the moves: 13/13 gates PASS,
+  `gui-parity` 173 passed / 14 skipped. Remote clone verified 81,611 tracked
+  files, lowercase top-level only, zero research notes left in source.
